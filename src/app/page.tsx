@@ -285,12 +285,12 @@ function HomeContent() {
             <span className="h-1.5 w-1.5 rounded-full bg-sage" />
             SHADOWING NEWSSTAND · {TOPICS.length} TOPICS
           </div>
-          <div className="flex items-center gap-2.5">
+          <div className="flex items-center gap-2">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src="/icons/icon-192.svg?v=6"
               alt="MeowTape 像素貓咪 Logo"
-              className="h-11 w-11 shrink-0 rounded-xl shadow-[0_2px_0_0_#C8BEAA]"
+              className="h-7 w-7 shrink-0 rounded-lg shadow-[0_1.5px_0_0_#C8BEAA]"
             />
             <h1 className="font-serif text-[28px] font-semibold leading-tight tracking-tight text-ink">
               MeowTape
