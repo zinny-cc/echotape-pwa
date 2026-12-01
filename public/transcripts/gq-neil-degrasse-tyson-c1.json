@@ -1,0 +1,632 @@
+[
+  {
+    "id": "seg-1",
+    "start": 0.16,
+    "end": 8.4,
+    "en": "so i'm neil degrasse tyson you're a personal astrophysicist and i was invited in with these fun props like inflated planets",
+    "zh": "我是尼爾‧德格拉斯‧泰森，你是個人天文物理學家，我被邀請參加這些有趣的道具，像是膨脹的行星"
+  },
+  {
+    "id": "seg-2",
+    "start": 8.4,
+    "end": 16.64,
+    "en": "to answer questions your questions about the universe so bring it on",
+    "zh": "回答你關於宇宙的問題，所以帶上它"
+  },
+  {
+    "id": "seg-3",
+    "start": 16.64,
+    "end": 24.48,
+    "en": "questions from the internet i got one here from kane jackson how many stars are born per year how many die",
+    "zh": "來自網路的問題我從凱恩傑克森那裡得到了一個問題每年有多少明星誕生多少明星死去"
+  },
+  {
+    "id": "seg-4",
+    "start": 24.48,
+    "end": 31.6,
+    "en": "well uh it's about 100 a year in our galaxy we've had like a stable amount for the last several billion years",
+    "zh": "呃，在我們的銀河系中，每年大約有 100 個，在過去的數十億年裡，我們的數量一直保持穩定"
+  },
+  {
+    "id": "seg-5",
+    "start": 31.6,
+    "end": 37.2,
+    "en": "and where you calculate that is we have about 100 billion stars in the galaxy and universe is 10 or so billion years",
+    "zh": "你計算出銀河系中有大約 1000 億顆恆星，而宇宙大約有 10 億年"
+  },
+  {
+    "id": "seg-6",
+    "start": 37.2,
+    "end": 43.76,
+    "en": "old it's about 100 a year between 10 and 100 a year so you got it next up for maccabees",
+    "zh": "老每年大約 100 只每年 10 到 100 只，所以你接下來要買馬卡比"
+  },
+  {
+    "id": "seg-7",
+    "start": 43.76,
+    "end": 49.44,
+    "en": "dude i love questions to begin with dude there's literally a quirk called strangeness because nobody",
+    "zh": "夥計，我喜歡從問題開始，夥計，這確實有一個怪癖，叫做奇怪，因為沒有人"
+  },
+  {
+    "id": "seg-8",
+    "start": 49.44,
+    "end": 55.2,
+    "en": "frickin knows what the hell it's doing or what is going on damn i hate physics",
+    "zh": "他媽的知道它到底在做什麼或發生了什麼該死的我討厭物理"
+  },
+  {
+    "id": "seg-9",
+    "start": 55.2,
+    "end": 62.64,
+    "en": "that's not a question we have quarks named up down bottom top strange and charmed we don't",
+    "zh": "這不是一個問題，我們有夸克，從上到下，從下到上，奇怪而迷人，我們沒有"
+  },
+  {
+    "id": "seg-10",
+    "start": 62.64,
+    "end": 69.2,
+    "en": "see them directly we can't tell you what we can't show you a photo of them so they're just placeholder words for them so just like",
+    "zh": "直接看到他們，我們無法告訴您什麼，我們無法向您展示他們的照片，所以它們只是他們的佔位符詞，就像"
+  },
+  {
+    "id": "seg-11",
+    "start": 69.2,
+    "end": 76.4,
+    "en": "just get used to that all of quantum physics transcends our personal life experience",
+    "zh": "只是要習慣所有的量子物理學超越我們個人的生活經歷"
+  },
+  {
+    "id": "seg-12",
+    "start": 76.4,
+    "end": 83.2,
+    "en": "so to describe it we have to sort of invent words one of them is just strange that doesn't mean we can't describe it and know",
+    "zh": "所以為了描述它，我們必須發明一些詞，其中一個詞很奇怪，但這並不意味著我們無法描述它並且知道它"
+  },
+  {
+    "id": "seg-13",
+    "start": 83.2,
+    "end": 91.44,
+    "en": "what it how it behaves uh in and of itself and with other quarks so don't put too much meaning in the word itself",
+    "zh": "它本身以及與其他夸克的行為方式是什麼，所以不要在這個詞本身中賦予太多含義"
+  },
+  {
+    "id": "seg-14",
+    "start": 91.44,
+    "end": 98.4,
+    "en": "it's the idea that matters next jordan is it just a coincidence that two major hurricanes",
+    "zh": "下一個重要的想法是約旦，兩次重大颶風只是巧合嗎？"
+  },
+  {
+    "id": "seg-15",
+    "start": 98.4,
+    "end": 105.92,
+    "en": "a spreading wildfire and now an 8.4 magnitude earthquake followed the solar eclipse yes",
+    "zh": "日食後野火蔓延，現在發生了 8.4 級地震是"
+  },
+  {
+    "id": "seg-16",
+    "start": 105.92,
+    "end": 111.04,
+    "en": "by the way the solar eclipses every 18 months or so find something to happen there and you want to blame it on the",
+    "zh": "順便說一句，日食大約每 18 個月就會發生一次，你想把它歸咎於"
+  },
+  {
+    "id": "seg-17",
+    "start": 111.04,
+    "end": 118.88,
+    "en": "eclipse okay go ahead people did that for millennia no no what do we have here a dagger apm",
+    "zh": "日食好吧，繼續吧，人們這樣做了幾千年了，不，我們這裡有什麼，一把匕首 apm"
+  },
+  {
+    "id": "seg-18",
+    "start": 118.88,
+    "end": 126,
+    "en": "if dark energy makes the universe expand it might make more or new space can we use that",
+    "zh": "如果暗能量使宇宙膨脹，它可能會產生更多或新的空間，我們可以利用它嗎"
+  },
+  {
+    "id": "seg-19",
+    "start": 126,
+    "end": 132.48,
+    "en": "space to make dark energy out of it um",
+    "zh": "從中產生暗能量的空間嗯"
+  },
+  {
+    "id": "seg-20",
+    "start": 132.48,
+    "end": 139.36,
+    "en": "i i don't know by the way dark energy is not so much making us expand we were already expanding",
+    "zh": "我不知道，順便說一句，暗能量並沒有讓我們擴張，我們已經在擴張了"
+  },
+  {
+    "id": "seg-21",
+    "start": 139.36,
+    "end": 146.96,
+    "en": "it is making the expanding universe accelerate that's what's going on evidence shows that dark energy is not being created",
+    "zh": "它正在使膨脹的宇宙加速，這就是正在發生的事情，證據表明暗能量並沒有被創造出來"
+  },
+  {
+    "id": "seg-22",
+    "start": 146.96,
+    "end": 154.96,
+    "en": "in the expansion of the universe so i think the answer to this is no but if one day we could control dark energy in a lab",
+    "zh": "在宇宙的膨脹中，所以我認為答案是否定的，但如果有一天我們可以在實驗室中控制暗能量"
+  },
+  {
+    "id": "seg-23",
+    "start": 154.96,
+    "end": 162.24,
+    "en": "maybe we might discover interesting properties in its relationship to dark matter i don't know to be determined",
+    "zh": "也許我們可能會在它與暗物質的關係中發現有趣的特性，但我不知道這些特性是否已確定"
+  },
+  {
+    "id": "seg-24",
+    "start": 162.24,
+    "end": 169.76,
+    "en": "watch this space next up on twitter charles william johnson if the higgs boson etc forms an",
+    "zh": "如果希格斯玻色子等形成一個"
+  },
+  {
+    "id": "seg-25",
+    "start": 169.76,
+    "end": 176,
+    "en": "essential part of reality which it does why can't it be found in our front room",
+    "zh": "它是現實的重要組成部分，為什麼在我們的客廳裡找不到它"
+  },
+  {
+    "id": "seg-26",
+    "start": 176,
+    "end": 184.24,
+    "en": "for all around us there's certain parts of our fundamental reality that you only gain access to under certain conditions",
+    "zh": "對於周遭的人來說，我們的基本現實的某些部分只有在特定條件下才能接觸到"
+  },
+  {
+    "id": "seg-27",
+    "start": 184.24,
+    "end": 192.08,
+    "en": "of pressure and temperature and energy you don't experience a proton in your life but it's a fundamental part of nuclei",
+    "zh": "壓力、溫度和能量的結合，你在生活中不會遇到質子，但它是原子核的基本組成部分"
+  },
+  {
+    "id": "seg-28",
+    "start": 192.08,
+    "end": 197.28,
+    "en": "that make up the atoms that comprise your body so just because you don't see it feel it touch it taste it",
+    "zh": "構成你身體的原子，所以只是因為你看不到它，感覺到它，觸摸它，嚐到它"
+  },
+  {
+    "id": "seg-29",
+    "start": 197.28,
+    "end": 205.44,
+    "en": "or smell it does not mean it does not exist and part of the entire purpose of why we have science at all",
+    "zh": "或聞到它並不意味著它不存在，並且是我們擁有科學的全部目的的一部分"
+  },
+  {
+    "id": "seg-30",
+    "start": 205.44,
+    "end": 212.88,
+    "en": "in particular the methods and tools of science is to decode that which is true about nature that otherwise transcends your sensory",
+    "zh": "特別是科學的方法和工具是解碼自然的真相，否則超越你的感官"
+  },
+  {
+    "id": "seg-31",
+    "start": 212.88,
+    "end": 218.88,
+    "en": "perceptions that is what science is you wouldn't need the tools if our brain",
+    "zh": "認知就是科學，如果我們的大腦你就不需要工具"
+  },
+  {
+    "id": "seg-32",
+    "start": 218.88,
+    "end": 226.56,
+    "en": "sensory system accurately decoded the world around us but it doesn't and that's why science tries to find",
+    "zh": "感覺系統準確地解碼了我們周圍的世界，但事實並非如此，這就是為什麼科學試圖找到"
+  },
+  {
+    "id": "seg-33",
+    "start": 226.56,
+    "end": 232.88,
+    "en": "any way it can to remove your brain eye ear nose mouth touch from the operation and the more we",
+    "zh": "無論如何，它可以從手術中消除你的大腦、眼睛、耳朵、鼻子、嘴巴的觸摸，我們越多"
+  },
+  {
+    "id": "seg-34",
+    "start": 232.88,
+    "end": 238.4,
+    "en": "can successfully do it the less bias shows up in the result just get the human out of it",
+    "zh": "可以成功地做到這一點，結果中出現的偏見越少，只需讓人類擺脫它"
+  },
+  {
+    "id": "seg-35",
+    "start": 238.4,
+    "end": 245.6,
+    "en": "so yeah reality is not what you perceive it's what the methods and tools of science reveal next up",
+    "zh": "所以是的，現實不是你所感知的，而是科學方法和工具接下來揭示的"
+  },
+  {
+    "id": "seg-36",
+    "start": 245.6,
+    "end": 253.44,
+    "en": "wow across the universe is a musical uh i don't know is it i love musicals if it is i'm embarrassed that i haven't",
+    "zh": "哇，穿越宇宙是一部音樂劇，呃，我不知道是不是，我喜歡音樂劇，如果是的話，我很尷尬，因為我沒有"
+  },
+  {
+    "id": "seg-37",
+    "start": 253.44,
+    "end": 259.68,
+    "en": "heard of it but it ought to be seems to me the universe would be really good next marilyn baker",
+    "zh": "聽說過，但在我看來，下一個瑪麗蓮貝克的宇宙將會非常美好"
+  },
+  {
+    "id": "seg-38",
+    "start": 259.68,
+    "end": 266.88,
+    "en": "what is a quantum particle is it like say a quark or is an electron or what",
+    "zh": "什麼是量子粒子，它就像夸克還是電子或什麼"
+  },
+  {
+    "id": "seg-39",
+    "start": 266.88,
+    "end": 275.12,
+    "en": "quantum physics is the study of everything that matters on that scale electrons quarks",
+    "zh": "量子物理學是對電子夸克尺度上所有重要事物的研究"
+  },
+  {
+    "id": "seg-40",
+    "start": 275.12,
+    "end": 282.96,
+    "en": "neutrons nuclei themselves atoms themselves molecules themselves there is no understanding of what they do",
+    "zh": "中子、原子核本身、原子本身、分子本身，我們不知道它們在做什麼"
+  },
+  {
+    "id": "seg-41",
+    "start": 282.96,
+    "end": 291.28,
+    "en": "without quantum physics that's how small particles roll in this world hope that answers your question",
+    "zh": "沒有量子物理學，這就是小粒子在這個世界上滾動的方式希望能回答你的問題"
+  },
+  {
+    "id": "seg-42",
+    "start": 291.28,
+    "end": 298.88,
+    "en": "within these hundreds of newly confirmed exoplanets how many are possibly habitable by the actual scientific method",
+    "zh": "在這數百顆新確認的系外行星中，根據實際的科學方法，有多少顆可能適合居住"
+  },
+  {
+    "id": "seg-43",
+    "start": 298.88,
+    "end": 305.44,
+    "en": "we have so you look for exoplanets planets orbiting other stars some fraction of them are in the",
+    "zh": "我們有這樣的訊息，您可以尋找繞著其他恆星運行的系外行星，其中一些行星位於"
+  },
+  {
+    "id": "seg-44",
+    "start": 305.44,
+    "end": 312,
+    "en": "goldilocks zone not too close if it had liquid water would evaporate not too far if it had liquid water would freeze",
+    "zh": "金髮女孩區不太近如果有液態水會蒸發不太遠如果有液態水會結冰"
+  },
+  {
+    "id": "seg-45",
+    "start": 312,
+    "end": 319.92,
+    "en": "and we can calculate what that is for any star and so there's a subset of all the thousands of exoplanets there's",
+    "zh": "我們可以計算出對於任何恆星來說這是什麼，所以存在著所有數千顆系外行星的子集"
+  },
+  {
+    "id": "seg-46",
+    "start": 319.92,
+    "end": 328.08,
+    "en": "a few hundred that orbit in the goldilocks zone life as we know it could thrive there haven't found life",
+    "zh": "數百個在金鳳花區軌道上運行的生命，正如我們所知，它可以在那裡繁衍生息，但還沒有發現生命"
+  },
+  {
+    "id": "seg-47",
+    "start": 328.08,
+    "end": 335.84,
+    "en": "still looking for way but it could thrive there by the way there are other sources of heat sources of heat from tides",
+    "zh": "仍在尋找方法，但它可以在那裡蓬勃發展，順便說一句，還有其他熱源——潮汐熱源"
+  },
+  {
+    "id": "seg-48",
+    "start": 335.84,
+    "end": 342.8,
+    "en": "that are created from the main planet jupiter for example onto its moons so they're moons of jupiter jupiter is",
+    "zh": "例如，從主行星木星到其衛星上創建的，因此它們是木星的衛星木星是"
+  },
+  {
+    "id": "seg-49",
+    "start": 342.8,
+    "end": 348.72,
+    "en": "way outside the goldilocks zone the moons of jupiter are kept warm by this sort of gravitational massaging",
+    "zh": "在金鳳花區之外，木星的衛星透過這種重力按摩保持溫暖"
+  },
+  {
+    "id": "seg-50",
+    "start": 348.72,
+    "end": 355.76,
+    "en": "it's called tidal heating t-i-d-a-l tidal heating so you might have life as we know it on the moons",
+    "zh": "這就是所謂的潮汐加熱 t-i-d-a-l 潮汐加熱，所以月球上可能有我們所知的生命"
+  },
+  {
+    "id": "seg-51",
+    "start": 355.76,
+    "end": 364.24,
+    "en": "of planets that have tidally heated those moons so that opens the net cast a much wider net in the search for life",
+    "zh": "那些行星潮汐加熱了這些衛星，因此打開了尋找生命的網，撒下了一張更寬的網"
+  },
+  {
+    "id": "seg-52",
+    "start": 364.24,
+    "end": 370.48,
+    "en": "in the universe not sure if anyone is asked or answered but i'm curious where was neil tyson for the solar",
+    "zh": "在宇宙中不確定是否有人被問到或回答，但我很好奇尼爾泰森在太陽能領域在哪裡"
+  },
+  {
+    "id": "seg-53",
+    "start": 370.48,
+    "end": 376.4,
+    "en": "eclipse hopefully it was a clear sky thank you for those warm wishes it was a state secret where i was",
+    "zh": "日食希望是晴朗的天空謝謝你的溫暖祝福這是我所在的國家機密"
+  },
+  {
+    "id": "seg-54",
+    "start": 376.4,
+    "end": 380.44,
+    "en": "right up until the eclipse i was at deadwood lookout",
+    "zh": "直到日食發生前我都在朽木瞭望台"
+  },
+  {
+    "id": "seg-55",
+    "start": 380.44,
+    "end": 388.4,
+    "en": "7200 feet up in the mountains of idaho oh yeah checking out the total solar",
+    "zh": "在愛達荷州 7200 英尺高的山上哦，是的，檢查總太陽能量"
+  },
+  {
+    "id": "seg-56",
+    "start": 388.4,
+    "end": 390.88,
+    "en": "eclipse",
+    "zh": "日食"
+  },
+  {
+    "id": "seg-57",
+    "start": 392.88,
+    "end": 400.08,
+    "en": "is the universe expanding into a space bigger than the universe itself is there a clear limit to the expansion",
+    "zh": "宇宙是否膨脹到比宇宙本身更大的空間膨脹是否有明顯的極限"
+  },
+  {
+    "id": "seg-58",
+    "start": 400.08,
+    "end": 406.4,
+    "en": "so yeah we're expanding but if that's what we define all of space to be then there's higher dimensions into",
+    "zh": "所以是的，我們正在擴張，但如果這就是我們定義的所有空間，那麼就會有更高的維度"
+  },
+  {
+    "id": "seg-59",
+    "start": 406.4,
+    "end": 413.2,
+    "en": "which this is happening in principle you can go outside of our universe and look down on it we're up to it but then",
+    "zh": "原則上這種情況正在發生，你可以走出我們的宇宙並俯視它，我們可以做到，但是然後"
+  },
+  {
+    "id": "seg-60",
+    "start": 413.2,
+    "end": 418.08,
+    "en": "you're in another dimension so we don't have access to that dimension so we're stuck with the dimension",
+    "zh": "你在另一個維度，所以我們無法訪問那個維度，所以我們被困在這個維度"
+  },
+  {
+    "id": "seg-61",
+    "start": 418.08,
+    "end": 423.92,
+    "en": "you're given three spatial one-time dimension get over it time for just a couple more what do i have",
+    "zh": "你被賦予了三個空間一次性維度，克服它的時間只是幾個我有什麼"
+  },
+  {
+    "id": "seg-62",
+    "start": 423.92,
+    "end": 431.92,
+    "en": "donnie yell if aliens exist how do i know i'm not one well if you visited another planet with life you'd be an",
+    "zh": "唐尼大喊如果外星人存在我怎麼知道我不是一個好人如果你訪問了另一個有生命的星球你會成為一個"
+  },
+  {
+    "id": "seg-63",
+    "start": 431.92,
+    "end": 439.44,
+    "en": "alien to them clearly you're probably not an alien because you share all the same organs in the same place",
+    "zh": "對他們來說很明顯你可能不是外星人，因為你在同一個地方共享所有相同的器官"
+  },
+  {
+    "id": "seg-64",
+    "start": 439.44,
+    "end": 446.72,
+    "en": "with the same biochemistry and highly common dna with the person sitting across from you and everyone else",
+    "zh": "與坐在你對面的人和其他人具有相同的生物化學和高度共同的 DNA"
+  },
+  {
+    "id": "seg-65",
+    "start": 446.72,
+    "end": 454.8,
+    "en": "walking this earth you have dna in common with yeast cells with an apple with oak trees so that's",
+    "zh": "在這個地球上行走，你的 DNA 與酵母細胞、蘋果和橡樹有共同之處，所以這就是"
+  },
+  {
+    "id": "seg-66",
+    "start": 454.8,
+    "end": 461.52,
+    "en": "some of the best evidence we know that you yourself are not an alien jacob warren you all believe in quantum",
+    "zh": "我們知道的一些最好的證據表明你自己不是外星人雅各布沃倫你們都相信量子"
+  },
+  {
+    "id": "seg-67",
+    "start": 461.52,
+    "end": 470,
+    "en": "mechanics or theory of relativity which one is better you don't have that choice they each exist and work and make",
+    "zh": "力學或相對論哪個更好你沒有選擇它們各自存在、工作和做出"
+  },
+  {
+    "id": "seg-68",
+    "start": 470,
+    "end": 477.52,
+    "en": "predictions that are verified they're both kind of crazy but they apply to reality now it turns out we already know the",
+    "zh": "被證實的預測它們都有點瘋狂，但它們適用於現實，事實證明我們已經知道了"
+  },
+  {
+    "id": "seg-69",
+    "start": 477.52,
+    "end": 484.4,
+    "en": "limits of relativity it can't describe the center of a black hole so we know relativity will have to be extended",
+    "zh": "相對論的極限它無法描述黑洞的中心，所以我們知道相對論必須擴展"
+  },
+  {
+    "id": "seg-70",
+    "start": 484.4,
+    "end": 491.52,
+    "en": "or modified in those extremes to understand that quantum physics quantum mechanics it works every single place we have ever",
+    "zh": "或在這些極端進行修改以了解量子物理學量子力學它適用於我們曾經遇到的每一個地方"
+  },
+  {
+    "id": "seg-71",
+    "start": 491.52,
+    "end": 500,
+    "en": "applied it every single place so in that regard it is the most successful theory of the universe that has ever been put forth",
+    "zh": "將它應用到每一個地方，因此在這方面它是迄今為止提出的最成功的宇宙理論"
+  },
+  {
+    "id": "seg-72",
+    "start": 500,
+    "end": 506.32,
+    "en": "it could be possible that in the future quantum physics will subsume relativity entirely to get you to those",
+    "zh": "未來量子物理學可能會完全包含相對論，讓你得到那些"
+  },
+  {
+    "id": "seg-73",
+    "start": 506.32,
+    "end": 511.36,
+    "en": "singularities the center of the black hole and the beginning of the universe but right now they both work and we're",
+    "zh": "奇點、黑洞的中心和宇宙的開端，但現在它們都起作用，我們正在"
+  },
+  {
+    "id": "seg-74",
+    "start": 511.36,
+    "end": 519.68,
+    "en": "completely happy with them last one nephilian twitter so the theory of relativity the prediction of the effects of",
+    "zh": "對他們最後一篇尼菲利安推特非常滿意，所以相對論的影響的預測"
+  },
+  {
+    "id": "seg-75",
+    "start": 519.68,
+    "end": 526.24,
+    "en": "gravitational fields in space than peace",
+    "zh": "太空中的引力場比和平"
+  },
+  {
+    "id": "seg-76",
+    "start": 527.44,
+    "end": 535.2,
+    "en": "i think the rise of science has promoted greater peace and prosperity in the world certainly prosperity and often where there's",
+    "zh": "我認為科學的興起促進了世界更大的和平與繁榮，當然是繁榮，而且往往是有的地方"
+  },
+  {
+    "id": "seg-77",
+    "start": 535.2,
+    "end": 540.64,
+    "en": "prosperity there's less of a need to take your neighbor's stuff if you look at the era of science and",
+    "zh": "如果你看看科學和繁榮的時代，就不再需要拿走鄰居的東西了"
+  },
+  {
+    "id": "seg-78",
+    "start": 540.64,
+    "end": 546,
+    "en": "look at the kinds of wars people fought and what fraction of people would die in a war of a culture",
+    "zh": "看看人們進行的戰爭類型，以及在文化戰爭中會有多少人死亡"
+  },
+  {
+    "id": "seg-79",
+    "start": 546,
+    "end": 553.44,
+    "en": "in spite of even these aberrations such as the first and second world war a much smaller fraction of all humans died in those wars",
+    "zh": "儘管存在諸如第一次和第二次世界大戰等異常情況，但在這些戰爭中死亡的人類比例卻要小得多"
+  },
+  {
+    "id": "seg-80",
+    "start": 553.44,
+    "end": 560.96,
+    "en": "than who died in tribal wars if you go back thousands of years you could lose a third of your men fighting in a battle",
+    "zh": "比在部落戰爭中死去的人還要多，如果你回到幾千年前，你可能會在戰鬥中失去三分之一的人"
+  },
+  {
+    "id": "seg-81",
+    "start": 560.96,
+    "end": 567.68,
+    "en": "just to gain access to property that does not happen in organized war no war is good of course but it may be",
+    "zh": "只是為了獲得在有組織的戰爭中不會發生的財產，當然沒有戰爭是好的，但它可能是"
+  },
+  {
+    "id": "seg-82",
+    "start": 567.68,
+    "end": 575.36,
+    "en": "that science as a path to prosperity and health will remove many of the reasons why we",
+    "zh": "科學作為通往繁榮和健康的道路將消除我們的許多原因"
+  },
+  {
+    "id": "seg-83",
+    "start": 575.36,
+    "end": 581.12,
+    "en": "ever had war in the first place so a theory of relativity as another branch",
+    "zh": "首先曾經發生過戰爭，所以相對論是另一個分支"
+  },
+  {
+    "id": "seg-84",
+    "start": 581.12,
+    "end": 587.68,
+    "en": "of physics science in general peace yeah peace yes",
+    "zh": "物理科學的一般性和平是的和平是"
+  },
+  {
+    "id": "seg-85",
+    "start": 587.68,
+    "end": 596,
+    "en": "so very impressed with the cosmic curiosity out there keep them coming and as always keep looking up",
+    "zh": "那裡的宇宙好奇心給他們留下了深刻的印象，讓他們不斷地來，並一如既往地不斷向上看"
+  },
+  {
+    "id": "seg-86",
+    "start": 596.48,
+    "end": 600.88,
+    "en": "you guys know about this it's basically a thermometer it's a closed system and there's air in here",
+    "zh": "你們都知道，它基本上是一個溫度計，它是一個封閉的系統，裡面有空氣"
+  },
+  {
+    "id": "seg-87",
+    "start": 600.88,
+    "end": 607.52,
+    "en": "room temperature is generally cooler than your body temperature this is why we have to eat continuously",
+    "zh": "室溫通常比體溫低，這就是為什麼我們必須不斷進食"
+  },
+  {
+    "id": "seg-88",
+    "start": 607.52,
+    "end": 614.56,
+    "en": "as warm-blooded creatures to maintain this temperature difference we're basically 100 degree organisms right air is 70 degrees",
+    "zh": "作為溫血生物，為了維持這種溫差，我們基本上是 100 度的生物體，正確的空氣是 70 度"
+  },
+  {
+    "id": "seg-89",
+    "start": 614.56,
+    "end": 619.84,
+    "en": "so if i warm this air then",
+    "zh": "所以如果我加熱空氣"
+  },
+  {
+    "id": "seg-90",
+    "start": 623.52,
+    "end": 629.36,
+    "en": "there goes that cool",
+    "zh": "那很酷"
+  }
+]
