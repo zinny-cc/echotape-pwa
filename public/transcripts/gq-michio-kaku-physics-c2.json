@@ -3,938 +3,1316 @@
     "id": "seg-1",
     "start": 0,
     "end": 6.72,
-    "en": "i read one science fiction story where the bad guy gets thrown into a black hole and he screams",
-    "zh": "我讀過一個科幻故事，壞人被丟進黑洞，他尖叫起來"
+    "en": "I read one science fiction story where the bad guy gets thrown into a black hole, and he screams.",
+    "zh": "我讀過一個科幻故事，壞人被丟進黑洞，然後他尖叫。"
   },
   {
     "id": "seg-2",
     "start": 6.72,
-    "end": 13.92,
-    "en": "in fact he screams forever i'm dr michio kaku professor of theoretical physics and",
-    "zh": "事實上他永遠尖叫我是加來道雄博士理論物理學教授"
+    "end": 9.06,
+    "en": "In fact, he screams forever.",
+    "zh": "事實上，他永遠尖叫。"
   },
   {
     "id": "seg-3",
-    "start": 13.92,
+    "start": 9.06,
     "end": 20,
-    "en": "best-selling author of the god equation and i'm here today to answer your questions on twitter",
-    "zh": "上帝方程式的暢銷書作者，我今天在這裡回答你們在推特上的問題"
+    "en": "I'm Dr. Michio Kaku, professor of theoretical physics and best-selling author of The God Equation, and I'm here today to answer your questions on Twitter.",
+    "zh": "我是理論物理學教授、暢銷書《上帝方程式》的作者加來道雄 (Michio Kaku) 博士，今天我來這裡是為了在 Twitter 上回答大家的問題。"
   },
   {
     "id": "seg-4",
     "start": 20,
     "end": 26.48,
-    "en": "this is physics support",
-    "zh": "這是物理支持"
+    "en": "This is Physics Support.",
+    "zh": "這是物理支持。"
   },
   {
     "id": "seg-5",
     "start": 26.48,
-    "end": 34.8,
-    "en": "cal is not a cow ask y'all why do atoms want to bond so much why don't they just stay single you",
-    "zh": "cal 不是牛，請問你們為什麼原子如此想要結合在一起，為什麼它們不保持單身呢？"
+    "end": 28.28,
+    "en": "Cal is not a cow ask.",
+    "zh": "卡爾不是牛問。"
   },
   {
     "id": "seg-6",
-    "start": 34.8,
-    "end": 40.88,
-    "en": "aren't missing anything atoms want to bond together that's why we have molecules that's why we have people",
-    "zh": "沒有遺漏任何原子想要結合在一起的東西，這就是我們擁有分子的原因，這就是我們擁有人類的原因"
+    "start": 28.28,
+    "end": 31.71,
+    "en": "Y'all, why do atoms want to bond so much?",
+    "zh": "你們，為什麼原子如此渴望結合？"
   },
   {
     "id": "seg-7",
-    "start": 40.88,
-    "end": 47.68,
-    "en": "dna our universe is based on atoms which like to bond with each other the electron vibrates back and forth",
-    "zh": "DNA 我們的宇宙是基於喜歡彼此結合的原子，電子來回振動"
+    "start": 31.71,
+    "end": 34.46,
+    "en": "Why don't they just stay single?",
+    "zh": "他們為什麼不保持單身？"
   },
   {
     "id": "seg-8",
-    "start": 47.68,
-    "end": 55.84,
-    "en": "binding them together and that's why we have molecules that's why we have you you are a consequence of the fact",
-    "zh": "將它們結合在一起，這就是我們擁有分子的原因，這就是我們擁有你的原因，你是事實的結果"
+    "start": 34.46,
+    "end": 36.16,
+    "en": "You aren't missing anything.",
+    "zh": "你沒有遺漏任何東西。"
   },
   {
     "id": "seg-9",
-    "start": 55.84,
-    "end": 63.36,
-    "en": "that electrons are shared between different atoms using the laws of the quantum theory deborah morozak",
-    "zh": "使用量子理論定律，電子在不同原子之間共享 Deborah Morozak"
+    "start": 36.16,
+    "end": 37.75,
+    "en": "Atoms want to bond together.",
+    "zh": "原子想要結合在一起。"
   },
   {
     "id": "seg-10",
-    "start": 63.36,
-    "end": 71.44,
-    "en": "ask the question what's your favorite law of physics mine is momentum conservation well my favorite law of physics is the",
-    "zh": "問這個問題你最喜歡的物理定律是什麼我的定律是動量守恆定律我最喜歡的物理定律是"
+    "start": 37.75,
+    "end": 39.4,
+    "en": "That's why we have molecules.",
+    "zh": "這就是我們有分子的原因。"
   },
   {
     "id": "seg-11",
-    "start": 71.44,
-    "end": 79.6,
-    "en": "equivalence of matter and energy einstein's equation e equals m c squared this is why the sun shines",
-    "zh": "物質和能量等價愛因斯坦方程式 e 等於 m c 平方這就是太陽發光的原因"
+    "start": 39.4,
+    "end": 41.13,
+    "en": "That's why we have people, DNA.",
+    "zh": "這就是我們擁有人、DNA 的原因。"
   },
   {
     "id": "seg-12",
-    "start": 79.6,
-    "end": 86,
-    "en": "it's why the stars twinkle it's what lights up the universe we like to think that matter and energy",
-    "zh": "這就是星星閃爍的原因，這就是照亮宇宙的原因，我們喜歡認為物質和能量"
+    "start": 41.13,
+    "end": 45.33,
+    "en": "Our universe is based on atoms, which like to bond with each other.",
+    "zh": "我們的宇宙是基於原子的，原子喜歡相互結合。"
   },
   {
     "id": "seg-13",
-    "start": 86,
-    "end": 92.4,
-    "en": "are totally different things how can a rock turn into energy however if that rock is",
-    "zh": "是完全不同的東西，岩石如何能轉化為能量，但是如果那塊岩石是"
+    "start": 45.33,
+    "end": 51.69,
+    "en": "The electron vibrates back and forth, binding them together, and that's why we have molecules.",
+    "zh": "電子來回振動，將它們結合在一起，這就是我們擁有分子的原因。"
   },
   {
     "id": "seg-14",
-    "start": 92.4,
-    "end": 98.56,
-    "en": "uranium and that energy is the fireball of a nuclear bomb you realize that matter and energy are",
-    "zh": "鈾，能量是核彈的火球，你意識到物質和能量是"
+    "start": 51.69,
+    "end": 53.36,
+    "en": "That's why we have you.",
+    "zh": "這就是我們擁有你的原因。"
   },
   {
     "id": "seg-15",
-    "start": 98.56,
-    "end": 106.96,
-    "en": "two sides of the same coin matter energy is one unit and they can flip into each other under certain",
-    "zh": "同一枚硬幣的兩面物質能量為一個單位，在一定的條件下可以互相翻轉"
+    "start": 53.36,
+    "end": 62.19,
+    "en": "You are a consequence of the fact that electrons are shared between different atoms using the laws of the quantum theory.",
+    "zh": "你是利用量子理論定律在不同原子之間共享電子這一事實的結果。"
   },
   {
     "id": "seg-16",
-    "start": 106.96,
-    "end": 113.68,
-    "en": "circumstances like in the heart of a star sean harris at infosec hotspot",
-    "zh": "就像資安熱點明星肖恩哈里斯的內心一樣的情況"
+    "start": 62.19,
+    "end": 66.87,
+    "en": "Deborah Morozak ask the question, what's your favorite law of physics?",
+    "zh": "Deborah Morozak 問這個問題，你最喜歡的物理定律是什麼？"
   },
   {
     "id": "seg-17",
-    "start": 113.68,
-    "end": 119.76,
-    "en": "asks does anyone know of people like michio kaku that can explain",
-    "zh": "問有沒有人認識像 Michio Kaku 這樣的人可以解釋"
+    "start": 66.87,
+    "end": 68.86,
+    "en": "Mine is momentum conservation.",
+    "zh": "我的是動量守恆。"
   },
   {
     "id": "seg-18",
-    "start": 119.76,
-    "end": 127.68,
-    "en": "string theory like he does for people like me and i'm not a genius well i am michio kaku",
-    "zh": "弦理論就像他為像我這樣的人所做的那樣，我不是天才，我是加來道雄"
+    "start": 68.86,
+    "end": 77.42,
+    "en": "Well, my favorite law of physics is the equivalence of matter and energy, Einstein's equation, E equals m c squared.",
+    "zh": "嗯，我最喜歡的物理定律是物質和能量的等價性，愛因斯坦方程，E 等於 m c 平方。"
   },
   {
     "id": "seg-19",
-    "start": 127.68,
-    "end": 135.92,
-    "en": "and i'd be glad to answer that question first of all most textbooks say that an electron is a dot particles",
-    "zh": "我很高興首先回答這個問題，大多數教科書都說電子是一個點粒子"
+    "start": 77.42,
+    "end": 79.6,
+    "en": "This is why the sun shines.",
+    "zh": "這就是太陽發光的原因。"
   },
   {
     "id": "seg-20",
-    "start": 135.92,
-    "end": 143.76,
-    "en": "that we see in our atom smashers are dots but if i had a super microscope i can see that that dot is actually",
-    "zh": "我們在原子粉碎機中看到的是點，但如果我有超級顯微鏡，我可以看到那個點實際上是"
+    "start": 79.6,
+    "end": 81.33,
+    "en": "It's why the stars twinkle.",
+    "zh": "這就是星星閃爍的原因。"
   },
   {
     "id": "seg-21",
-    "start": 143.76,
-    "end": 151.28,
-    "en": "a rubber band from a distance this rubber band looks like a dot close up you see that it's a vibrating string",
-    "zh": "一條橡皮筋，從遠處看，這條橡皮筋看起來像一個點，近看你會發現它是一根振動的弦"
+    "start": 81.33,
+    "end": 83.44,
+    "en": "It's what lights up the universe.",
+    "zh": "正是它照亮了宇宙。"
   },
   {
     "id": "seg-22",
-    "start": 151.28,
-    "end": 159.76,
-    "en": "now this rubber band can vibrate in many different modes each mode can be called a particle so for example",
-    "zh": "現在這個橡皮筋可以以多種不同的模式振動，每種模式都可以稱為粒子，例如"
+    "start": 83.44,
+    "end": 88.18,
+    "en": "We like to think that matter and energy are totally different things.",
+    "zh": "我們喜歡認為物質和能量是完全不同的東西。"
   },
   {
     "id": "seg-23",
-    "start": 159.76,
-    "end": 168.16,
-    "en": "this might be an electron but if you twirl it in a different way it becomes a quark and if you twirl it this way",
-    "zh": "這可能是一個電子，但如果你以不同的方式旋轉它，它就會變成一個夸克，如果你以這種方式旋轉它"
+    "start": 88.18,
+    "end": 90.59,
+    "en": "How can a rock turn into energy?",
+    "zh": "岩石如何轉化為能量？"
   },
   {
     "id": "seg-24",
-    "start": 168.16,
-    "end": 175.36,
-    "en": "you have to give it a different name we call it a neutrino now how many ways can one string vibrate",
-    "zh": "你必須給它一個不同的名字我們稱之為中微子現在一根弦有多少種振動方式"
+    "start": 90.59,
+    "end": 100.81,
+    "en": "However, if that rock is uranium and that energy is the fireball of a nuclear bomb, you realize that matter and energy are two sides of the same coin.",
+    "zh": "然而，如果那塊岩石是鈾，那能量是核彈的火球，你就會意識到物質和能量是同一枚硬幣的兩面。"
   },
   {
     "id": "seg-25",
-    "start": 175.36,
-    "end": 182.24,
-    "en": "the answer is obvious an infinite number of vibrations on the same string and so we think that all the",
-    "zh": "答案很明顯，同一根弦上有無數次振動，所以我們認為所有"
+    "start": 100.81,
+    "end": 110.83,
+    "en": "Matter energy is one unit, and they can flip into each other under certain circumstances, like in the heart of a star.",
+    "zh": "物質能量是一個單位，在某些情況下它們可以相互翻轉，就像在恆星的中心一樣。"
   },
   {
     "id": "seg-26",
-    "start": 182.24,
-    "end": 189.84,
-    "en": "subatomic particles of the universe the quarks the neutrinos the mesons the protons and neutrons there's a",
-    "zh": "宇宙的亞原子粒子夸克中微子介子質子和中子有一個"
+    "start": 110.83,
+    "end": 125.72,
+    "en": "Sean Harris at Infosec Hotspot asks, does anyone know of people like Michio Kaku that can explain string theory like he does for people like me, and I'm not a genius?",
+    "zh": "Infosec Hotspot 的 Sean Harris 問道，有誰知道像 Michio Kaku 這樣的人可以像他為像我這樣的人解釋弦理論，而我不是天才？"
   },
   {
     "id": "seg-27",
-    "start": 189.84,
-    "end": 197.76,
-    "en": "galaxy of these particles they're nothing but musical notes on a tiny rubber band a rubber band so small that it looks like a dot",
-    "zh": "這些粒子組成的星系，它們只不過是一根小橡皮筋上的音符，一根橡皮筋如此之小，看起來像一個點"
+    "start": 125.72,
+    "end": 130.73,
+    "en": "Well, I am Michio Kaku, and I'd be glad to answer that question.",
+    "zh": "好吧，我是加來道雄，我很高興回答這個問題。"
   },
   {
     "id": "seg-28",
-    "start": 197.76,
-    "end": 206,
-    "en": "so what is physics that we had to struggle with in high school physics is the harmonies the harmonies of vibrating strings",
-    "zh": "所以我們在高中物理中必須努力解決的物理問題是和聲，振動弦的和聲"
+    "start": 130.73,
+    "end": 135.16,
+    "en": "First of all, most textbooks say that an electron is a dot.",
+    "zh": "首先，大多數教科書都說電子是一個點。"
   },
   {
     "id": "seg-29",
-    "start": 206,
-    "end": 212.4,
-    "en": "physics tells us how these vibrations move what is chemistry chemistry is when these strings",
-    "zh": "物理學告訴我們這些振動如何移動什麼是化學當這些弦時化學是什麼"
+    "start": 135.16,
+    "end": 138.91,
+    "en": "Particles that we see in our atom smashers are dots.",
+    "zh": "我們在原子粉碎機中看到的粒子是點。"
   },
   {
     "id": "seg-30",
-    "start": 212.4,
-    "end": 219.6,
-    "en": "bump into each other and form molecules alex add kuransk skong",
-    "zh": "相互碰撞並形成分子 alex add kuransk skong"
+    "start": 138.91,
+    "end": 144.72,
+    "en": "But if I had a super microscope, I can see that that dot is actually a rubber band.",
+    "zh": "但如果我有超級顯微鏡，我可以看到那個點其實是一條橡皮筋。"
   },
   {
     "id": "seg-31",
-    "start": 219.6,
-    "end": 226.88,
-    "en": "asked what is a quark what is omg yeah it's a oh my god we think that",
-    "zh": "問什麼是夸克什麼是天哪，是的，這是天哪，我們認為"
+    "start": 144.72,
+    "end": 148.14,
+    "en": "From a distance, this rubber band looks like a dot.",
+    "zh": "從遠處看，這條橡皮筋看起來像一點。"
   },
   {
     "id": "seg-32",
-    "start": 226.88,
-    "end": 235.28,
-    "en": "inside the proton there are three quarks subatomic particles that make up the protons and neutrons which in turn",
-    "zh": "質子內部有三個夸克亞原子粒子，它們組成了質子和中子，而質子和中子又組成了質子和中子。"
+    "start": 148.14,
+    "end": 151.28,
+    "en": "Close up, you see that it's a vibrating string.",
+    "zh": "近距離觀察，你會發現它是一根振動的弦。"
   },
   {
     "id": "seg-33",
-    "start": 235.28,
-    "end": 242.88,
-    "en": "make up our universe here's a question from rick at sojourner99 we live in four dimensions",
-    "zh": "組成我們的宇宙這是 sojourner99 的 rick 提出的問題我們生活在四個維度"
+    "start": 151.28,
+    "end": 155.8,
+    "en": "Now, this rubber band can vibrate in many different modes.",
+    "zh": "現在，這條橡皮筋可以以多種不同的模式振動。"
   },
   {
     "id": "seg-34",
-    "start": 242.88,
-    "end": 249.52,
-    "en": "but can see three how many dimensions are there einstein says we live in a four dimensional world",
-    "zh": "但可以看到三個維度有多少愛因斯坦說我們生活在一個四維世界"
+    "start": 155.8,
+    "end": 158.57,
+    "en": "Each mode can be called a particle.",
+    "zh": "每個模式都可以稱為一個粒子。"
   },
   {
     "id": "seg-35",
-    "start": 249.52,
-    "end": 255.6,
-    "en": "we can go forward backward left right up down and the fourth dimension is",
-    "zh": "我們可以向前、向後、左、右、上、下前進，第四個維度是"
+    "start": 158.57,
+    "end": 170.82,
+    "en": "So, for example, this might be an electron, but if you twirl it in a different way, it becomes a quark, and if you twirl it this way, you have to give it a different name.",
+    "zh": "例如，這可能是一個電子，但如果你以不同的方式旋轉它，它就會變成一個夸克，如果你以這種方式旋轉它，你必須給它一個不同的名稱。"
   },
   {
     "id": "seg-36",
-    "start": 255.6,
-    "end": 262,
-    "en": "time but now we're beyond einstein and we have to go beyond four dimensions to perhaps let's say",
-    "zh": "時間，但現在我們已經超越了愛因斯坦，我們必須超越四個維度，也許可以說"
+    "start": 170.82,
+    "end": 172.41,
+    "en": "We call it a neutrino.",
+    "zh": "我們稱之為中微子。"
   },
   {
     "id": "seg-37",
-    "start": 262,
-    "end": 270.48,
-    "en": "10 11 dimensions but where are these other dimensions we think they have curled up they're so small that you cannot enter them",
-    "zh": "10 11 個維度，但是我們認為它們已經捲曲的其他維度在哪裡，它們太小了以至於你無法進入它們"
+    "start": 172.41,
+    "end": 175.36,
+    "en": "Now, how many ways can one string vibrate?",
+    "zh": "現在，一根弦可以有多少種振動方式？"
   },
   {
     "id": "seg-38",
-    "start": 270.48,
-    "end": 277.52,
-    "en": "but perhaps we can feel their effects and where is this other dimension it is off the plane of your universe",
-    "zh": "但也許我們可以感受到它們的影響，以及這個另一個維度在哪裡，它不在你們宇宙的平面上"
+    "start": 175.36,
+    "end": 180.3,
+    "en": "The answer is obvious, an infinite number of vibrations on the same string.",
+    "zh": "答案很明顯，同一根弦上有無數次振動。"
   },
   {
     "id": "seg-39",
-    "start": 277.52,
-    "end": 285.2,
-    "en": "perhaps a parallel universe hovering right above your universe in another dimension that we cannot see or touch but perhaps",
-    "zh": "也許有一個平行宇宙盤旋在你們的宇宙之上，在另一個維度，我們看不到或摸不到，但也許"
+    "start": 180.3,
+    "end": 187.78,
+    "en": "And so we think that all the subatomic particles of the universe, the quarks, the neutrinos, the mesons, the protons.",
+    "zh": "所以我們認為宇宙中所有的亞原子粒子，夸克，中微子，介子，質子。"
   },
   {
     "id": "seg-40",
-    "start": 285.2,
-    "end": 292.88,
-    "en": "there's a gateway connecting them that gateway is the wormhole it was einstein himself in 1935",
-    "zh": "有一個網關連接他們，那個網關就是蟲洞，是愛因斯坦本人在 1935 年發現的"
+    "start": 187.78,
+    "end": 197.76,
+    "en": "And neutrons, there's a galaxy of these particles, they're nothing but musical notes on a tiny rubber band, a rubber band so small that it looks like a dot.",
+    "zh": "中子，有一個由這些粒子組成的星系，它們只不過是一根小橡皮筋上的音符，一根橡皮筋小到看起來像一點。"
   },
   {
     "id": "seg-41",
-    "start": 292.88,
-    "end": 299.92,
-    "en": "who introduced the concept of a wormhole a gateway between higher dimensional universes",
-    "zh": "誰提出了蟲洞的概念，蟲洞是高維度宇宙之間的門戶"
+    "start": 197.76,
+    "end": 201.98,
+    "en": "So what is physics that we had to struggle with in high school?",
+    "zh": "那我們在高中時必須努力學習的物理是什麼？"
   },
   {
     "id": "seg-42",
-    "start": 299.92,
-    "end": 306.56,
-    "en": "well the next question comes from jay mozak who asked the quantum universe was einstein",
-    "zh": "下一個問題來自傑伊·莫扎克，他問量子宇宙是愛因斯坦"
+    "start": 201.98,
+    "end": 206,
+    "en": "Physics is the harmonies, the harmonies of vibrating strings.",
+    "zh": "物理學是和聲，振動弦的和聲。"
   },
   {
     "id": "seg-43",
-    "start": 306.56,
-    "end": 315.04,
-    "en": "wrong about his theory of relativity yes and no there's a famous quote where einstein said the more successful the quantum",
-    "zh": "他的相對論是錯誤的，是的，不是，有一句名言，愛因斯坦說量子越成功"
+    "start": 206,
+    "end": 208.96,
+    "en": "Physics tells us how these vibrations move.",
+    "zh": "物理學告訴我們這些振動是如何移動的。"
   },
   {
     "id": "seg-44",
-    "start": 315.04,
-    "end": 323.28,
-    "en": "theory gets the sillier it looks he thought that atomic physics that is quantum mechanics was incomplete",
-    "zh": "理論變得更愚蠢，看起來他認為原子物理學即量子力學是不完整的"
+    "start": 208.96,
+    "end": 210.2,
+    "en": "What is chemistry?",
+    "zh": "什麼是化學？"
   },
   {
     "id": "seg-45",
-    "start": 323.28,
-    "end": 329.2,
-    "en": "when the nobel prize was given to people like heisenberg he said yes give them the nobel prize",
-    "zh": "當諾貝爾獎授予像海森堡這樣的人時，他說是的，給他們諾貝爾獎"
+    "start": 210.2,
+    "end": 216.97,
+    "en": "Chemistry is when these strings bump into each other and form molecules.",
+    "zh": "化學就是這些線會相互碰撞並形成分子。"
   },
   {
     "id": "seg-46",
-    "start": 329.2,
-    "end": 335.84,
-    "en": "they're on to something and so weinstein had reservations about the quantum theory as the final theory",
-    "zh": "他們正在做一些事情，所以韋恩斯坦對量子理論作為最終理論持保留態度"
+    "start": 216.97,
+    "end": 221.89,
+    "en": "Alex add Kuransk Skong asked, what is a quark?",
+    "zh": "Alex add Kuransk Skong 問，什麼是夸克？"
   },
   {
     "id": "seg-47",
-    "start": 335.84,
-    "end": 344.32,
-    "en": "he thought there had to be a higher theory a theory even beyond the quantum theory so einstein was not totally incorrect",
-    "zh": "他認為必須有一個更高的理論，一個甚至超越量子理論的理論，所以愛因斯坦並不是完全錯誤的"
+    "start": 221.89,
+    "end": 223.14,
+    "en": "What is OMG?",
+    "zh": "什麼是天啊？"
   },
   {
     "id": "seg-48",
-    "start": 344.32,
-    "end": 351.52,
-    "en": "obi would shaina lang ask what is the god equation well einstein spent the last",
-    "zh": "奧比會問謝娜·朗問什麼是上帝方程式以及愛因斯坦最後的花費"
+    "start": 223.14,
+    "end": 225.42,
+    "en": "Yeah, it's a, oh my god.",
+    "zh": "是的，這是一個，天哪。"
   },
   {
     "id": "seg-49",
-    "start": 351.52,
-    "end": 358.24,
-    "en": "30 years of his life chasing after the god equation an equation perhaps no more than",
-    "zh": "他一生30年都在追尋上帝方程式，一個方程式也許不超過"
+    "start": 225.42,
+    "end": 237.03,
+    "en": "We think that inside the proton there are three quarks, subatomic particles that make up the protons and neutrons, which in turn make up our universe.",
+    "zh": "我們認為質子內部存在著三個夸克，即構成質子和中子的亞原子粒子，而質子和中子又構成了我們的宇宙。"
   },
   {
     "id": "seg-50",
-    "start": 358.24,
-    "end": 365.76,
-    "en": "one inch long that would allow us to quote read the mind of god a theory that would unite the two",
-    "zh": "一英寸長，使我們能夠引用“讀懂上帝的思想”這一理論，將兩者結合起來"
+    "start": 237.03,
+    "end": 244.1,
+    "en": "Here's a question from Rick at Sojourner99, we live in four dimensions, but can see three.",
+    "zh": "這是來自 Sojourner99 的 Rick 的問題，我們生活在四個維度中，但可以看到三個維度。"
   },
   {
     "id": "seg-51",
-    "start": 365.76,
-    "end": 373.12,
-    "en": "branches of physics on one hand we have the theory of the big general relativity black holes big bangs",
-    "zh": "物理學的分支一方面我們有大廣義相對論黑洞大爆炸的理論"
+    "start": 244.1,
+    "end": 246.13,
+    "en": "How many dimensions are there?",
+    "zh": "有多少個維度？"
   },
   {
     "id": "seg-52",
-    "start": 373.12,
-    "end": 380.08,
-    "en": "and the theory of the small quantum theory atomic physics how can you unite these two",
-    "zh": "以及小量子理論原子物理學的理論如何將這兩者結合起來"
+    "start": 246.13,
+    "end": 249.52,
+    "en": "Einstein says we live in a four dimensional world.",
+    "zh": "愛因斯坦說我們生活在一個四維世界。"
   },
   {
     "id": "seg-53",
-    "start": 380.08,
-    "end": 387.2,
-    "en": "into one theory at the present time these two theories hate each other they're based on different mathematics",
-    "zh": "目前歸結為一種理論，這兩種理論互相憎恨，它們基於不同的數學"
+    "start": 249.52,
+    "end": 255.93,
+    "en": "We can go forward, backward, left, right, up, down, and the fourth dimension is time.",
+    "zh": "我們可以向前、向後、向左、向右、向上、向下，第四個維度是時間。"
   },
   {
     "id": "seg-54",
-    "start": 387.2,
-    "end": 394.48,
-    "en": "different principles different concepts and yet we believe in our heart of hearts there has to be a master theory out",
-    "zh": "不同的原理不同的概念，但我們內心深處相信一定有大師的理論"
+    "start": 255.93,
+    "end": 263.14,
+    "en": "But now we're beyond Einstein, and we have to go beyond four dimensions to perhaps, let's say, 10, 11 dimensions.",
+    "zh": "但現在我們已經超越了愛因斯坦，我們必須超越 4 維，或許可以說是 10、11 維。"
   },
   {
     "id": "seg-55",
-    "start": 394.48,
-    "end": 400.8,
-    "en": "there the holy grail of physics and that we think is the god equation",
-    "zh": "這就是物理學的聖杯，我們認為它是上帝方程"
+    "start": 263.14,
+    "end": 265.61,
+    "en": "But where are these other dimensions?",
+    "zh": "但這些其他維度在哪裡呢？"
   },
   {
     "id": "seg-56",
-    "start": 400.8,
-    "end": 408,
-    "en": "the leading and only candidate for that is string theory and by the way if you ever find the god equation",
-    "zh": "領先且唯一的候選者是弦理論，順便說一句，如果你找到上帝方程"
+    "start": 265.61,
+    "end": 267.54,
+    "en": "We think they have curled up.",
+    "zh": "我們認為他們已經蜷縮起來了。"
   },
   {
     "id": "seg-57",
-    "start": 408,
-    "end": 415.68,
-    "en": "tell me first we'll split the nobel prize money together you and me here's a question from princeton university press",
-    "zh": "首先告訴我，我們將共同分享諾貝爾獎金，這是普林斯頓大學出版社提出的問題"
+    "start": 267.54,
+    "end": 272.93,
+    "en": "They're so small that you cannot enter them, but perhaps we can feel their effects.",
+    "zh": "它們太小了，你無法進入它們，但也許我們可以感受到它們的影響。"
   },
   {
     "id": "seg-58",
-    "start": 415.68,
-    "end": 422.16,
-    "en": "and that is who is your favorite physicist 46.2 percent said that einstein",
-    "zh": "這就是你最喜歡的物理學家 46.2% 的人說愛因斯坦"
+    "start": 272.93,
+    "end": 275.13,
+    "en": "And where is this other dimension?",
+    "zh": "那麼另一個維度在哪裡呢？"
   },
   {
     "id": "seg-59",
-    "start": 422.16,
-    "end": 430.48,
-    "en": "was their favorite physicist 53.8 percent thought that richard feynman was their favorite physicist",
-    "zh": "是他們最喜歡的物理學家 53.8% 認為理查費曼是他們最喜歡的物理學家"
+    "start": 275.13,
+    "end": 284.46,
+    "en": "It is off the plane of your universe, perhaps a parallel universe hovering right above your universe in another dimension that we cannot see or touch.",
+    "zh": "它不在你們的宇宙平面之外，也許是一個平行宇宙，盤旋在你們宇宙的正上方，在我們看不見或摸不著的另一個維度。"
   },
   {
     "id": "seg-60",
-    "start": 430.48,
-    "end": 437.84,
-    "en": "my favorite physicist is isaac newton he asked the question for the ages if an apple falls",
-    "zh": "我最喜歡的物理學家是艾薩克·牛頓，他問了很多年這個問題：如果蘋果掉下來"
+    "start": 284.46,
+    "end": 287.95,
+    "en": "But perhaps there's a gateway connecting them.",
+    "zh": "但也許有一個網關連接它們。"
   },
   {
     "id": "seg-61",
-    "start": 437.84,
-    "end": 444.96,
-    "en": "does the moon also fall and he realized that he didn't have the mathematics to calculate a falling moon",
-    "zh": "月亮也會落下嗎，他意識到他沒有數學知識來計算落下的月亮"
+    "start": 287.95,
+    "end": 290.29,
+    "en": "That gateway is the wormhole.",
+    "zh": "那個網關就是蟲洞。"
   },
   {
     "id": "seg-62",
-    "start": 444.96,
-    "end": 451.52,
-    "en": "so what did he do he invented his own mathematics called calculus and the theory was one",
-    "zh": "那麼他做了什麼他發明了自己的數學，稱為微積分，該理論是一個"
+    "start": 290.29,
+    "end": 299.92,
+    "en": "It was Einstein himself in 1935 who introduced the concept of a wormhole, a gateway between higher dimensional universes.",
+    "zh": "1935 年，愛因斯坦本人提出了蟲洞的概念，蟲洞是高維度宇宙之間的門戶。"
   },
   {
     "id": "seg-63",
-    "start": 451.52,
-    "end": 456.88,
-    "en": "of the greatest theories of all time newton's law of gravity and so during",
-    "zh": "有史以來最偉大的理論牛頓萬有引力定律等等"
+    "start": 299.92,
+    "end": 309.11,
+    "en": "Well, the next question comes from Jay Mozak, who asked, the quantum universe, was Einstein wrong about his theory of relativity?",
+    "zh": "好吧，下一個問題來自傑伊·莫扎克，他問，量子宇宙，愛因斯坦的相對論是錯的嗎？"
   },
   {
     "id": "seg-64",
-    "start": 456.88,
-    "end": 464.48,
-    "en": "the black plague of 1666 one of the greatest minds in history went from superstition",
-    "zh": "1666 年的黑死病史上最偉大的思想家之一源自於迷信"
+    "start": 309.11,
+    "end": 309.87,
+    "en": "Yes and no.",
+    "zh": "是和不是。"
   },
   {
     "id": "seg-65",
-    "start": 464.48,
-    "end": 471.92,
-    "en": "and thrust us into the age of mechanics the industrial revolution he changed world history",
-    "zh": "並將我們帶入機械時代工業革命他改變了世界歷史"
+    "start": 309.87,
+    "end": 317.63,
+    "en": "There's a famous quote where Einstein said, the more successful the quantum theory gets, the sillier it looks.",
+    "zh": "愛因斯坦有一句名言，量子理論越成功，它看起來就越愚蠢。"
   },
   {
     "id": "seg-66",
-    "start": 471.92,
-    "end": 479.6,
-    "en": "you can't beat that einstein is way up there so is richard feynman but isaac newton tops them all the next question comes",
-    "zh": "你無法擊敗愛因斯坦，理查德費曼也是如此，但艾薩克牛頓超越了他們，下一個問題來了"
+    "start": 317.63,
+    "end": 323.28,
+    "en": "He thought that atomic physics, that is, quantum mechanics, was incomplete.",
+    "zh": "他認為原子物理學，即量子力學，是不完整的。"
   },
   {
     "id": "seg-67",
-    "start": 479.6,
-    "end": 484.96,
-    "en": "from hassan babanji who asks can light bend around corners",
-    "zh": "來自哈桑·巴班吉，他詢問光線可以在角落彎曲嗎"
+    "start": 323.28,
+    "end": 330.75,
+    "en": "When the Nobel Prize was given to people like Heisenberg, he said, yes, give them the Nobel Prize, they're on to something.",
+    "zh": "當諾貝爾獎頒給像海森堡這樣的人時，他說，是的，頒給他們諾貝爾獎吧，他們正在做一些事情。"
   },
   {
     "id": "seg-68",
-    "start": 484.96,
-    "end": 492.64,
-    "en": "if yes or no give one reason yes light can bend around corners in fact that's why we have glass",
-    "zh": "如果是或否請給出一個理由是的光線可以繞過角落事實上這就是我們使用玻璃的原因"
+    "start": 330.75,
+    "end": 335.84,
+    "en": "And so Weinstein had reservations about the quantum theory as the final theory.",
+    "zh": "因此，韋恩斯坦對量子理論作為最終理論持保留態度。"
   },
   {
     "id": "seg-69",
-    "start": 492.64,
-    "end": 500.16,
-    "en": "inside your glasses when light goes into glass it slows down slightly because it slows down it deviates from a",
-    "zh": "在你的眼鏡裡面，當光線進入玻璃時，它會稍微減慢，因為它減慢了它偏離"
+    "start": 335.84,
+    "end": 341.66,
+    "en": "He thought there had to be a higher theory, a theory even beyond the quantum theory.",
+    "zh": "他認為一定有更高的理論，一種甚至超越量子理論的理論。"
   },
   {
     "id": "seg-70",
-    "start": 500.16,
-    "end": 506.24,
-    "en": "straight line and that's why we have your glasses telescopes microscopes because glass",
-    "zh": "直線，這就是我們為您提供眼鏡、望遠鏡、顯微鏡的原因，因為玻璃"
+    "start": 341.66,
+    "end": 344.32,
+    "en": "So Einstein was not totally incorrect.",
+    "zh": "所以愛因斯坦並不完全錯誤。"
   },
   {
     "id": "seg-71",
-    "start": 506.24,
-    "end": 514.72,
-    "en": "bends light also gravity can bend light as einstein showed us and we can actually see the bending of light as it goes around",
-    "zh": "彎曲光重力也可以彎曲光，正如愛因斯坦向我們展示的那樣，我們實際上可以看到光繞行時的彎曲"
+    "start": 344.32,
+    "end": 348.91,
+    "en": "Obi Would Shaina Lang ask, what is the God Equation?",
+    "zh": "奧比謝娜朗會問，什麼是上帝方程式？"
   },
   {
     "id": "seg-72",
-    "start": 514.72,
-    "end": 522.16,
-    "en": "a galaxy then the next question is can you bend light completely around an object so the object becomes",
-    "zh": "一個星系，那麼下一個問題是你能否將光完全彎曲在一個物體周圍，使該物體變成"
+    "start": 348.91,
+    "end": 367.19,
+    "en": "Well, Einstein spent the last 30 years of his life chasing after the God Equation, an equation perhaps no more than one inch long that would allow us to, quote, read the mind of God, a theory that would unite the two branches of physics.",
+    "zh": "好吧，愛因斯坦在生命的最後 30 年裡一直在追尋上帝方程，這個方程可能不超過一英寸長，它可以讓我們引用、解讀上帝的思想，這是一個將物理學的兩個分支結合起來的理論。"
   },
   {
     "id": "seg-73",
-    "start": 522.16,
-    "end": 528.24,
-    "en": "invisible and the answer is yes it's well within the laws of physics that if you could",
-    "zh": "不可見，答案是肯定的，這完全符合物理定律，如果你能"
+    "start": 367.19,
+    "end": 377.81,
+    "en": "On one hand, we have the theory of the big, general relativity, black holes, big bangs, and the theory of the small, quantum theory, atomic physics.",
+    "zh": "一方面，我們有大理論、廣義相對論、黑洞、大爆炸，還有小理論、量子理論、原子物理學。"
   },
   {
     "id": "seg-74",
-    "start": 528.24,
-    "end": 535.28,
-    "en": "govern the atomic structure of glass then light would bend in a way such that",
-    "zh": "控制玻璃的原子結構，那麼光就會以這樣的方式彎曲："
+    "start": 377.81,
+    "end": 381.12,
+    "en": "How can you unite these two into one theory?",
+    "zh": "如何將這兩者統一為一個理論？"
   },
   {
     "id": "seg-75",
-    "start": 535.28,
-    "end": 543.6,
-    "en": "it would completely go around an object so anything inside that object becomes invisible one day we will build a meta material",
-    "zh": "它會完全圍繞一個物體旋轉，因此該物體內部的任何東西都變得不可見，有一天我們將建造一種超材料"
+    "start": 381.12,
+    "end": 384.68,
+    "en": "At the present time, these two theories hate each other.",
+    "zh": "目前，這兩種理論互相憎恨。"
   },
   {
     "id": "seg-76",
-    "start": 543.6,
-    "end": 552.08,
-    "en": "out of nanotechnology that will bend visible light so that anything inside that capsule will become",
-    "zh": "奈米技術可以彎曲可見光，這樣膠囊內的任何東西都會變成"
+    "start": 384.68,
+    "end": 397.37,
+    "en": "They're based on different mathematics, different principles, different concepts, and yet we believe in our heart of hearts there has to be a master theory out there, the Holy Grail of physics.",
+    "zh": "它們是基於不同的數學、不同的原理、不同的概念，但我們內心深處相信，一定有一個大師理論，就是物理學的聖杯。"
   },
   {
     "id": "seg-77",
-    "start": 552.08,
-    "end": 559.76,
-    "en": "invisible harry potter watch out boxy fan 2001 asks how do black holes distort",
-    "zh": "《隱形的哈利波特》注意四四方方的粉絲2001問黑洞如何扭曲"
+    "start": 397.37,
+    "end": 400.8,
+    "en": "And that, we think, is the God Equation.",
+    "zh": "我們認為，這就是上帝方程式。"
   },
   {
     "id": "seg-78",
-    "start": 559.76,
-    "end": 567.76,
-    "en": "time and what the hell does that mean time does not beat uniformly throughout the universe clocks on the moon beat a little bit",
-    "zh": "時間，這到底意味著什麼？整個宇宙的時間跳動不均勻，月球上的時鐘跳動一點"
+    "start": 400.8,
+    "end": 404.67,
+    "en": "The leading and only candidate for that is string theory.",
+    "zh": "領先且唯一的候選者是弦理論。"
   },
   {
     "id": "seg-79",
-    "start": 567.76,
-    "end": 576.24,
-    "en": "faster than clocks on the planet earth on jupiter clock speed slower than on the planet earth the heavier the",
-    "zh": "比地球上的時鐘快木星上的時鐘速度比地球上的慢木星越重"
+    "start": 404.67,
+    "end": 408.91,
+    "en": "And by the way, if you ever find the God Equation, tell me first.",
+    "zh": "順便說一句，如果你找到了上帝方程，請先告訴我。"
   },
   {
     "id": "seg-80",
-    "start": 576.24,
-    "end": 584.24,
-    "en": "planet the slower time beats this means that on a star like the sun time beats even slower",
-    "zh": "行星上的時間跳動得更慢，這意味著在像太陽這樣的恆星上，時間跳動得更慢"
+    "start": 408.91,
+    "end": 412.43,
+    "en": "We'll split the Nobel Prize money together, you and me.",
+    "zh": "你和我，我們將共同分享諾貝爾獎金。"
   },
   {
     "id": "seg-81",
-    "start": 584.24,
-    "end": 592.56,
-    "en": "and the ultimate star of course is the black hole the remnants of a dying star we think that at the very center of the",
-    "zh": "最終的恆星當然是黑洞，是垂死恆星的殘餘物，我們認為在恆星的正中心"
+    "start": 412.43,
+    "end": 419.4,
+    "en": "Here's a question from Princeton University Press, and that is, who is your favorite physicist?",
+    "zh": "這裡有一個來自普林斯頓大學出版社的問題，那就是你最喜歡的物理學家是誰？"
   },
   {
     "id": "seg-82",
-    "start": 592.56,
-    "end": 600.64,
-    "en": "black hole time stops what does that mean if you were to fall into a black hole from your point of view it would take",
-    "zh": "黑洞時間停止這意味著什麼如果從你的角度來看你掉進黑洞需要花費多少時間"
+    "start": 419.4,
+    "end": 424.57,
+    "en": "46.2 percent said that Einstein was their favorite physicist.",
+    "zh": "46.2% 的人表示愛因斯坦是他們最喜歡的物理學家。"
   },
   {
     "id": "seg-83",
-    "start": 600.64,
-    "end": 606.56,
-    "en": "perhaps a few minutes let's say to fall through a black hole depending upon where you started from",
-    "zh": "也許幾分鐘，比如說掉進黑洞，這取決於你從哪裡開始"
+    "start": 424.57,
+    "end": 430.48,
+    "en": "53.8 percent thought that Richard Feynman was their favorite physicist.",
+    "zh": "53.8% 的人認為理查費曼是他們最喜歡的物理學家。"
   },
   {
     "id": "seg-84",
-    "start": 606.56,
-    "end": 614.48,
-    "en": "your watch says that you went right through to the center of the black hole but from outside somebody with a telescope",
-    "zh": "你的手錶顯示你直接穿過了黑洞的中心，但從外面有人拿著望遠鏡"
+    "start": 430.48,
+    "end": 433.55,
+    "en": "My favorite physicist is Isaac Newton.",
+    "zh": "我最喜歡的物理學家是艾薩克·牛頓。"
   },
   {
     "id": "seg-85",
-    "start": 614.48,
-    "end": 622.4,
-    "en": "looking at you from outer space would see you frozen in time slowly going",
-    "zh": "從外太空看你會看到你被凍結在時間裡慢慢走"
+    "start": 433.55,
+    "end": 439.48,
+    "en": "He asked the question for the ages, if an apple falls, does the moon also fall?",
+    "zh": "他問了一個千古問題：如果蘋果掉下來，月亮也會掉下來嗎？"
   },
   {
     "id": "seg-86",
-    "start": 622.4,
-    "end": 630.88,
-    "en": "into the black hole because time beats at a different rate from the outside and the inside get your head around this",
-    "zh": "進入黑洞，因為時間以與外部不同的速度跳動，而內部讓你的頭腦圍繞著這個"
+    "start": 439.48,
+    "end": 444.96,
+    "en": "And he realized that he didn't have the mathematics to calculate a falling moon.",
+    "zh": "他意識到他沒有數學知識來計算下落的月亮。"
   },
   {
     "id": "seg-87",
-    "start": 630.88,
-    "end": 638.8,
-    "en": "time can beat at different rates at different points in the universe she'll be asked like how are black holes",
-    "zh": "時間可以在宇宙的不同點以不同的速度跳動，她會被問到黑洞是怎麼樣的"
+    "start": 444.96,
+    "end": 446.29,
+    "en": "So what did he do?",
+    "zh": "那他做了什麼？"
   },
   {
     "id": "seg-88",
-    "start": 638.8,
-    "end": 646.16,
-    "en": "and infinite density even possible like how does something get so dense that it collapses on itself",
-    "zh": "甚至可能有無限的密度，就像某物如何變得如此緻密以致於自身塌陷"
+    "start": 446.29,
+    "end": 455.88,
+    "en": "He invented his own mathematics called calculus, and the theory was one of the greatest theories of all time, Newton's law of gravity.",
+    "zh": "他發明了自己的數學，稱為微積分，該理論是有史以來最偉大的理論之一，即牛頓萬有引力定律。"
   },
   {
     "id": "seg-89",
-    "start": 646.16,
-    "end": 654.32,
-    "en": "i wanna know we know that if i take a gigantic star or galaxy and compress it its gravity is so great",
-    "zh": "我想知道我們知道如果我把一個巨大的恆星或星系壓縮它它的引力是如此之大"
+    "start": 455.88,
+    "end": 469.88,
+    "en": "And so during the Black Plague of 1666, one of the greatest minds in history went from superstition and thrust us into the age of mechanics, the Industrial Revolution.",
+    "zh": "因此，在 1666 年黑死病期間，歷史上最偉大的思想家之一擺脫了迷信，將我們帶入了機械時代，即工業革命。"
   },
   {
     "id": "seg-90",
-    "start": 654.32,
-    "end": 662.08,
-    "en": "that nothing known to science can escape the clutches of gravity so light itself is trapped by the black",
-    "zh": "科學上沒有任何東西可以逃脫重力的控制，因此光本身被黑色所困"
+    "start": 469.88,
+    "end": 471.92,
+    "en": "He changed world history.",
+    "zh": "他改變了世界歷史。"
   },
   {
     "id": "seg-91",
-    "start": 662.08,
-    "end": 670.24,
-    "en": "hole and according to textbooks it collapses to a point of infinite density let's be real about this there's no such",
-    "zh": "洞，根據教科書，它會塌陷到無限密度的點，讓我們面對現實吧，不存在這樣的洞"
+    "start": 471.92,
+    "end": 473.18,
+    "en": "You can't beat that.",
+    "zh": "你無法擊敗它。"
   },
   {
     "id": "seg-92",
-    "start": 670.24,
-    "end": 676.08,
-    "en": "thing as infinite density we just say that in textbooks because we don't know what happens",
-    "zh": "我們只是在教科書中這麼說，因為我們不知道會發生什麼"
+    "start": 473.18,
+    "end": 474.75,
+    "en": "Einstein is way up there.",
+    "zh": "愛因斯坦遙遙領先。"
   },
   {
     "id": "seg-93",
-    "start": 676.08,
-    "end": 683.44,
-    "en": "when a star collapses into a tiny dot infinite density is a shorthand of saying",
-    "zh": "當一顆恆星坍縮成一個小點時，無限密度是說的簡寫"
+    "start": 474.75,
+    "end": 476.14,
+    "en": "So is Richard Feynman.",
+    "zh": "理查費曼也是如此。"
   },
   {
     "id": "seg-94",
-    "start": 683.44,
-    "end": 691.92,
-    "en": "i don't know we really don't know what happens at the very center of a black hole if you do the mathematics very carefully",
-    "zh": "我不知道如果你仔細計算的話我們真的不知道黑洞中心會發生什麼"
+    "start": 476.14,
+    "end": 478.09,
+    "en": "But Isaac Newton tops them all.",
+    "zh": "但艾薩克·牛頓在所有這些中名列前茅。"
   },
   {
     "id": "seg-95",
-    "start": 691.92,
-    "end": 700.4,
-    "en": "you realize that the black hole is spinning and spinning stars collapse to a ring they don't collapse to a dot at all and",
-    "zh": "你意識到黑洞正在旋轉，旋轉的恆星塌縮成一個環，它們根本不會塌縮成一個點，"
+    "start": 478.09,
+    "end": 484.96,
+    "en": "The next question comes from Hassan Babanji, who asks, can light bend around corners?",
+    "zh": "下一個問題來自哈桑·巴班吉，他問，光可以繞過角落嗎？"
   },
   {
     "id": "seg-96",
-    "start": 700.4,
-    "end": 707.76,
-    "en": "if you fall through the ring the mathematics says that you fall not just to the ring but you fall to the other side to a",
-    "zh": "如果你從環上掉下來，數學上說你不只會掉到環上，還會掉到另一邊。"
+    "start": 484.96,
+    "end": 487.28,
+    "en": "If yes or no, give one reason.",
+    "zh": "如果是或否，請給一個理由。"
   },
   {
     "id": "seg-97",
-    "start": 707.76,
-    "end": 715.12,
-    "en": "parallel universe that is on the other side of a black hole there's a white hole everything that falls in gets blown off",
-    "zh": "平行宇宙位於黑洞的另一邊，有一個白洞，掉進去的東西都會被吹走"
+    "start": 487.28,
+    "end": 490,
+    "en": "Yes, light can bend around corners.",
+    "zh": "是的，光線可以繞過角落彎曲。"
   },
   {
     "id": "seg-98",
-    "start": 715.12,
-    "end": 721.52,
-    "en": "the other end the village celeb at the village salem here's a question for physics people only",
-    "zh": "另一端是塞勒姆村的名人，這是一個僅供物理學家回答的問題"
+    "start": 490,
+    "end": 493.99,
+    "en": "In fact, that's why we have glass inside your glasses.",
+    "zh": "事實上，這就是我們在您的眼鏡中添加玻璃的原因。"
   },
   {
     "id": "seg-99",
-    "start": 721.52,
-    "end": 729.44,
-    "en": "i was sitting in the back seat of a bus which was going at 120 kilometers per hour a fly rose from my shoulder and flew",
-    "zh": "我坐在一輛時速120公里的巴士後座上，一隻蒼蠅從我的肩膀上飛了起來"
+    "start": 493.99,
+    "end": 497.38,
+    "en": "When light goes into glass, it slows down slightly.",
+    "zh": "當光線進入玻璃時，速度會稍微減慢。"
   },
   {
     "id": "seg-100",
-    "start": 729.44,
-    "end": 735.92,
-    "en": "right up front and landed on the drivers so does it mean the fly was going faster than the bus",
-    "zh": "就在前面並落在司機身上，這是否意味著蒼蠅比公共汽車走得快"
+    "start": 497.38,
+    "end": 501.14,
+    "en": "Because it slows down, it deviates from a straight line.",
+    "zh": "因為速度減慢，所以它偏離了直線。"
   },
   {
     "id": "seg-101",
-    "start": 735.92,
-    "end": 742.4,
-    "en": "let's let newton answer this question and that is velocities can add if you",
-    "zh": "讓我們讓牛頓回答這個問題，如果你"
+    "start": 501.14,
+    "end": 507.05,
+    "en": "And that's why we have your glasses, telescopes, microscopes, because glass bends light.",
+    "zh": "這就是為什麼我們有眼鏡、望遠鏡、顯微鏡，因為玻璃會彎曲光線。"
   },
   {
     "id": "seg-102",
-    "start": 742.4,
-    "end": 749.52,
-    "en": "are a bystander looking at the bus and the fly from outside you would say yes the velocity of the fly",
-    "zh": "如果你是旁觀者，從外面看著公車和蒼蠅，你會說是的，蒼蠅的速度"
+    "start": 507.05,
+    "end": 515.36,
+    "en": "Also, gravity can bend light, as Einstein showed us, and we can actually see the bending of light as it goes around a galaxy.",
+    "zh": "此外，正如愛因斯坦向我們展示的那樣，重力可以使光彎曲，我們實際上可以看到光繞著星系運行時的彎曲。"
   },
   {
     "id": "seg-103",
-    "start": 749.52,
-    "end": 757.36,
-    "en": "is the velocity of the bus plus the velocity of the fly inside the bus velocities",
-    "zh": "是公車的速度加上公車內蒼蠅的速度"
+    "start": 515.36,
+    "end": 522.86,
+    "en": "Then the next question is, can you bend light completely around an object so the object becomes invisible?",
+    "zh": "那麼下一個問題是，你能完全彎曲物體周圍的光線，使物體變得不可見嗎？"
   },
   {
     "id": "seg-104",
-    "start": 757.36,
-    "end": 763.36,
-    "en": "can add now of course if you're inside the bus the fly seems to go at a very slow rate",
-    "zh": "現在可以添加當然，如果你在公共汽車內，蒼蠅似乎以非常慢的速度飛行"
+    "start": 522.86,
+    "end": 524.4,
+    "en": "And the answer is yes.",
+    "zh": "答案是肯定的。"
   },
   {
     "id": "seg-105",
-    "start": 763.36,
-    "end": 769.76,
-    "en": "if the bus is really a rocket ship traveling near the speed of light and a fly flies",
-    "zh": "如果巴士真的是一艘以接近光速行駛的火箭飛船並且有一隻蒼蠅飛過"
+    "start": 524.4,
+    "end": 541.11,
+    "en": "It's well within the laws of physics that if you could govern the atomic structure of glass, then light would bend in a way such that it would completely go around an object, so anything inside that object becomes invisible.",
+    "zh": "這完全符合物理定律，如果你可以控制玻璃的原子結構，那麼光就會以某種方式彎曲，使其完全圍繞著一個物體，因此該物體內部的任何東西都變得不可見。"
   },
   {
     "id": "seg-106",
-    "start": 769.76,
-    "end": 778,
-    "en": "inside the rocket ship apparently breaking the light barrier how's that possible well einstein would say that you cannot",
-    "zh": "在火箭太空船內部顯然突破了光障，愛因斯坦怎麼可能會說你不能"
+    "start": 541.11,
+    "end": 553.05,
+    "en": "One day we will build a meta material out of nanotechnology that will bend visible light so that anything inside that capsule will become invisible.",
+    "zh": "有一天，我們將利用奈米技術製造一種超材料，它可以彎曲可見光，從而使膠囊內的任何東西都變得不可見。"
   },
   {
     "id": "seg-107",
-    "start": 778,
-    "end": 786,
-    "en": "add velocities in relativity the fly cannot break the light barrier no matter how fast that rocket",
-    "zh": "在相對論中加上速度，無論火箭有多快，蒼蠅都無法突破光障"
+    "start": 553.05,
+    "end": 555.29,
+    "en": "Harry Potter, watch out!",
+    "zh": "哈利波特，小心！"
   },
   {
     "id": "seg-108",
-    "start": 786,
-    "end": 793.36,
-    "en": "is moving no matter how fast that fly is moving you cannot go faster than the speed of light newtonian physics",
-    "zh": "無論蒼蠅移動的速度有多快，你都不能比牛頓物理學中的光速更快"
+    "start": 555.29,
+    "end": 562.13,
+    "en": "Boxy Fan 2001 asks, how do black holes distort time, and what the hell does that mean?",
+    "zh": "Boxy Fan 2001 問，黑洞如何扭曲時間，到底是什麼意思？"
   },
   {
     "id": "seg-109",
-    "start": 793.36,
-    "end": 800.32,
-    "en": "is wrong that means that the two velocities have to be adjusted because of the fact",
-    "zh": "是錯誤的，這意味著必須調整兩個速度，因為事實上"
+    "start": 562.13,
+    "end": 565.45,
+    "en": "Time does not beat uniformly throughout the universe.",
+    "zh": "在整個宇宙中，時間的跳動並不均勻。"
   },
   {
     "id": "seg-110",
-    "start": 800.32,
-    "end": 806.96,
-    "en": "that time inside the rocket has slowed down now this is amazing",
-    "zh": "火箭內的時間現在變慢了，這太神奇了"
+    "start": 565.45,
+    "end": 570.77,
+    "en": "Clocks on the moon beat a little bit faster than clocks on the planet Earth.",
+    "zh": "月球上的時鐘比地球上的時鐘快一點。"
   },
   {
     "id": "seg-111",
-    "start": 806.96,
-    "end": 814.48,
-    "en": "but it works and this has been measured repeatedly with our particle accelerators and our experiments",
-    "zh": "但它確實有效，並且已經透過我們的粒子加速器和實驗反覆測量過"
+    "start": 570.77,
+    "end": 575.01,
+    "en": "On Jupiter, clock speed slower than on the planet Earth.",
+    "zh": "木星上的時鐘速度比地球上的慢。"
   },
   {
     "id": "seg-112",
-    "start": 814.48,
-    "end": 822.16,
-    "en": "david h app highwell asked this question what is dark matter can it be touched is it dangerous",
-    "zh": "大衛·H·應用·海威爾問了這個問題什麼是暗物質，它可以被觸摸嗎，它危險嗎？"
+    "start": 575.01,
+    "end": 578.79,
+    "en": "The heavier the planet, the slower time beats.",
+    "zh": "行星越重，時間的節奏就越慢。"
   },
   {
     "id": "seg-113",
-    "start": 822.16,
-    "end": 829.52,
-    "en": "most of the universe is made out of dark matter dark matter surrounds the milky way galaxy if it wasn't for dark matter",
-    "zh": "宇宙的大部分是由暗物質構成的如果沒有暗物質，暗物質就會包圍銀河系"
+    "start": 578.79,
+    "end": 584.24,
+    "en": "This means that on a star like the sun, time beats even slower.",
+    "zh": "這意味著在像太陽這樣的恆星上，時間會走得更慢。"
   },
   {
     "id": "seg-114",
-    "start": 829.52,
-    "end": 834.88,
-    "en": "the milky way galaxy would have spun out of control and the earth would be flung into outer space",
-    "zh": "銀河系將失去控製而旋轉，地球將被拋入外太空"
+    "start": 584.24,
+    "end": 589.76,
+    "en": "And the ultimate star, of course, is the black hole, the remnants of a dying star.",
+    "zh": "當然，最終的恆星是黑洞，是垂死恆星的殘餘物。"
   },
   {
     "id": "seg-115",
-    "start": 834.88,
-    "end": 842.08,
-    "en": "can it be touched well no because it would filter right through your fingertips right through the atoms of your body is",
-    "zh": "它可以很好地觸摸嗎？不，因為它會直接透過你的指尖滲透到你身體的原子中"
+    "start": 589.76,
+    "end": 594.07,
+    "en": "We think that at the very center of the black hole, time stops.",
+    "zh": "我們認為在黑洞的正中心，時間停止了。"
   },
   {
     "id": "seg-116",
-    "start": 842.08,
-    "end": 849.6,
-    "en": "it dangerous no because it doesn't interact with us and then here's the big question what",
-    "zh": "它很危險，不，因為它不與我們互動，然後這是一個大問題"
+    "start": 594.07,
+    "end": 595.44,
+    "en": "What does that mean?",
+    "zh": "這意味著什麼？"
   },
   {
     "id": "seg-117",
-    "start": 849.6,
-    "end": 856.88,
-    "en": "is it there's a nobel prize out there waiting for that person who can figure out what dark matter is he said",
-    "zh": "是不是有諾貝爾獎正在等待那個能夠弄清楚他所說的暗物質是什麼的人"
+    "start": 595.44,
+    "end": 606.56,
+    "en": "If you were to fall into a black hole, from your point of view, it would take perhaps a few minutes, let's say, to fall through a black hole, depending upon where you started from.",
+    "zh": "如果你要掉進黑洞，從你的角度來看，可能需要幾分鐘才能掉進黑洞，這取決於你從哪裡開始。"
   },
   {
     "id": "seg-118",
-    "start": 856.88,
-    "end": 865.36,
-    "en": "hiki tak asks what is the difference between experimental physics and theoretical physics experimental physics engages in",
-    "zh": "hiki tak問實驗物理和理論物理有什麼區別實驗物理從事"
+    "start": 606.56,
+    "end": 611.62,
+    "en": "Your watch says that you went right through to the center of the black hole.",
+    "zh": "你的手錶顯示你直接穿過了黑洞的中心。"
   },
   {
     "id": "seg-119",
-    "start": 865.36,
-    "end": 872.08,
-    "en": "reality it does experiments on things you can touch and feel theoretical physics tries to explain",
-    "zh": "現實它對你可以觸摸和感覺到的事物進行實驗理論物理學試圖解釋"
+    "start": 611.62,
+    "end": 629,
+    "en": "But from outside, somebody with a telescope looking at you from outer space would see you frozen in time, slowly going into the black hole, because time beats at a different rate from the outside and the inside.",
+    "zh": "但從外面看，有人用望遠鏡從外太空看你，會看到你被凍結在時間裡，慢慢地進入黑洞，因為時間從外部和內部以不同的速度跳動。"
   },
   {
     "id": "seg-120",
-    "start": 872.08,
-    "end": 879.6,
-    "en": "how and why that happens einstein did not do experiments on light beams he did not do experiments on",
-    "zh": "這種情況如何以及為何發生愛因斯坦沒有對光束進行實驗他沒有對光束進行實驗"
+    "start": 629,
+    "end": 630.88,
+    "en": "Get your head around this.",
+    "zh": "好好思考一下這個問題。"
   },
   {
     "id": "seg-121",
-    "start": 879.6,
-    "end": 886.16,
-    "en": "stars and galaxies by looking through a telescope einstein work with a pencil and paper",
-    "zh": "透過望遠鏡觀察恆星和星系愛因斯坦用鉛筆和紙工作"
+    "start": 630.88,
+    "end": 635.85,
+    "en": "Time can beat at different rates at different points in the universe.",
+    "zh": "時間在宇宙的不同點可以以不同的速度跳動。"
   },
   {
     "id": "seg-122",
-    "start": 886.16,
-    "end": 893.04,
-    "en": "that's called theoretical physics and the heavy lifting was done by experimentalists who built the particle",
-    "zh": "這就是所謂的理論物理學，而繁重的工作是由建構粒子的實驗家完成的"
+    "start": 635.85,
+    "end": 641.38,
+    "en": "She'll be asked, like, how are black holes and infinite density even possible?",
+    "zh": "她會被問到，黑洞和無限密度怎麼可能？"
   },
   {
     "id": "seg-123",
-    "start": 893.04,
-    "end": 899.04,
-    "en": "accelerators the telescopes and the devices that allowed us to probe into the center of stars and",
-    "zh": "加速器、望遠鏡和使我們能夠探測恆星中心的設備"
+    "start": 641.38,
+    "end": 646.16,
+    "en": "Like, how does something get so dense that it collapses on itself?",
+    "zh": "例如，某物是如何變得如此緻密以致於自身塌陷的？"
   },
   {
     "id": "seg-124",
-    "start": 899.04,
-    "end": 906.72,
-    "en": "galaxies jihan h asks the question for physicists is adding a cape to your superhero costume",
-    "zh": "星系 jihan h 向物理學家提出的問題是為你的超級英雄服裝添加斗篷"
+    "start": 646.16,
+    "end": 647.2,
+    "en": "I wanna know.",
+    "zh": "我想知道。"
   },
   {
     "id": "seg-125",
-    "start": 906.72,
-    "end": 914,
-    "en": "enhance your flying abilities i wish that there was a magic cape that we can suddenly put on and soar like superman",
-    "zh": "增強你的飛行能力我希望有一件神奇的斗篷我們可以突然穿上並像超人一樣翱翔"
+    "start": 647.2,
+    "end": 659.12,
+    "en": "We know that if I take a gigantic star or galaxy and compress it, its gravity is so great that nothing known to science can escape the clutches of gravity.",
+    "zh": "我們知道，如果我壓縮一顆巨大的恆星或星系，它的引力會非常大，科學上任何已知的東西都無法逃脫引力的魔掌。"
   },
   {
     "id": "seg-126",
-    "start": 914,
-    "end": 920.88,
-    "en": "it doesn't work that way birds fly not because they flap their wings birds fly because of the shape of their",
-    "zh": "鳥兒飛翔不是因為它們拍打翅膀，鳥兒飛翔是因為它們的形狀"
+    "start": 659.12,
+    "end": 662.43,
+    "en": "So light itself is trapped by the black hole.",
+    "zh": "所以光本身就被黑洞困住了。"
   },
   {
     "id": "seg-127",
-    "start": 920.88,
-    "end": 927.04,
-    "en": "wings the shape of the wings is an airfoil a tear shape for the bird's wing",
-    "zh": "翅膀翅膀的形狀是翼型鳥翼的淚滴形狀"
+    "start": 662.43,
+    "end": 667.38,
+    "en": "And according to textbooks, it collapses to a point of infinite density.",
+    "zh": "根據教科書，它會塌陷到無限密度的點。"
   },
   {
     "id": "seg-128",
-    "start": 927.04,
-    "end": 935.2,
-    "en": "air flows over the tear and under the tear creating a partial vacuum on top of the wing",
-    "zh": "空氣在撕裂處上方和下方流動，在機翼頂部形成部分真空"
+    "start": 667.38,
+    "end": 669.12,
+    "en": "Let's be real about this.",
+    "zh": "讓我們面對現實吧。"
   },
   {
     "id": "seg-129",
-    "start": 935.2,
-    "end": 942.56,
-    "en": "that partial vacuum means that air has to flow upwards to keep that wing afloat it is bernoulli's principle",
-    "zh": "部分真空意味著空氣必須向上流動才能保持機翼漂浮，這是伯努利原理"
+    "start": 669.12,
+    "end": 671.91,
+    "en": "There's no such thing as infinite density.",
+    "zh": "不存在無限密度這樣的東西。"
   },
   {
     "id": "seg-130",
-    "start": 942.56,
-    "end": 950.32,
-    "en": "so it's not the cape it's the shape of the wing that is the key to flying these are the questions for today",
-    "zh": "所以，飛行的關鍵不是斗篷，而是機翼的形狀，這些都是今天的問題"
+    "start": 671.91,
+    "end": 679.58,
+    "en": "We just say that in textbooks because we don't know what happens when a star collapses into a tiny dot.",
+    "zh": "我們只是在教科書中這麼說，因為我們不知道當一顆恆星塌陷成一個小點時會發生什麼事。"
   },
   {
     "id": "seg-131",
-    "start": 950.32,
-    "end": 957.76,
-    "en": "and remember there's no such thing as a dumb question years ago when a young boy was 16 years of age",
-    "zh": "請記住，幾年前，當一個小男孩 16 歲的時候，沒有什麼愚蠢的問題"
+    "start": 679.58,
+    "end": 684.34,
+    "en": "Infinite density is a shorthand of saying, I don't know.",
+    "zh": "無限密度是「我不知道」的簡寫。"
   },
   {
     "id": "seg-132",
-    "start": 957.76,
-    "end": 964.48,
-    "en": "he asked a dumb question can you outrace a light beam that 16 year old boy was albert einstein",
-    "zh": "他問了一個愚蠢的問題，你能跑過光束嗎？ 16 歲的男孩是阿爾伯特愛因斯坦"
+    "start": 684.34,
+    "end": 689.09,
+    "en": "We really don't know what happens at the very center of a black hole.",
+    "zh": "我們真的不知道黑洞的中心會發生什麼事。"
   },
   {
     "id": "seg-133",
-    "start": 964.48,
-    "end": 972.24,
-    "en": "and that dumb question opened up the universe for physicists and for you and me",
-    "zh": "這個愚蠢的問題為物理學家和你我打開了宇宙的大門"
+    "start": 689.09,
+    "end": 697.62,
+    "en": "If you do the mathematics very carefully, you realize that the black hole is spinning, and spinning stars collapse to a ring.",
+    "zh": "如果你非常仔細地進行數學計算，你會發現黑洞正在旋轉，旋轉的恆星坍縮成一個環。"
   },
   {
     "id": "seg-134",
+    "start": 697.62,
+    "end": 700.12,
+    "en": "They don't collapse to a dot at all.",
+    "zh": "它們根本不會塌陷成一個點。"
+  },
+  {
+    "id": "seg-135",
+    "start": 700.12,
+    "end": 708.85,
+    "en": "And if you fall through the ring, the mathematics says that you fall not just to the ring, but you fall to the other side, to a parallel universe.",
+    "zh": "如果你從環中掉下來，數學上說你不只會掉到環上，還會掉到另一邊，掉到平行宇宙。"
+  },
+  {
+    "id": "seg-136",
+    "start": 708.85,
+    "end": 712.69,
+    "en": "That is, on the other side of a black hole, there's a white hole.",
+    "zh": "也就是說，在黑洞的另一邊，有一個白洞。"
+  },
+  {
+    "id": "seg-137",
+    "start": 712.69,
+    "end": 716.06,
+    "en": "Everything that falls in gets blown off the other end.",
+    "zh": "所有掉進去的東西都會從另一端被吹走。"
+  },
+  {
+    "id": "seg-138",
+    "start": 716.06,
+    "end": 721.52,
+    "en": "The Village Celeb at The Village Salem, here's a question for physics people only.",
+    "zh": "塞勒姆村的鄉村名人，這是一個僅供物理學家回答的問題。"
+  },
+  {
+    "id": "seg-139",
+    "start": 721.52,
+    "end": 727,
+    "en": "I was sitting in the back seat of a bus which was going at 120 kilometers per hour.",
+    "zh": "我坐在一輛時速120公里的巴士後座。"
+  },
+  {
+    "id": "seg-140",
+    "start": 727,
+    "end": 732.24,
+    "en": "A fly rose from my shoulder and flew right up front and landed on the driver's.",
+    "zh": "一隻蒼蠅從我的肩膀上飛起來，飛到前面，落在了司機的身上。"
+  },
+  {
+    "id": "seg-141",
+    "start": 732.24,
+    "end": 735.92,
+    "en": "So does it mean the fly was going faster than the bus?",
+    "zh": "那麼這是否意味著飛機比公車走得更快？"
+  },
+  {
+    "id": "seg-142",
+    "start": 735.92,
+    "end": 741.8,
+    "en": "Let's let Newton answer this question, and that is, velocities can add.",
+    "zh": "讓牛頓來回答這個問題，那就是速度可以相加。"
+  },
+  {
+    "id": "seg-143",
+    "start": 741.8,
+    "end": 756.31,
+    "en": "If you are a bystander looking at the bus and the fly from outside, you would say, yes, the velocity of the fly is the velocity of the bus plus the velocity of the fly inside the bus.",
+    "zh": "如果你是一個旁觀者，從外面看著公共汽車和蒼蠅，你會說，是的，蒼蠅的速度就是公共汽車的速度加上公共汽車內部蒼蠅的速度。"
+  },
+  {
+    "id": "seg-144",
+    "start": 756.31,
+    "end": 757.91,
+    "en": "Velocities can add.",
+    "zh": "速度可以添加。"
+  },
+  {
+    "id": "seg-145",
+    "start": 757.91,
+    "end": 763.36,
+    "en": "Now, of course, if you're inside the bus, the fly seems to go at a very slow rate.",
+    "zh": "當然，現在如果你在公車內，蒼蠅似乎以非常慢的速度飛行。"
+  },
+  {
+    "id": "seg-146",
+    "start": 763.36,
+    "end": 775.28,
+    "en": "If the bus is really a rocket ship traveling near the speed of light and a fly flies inside the rocket ship, apparently breaking the light barrier, how's that possible?",
+    "zh": "如果巴士真的是一艘以接近光速行駛的火箭飛船，而一隻蒼蠅在火箭飛船內部飛過，顯然突破了光障，這怎麼可能？"
+  },
+  {
+    "id": "seg-147",
+    "start": 775.28,
+    "end": 780.34,
+    "en": "Well, Einstein would say that you cannot add velocities in relativity.",
+    "zh": "嗯，愛因斯坦會說你不能在相對論中增加速度。"
+  },
+  {
+    "id": "seg-148",
+    "start": 780.34,
+    "end": 783.49,
+    "en": "The fly cannot break the light barrier.",
+    "zh": "蒼蠅無法突破光障。"
+  },
+  {
+    "id": "seg-149",
+    "start": 783.49,
+    "end": 792.17,
+    "en": "No matter how fast that rocket is moving, no matter how fast that fly is moving, you cannot go faster than the speed of light.",
+    "zh": "無論火箭移動多快，無論蒼蠅移動多快，你都無法超越光速。"
+  },
+  {
+    "id": "seg-150",
+    "start": 792.17,
+    "end": 794.11,
+    "en": "Newtonian physics is wrong.",
+    "zh": "牛頓物理學是錯誤的。"
+  },
+  {
+    "id": "seg-151",
+    "start": 794.11,
+    "end": 804.88,
+    "en": "That means that the two velocities have to be adjusted because of the fact that time inside the rocket has slowed down.",
+    "zh": "這意味著必須調整兩個速度，因為火箭內部的時間變慢了。"
+  },
+  {
+    "id": "seg-152",
+    "start": 804.88,
+    "end": 814.48,
+    "en": "Now, this is amazing, but it works, and this has been measured repeatedly with our particle accelerators and our experiments.",
+    "zh": "現在，這真是太神奇了，但它確實有效，而且我們的粒子加速器和實驗已經反覆測量了這一點。"
+  },
+  {
+    "id": "seg-153",
+    "start": 814.48,
+    "end": 819.41,
+    "en": "David H app Highwell asked this question, what is dark matter?",
+    "zh": "David H app Highwell問了這個問題，什麼是暗物質？"
+  },
+  {
+    "id": "seg-154",
+    "start": 819.41,
+    "end": 820.87,
+    "en": "Can it be touched?",
+    "zh": "可以摸嗎？"
+  },
+  {
+    "id": "seg-155",
+    "start": 820.87,
+    "end": 822.16,
+    "en": "Is it dangerous?",
+    "zh": "危險嗎？"
+  },
+  {
+    "id": "seg-156",
+    "start": 822.16,
+    "end": 825.1,
+    "en": "Most of the universe is made out of dark matter.",
+    "zh": "宇宙的大部分是由暗物質構成的。"
+  },
+  {
+    "id": "seg-157",
+    "start": 825.1,
+    "end": 827.74,
+    "en": "Dark matter surrounds the Milky Way galaxy.",
+    "zh": "暗物質圍繞著銀河系。"
+  },
+  {
+    "id": "seg-158",
+    "start": 827.74,
+    "end": 834.88,
+    "en": "If it wasn't for dark matter, the Milky Way galaxy would have spun out of control and the Earth would be flung into outer space.",
+    "zh": "如果沒有暗物質，銀河係就會失去控制，地球就會被拋入外太空。"
+  },
+  {
+    "id": "seg-159",
+    "start": 834.88,
+    "end": 835.96,
+    "en": "Can it be touched?",
+    "zh": "可以摸嗎？"
+  },
+  {
+    "id": "seg-160",
+    "start": 835.96,
+    "end": 841.9,
+    "en": "Well, no, because it would filter right through your fingertips, right through the atoms of your body.",
+    "zh": "嗯，不，因為它會直接通過你的指尖、直接通過你身體的原子過濾。"
+  },
+  {
+    "id": "seg-161",
+    "start": 841.9,
+    "end": 843.17,
+    "en": "Is it dangerous?",
+    "zh": "危險嗎？"
+  },
+  {
+    "id": "seg-162",
+    "start": 843.17,
+    "end": 846.42,
+    "en": "No, because it doesn't interact with us.",
+    "zh": "不，因為它不與我們互動。"
+  },
+  {
+    "id": "seg-163",
+    "start": 846.42,
+    "end": 850,
+    "en": "And then here's the big question, what is it?",
+    "zh": "然後這是一個大問題，它是什麼？"
+  },
+  {
+    "id": "seg-164",
+    "start": 850,
+    "end": 856.35,
+    "en": "There's a Nobel Prize out there waiting for that person who can figure out what dark matter is.",
+    "zh": "諾貝爾獎正在等待著能夠弄清楚暗物質是什麼的人。"
+  },
+  {
+    "id": "seg-165",
+    "start": 856.35,
+    "end": 863.14,
+    "en": "He said Hiki Tak asks, what is the difference between experimental physics and theoretical physics?",
+    "zh": "他說Hiki Tak問，實驗物理學和理論物理學有什麼差別？"
+  },
+  {
+    "id": "seg-166",
+    "start": 863.14,
+    "end": 865.91,
+    "en": "Experimental physics engages in reality.",
+    "zh": "實驗物理學涉及現實。"
+  },
+  {
+    "id": "seg-167",
+    "start": 865.91,
+    "end": 869.54,
+    "en": "It does experiments on things you can touch and feel.",
+    "zh": "它對你可以觸摸和感覺到的東西進行實驗。"
+  },
+  {
+    "id": "seg-168",
+    "start": 869.54,
+    "end": 873.94,
+    "en": "Theoretical physics tries to explain how and why that happens.",
+    "zh": "理論物理學試圖解釋這種情況如何以及為何發生。"
+  },
+  {
+    "id": "seg-169",
+    "start": 873.94,
+    "end": 877.44,
+    "en": "Einstein did not do experiments on light beams.",
+    "zh": "愛因斯坦沒有對光束進行實驗。"
+  },
+  {
+    "id": "seg-170",
+    "start": 877.44,
+    "end": 883.33,
+    "en": "He did not do experiments on stars and galaxies by looking through a telescope.",
+    "zh": "他沒有透過望遠鏡對恆星和星系進行實驗。"
+  },
+  {
+    "id": "seg-171",
+    "start": 883.33,
+    "end": 886.16,
+    "en": "Einstein work with a pencil and paper.",
+    "zh": "愛因斯坦使用鉛筆和紙工作。"
+  },
+  {
+    "id": "seg-172",
+    "start": 886.16,
+    "end": 888.33,
+    "en": "That's called theoretical physics.",
+    "zh": "這就是所謂的理論物理學。"
+  },
+  {
+    "id": "seg-173",
+    "start": 888.33,
+    "end": 899.78,
+    "en": "And the heavy lifting was done by experimentalists who built the particle accelerators, the telescopes, and the devices that allowed us to probe into the center of stars and galaxies.",
+    "zh": "繁重的工作是由實驗學家完成的，他們建造了粒子加速器、望遠鏡以及使我們能夠探測恆星和星系中心的設備。"
+  },
+  {
+    "id": "seg-174",
+    "start": 899.78,
+    "end": 908.6,
+    "en": "Jihan H asks the question for physicists, is adding a cape to your superhero costume enhance your flying abilities?",
+    "zh": "Jihan H向物理學家提問，在你的超級英雄服​​裝中加入斗篷是否可以增強你的飛行能力？"
+  },
+  {
+    "id": "seg-175",
+    "start": 908.6,
+    "end": 914,
+    "en": "I wish that there was a magic cape that we can suddenly put on and soar like Superman.",
+    "zh": "我希望有一件神奇的斗篷，我們可以突然披上，像超人一樣翱翔。"
+  },
+  {
+    "id": "seg-176",
+    "start": 914,
+    "end": 915.58,
+    "en": "It doesn't work that way.",
+    "zh": "事實並非如此。"
+  },
+  {
+    "id": "seg-177",
+    "start": 915.58,
+    "end": 918.36,
+    "en": "Birds fly not because they flap their wings.",
+    "zh": "鳥兒飛翔並不是因為它們扇動翅膀。"
+  },
+  {
+    "id": "seg-178",
+    "start": 918.36,
+    "end": 921.37,
+    "en": "Birds fly because of the shape of their wings.",
+    "zh": "鳥兒之所以能夠飛翔，是因為它們翅膀的形狀。"
+  },
+  {
+    "id": "seg-179",
+    "start": 921.37,
+    "end": 927.04,
+    "en": "The shape of the wings is an airfoil, a tear shape for the bird's wing.",
+    "zh": "翅膀的形狀是翼型，是鳥翅膀的淚滴形狀。"
+  },
+  {
+    "id": "seg-180",
+    "start": 927.04,
+    "end": 935.2,
+    "en": "Air flows over the tear and under the tear, creating a partial vacuum on top of the wing.",
+    "zh": "空氣在撕裂處上方和下方流動，在機翼頂部形成部分真空。"
+  },
+  {
+    "id": "seg-181",
+    "start": 935.2,
+    "end": 940.65,
+    "en": "That partial vacuum means that air has to flow upwards to keep that wing afloat.",
+    "zh": "部分真空意味著空氣必須向上流動才能保持機翼漂浮。"
+  },
+  {
+    "id": "seg-182",
+    "start": 940.65,
+    "end": 942.56,
+    "en": "It is Bernoulli's principle.",
+    "zh": "這就是伯努利原理。"
+  },
+  {
+    "id": "seg-183",
+    "start": 942.56,
+    "end": 947.88,
+    "en": "So it's not the cape, it's the shape of the wing that is the key to flying.",
+    "zh": "因此，飛行的關鍵不是斗篷，而是機翼的形狀。"
+  },
+  {
+    "id": "seg-184",
+    "start": 947.88,
+    "end": 954.3,
+    "en": "These are the questions for today, and remember, there's no such thing as a dumb question.",
+    "zh": "這些是今天的問題，請記住，沒有愚蠢的問題。"
+  },
+  {
+    "id": "seg-185",
+    "start": 954.3,
+    "end": 961.58,
+    "en": "Years ago, when a young boy was 16 years of age, he asked a dumb question, can you outrace a light beam?",
+    "zh": "多年前，當一個16歲的小男孩問了一個愚蠢的問題，你能跑過光束嗎？"
+  },
+  {
+    "id": "seg-186",
+    "start": 961.58,
+    "end": 964.48,
+    "en": "That 16 year old boy was Albert Einstein.",
+    "zh": "那個16歲的男孩就是阿爾伯特愛因斯坦。"
+  },
+  {
+    "id": "seg-187",
+    "start": 964.48,
+    "end": 972.24,
+    "en": "And that dumb question opened up the universe for physicists and for you and me.",
+    "zh": "這個愚蠢的問題為物理學家、你我打開了宇宙的大門。"
+  },
+  {
+    "id": "seg-188",
     "start": 972.24,
     "end": 980.64,
-    "en": "thanks for watching physics support",
-    "zh": "感謝觀看實體支持"
+    "en": "Thanks for watching Physics Support.",
+    "zh": "感謝您收看《實體支持》。"
   }
 ]

@@ -1,1 +1,168 @@
-[{"id":"seg-1","start":0.56,"end":7.04,"en":"okay rach that's muffin and espresso 450 ross double latte 275 chandler coffee","zh":"好的，瑞秋，這是鬆餅和濃縮咖啡，4.50；羅斯雙份拿鐵，2.75；錢德勒咖啡","notes":[{"word":"espresso","ipa":"/eˈspres.oʊ/","pos":"n.","zh":"義式濃縮咖啡","example":"I usually grab a double espresso before work."}]},{"id":"seg-2","start":7.04,"end":14.96,"en":"and scone 425 and thieves herbal tea dog 25. so all together that's 12.75 this is coming from the man who","zh":"羅斯雙份拿鐵，2.75；錢德勒咖啡和司康餅，4.25；還有盜賊牌草藥茶， 2.5。共","notes":[{"word":"together","ipa":"/təˈɡeð.ɚ/","pos":"phr. v.","zh":"come together：順利成形、水到渠成","example":"Everything came together right before the deadline."}]},{"id":"seg-3","start":14.96,"end":21.28,"en":"couldn't split our 80 phone bill in half hi hi how much do i have for the muffin and","zh":"12.75。這可是出自那個連我們80美元電話費都分不清的人之口啊！嗨嗨，鬆餅和"},{"id":"seg-4","start":21.28,"end":28.4,"en":"latte no that's on the house courtesy of joey tribiani oh great we'll tell him thanks","zh":"嗨嗨，鬆餅和拿鐵多少錢？不，那是喬伊·崔比安尼請的。哦，太好了，我們會告訴他的，謝謝。而且，","notes":[{"word":"house","ipa":"/haʊs/","pos":"idiom","zh":"on the house：店家請客、免費招待","example":"Sorry for the wait—dessert is on the house."}]},{"id":"seg-5","start":28.4,"end":36.24,"en":"and since uh joey seems like such a nice guy maybe we could go on a date sometime well he's not used to women being so forward","zh":"太好了，我們會告訴他的，謝謝。而且，喬伊看起來人挺好的，也許我們可以找個時間約會。嗯，他不太習慣女人這麼主動，","notes":[{"word":"forward","ipa":"/ˈfɔːr.wɚd/","pos":"adv.","zh":"向前（move forward：走出低谷繼續前進）","example":"Mistakes are just feedback to help us move forward."}]},{"id":"seg-6","start":36.24,"end":43.68,"en":"but uh i could check with him he says it's okay great thanks bye-bye","zh":"他不太習慣女人這麼主動，不過我可以問他。他說沒問題。太好了，謝謝，拜拜。嘿，"},{"id":"seg-7","start":43.68,"end":51.28,"en":"hey joey how come eye stuff isn't free it will be when you look like that in a tight skirt this is great i'm getting more dates","zh":"謝謝，拜拜。嘿，喬伊，為什麼眼睛的東西不是免費的？等你穿緊身裙這麼好看的時候就免費了。太好了，我約會的次數比以前都多。","notes":[{"word":"come","ipa":"/kʌm/","pos":"phr.","zh":"how come...?：怎麼會…？為什麼…？","example":"How come you didn't text me back?"}]},{"id":"seg-8","start":51.28,"end":56.84,"en":"than ever wait a minute joe you're only giving away free stuff to the pretty girls joey that is so","zh":"這麼好看的時候就免費了。太好了，我約會的次數比以前都多。等等，喬，你只把免費的東西送給漂亮女孩。喬伊，太"},{"id":"seg-9","start":56.84,"end":61.44,"en":"gross how about a scone on the house baby","zh":"女孩。喬伊，太噁心了，寶貝，要不要我免費給你一塊司康餅吧，","notes":[{"word":"house","ipa":"/haʊs/","pos":"idiom","zh":"on the house：店家請客、免費招待","example":"Sorry for the wait—dessert is on the house."}]},{"id":"seg-10","start":62.16,"end":65.48,"en":"i'm pretty","zh":"我挺好的"}]
+[
+  {
+    "id": "seg-1",
+    "start": 0.56,
+    "end": 10.4,
+    "en": "Okay, Rach, that's muffin and espresso, 450, Ross, double latte, 275, Chandler, coffee and scone, 425, and thieves, herbal tea, dog 25.",
+    "zh": "好的，瑞秋，這是鬆餅和濃縮咖啡，450，羅斯，雙份拿鐵，275，錢德勒，咖啡和烤餅，425，還有盜賊，花草茶，狗 25。",
+    "notes": [
+      {
+        "word": "espresso",
+        "ipa": "/eˈspres.oʊ/",
+        "pos": "n.",
+        "zh": "義式濃縮咖啡",
+        "example": "I usually grab a double espresso before work."
+      }
+    ]
+  },
+  {
+    "id": "seg-2",
+    "start": 10.4,
+    "end": 12.57,
+    "en": "So all together, that's 12.75.",
+    "zh": "加起來就是 12.75。",
+    "notes": [
+      {
+        "word": "together",
+        "ipa": "/təˈɡeð.ɚ/",
+        "pos": "phr. v.",
+        "zh": "come together：順利成形、水到渠成",
+        "example": "Everything came together right before the deadline."
+      }
+    ]
+  },
+  {
+    "id": "seg-3",
+    "start": 12.57,
+    "end": 18.41,
+    "en": "This is coming from the man who couldn't split our 80 phone bill in half. Hi. Hi.",
+    "zh": "這是一個無法將我們的 80 電話費分成兩半的人說的。你好。你好。"
+  },
+  {
+    "id": "seg-4",
+    "start": 18.45,
+    "end": 21.78,
+    "en": "How much do I have for the muffin and latte?",
+    "zh": "鬆餅和拿鐵要多少錢？"
+  },
+  {
+    "id": "seg-5",
+    "start": 21.78,
+    "end": 26.58,
+    "en": "No, that's on the house, courtesy of Joey Tribiani. Oh, great.",
+    "zh": "不，這是在房子裡，由 Joey Tribiani 提供。哦，太好了。",
+    "notes": [
+      {
+        "word": "house",
+        "ipa": "/haʊs/",
+        "pos": "idiom",
+        "zh": "on the house：店家請客、免費招待",
+        "example": "Sorry for the wait—dessert is on the house."
+      }
+    ]
+  },
+  {
+    "id": "seg-6",
+    "start": 26.58,
+    "end": 28.4,
+    "en": "We'll tell him thanks.",
+    "zh": "我們會告訴他謝謝。"
+  },
+  {
+    "id": "seg-7",
+    "start": 28.4,
+    "end": 33.46,
+    "en": "And since, uh, Joey seems like such a nice guy, maybe we could go on a date sometime.",
+    "zh": "既然，呃，喬伊看起來是個好人，也許我們可以找個時間去約會。"
+  },
+  {
+    "id": "seg-8",
+    "start": 33.46,
+    "end": 39.47,
+    "en": "Well, he's not used to women being so forward, but, uh, I could check with him.",
+    "zh": "嗯，他不習慣女人這麼主動，但是，呃，我可以跟他確認一下。",
+    "notes": [
+      {
+        "word": "forward",
+        "ipa": "/ˈfɔːr.wɚd/",
+        "pos": "adv.",
+        "zh": "向前（move forward：走出低谷繼續前進）",
+        "example": "Mistakes are just feedback to help us move forward."
+      }
+    ]
+  },
+  {
+    "id": "seg-9",
+    "start": 39.47,
+    "end": 43.68,
+    "en": "He says it's okay. Great, thanks. Bye-bye.",
+    "zh": "他說沒關係。太好了，謝謝。再見。"
+  },
+  {
+    "id": "seg-10",
+    "start": 43.68,
+    "end": 46,
+    "en": "Hey, Joey, how come eye stuff isn't free?",
+    "zh": "嘿，喬伊，為什麼眼睛的東西不是免費的？",
+    "notes": [
+      {
+        "word": "come",
+        "ipa": "/kʌm/",
+        "pos": "phr.",
+        "zh": "how come...?：怎麼會…？為什麼…？",
+        "example": "How come you didn't text me back?"
+      }
+    ]
+  },
+  {
+    "id": "seg-11",
+    "start": 46,
+    "end": 49.08,
+    "en": "It will be when you look like that in a tight skirt.",
+    "zh": "當你穿著緊身裙看起來像那樣的時候。"
+  },
+  {
+    "id": "seg-12",
+    "start": 49.08,
+    "end": 51.84,
+    "en": "This is great, I'm getting more dates than ever.",
+    "zh": "這太棒了，我得到的約會比以往任何時候都多。"
+  },
+  {
+    "id": "seg-13",
+    "start": 51.84,
+    "end": 55.94,
+    "en": "Wait a minute, Joe, you're only giving away free stuff to the pretty girls.",
+    "zh": "等一下，喬，你只是向漂亮女孩贈送免費的東西。"
+  },
+  {
+    "id": "seg-14",
+    "start": 55.94,
+    "end": 57.5,
+    "en": "Joey, that is so gross.",
+    "zh": "喬伊，這太噁心了。"
+  },
+  {
+    "id": "seg-15",
+    "start": 57.5,
+    "end": 61.44,
+    "en": "How about a scone on the house, baby?",
+    "zh": "寶貝，家裡有烤餅怎麼樣？",
+    "notes": [
+      {
+        "word": "house",
+        "ipa": "/haʊs/",
+        "pos": "idiom",
+        "zh": "on the house：店家請客、免費招待",
+        "example": "Sorry for the wait—dessert is on the house."
+      }
+    ]
+  },
+  {
+    "id": "seg-16",
+    "start": 62.16,
+    "end": 65.48,
+    "en": "I'm pretty.",
+    "zh": "我很漂亮。"
+  }
+]

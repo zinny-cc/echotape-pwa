@@ -2,267 +2,526 @@
   {
     "id": "seg-1",
     "start": 0.08,
-    "end": 6.4,
-    "en": "hi everyone we are a group of nasa astronauts my name's chris hadfield leela melvin jerry lenninger here may jameson",
-    "zh": "大家好，我們是一群美國太空總署太空人，我的名字是克里斯·哈德菲爾德·里拉·梅爾文·傑瑞·列寧格，這裡是梅·詹姆斯森"
+    "end": 2.56,
+    "en": "Hi everyone, we are a group of NASA astronauts.",
+    "zh": "大家好，我們是一群 NASA 太空人。"
   },
   {
     "id": "seg-2",
-    "start": 6.4,
-    "end": 12.96,
-    "en": "jeff hoffman mike massimino nicole stott we're here to answer the top 50 google questions about space according",
-    "zh": "傑夫霍夫曼麥克馬西米諾妮可斯托特我們在這裡回答有關太空的 50 個谷歌問題"
+    "start": 2.56,
+    "end": 4.62,
+    "en": "My name's Chris Hadfield. Leela Melvin.",
+    "zh": "我叫克里斯·哈德菲爾德。莉拉·梅爾文."
   },
   {
     "id": "seg-3",
-    "start": 12.96,
-    "end": 20.72,
-    "en": "to mondovo here we go jeff ask us some questions can birds fly in space only inside a spacecraft",
-    "zh": "蒙多沃，我們去吧，傑夫問我們一些問題，鳥類只能在太空船內飛行嗎？"
+    "start": 4.62,
+    "end": 7.16,
+    "en": "Jerry Lenninger here. May Jameson. Jeff Hoffman.",
+    "zh": "傑裡·萊寧格在這裡。梅·詹姆森.傑夫·霍夫曼。"
   },
   {
     "id": "seg-4",
-    "start": 24.48,
-    "end": 31.84,
-    "en": "from earth yeah sure why was nasa created to beat the russians",
-    "zh": "來自地球是的，為什麼美國國家航空暨太空總署 (NASA) 成立是為了打敗俄羅斯人"
+    "start": 7.16,
+    "end": 8.8,
+    "en": "Mike Massimino. Nicole Stott.",
+    "zh": "麥克·馬西米諾。妮可·斯托特。"
   },
   {
     "id": "seg-5",
-    "start": 35.28,
-    "end": 40.08,
-    "en": "how much does the space shuttle weigh quarter million quarter million yeah excellent that's what the crew on board",
-    "zh": "太空梭有多少 25 萬 25 萬是的，太棒了，這就是機上機組人員的重量"
+    "start": 8.8,
+    "end": 13.84,
+    "en": "We're here to answer the top 50 Google questions about space according to Mondovo.",
+    "zh": "根據 Mondovo 的說法，我們在這裡回答關於太空的 50 個最重要的 Google 問題。"
   },
   {
     "id": "seg-6",
-    "start": 40.08,
-    "end": 46.96,
-    "en": "that just ate how fast is the international space",
-    "zh": "剛剛吃了國際太空有多快"
+    "start": 13.84,
+    "end": 16.88,
+    "en": "Here we go, Jeff, ask us some questions.",
+    "zh": "傑夫，我們開始吧，請問我們一些問題。"
   },
   {
     "id": "seg-7",
-    "start": 46.96,
-    "end": 54.32,
-    "en": "station moving man what is the temperature in outer space",
-    "zh": "太空站搬家的人外太空的溫度是多少"
+    "start": 16.88,
+    "end": 18.72,
+    "en": "Can birds fly in space?",
+    "zh": "鳥兒能在太空飛翔嗎？"
   },
   {
     "id": "seg-8",
-    "start": 54.32,
-    "end": 62.4,
-    "en": "well temperature actually in space has no meaning because it's a vacuum can you show me god in space sure",
-    "zh": "實際上太空中的溫度沒有任何意義，因為它是真空，你能告訴我太空中的上帝嗎？"
+    "start": 18.72,
+    "end": 20.72,
+    "en": "Only inside a spacecraft.",
+    "zh": "僅限於太空船內。"
   },
   {
     "id": "seg-9",
-    "start": 62.4,
-    "end": 66.72,
-    "en": "what is the goldilocks zone not too hot",
-    "zh": "什麼是不太熱的金髮區"
+    "start": 24.48,
+    "end": 26.93,
+    "en": "From Earth, yeah, sure.",
+    "zh": "來自地球，是的，當然。"
   },
   {
     "id": "seg-10",
-    "start": 68.56,
-    "end": 73.84,
-    "en": "what orbits the earth",
-    "zh": "什麼繞地球運行"
+    "start": 26.93,
+    "end": 29.39,
+    "en": "Why was NASA created?",
+    "zh": "為什麼要創建美國太空總署？"
   },
   {
     "id": "seg-11",
-    "start": 84.84,
-    "end": 92.64,
-    "en": "um how was mars name by the way the romans what is a cosmonaut russian",
-    "zh": "嗯，火星的名字是怎麼樣的，順便問羅馬人甚麼是俄羅斯宇航員"
+    "start": 29.39,
+    "end": 31.84,
+    "en": "To beat the Russians.",
+    "zh": "為了打敗俄羅斯人。"
   },
   {
     "id": "seg-12",
-    "start": 92.64,
-    "end": 99.92,
-    "en": "assassination do you age in space what is a space probe it's something",
-    "zh": "暗殺你在太空中變老嗎什麼是太空探測器這是什麼東西"
+    "start": 35.28,
+    "end": 36.87,
+    "en": "How much does the space shuttle weigh?",
+    "zh": "太空梭的重量是多少？"
   },
   {
     "id": "seg-13",
-    "start": 99.92,
-    "end": 106.48,
-    "en": "that goes and looks at other planets there's mars",
-    "zh": "它去觀察其他行星，其中有火星"
+    "start": 36.87,
+    "end": 37.53,
+    "en": "Quarter million.",
+    "zh": "25萬。"
   },
   {
     "id": "seg-14",
-    "start": 107.2,
-    "end": 115.44,
-    "en": "where is kennedy space florida",
-    "zh": "佛羅裡達州肯尼迪太空中心在哪裡"
+    "start": 37.53,
+    "end": 42.01,
+    "en": "Quarter million, yeah, excellent, that's what the crew on board that just ate.",
+    "zh": "25萬，是的，太棒了，這就是船上船員剛剛吃的東西。"
   },
   {
     "id": "seg-15",
-    "start": 115.44,
-    "end": 121.04,
-    "en": "what is space time it's a theoretical way to explain the universe",
-    "zh": "什麼是時空，它是解釋宇宙的理論方法"
+    "start": 42.01,
+    "end": 49.37,
+    "en": "How fast is the International Space Station moving, man?",
+    "zh": "國際太空站移動的速度有多快，老兄？"
   },
   {
     "id": "seg-16",
-    "start": 121.04,
-    "end": 129.04,
-    "en": "can we live on mars how far away is space very",
-    "zh": "我們可以住在火星上嗎太空離我們有多遠"
+    "start": 49.37,
+    "end": 54.32,
+    "en": "What is the temperature in outer space?",
+    "zh": "外太空的溫度是多少？"
   },
   {
     "id": "seg-17",
-    "start": 134.72,
-    "end": 140.56,
-    "en": "let me tell you the real answer because the age and size of the universe we can only see light that has had time to reach us so",
-    "zh": "讓我告訴你真正的答案，因為宇宙的年齡和大小，我們只能看到有時間到達我們的光，所以"
+    "start": 54.32,
+    "end": 59.81,
+    "en": "Well, temperature actually in space has no meaning because it's a vacuum.",
+    "zh": "嗯，太空中的溫度實際上沒有任何意義，因為它是真空。"
   },
   {
     "id": "seg-18",
-    "start": 140.56,
-    "end": 148.8,
-    "en": "it's black who was the first woman where is the asteroid belt between mars",
-    "zh": "這是黑人，誰是第一個女人火星之間的小行星帶在哪裡"
+    "start": 59.81,
+    "end": 62.36,
+    "en": "Can you show me God in space? Sure.",
+    "zh": "你能向我展示太空中的上帝嗎？當然。"
   },
   {
     "id": "seg-19",
-    "start": 148.8,
-    "end": 153.76,
-    "en": "and jupiter when was mars discovered we don't know",
-    "zh": "木星和火星是什麼時候被發現的我們不知道"
+    "start": 62.4,
+    "end": 65.42,
+    "en": "What is the Goldilocks zone?",
+    "zh": "什麼是金髮姑娘區？"
   },
   {
     "id": "seg-20",
-    "start": 153.76,
-    "end": 160.4,
-    "en": "before recorded history what does orbit mean it means to go around gravitational",
-    "zh": "在有記錄的歷史之前軌道意味著什麼它意味著圍繞引力運行"
+    "start": 65.42,
+    "end": 66.72,
+    "en": "Not too hot.",
+    "zh": "不太熱。"
   },
   {
     "id": "seg-21",
-    "start": 160.4,
-    "end": 166.88,
-    "en": "attraction and you see the great wall of china from space",
-    "zh": "景點，你可以從太空看到中國的長城"
+    "start": 68.56,
+    "end": 73.84,
+    "en": "What orbits the Earth?",
+    "zh": "什麼繞地球運行？"
   },
   {
     "id": "seg-22",
-    "start": 166.88,
-    "end": 173.36,
-    "en": "when can you see mars at at night at the right time who was the first",
-    "zh": "你什麼時候能在晚上在適當的時間看到火星誰是第一個"
+    "start": 84.84,
+    "end": 89.56,
+    "en": "Um, how was Mars name, by the way? The Romans.",
+    "zh": "嗯，順便問一下，火星叫什麼名字？羅馬人。"
   },
   {
     "id": "seg-23",
-    "start": 173.36,
-    "end": 179.68,
-    "en": "american in space does mars have an atmosphere yeah who",
-    "zh": "美國在太空火星有大氣層是的誰"
+    "start": 89.56,
+    "end": 91.76,
+    "en": "What is a cosmonaut?",
+    "zh": "什麼是太空人？"
   },
   {
     "id": "seg-24",
-    "start": 179.68,
-    "end": 187.04,
-    "en": "was the first man in spain how long does it take to get to space nine minutes",
-    "zh": "是西班牙第一人到達太空需要多長時間 9 分鐘"
+    "start": 91.76,
+    "end": 94.08,
+    "en": "Russian assassination.",
+    "zh": "俄羅斯暗殺事件。"
   },
   {
     "id": "seg-25",
-    "start": 187.04,
-    "end": 193.2,
-    "en": "depends on the ship where is the international space station",
-    "zh": "取決於國際太空站在哪裡的飛船"
+    "start": 94.08,
+    "end": 96.13,
+    "en": "Do you age in space?",
+    "zh": "你在太空中會變老嗎？"
   },
   {
     "id": "seg-26",
-    "start": 193.2,
-    "end": 199.92,
-    "en": "ah trick answer how long is the year on mars two earth years how much money do",
-    "zh": "啊訣竅答案火星上的一年有多長地球上的一年多少錢呢"
+    "start": 96.13,
+    "end": 98.38,
+    "en": "What is a space probe?",
+    "zh": "什麼是太空探測器？"
   },
   {
     "id": "seg-27",
-    "start": 199.92,
-    "end": 207.2,
-    "en": "astronauts know not at all because mars bigger than earth",
-    "zh": "太空人根本不知道，因為火星比地球大"
+    "start": 98.38,
+    "end": 106.48,
+    "en": "It's something that goes and looks at other planets. There's Mars.",
+    "zh": "它是一種可以觀察其他行星的東西。那裡有火星。"
   },
   {
     "id": "seg-28",
-    "start": 207.84,
-    "end": 216,
-    "en": "why is mars red how iron satellites orbit the earth well there's",
-    "zh": "為什麼火星是紅色的鐵衛星是如何繞地球運行的"
+    "start": 107.2,
+    "end": 115.44,
+    "en": "Where is Kennedy Space? Florida.",
+    "zh": "甘迺迪太空中心在哪裡？佛羅裡達。"
   },
   {
     "id": "seg-29",
-    "start": 216.64,
-    "end": 224.8,
-    "en": "one that's that one yeah there's lots a space a vacuum yes what's the temperature on mars",
-    "zh": "就是那個是的，有很多空間真空是的，火星上的溫度是多少"
+    "start": 115.44,
+    "end": 117.05,
+    "en": "What is space time?",
+    "zh": "什麼是時空？"
   },
   {
     "id": "seg-30",
-    "start": 224.8,
-    "end": 229.84,
-    "en": "50 60 degrees during the day and a couple of hundred degrees below we have a ringer amongst us",
-    "zh": "白天 50 60 度，低於幾百度，我們中間有鈴聲"
+    "start": 117.05,
+    "end": 121.04,
+    "en": "It's a theoretical way to explain the universe.",
+    "zh": "這是解釋宇宙的理論方法。"
   },
   {
     "id": "seg-31",
-    "start": 229.84,
-    "end": 237.04,
-    "en": "that's great it means sounds in space no it's not not in a vacuum",
-    "zh": "太棒了，這意味著太空中有聲音，不，不是在真空中"
+    "start": 121.04,
+    "end": 124.44,
+    "en": "Can we live on Mars?",
+    "zh": "我們能在火星上生活嗎？"
   },
   {
     "id": "seg-32",
-    "start": 237.04,
-    "end": 241.04,
-    "en": "how to become an astronaut we're",
-    "zh": "我們如何成為一名太空人"
+    "start": 124.44,
+    "end": 129.04,
+    "en": "How far away is space? Very.",
+    "zh": "太空有多遠？非常。"
   },
   {
     "id": "seg-33",
-    "start": 252.56,
-    "end": 260.88,
-    "en": "how many moons does mars have two volvo what does nasa stand for",
-    "zh": "火星有多少衛星兩個沃爾沃 NASA 代表什麼"
+    "start": 134.72,
+    "end": 136.18,
+    "en": "Let me tell you the real answer.",
+    "zh": "讓我告訴你真正的答案。"
   },
   {
     "id": "seg-34",
-    "start": 261.84,
-    "end": 269.36,
-    "en": "i'm sorry that so many people have to ask that and number one how long does it take to get to mars",
-    "zh": "很抱歉，很多人都問這個問題，第一，到達火星需要多長時間"
+    "start": 136.18,
+    "end": 141.77,
+    "en": "Because the age and size of the universe, we can only see light that has had time to reach us, so it's black.",
+    "zh": "由於宇宙的年齡和大小，我們只能看到有時間到達我們的光，所以它是黑色的。"
   },
   {
     "id": "seg-35",
-    "start": 269.36,
-    "end": 276.8,
-    "en": "well it depends six months anywhere from six to nine months someday we'll be able to do it a lot faster",
-    "zh": "好吧，這取決於六個月，從六到九個月不等，有一天我們能夠做得更快"
+    "start": 141.77,
+    "end": 144.41,
+    "en": "Who was the first woman?",
+    "zh": "第一個女人是誰？"
   },
   {
     "id": "seg-36",
-    "start": 276.8,
-    "end": 280,
-    "en": "did you notice how us astronauts did this we went five four",
-    "zh": "你注意到我們太空人是怎麼做到的嗎我們走了五四"
+    "start": 144.41,
+    "end": 147.37,
+    "en": "Where is the asteroid belt?",
+    "zh": "小行星帶在哪裡？"
   },
   {
     "id": "seg-37",
-    "start": 280,
-    "end": 285.35,
-    "en": "three two one",
-    "zh": "三二一"
+    "start": 147.37,
+    "end": 149.97,
+    "en": "Between Mars and Jupiter.",
+    "zh": "火星和木星之間。"
   },
   {
     "id": "seg-38",
+    "start": 149.97,
+    "end": 152.4,
+    "en": "When was Mars discovered?",
+    "zh": "火星是什麼時候被發現的？"
+  },
+  {
+    "id": "seg-39",
+    "start": 152.4,
+    "end": 155.73,
+    "en": "We don't know, before recorded history.",
+    "zh": "在有歷史記錄之前我們不知道。"
+  },
+  {
+    "id": "seg-40",
+    "start": 155.73,
+    "end": 157.45,
+    "en": "What does orbit mean?",
+    "zh": "軌道是什麼意思？"
+  },
+  {
+    "id": "seg-41",
+    "start": 157.45,
+    "end": 161.63,
+    "en": "It means to go around gravitational attraction.",
+    "zh": "意思是繞過萬有引力。"
+  },
+  {
+    "id": "seg-42",
+    "start": 161.63,
+    "end": 166.88,
+    "en": "And you see the Great Wall of China from space?",
+    "zh": "你從太空看到中國的長城嗎？"
+  },
+  {
+    "id": "seg-43",
+    "start": 166.88,
+    "end": 170.03,
+    "en": "When can you see Mars at, at night?",
+    "zh": "晚上什麼時候可以看到火星？"
+  },
+  {
+    "id": "seg-44",
+    "start": 170.03,
+    "end": 171.69,
+    "en": "At the right time.",
+    "zh": "在正確的時間。"
+  },
+  {
+    "id": "seg-45",
+    "start": 171.69,
+    "end": 175.39,
+    "en": "Who was the first American in space?",
+    "zh": "誰是第一個進入太空的美國人？"
+  },
+  {
+    "id": "seg-46",
+    "start": 175.39,
+    "end": 179.19,
+    "en": "Does Mars have an atmosphere? Yeah.",
+    "zh": "火星有大氣層嗎？是的。"
+  },
+  {
+    "id": "seg-47",
+    "start": 179.23,
+    "end": 182.23,
+    "en": "Who was the first man in Spain?",
+    "zh": "西班牙第一人是誰？"
+  },
+  {
+    "id": "seg-48",
+    "start": 182.23,
+    "end": 185.81,
+    "en": "How long does it take to get to space?",
+    "zh": "到達太空需要多長時間？"
+  },
+  {
+    "id": "seg-49",
+    "start": 185.81,
+    "end": 189.06,
+    "en": "Nine minutes, depends on the ship.",
+    "zh": "九分鐘，取決於船。"
+  },
+  {
+    "id": "seg-50",
+    "start": 189.06,
+    "end": 193.2,
+    "en": "Where is the International Space Station?",
+    "zh": "國際太空站在哪裡？"
+  },
+  {
+    "id": "seg-51",
+    "start": 193.2,
+    "end": 194.56,
+    "en": "Ah, trick answer.",
+    "zh": "啊，巧妙的回答。"
+  },
+  {
+    "id": "seg-52",
+    "start": 194.56,
+    "end": 197.03,
+    "en": "How long is the year on Mars?",
+    "zh": "火星上的一年有多長？"
+  },
+  {
+    "id": "seg-53",
+    "start": 197.03,
+    "end": 198.39,
+    "en": "Two Earth years.",
+    "zh": "兩個地球年。"
+  },
+  {
+    "id": "seg-54",
+    "start": 198.39,
+    "end": 201.93,
+    "en": "How much money do astronauts know?",
+    "zh": "太空人知道多少錢？"
+  },
+  {
+    "id": "seg-55",
+    "start": 201.93,
+    "end": 203.31,
+    "en": "Not at all.",
+    "zh": "一點也不。"
+  },
+  {
+    "id": "seg-56",
+    "start": 203.31,
+    "end": 207.2,
+    "en": "Because Mars bigger than Earth?",
+    "zh": "因為火星比地球大？"
+  },
+  {
+    "id": "seg-57",
+    "start": 207.84,
+    "end": 210.98,
+    "en": "Why is Mars red? How, iron.",
+    "zh": "火星為什麼是紅色的？怎麼樣，鐵。"
+  },
+  {
+    "id": "seg-58",
+    "start": 210.98,
+    "end": 214.37,
+    "en": "Satellites orbit the Earth?",
+    "zh": "衛星繞地球運行？"
+  },
+  {
+    "id": "seg-59",
+    "start": 214.37,
+    "end": 220.09,
+    "en": "Well, there's one, that's that one, yeah, there's lots.",
+    "zh": "嗯，有一個，就是那個，是的，有很多。"
+  },
+  {
+    "id": "seg-60",
+    "start": 220.09,
+    "end": 221.95,
+    "en": "A space a vacuum? Yes.",
+    "zh": "空間是真空嗎？是的。"
+  },
+  {
+    "id": "seg-61",
+    "start": 221.99,
+    "end": 224.8,
+    "en": "What's the temperature on Mars?",
+    "zh": "火星上的溫度是多少？"
+  },
+  {
+    "id": "seg-62",
+    "start": 224.8,
+    "end": 228.35,
+    "en": "50, 60 degrees during the day and a couple of hundred degrees below.",
+    "zh": "白天50、60度，還有幾百度以下。"
+  },
+  {
+    "id": "seg-63",
+    "start": 228.35,
+    "end": 231.26,
+    "en": "We have a ringer amongst us, that's great.",
+    "zh": "我們中間有一個鈴聲，那太好了。"
+  },
+  {
+    "id": "seg-64",
+    "start": 231.26,
+    "end": 233.99,
+    "en": "It means sounds in space?",
+    "zh": "這意味著太空中有聲音嗎？"
+  },
+  {
+    "id": "seg-65",
+    "start": 233.99,
+    "end": 237.04,
+    "en": "No, it's not, not in a vacuum.",
+    "zh": "不，不是，不是在真空中。"
+  },
+  {
+    "id": "seg-66",
+    "start": 237.04,
+    "end": 241.04,
+    "en": "How to become an astronaut? We're.",
+    "zh": "如何成為太空人？是。"
+  },
+  {
+    "id": "seg-67",
+    "start": 252.56,
+    "end": 257.68,
+    "en": "How many moons does Mars have? Two, Volvo.",
+    "zh": "火星有多少顆衛星？二、沃爾沃。"
+  },
+  {
+    "id": "seg-68",
+    "start": 257.68,
+    "end": 260.88,
+    "en": "What does NASA stand for?",
+    "zh": "NASA 代表什麼？"
+  },
+  {
+    "id": "seg-69",
+    "start": 261.84,
+    "end": 265.41,
+    "en": "I'm sorry that so many people have to ask that.",
+    "zh": "很抱歉有這麼多人問這個問題。"
+  },
+  {
+    "id": "seg-70",
+    "start": 265.41,
+    "end": 269.36,
+    "en": "And number one, how long does it take to get to Mars?",
+    "zh": "第一，到達火星需要多長時間？"
+  },
+  {
+    "id": "seg-71",
+    "start": 269.36,
+    "end": 273.65,
+    "en": "Well, it depends, six months, anywhere from six to nine months.",
+    "zh": "嗯，這要看情況，六個月，六到九個月不等。"
+  },
+  {
+    "id": "seg-72",
+    "start": 273.65,
+    "end": 276.8,
+    "en": "Someday we'll be able to do it a lot faster.",
+    "zh": "有一天我們將能夠做得更快。"
+  },
+  {
+    "id": "seg-73",
+    "start": 276.8,
+    "end": 279.04,
+    "en": "Did you notice how US astronauts did this?",
+    "zh": "你注意到美國太空人是怎麼做到的嗎？"
+  },
+  {
+    "id": "seg-74",
+    "start": 279.04,
+    "end": 285.35,
+    "en": "We went five, four, three, two, one.",
+    "zh": "我們走了五、四、三、二、一。"
+  },
+  {
+    "id": "seg-75",
     "start": 287.6,
     "end": 290.48,
-    "en": "nice work nice work",
-    "zh": "幹得好幹得好"
+    "en": "Nice work, nice work.",
+    "zh": "幹得好，幹得好。"
   }
 ]

@@ -18,7 +18,7 @@ export const ANIME_LESSONS: Lesson[] = [
       "鮮活語氣"
     ],
     "segments": [],
-    "segmentCount": 9
+    "segmentCount": 13
   },
   {
     "id": "spirited-away-bridge-b1",
@@ -37,7 +37,7 @@ export const ANIME_LESSONS: Lesson[] = [
       "經典吉卜力"
     ],
     "segments": [],
-    "segmentCount": 10
+    "segmentCount": 11
   },
   {
     "id": "cowboy-bebop-signal-b2",
@@ -56,7 +56,7 @@ export const ANIME_LESSONS: Lesson[] = [
       "搭檔鬥嘴"
     ],
     "segments": [],
-    "segmentCount": 10
+    "segmentCount": 8
   },
   {
     "id": "fmab-alchemy-dialogue-b2",
@@ -75,7 +75,7 @@ export const ANIME_LESSONS: Lesson[] = [
       "自然美音"
     ],
     "segments": [],
-    "segmentCount": 4
+    "segmentCount": 6
   },
   {
     "id": "aot-erwin-speech-c1",
@@ -94,7 +94,7 @@ export const ANIME_LESSONS: Lesson[] = [
       "英配經典"
     ],
     "segments": [],
-    "segmentCount": 14
+    "segmentCount": 24
   },
   {
     "id": "death-note-im-l-c1",
@@ -113,7 +113,7 @@ export const ANIME_LESSONS: Lesson[] = [
       "冷靜克制"
     ],
     "segments": [],
-    "segmentCount": 34
+    "segmentCount": 54
   },
   {
     "id": "death-note-l-light-duel-c2",
@@ -132,7 +132,7 @@ export const ANIME_LESSONS: Lesson[] = [
       "C2高階修辭"
     ],
     "segments": [],
-    "segmentCount": 25
+    "segmentCount": 31
   },
   {
     "id": "aot-carla-speech-c2",
@@ -151,6 +151,6 @@ export const ANIME_LESSONS: Lesson[] = [
       "C2語調層次"
     ],
     "segments": [],
-    "segmentCount": 14
+    "segmentCount": 15
   }
 ];

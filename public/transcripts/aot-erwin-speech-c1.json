@@ -1,1 +1,188 @@
-[{"id":"seg-1","start":0.32,"end":8,"en":"there's no point standing around we'll only be showered by more boulders ready your horses on the double be","zh":"站在這裡毫無意義，只會招來更多巨石的襲擊。準備好你的馬，快點！"},{"id":"seg-2","start":8,"end":13.6,"en":"honest are all of us riding to our desks","zh":"老實說，我們所有人都要騎馬去辦公桌嗎？是的，"},{"id":"seg-3","start":13.6,"end":19.76,"en":"yes we are and since we're dying anyway you're saying that it's better","zh":"我們都要。既然反正都要死了，","notes":[{"word":"better","ipa":"/ˈbet̬.ɚ/","pos":"phr.","zh":"have better things to do：有更要緊的事要做","example":"I didn't want to bother you—you have better things to do."}]},{"id":"seg-4","start":19.76,"end":26.8,"en":"if we at least die fighting i am but wait if we'll die anyway","zh":"你的意思是說，至少戰死沙場比較好。我同意。但等等，如果我們反正都要死，那我們"},{"id":"seg-5","start":26.8,"end":33.2,"en":"then who cares what we do we could just disobey your orders and it wouldn't mean a thing would it","zh":"但等等，如果我們反正都要死，那我們做什麼又有什麼關係呢？我們可以違抗你的命令，那又有什麼意義呢？是的，"},{"id":"seg-6","start":33.2,"end":41.68,"en":"yes you're precisely right everything that you thought had meaning every hope dream or moment of happiness","zh":"又有什麼意義呢？是的，你說得完全正確。你曾經認為有意義的一切，每一個希望、夢想或幸福的瞬間，"},{"id":"seg-7","start":41.68,"end":48.88,"en":"none of it matters as you lie bleeding out on the battlefield none of it changes what a speeding rock does to a body","zh":"當你躺在戰場上流血時，這一切都毫無意義。一塊疾馳的巨石"},{"id":"seg-8","start":48.88,"end":56.64,"en":"we all die but does that mean our lives are meaningless does that mean that there was no point","zh":"對身體造成的傷害，我們都會死，但這是否意味著我們的生命毫無意義？這是否意味著我們出生毫無意義？"},{"id":"seg-9","start":56.64,"end":64.72,"en":"in our being born would you say that of our slain comrades what about their lives","zh":"你會這樣說嗎？對於我們陣亡的戰友，他們的生命又"},{"id":"seg-10","start":64.72,"end":73.12,"en":"were they meaningless they were not their memory serves as an example to us all","zh":"如何？他們的生命毫無意義嗎？不，他們的記憶激勵著我們所有人。"},{"id":"seg-11","start":73.12,"end":80.56,"en":"the courageous fallen the anguished fallen their lives have meaning because we the living refuse to forget them","zh":"我們所有人。勇敢的陣亡者，痛苦的陣亡者，他們的生命是有意義的，因為我們活著的人不會忘記他們。"},{"id":"seg-12","start":80.56,"end":88.32,"en":"and as we ride to certain death we trust our successors to do the same for us because my soldiers do not buckle or","zh":"活著的人不會忘記他們。當我們前往死亡的深淵時，我們相信我們的後繼者也會為我們這樣做，因為我的士兵永不屈服。"},{"id":"seg-13","start":88.32,"end":96.8,"en":"yield when faced with the cruelty of this world my soldiers push forward my soldiers scream out","zh":"因為我的士兵永不屈服。面對這世界的殘酷，我的士兵們奮勇向前，我的士兵們吶喊","notes":[{"word":"forward","ipa":"/ˈfɔːr.wɚd/","pos":"adv.","zh":"向前（move forward：走出低谷繼續前進）","example":"Mistakes are just feedback to help us move forward."}]},{"id":"seg-14","start":96.8,"end":101.84,"en":"my soldiers","zh":"吶喊，我的士兵們，"}]
+[
+  {
+    "id": "seg-1",
+    "start": 0.32,
+    "end": 2.67,
+    "en": "There's no point standing around.",
+    "zh": "站在那裡是沒有意義的。"
+  },
+  {
+    "id": "seg-2",
+    "start": 2.67,
+    "end": 5.51,
+    "en": "We'll only be showered by more boulders.",
+    "zh": "我們只會被更多的巨石襲擊。"
+  },
+  {
+    "id": "seg-3",
+    "start": 5.51,
+    "end": 7.79,
+    "en": "Ready your horses on the double!",
+    "zh": "準備好你的馬匹吧！"
+  },
+  {
+    "id": "seg-4",
+    "start": 7.79,
+    "end": 13.6,
+    "en": "Be honest, are all of us riding to our desks?",
+    "zh": "老實說，我們所有人都騎著車去辦公桌嗎？"
+  },
+  {
+    "id": "seg-5",
+    "start": 13.6,
+    "end": 14.55,
+    "en": "Yes, we are.",
+    "zh": "是的，我們是。"
+  },
+  {
+    "id": "seg-6",
+    "start": 14.55,
+    "end": 23.47,
+    "en": "And since we're dying anyway, you're saying that it's better if we at least die fighting? I am.",
+    "zh": "既然我們無論如何都會死，你是說我們至少死在戰鬥中會更好嗎？我是。",
+    "notes": [
+      {
+        "word": "better",
+        "ipa": "/ˈbet̬.ɚ/",
+        "pos": "phr.",
+        "zh": "have better things to do：有更要緊的事要做",
+        "example": "I didn't want to bother you—you have better things to do."
+      }
+    ]
+  },
+  {
+    "id": "seg-7",
+    "start": 23.51,
+    "end": 28.5,
+    "en": "But wait, if we'll die anyway, then who cares what we do?",
+    "zh": "但是等等，如果我們無論如何都會死，那麼誰在乎我們做什麼呢？"
+  },
+  {
+    "id": "seg-8",
+    "start": 28.5,
+    "end": 33.2,
+    "en": "We could just disobey your orders, and it wouldn't mean a thing, would it?",
+    "zh": "我們可以不服從你的命令，但這沒有什麼意義，不是嗎？"
+  },
+  {
+    "id": "seg-9",
+    "start": 33.2,
+    "end": 35.34,
+    "en": "Yes, you're precisely right.",
+    "zh": "是的，你說得完全正確。"
+  },
+  {
+    "id": "seg-10",
+    "start": 35.34,
+    "end": 45.5,
+    "en": "Everything that you thought had meaning, every hope, dream, or moment of happiness, none of it matters as you lie bleeding out on the battlefield.",
+    "zh": "你認為有意義的一切，每一個希望、夢想或幸福的時刻，當你流血躺在戰場上時，一切都不重要了。"
+  },
+  {
+    "id": "seg-11",
+    "start": 45.5,
+    "end": 48.88,
+    "en": "None of it changes what a speeding rock does to a body.",
+    "zh": "這些都不會改變快速移動的岩石對身體的影響。"
+  },
+  {
+    "id": "seg-12",
+    "start": 48.88,
+    "end": 49.78,
+    "en": "We all die.",
+    "zh": "我們都會死。"
+  },
+  {
+    "id": "seg-13",
+    "start": 49.78,
+    "end": 53.45,
+    "en": "But does that mean our lives are meaningless?",
+    "zh": "但這是否意味著我們的生活毫無意義？"
+  },
+  {
+    "id": "seg-14",
+    "start": 53.45,
+    "end": 58.41,
+    "en": "Does that mean that there was no point in our being born?",
+    "zh": "這是否意味著我們的出生沒有任何意義？"
+  },
+  {
+    "id": "seg-15",
+    "start": 58.41,
+    "end": 62.45,
+    "en": "Would you say that of our slain comrades?",
+    "zh": "你會這麼說我們被殺的戰友嗎？"
+  },
+  {
+    "id": "seg-16",
+    "start": 62.45,
+    "end": 64.72,
+    "en": "What about their lives?",
+    "zh": "他們的生活又怎樣呢？"
+  },
+  {
+    "id": "seg-17",
+    "start": 64.72,
+    "end": 67.03,
+    "en": "Were they meaningless?",
+    "zh": "它們毫無意義嗎？"
+  },
+  {
+    "id": "seg-18",
+    "start": 67.03,
+    "end": 68.5,
+    "en": "They were not!",
+    "zh": "他們不是！"
+  },
+  {
+    "id": "seg-19",
+    "start": 68.5,
+    "end": 73.12,
+    "en": "Their memory serves as an example to us all!",
+    "zh": "他們的記憶為我們所有人樹立了榜樣！"
+  },
+  {
+    "id": "seg-20",
+    "start": 73.12,
+    "end": 80.56,
+    "en": "The courageous fallen, the anguished fallen, their lives have meaning because we, the living, refuse to forget them!",
+    "zh": "勇敢的倒下者，痛苦的倒下者，他們的生命有意義，因為我們活著的人拒絕忘記他們！"
+  },
+  {
+    "id": "seg-21",
+    "start": 80.56,
+    "end": 85.82,
+    "en": "And as we ride to certain death, we trust our successors to do the same for us!",
+    "zh": "當我們走向死亡時，我們相信我們的繼任者也會為我們做同樣的事情！"
+  },
+  {
+    "id": "seg-22",
+    "start": 85.82,
+    "end": 92.56,
+    "en": "Because my soldiers do not buckle or yield when faced with the cruelty of this world!",
+    "zh": "因為我的士兵在面對這個世界的殘酷時不會屈服或屈服！"
+  },
+  {
+    "id": "seg-23",
+    "start": 92.56,
+    "end": 94.77,
+    "en": "My soldiers push forward!",
+    "zh": "我的戰士們勇往直前！",
+    "notes": [
+      {
+        "word": "forward",
+        "ipa": "/ˈfɔːr.wɚd/",
+        "pos": "adv.",
+        "zh": "向前（move forward：走出低谷繼續前進）",
+        "example": "Mistakes are just feedback to help us move forward."
+      }
+    ]
+  },
+  {
+    "id": "seg-24",
+    "start": 94.77,
+    "end": 101.84,
+    "en": "My soldiers scream out! My soldiers!",
+    "zh": "我的士兵們尖叫起來！我的士兵們！"
+  }
+]

@@ -1,1 +1,440 @@
-[{"id":"seg-1","start":15.92,"end":23.28,"en":"okay you've got questions yeah where are we going Prime scene next who are you what do you do what do","zh":"好吧，你有問題，是啊，我們要去哪裡？"},{"id":"seg-2","start":23.28,"end":28.8,"en":"you think I'd say private detective but but the police don't go to private","zh":"下一個場景？你是誰？你是做什麼的？你覺得呢？我會說我是私家偵探，但"},{"id":"seg-3","start":28.8,"end":35.6,"en":"detectives I'm a Consulting detective only one in the world I invented the job what does that mean means when the","zh":"警察不會找私家偵探。我是諮商偵探，全世界唯一一個，我發明了這個職業。這是什麼意思？意思是當"},{"id":"seg-4","start":35.6,"end":43.08,"en":"police are out of their depth which is always they consult me the police don't consult","zh":"什麼意思？意思是當警察束手無策的時候（總是這樣），他們會來諮詢我。警察不會諮詢嗯，"},{"id":"seg-5","start":43.08,"end":48.56,"en":"amaters when I met you for the first time yesterday I said Afghanistan or Iraq you look surprised yes how did you","zh":"嗯，昨天我第一次見到你的時候，我問你是阿富汗還是伊拉克。你看起來很驚訝。是的，你怎麼知道的？"},{"id":"seg-6","start":48.56,"end":54.52,"en":"know I didn't know I saw heck up the way you hold yourself says military but your conversation as","zh":"伊拉克。你看起來很驚訝。是的，你怎麼知道的？我不知道。我看到你走路的姿態，感覺像軍人。但","notes":[{"word":"hold","ipa":"/hoʊld/","pos":"v.","zh":"承重、容納","example":"Are you sure that shelf can hold all these books?"}]},{"id":"seg-7","start":54.52,"end":62.72,"en":"you entered the room bit different from my day said trained at Bart so Army doctor obvious your face is tan but no","zh":"感覺像軍人。但你進房間時的談話和我那天說的有點不一樣，我說你在巴特接受過訓練，所以是陸軍醫生。很明顯，你的臉曬黑了，但是"},{"id":"seg-8","start":62.72,"end":67.68,"en":"tan above the wrists you've been a broad but not Sun baby your lips really bad when you walk but you don't ask for a","zh":"手腕以上沒有曬黑。你以前很粗獷，但不是曬傷。你的嘴唇走路的時候很糟糕，但是你不會要"},{"id":"seg-9","start":67.68,"end":72.28,"en":"chair and you stand like you've forgotten about it so it's at least partly psychosomatic that says the","zh":"走路的時候很糟糕，但是你不會要椅子，你站著的時候好像已經忘了這件事。所以這至少部分是心因性的。這表示你"},{"id":"seg-10","start":72.28,"end":79.36,"en":"original circumstances of the injury were traumatic wounded in action then wounded in action Santan Afghanistan or","zh":"部分是心因性的。這表示你受傷的最初情況是創傷性的，在戰鬥中受傷，然後在戰鬥中再次受傷。阿富汗還是"},{"id":"seg-11","start":79.36,"end":86.24,"en":"Iraq you said I had a therapist got a psychosomatic limp of course you've got a therapist then there's your brother","zh":"伊拉克？我說我有個心理治療師，結果得了心因性跛行，你當然有心理治療師。然後還有你哥哥，"},{"id":"seg-12","start":86.24,"end":91.56,"en":"your phone expensive email enabled MP3 player are you looking for a flash you wouldn't waste money on this it's a gift","zh":"治療師。然後還有你哥哥，你的手機很貴，能收發郵件的MP3 播放器，你在找閃光燈嗎？你"},{"id":"seg-13","start":91.56,"end":97.36,"en":"then scratch is not one many over time it's been in the same pocket as keys and coins M next week would treat his one","zh":"不會把錢浪費在這上面，這是別人送的。而且刮痕不只一個，時間長了它一直和鑰匙、硬幣放在同一個口袋裡。 M下週會這樣對待他唯一的"},{"id":"seg-14","start":97.36,"end":103.96,"en":"luxury item like this so it's had a previous owner next bit easy you know it already the engraving Harry Watson","zh":"M下週會這樣對待他唯一的奢侈品，所以它之前有過主人。接下來這部分很簡單，你已經知道了，刻字是哈利·沃森，"},{"id":"seg-15","start":103.96,"end":109.2,"en":"clearly family member who's given you his old phone not your father this is a young man's Gadget could be a cousin but","zh":"顯然是他的家人送給你的舊手機，不是你父親。這是個年輕人的玩意兒，可能是你的表兄弟，但"},{"id":"seg-16","start":109.2,"end":114.28,"en":"you're a war hero who can't find a place to live unlikely you've got an extended family certainly not one your close to","zh":"年輕人的玩意兒，可能是你的表兄弟，但你是個找不到住處的戰爭英雄，不太可能。你有很多"},{"id":"seg-17","start":114.28,"end":119.92,"en":"so brother it is now claraa who's claraa three this says there a romantic attachment expense of the phone says","zh":"親戚，絕對不是你親近的。所以現在是你哥哥，克拉拉，克拉拉三世是誰？這說明手機和妻子有感情聯繫，手機上的字是"},{"id":"seg-18","start":119.92,"end":125.04,"en":"wife not girlfriend she must have given it to him recently this model's only 6 months old marriage in trouble then 6","zh":"聯繫，手機上的字是妻子而不是女朋友。她一定是最近送給他的，這款手機才花了6個月，婚姻出了問題，6個"},{"id":"seg-19","start":125.04,"end":129.6,"en":"months old he's just giving it away if she left him he would have kept it people do sentiment but no he wanted rid","zh":"月，婚姻出了問題，6個月就送人了。如果她離開了他，他一定會留著。人們確實有感情，但他沒有，他想擺脫"},{"id":"seg-20","start":129.6,"end":134.48,"en":"of it he left her he gave the phone to you that says he wants you to stay in touch you're looking for cheap","zh":"人們確實有感情，但他沒有，他想擺脫它。他離開了她，把手機給了你，上面寫著他想讓你保持聯絡。你在找便宜的"},{"id":"seg-21","start":134.48,"end":139.88,"en":"accommodation and you're not going to your brother for help it says you got problems with him maybe you liked his","zh":"聯絡。你在找便宜的住處，而且你不打算去找你哥哥幫忙。上面說你和他之間有問題，也許你喜歡他"},{"id":"seg-22","start":139.88,"end":147.04,"en":"wife maybe you don't like his drinking how can you possibly know about the drinking shut in the dark good one","zh":"他之間有問題，也許你喜歡他老婆，也許你不喜歡他喝酒。你怎麼可能知道他喝酒的事？關在黑暗裡，說得好。"},{"id":"seg-23","start":147.04,"end":151.68,"en":"though power connection tiny little scar marks around the edge of it every night goes to plug it in to charge but his","zh":"喝酒的事？關在黑暗裡，說得好。電源連接處，手機邊緣有細小的疤痕。每天晚上他都去充電，但他的"},{"id":"seg-24","start":151.68,"end":156.24,"en":"hands are shaking you never see those marks on a sober Man's phone never see a drunks without them there you go see you","zh":"充電，但他的手在發抖。清醒的人的手機上永遠不會有這些痕跡，醉漢的手機上也永遠不會沒有這些痕跡。","notes":[{"word":"never","ipa":"/ˈnev.ɚ/","pos":"idiom","zh":"better late than never：亡羊補牢猶未晚也","example":"I finally started exercising—better late than never!"}]},{"id":"seg-25","start":156.24,"end":163.24,"en":"were right I was right right about what the police don't consult amateurs","zh":"你看，你說得對，我說得對，警察不會諮詢業餘。"}]
+[
+  {
+    "id": "seg-1",
+    "start": 15.92,
+    "end": 17.8,
+    "en": "Okay, you've got questions.",
+    "zh": "好吧，你有問題。"
+  },
+  {
+    "id": "seg-2",
+    "start": 17.8,
+    "end": 20.71,
+    "en": "Yeah, where are we going? Prime scene. Next.",
+    "zh": "是啊，我們要去哪裡？主要場景。下一個。"
+  },
+  {
+    "id": "seg-3",
+    "start": 20.75,
+    "end": 21.62,
+    "en": "Who are you?",
+    "zh": "你是誰？"
+  },
+  {
+    "id": "seg-4",
+    "start": 21.62,
+    "end": 22.7,
+    "en": "What do you do?",
+    "zh": "你做什麼工作？"
+  },
+  {
+    "id": "seg-5",
+    "start": 22.7,
+    "end": 24.02,
+    "en": "What do you think?",
+    "zh": "你怎麼認為？"
+  },
+  {
+    "id": "seg-6",
+    "start": 24.02,
+    "end": 29.46,
+    "en": "I'd say private detective, but, but the police don't go to private detectives.",
+    "zh": "我會說私家偵探，但是，但是警察不會去找私家偵探。"
+  },
+  {
+    "id": "seg-7",
+    "start": 29.46,
+    "end": 32.38,
+    "en": "I'm a consulting detective, only one in the world.",
+    "zh": "我是一名諮詢偵探，全世界獨一無二。"
+  },
+  {
+    "id": "seg-8",
+    "start": 32.38,
+    "end": 33.51,
+    "en": "I invented the job.",
+    "zh": "我發明了這份工作。"
+  },
+  {
+    "id": "seg-9",
+    "start": 33.51,
+    "end": 34.71,
+    "en": "What does that mean?",
+    "zh": "這意味著什麼？"
+  },
+  {
+    "id": "seg-10",
+    "start": 34.71,
+    "end": 40.93,
+    "en": "Means when the police are out of their depth, which is always, they consult me.",
+    "zh": "意思是當警察超出他們的能力範圍時（這種情況總是發生），他們會諮詢我。"
+  },
+  {
+    "id": "seg-11",
+    "start": 40.93,
+    "end": 43.46,
+    "en": "The police don't consult amaters.",
+    "zh": "警察不諮詢知情人。"
+  },
+  {
+    "id": "seg-12",
+    "start": 43.46,
+    "end": 46.88,
+    "en": "When I met you for the first time yesterday, I said, Afghanistan or Iraq?",
+    "zh": "昨天我第一次見到你時，我說，阿富汗還是伊拉克？"
+  },
+  {
+    "id": "seg-13",
+    "start": 46.88,
+    "end": 47.79,
+    "en": "You look surprised.",
+    "zh": "你看起來很驚訝。"
+  },
+  {
+    "id": "seg-14",
+    "start": 47.79,
+    "end": 48.86,
+    "en": "Yes, how did you know?",
+    "zh": "是的，你怎麼知道的？"
+  },
+  {
+    "id": "seg-15",
+    "start": 48.86,
+    "end": 50.53,
+    "en": "I didn't know, I saw. Heck up.",
+    "zh": "我不知道，我看到了。哎呀。"
+  },
+  {
+    "id": "seg-16",
+    "start": 50.57,
+    "end": 53,
+    "en": "The way you hold yourself says military.",
+    "zh": "你的舉止就是軍人的樣子。",
+    "notes": [
+      {
+        "word": "hold",
+        "ipa": "/hoʊld/",
+        "pos": "v.",
+        "zh": "承重、容納",
+        "example": "Are you sure that shelf can hold all these books?"
+      }
+    ]
+  },
+  {
+    "id": "seg-17",
+    "start": 53,
+    "end": 60.44,
+    "en": "But your conversation as you entered the room, bit different from my day, said trained at Bart, so army doctor.",
+    "zh": "但你進入房間時的談話與我那天的談話有點不同，在巴特受過訓練的軍醫說。"
+  },
+  {
+    "id": "seg-18",
+    "start": 60.44,
+    "end": 63.61,
+    "en": "Obvious. Your face is tan, but no tan above the wrists.",
+    "zh": "明顯的。你的臉是曬黑的，但手腕以上沒有曬黑。"
+  },
+  {
+    "id": "seg-19",
+    "start": 63.61,
+    "end": 65.18,
+    "en": "You've been a broad, but not sun baby.",
+    "zh": "你曾經是個寬廣的孩子，但不是陽光寶寶。"
+  },
+  {
+    "id": "seg-20",
+    "start": 65.18,
+    "end": 71.65,
+    "en": "Your lips really bad when you walk, but you don't ask for a chair, and you stand like you've forgotten about it, so it's at least partly psychosomatic.",
+    "zh": "當你走路的時候你的嘴唇真的很糟糕，但你不會要椅子，你站著就像你忘記了它，所以這至少部分是心身的。"
+  },
+  {
+    "id": "seg-21",
+    "start": 71.65,
+    "end": 75.48,
+    "en": "That says the original circumstances of the injury were traumatic.",
+    "zh": "也就是說，受傷的最初情況是創傷性的。"
+  },
+  {
+    "id": "seg-22",
+    "start": 75.48,
+    "end": 79.66,
+    "en": "Wounded in action, then, wounded in action, santan, Afghanistan or Iraq.",
+    "zh": "那麼，在行動中受傷，桑坦，阿富汗或伊拉克。"
+  },
+  {
+    "id": "seg-23",
+    "start": 79.66,
+    "end": 81.26,
+    "en": "You said I had a therapist.",
+    "zh": "你說我有治療師。"
+  },
+  {
+    "id": "seg-24",
+    "start": 81.26,
+    "end": 84.7,
+    "en": "Got a psychosomatic limp, of course you've got a therapist.",
+    "zh": "患有心身跛行，當然你有治療師。"
+  },
+  {
+    "id": "seg-25",
+    "start": 84.7,
+    "end": 86.24,
+    "en": "Then there's your brother.",
+    "zh": "然後是你的兄弟。"
+  },
+  {
+    "id": "seg-26",
+    "start": 86.24,
+    "end": 88.3,
+    "en": "Your phone, expensive, email enabled, MP3 player.",
+    "zh": "你的電話、昂貴的、支援電子郵件的、MP3 播放器。"
+  },
+  {
+    "id": "seg-27",
+    "start": 88.3,
+    "end": 89.55,
+    "en": "Are you looking for a flash?",
+    "zh": "您在尋找閃光燈嗎？"
+  },
+  {
+    "id": "seg-28",
+    "start": 89.55,
+    "end": 91.02,
+    "en": "You wouldn't waste money on this.",
+    "zh": "你不會在這上面浪費錢。"
+  },
+  {
+    "id": "seg-29",
+    "start": 91.02,
+    "end": 91.81,
+    "en": "It's a gift, then.",
+    "zh": "那麼這是一份禮物。"
+  },
+  {
+    "id": "seg-30",
+    "start": 91.81,
+    "end": 93.48,
+    "en": "Scratch is not one, many over time.",
+    "zh": "刮痕不是一個，隨著時間的推移，會有很多。"
+  },
+  {
+    "id": "seg-31",
+    "start": 93.48,
+    "end": 95.79,
+    "en": "It's been in the same pocket as keys and coins.",
+    "zh": "它與鑰匙和硬幣放在同一個口袋裡。"
+  },
+  {
+    "id": "seg-32",
+    "start": 95.79,
+    "end": 100.37,
+    "en": "M next week would treat his one luxury item like this, so it's had a previous owner.",
+    "zh": "M下週會這樣對待他的一件奢侈品，所以它已經有前主人了。"
+  },
+  {
+    "id": "seg-33",
+    "start": 100.37,
+    "end": 103.96,
+    "en": "Next bit, easy, you know it already, the engraving, Harry Watson.",
+    "zh": "接下來一點，簡單，你已經知道了，雕刻，哈利沃森。"
+  },
+  {
+    "id": "seg-34",
+    "start": 103.96,
+    "end": 106.25,
+    "en": "Clearly family member who's given you his old phone.",
+    "zh": "顯然是家人給了你他的舊手機。"
+  },
+  {
+    "id": "seg-35",
+    "start": 106.25,
+    "end": 108.23,
+    "en": "Not your father, this is a young man's gadget.",
+    "zh": "不是你父親，這是年輕人的玩意。"
+  },
+  {
+    "id": "seg-36",
+    "start": 108.23,
+    "end": 111.27,
+    "en": "Could be a cousin, but you're a war hero who can't find a place to live.",
+    "zh": "可能是你的表弟，但你是個找不到住處的戰爭英雄。"
+  },
+  {
+    "id": "seg-37",
+    "start": 111.27,
+    "end": 115.14,
+    "en": "Unlikely you've got an extended family, certainly not one your close to, so brother it is.",
+    "zh": "你不太可能有一個大家庭，當然不是你的親人，所以兄弟。"
+  },
+  {
+    "id": "seg-38",
+    "start": 115.14,
+    "end": 116.36,
+    "en": "Now Claraa, who's Claraa?",
+    "zh": "現在克拉拉，誰是克拉拉？"
+  },
+  {
+    "id": "seg-39",
+    "start": 116.36,
+    "end": 118.6,
+    "en": "Three, this says there a romantic attachment.",
+    "zh": "三、這說明有浪漫的依戀。"
+  },
+  {
+    "id": "seg-40",
+    "start": 118.6,
+    "end": 120.8,
+    "en": "Expense of the phone says wife, not girlfriend.",
+    "zh": "電話費說的是妻子，不是女朋友。"
+  },
+  {
+    "id": "seg-41",
+    "start": 120.8,
+    "end": 123.86,
+    "en": "She must have given it to him recently, this model's only 6 months old.",
+    "zh": "她一定是最近才給他的，這個模特兒才六個月大。"
+  },
+  {
+    "id": "seg-42",
+    "start": 123.86,
+    "end": 124.95,
+    "en": "Marriage in trouble, then.",
+    "zh": "那麼婚姻就有麻煩了。"
+  },
+  {
+    "id": "seg-43",
+    "start": 124.95,
+    "end": 126.47,
+    "en": "6 months old, he's just giving it away.",
+    "zh": "6個月大了，他剛剛把它送人了。"
+  },
+  {
+    "id": "seg-44",
+    "start": 126.47,
+    "end": 128.77,
+    "en": "If she left him, he would have kept it, people do sentiment.",
+    "zh": "如果她離開了他，他也會留下來，人有感情。"
+  },
+  {
+    "id": "seg-45",
+    "start": 128.77,
+    "end": 130.41,
+    "en": "But no, he wanted rid of it, he left her.",
+    "zh": "但不，他想擺脫它，他離開了她。"
+  },
+  {
+    "id": "seg-46",
+    "start": 130.41,
+    "end": 131.54,
+    "en": "He gave the phone to you.",
+    "zh": "他把電話給了你。"
+  },
+  {
+    "id": "seg-47",
+    "start": 131.54,
+    "end": 133.35,
+    "en": "That says he wants you to stay in touch.",
+    "zh": "這說明他希望你保持聯絡。"
+  },
+  {
+    "id": "seg-48",
+    "start": 133.35,
+    "end": 137.32,
+    "en": "You're looking for cheap accommodation, and you're not going to your brother for help.",
+    "zh": "您正在尋找便宜的住宿，並且不會向您的兄弟尋求幫助。"
+  },
+  {
+    "id": "seg-49",
+    "start": 137.32,
+    "end": 138.93,
+    "en": "It says you got problems with him.",
+    "zh": "據說你和他之間有問題。"
+  },
+  {
+    "id": "seg-50",
+    "start": 138.93,
+    "end": 142.42,
+    "en": "Maybe you liked his wife, maybe you don't like his drinking.",
+    "zh": "也許你喜歡他的妻子，也許你不喜歡他喝酒。"
+  },
+  {
+    "id": "seg-51",
+    "start": 142.42,
+    "end": 145.35,
+    "en": "How can you possibly know about the drinking?",
+    "zh": "你怎麼可能知道喝酒的事？"
+  },
+  {
+    "id": "seg-52",
+    "start": 145.35,
+    "end": 146.45,
+    "en": "Shut in the dark.",
+    "zh": "關在黑暗裡。"
+  },
+  {
+    "id": "seg-53",
+    "start": 146.45,
+    "end": 147.32,
+    "en": "Good one, though.",
+    "zh": "不過，很好的一個。"
+  },
+  {
+    "id": "seg-54",
+    "start": 147.32,
+    "end": 149.75,
+    "en": "Power connection, tiny little scar marks around the edge of it.",
+    "zh": "電源連接，邊緣有微小的疤痕。"
+  },
+  {
+    "id": "seg-55",
+    "start": 149.75,
+    "end": 152.36,
+    "en": "Every night goes to plug it in to charge, but his hands are shaking.",
+    "zh": "每天晚上都去插電充電，手卻在顫抖。"
+  },
+  {
+    "id": "seg-56",
+    "start": 152.36,
+    "end": 155.44,
+    "en": "You never see those marks on a sober man's phone, never see a drunk's without them.",
+    "zh": "你永遠不會在一個清醒的人的手機上看到這些標記，也永遠不會在一個醉漢的手機上看到沒有它們的標記。",
+    "notes": [
+      {
+        "word": "never",
+        "ipa": "/ˈnev.ɚ/",
+        "pos": "idiom",
+        "zh": "better late than never：亡羊補牢猶未晚也",
+        "example": "I finally started exercising—better late than never!"
+      }
+    ]
+  },
+  {
+    "id": "seg-57",
+    "start": 155.44,
+    "end": 157.28,
+    "en": "There you go, see, you were right.",
+    "zh": "瞧，你是對的。"
+  },
+  {
+    "id": "seg-58",
+    "start": 157.28,
+    "end": 158.42,
+    "en": "I was right.",
+    "zh": "我是對的。"
+  },
+  {
+    "id": "seg-59",
+    "start": 158.42,
+    "end": 160.02,
+    "en": "Right about what?",
+    "zh": "對什麼？"
+  },
+  {
+    "id": "seg-60",
+    "start": 160.02,
+    "end": 163.24,
+    "en": "The police don't consult amateurs.",
+    "zh": "警察不會諮詢業餘人士。"
+  }
+]

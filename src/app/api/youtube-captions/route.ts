@@ -61,6 +61,20 @@ function parseTimedTextXml(xml: string): RawCue[] {
   return items.filter((i) => i.text.length > 0);
 }
 
+const ABBREV_RE =
+  /^(?:mr|mrs|ms|dr|prof|st|vs|jr|sr|no|inc|ltd|co|corp|etc|eg|ie|u\.s|u\.k|a\.m|p\.m|[a-z])\.$/i;
+
+function endsCompleteSentence(text: string): boolean {
+  const trimmed = text.trim();
+  const lastTok = trimmed.split(/\s+/).pop() ?? "";
+  const clean = lastTok.replace(/["”’')\]…]+$/g, "");
+  if (/[!?]$/.test(clean) || /…$/.test(lastTok)) return true;
+  if (!/\.$/.test(clean)) return false;
+  if (ABBREV_RE.test(clean)) return false;
+  if (/\d\.\d/.test(clean) && !/\.\d+\.$/.test(clean)) return false;
+  return true;
+}
+
 function mergeSegments(rawItems: RawCue[], maxSegments = 8) {
   if (rawItems.length === 0) return [];
   const unlimited = maxSegments <= 0;
@@ -75,7 +89,7 @@ function mergeSegments(rawItems: RawCue[], maxSegments = 8) {
     if (combined.length >= 4) {
       segments.push({
         start: +segStart.toFixed(2),
-        end: +Math.max(segStart + 1.0, segEnd).toFixed(2),
+        end: +Math.max(segStart + 0.8, segEnd).toFixed(2),
         en: combined,
       });
     }
@@ -96,13 +110,13 @@ function mergeSegments(rawItems: RawCue[], maxSegments = 8) {
     } else {
       const gap = item.start - segEnd;
       const candidateText = `${buf.join(" ")} ${item.text}`;
-      const candidateDur = effectiveEnd - segStart;
-      const prevEnds = /[.!?]["']?$/.test(buf[buf.length - 1]);
+      const prevComplete = endsCompleteSentence(buf[buf.length - 1]);
+      // Prefer breaking ONLY after a complete sentence or a clear long pause
       if (
-        gap > 1.8 ||
-        (prevEnds && candidateText.length > 48) ||
-        candidateText.length > 130 ||
-        candidateDur > 8.5
+        prevComplete ||
+        gap > 2.2 ||
+        (candidateText.length > 220 && /[,;:]$/.test(buf[buf.length - 1])) ||
+        candidateText.length > 260
       ) {
         flush();
         if (!unlimited && segments.length >= maxSegments) break;
@@ -119,7 +133,7 @@ function mergeSegments(rawItems: RawCue[], maxSegments = 8) {
   for (let i = 0; i < segments.length - 1; i++) {
     if (segments[i].end > segments[i + 1].start) {
       segments[i].end = +Math.max(
-        segments[i].start + 1,
+        segments[i].start + 0.6,
         segments[i + 1].start - 0.05
       ).toFixed(2);
     }

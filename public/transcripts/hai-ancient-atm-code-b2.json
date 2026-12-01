@@ -1,1 +1,761 @@
-[{"id":"seg-1","start":0.48,"end":4.36,"en":"Identification division, program ID HAI557.","zh":"識別部門，程序 ID HAI557。"},{"id":"seg-2","start":4.36,"end":10.48,"en":"Procedure division, display Sorry, are you not following? If not, don't blame yourself because that wasn't in English.","zh":"HAI557。程式部門，顯示「抱歉，您沒聽懂嗎？」如果沒看懂，也別怪自己，因為那句話不是用英文說的。"},{"id":"seg-3","start":10.48,"end":16.76,"en":"I was speaking COBOL, a computer language that almost nobody knows anymore, but also underpins over 40% of","zh":"自己，因為那句話不是用英文說的。我當時說的是 COBOL 語言，這是一種幾乎沒人再懂的電腦語言，但時至今日，它仍然是超過 40% 的"},{"id":"seg-4","start":16.76,"end":24.68,"en":"online banking systems, 80% of in-person credit card transactions, and 95% of ATM transactions to this day. By one","zh":"，但時至今日，它仍然是超過 40% 的網路銀行系統、80% 的線下信用卡交易和 95% 的 ATM 交易的基礎。據"},{"id":"seg-5","start":24.68,"end":29.16,"en":"estimate, COBOL programs handle $3 trillion worth of transactions a day.","zh":"交易的基礎。據估計，COBOL 程序每天處理價值 3 兆美元的交易。"},{"id":"seg-6","start":29.16,"end":34.88,"en":"According to the MIT Technology Review, the oldest verified currently running computer program in the world is in","zh":"每天處理價值 3 兆美元的交易。根據《麻省理工科技評論》報道，目前世界上運行最古老的電腦程式是用"},{"id":"seg-7","start":34.88,"end":39.68,"en":"COBOL, managing defense contracts for the United States Department of Defense, or war, or the","zh":"電腦程式是用 COBOL 編寫的，用於管理美國國防部、戰爭、"},{"id":"seg-8","start":39.68,"end":42.68,"en":"Trump Kennedy Center for the war arts, or whatever we have to call these days.","zh":"川普甘迺迪戰爭藝術中心或其他我們現在必須稱呼的機構的國防合約。"},{"id":"seg-9","start":42.68,"end":48.12,"en":"If you've applied for federal student loans or filed for unemployment during COVID in one of at least 12 US states,","zh":"或其他我們現在必須稱呼的機構的國防合約。如果你在美國至少 12 個州之一申請過聯邦學生貸款或在 COVID 期間申請過失業救濟，那麼你的申請"},{"id":"seg-10","start":48.12,"end":54.6,"en":"that most likely got run through many of the 220 to 800 billion lines of COBOL code still in use","zh":"很可能已經通過瞭如今仍在使用的 2200 億到 8000 億行 COBOL 代碼中的許多行進行處理"},{"id":"seg-11","start":54.6,"end":59.88,"en":"these days. And if the system kept running into problems while you tried to use it, it may have been because there","zh":"億行 COBOL 代碼中的許多行進行處理。如果您在使用系統時遇到問題，可能是因為"},{"id":"seg-12","start":59.88,"end":65.96,"en":"weren't enough COBOL engineers on hand to help the system handle a huge influx in applications. Yet, despite being so","zh":"，可能是因為沒有足夠的 COBOL 工程師來幫助系統處理大量湧入的應用程式。然而，儘管"},{"id":"seg-13","start":65.96,"end":72.48,"en":"widely used, this once populous coding language is now a skill so special that Indeed is running ads making fun of how","zh":"的應用程式。然而，儘管這種曾經非常流行的程式語言如今卻是一項非常特殊的技能，以至於 Indeed網站刊登廣告，嘲笑"},{"id":"seg-14","start":72.48,"end":78.28,"en":"hard it is to find a COBOL engineer. If coding languages were mythical creatures, COBOL would be a vampire.","zh":"Indeed網站刊登廣告，嘲笑尋找COBOL工程師有多麼困難。如果程式語言是神話生物，那麼 COBOL 就是吸血鬼。"},{"id":"seg-15","start":78.28,"end":84.32,"en":"It's somehow both immortal and dead, and tends to suck the life out of people who get too close to it. So, how did we get","zh":"生物，那麼 COBOL 就是吸血鬼。它既是不朽的，又是死的，而且往往會吸走那些離它太近的人的生命。那麼，我們是如何走到這一步的呢"},{"id":"seg-16","start":84.32,"end":89.2,"en":"here? Why do we still rely on it? And if I drive a wooden stake through a mainframe at the Department of Defense,","zh":"。那麼，我們是如何走到這一步的呢？我們為什麼仍然依賴它？如果我把木樁釘進國防部的主機裡，"},{"id":"seg-17","start":89.2,"end":96.16,"en":"will it die? Today, I will try to answer two of those questions. COBOL, or the Common Business Oriented Language, dates","zh":"國防部的主機裡，它會壞掉嗎？今天，我將嘗試回答其中的兩個問題。 COBOL，即通用商業語言，起源於 20 世紀"},{"id":"seg-18","start":96.16,"end":101.52,"en":"back to the late '50s when this whole computer thing was really starting to catch on. Back then, most programming","zh":"商業語言，起源於 20 世紀 50 年代末，當時電腦技術正開始真正流行起來。當時，大多數程式設計都是用"},{"id":"seg-19","start":101.52,"end":107.72,"en":"was done in languages made by a particular mainframe's manufacturer to use on their mainframes. So, unlike now,","zh":"流行起來。當時，大多數程式設計都是用特定大型主機製造商為自家大型主機開發的語言完成的。所以，與現在不同，現在","notes":[{"word":"made","ipa":"/meɪd/","pos":"idiom","zh":"you made it!：你成功辦到了／準時趕上了！","example":"I'm so glad you made it before the rain started."}]},{"id":"seg-20","start":107.72,"end":112.96,"en":"when you can jot down a few lines in Java and run your code on whatever computer you wish, programs in the late","zh":"你可以用 Java 寫幾行程式碼，然後在任何你想要的電腦上運行你的程式碼，而 50 年代後期的程式"},{"id":"seg-21","start":112.96,"end":118.68,"en":"'50s were basically bespoke to the machines they were made for, which is fine unless, say, you want to update or","zh":"，而 50 年代後期的程式基本上是為它們所製造的機器量身定制的，這沒什麼問題，除非你想更新或","notes":[{"word":"made","ipa":"/meɪd/","pos":"idiom","zh":"you made it!：你成功辦到了／準時趕上了！","example":"I'm so glad you made it before the rain started."},{"word":"unless","ipa":"/ənˈles/","pos":"conj.","zh":"除非…否則…","example":"Unless you speak out loud, shadowing won't build muscle memory."}]},{"id":"seg-22","start":118.68,"end":124.04,"en":"change your hardware, or write a program that involves multiple machines. In 1959, people across the computer","zh":"問題，除非你想更新或更改你的硬件，或者編寫一個涉及多台機器的程式。 1959年，電腦","notes":[{"word":"across","ipa":"/əˈkrɔːs/","pos":"phr. v.","zh":"run across someone：偶然遇見某人","example":"I ran across an old friend at the bookstore."}]},{"id":"seg-23","start":124.04,"end":129.48,"en":"industry decided they'd like to have one language that they could use on whatever hardware or operating system they","zh":"1959年，電腦產業的從業人員決定，他們希望擁有一種可以在任何他們喜歡的硬體或作業系統上使用的語言"},{"id":"seg-24","start":129.48,"end":134.36,"en":"pleased. And the United States Department of Defense was like, \"That's a good idea. We want in on that.\" And a","zh":"他們喜歡的硬體或作業系統上使用的語言。美國國防部表示：「這"},{"id":"seg-25","start":134.36,"end":140.44,"en":"year later, we had COBOL. It didn't take long to catch on, in part because the DoD mandated that any machine they","zh":"主意不錯，我們也想參與。」 一年後，我們擁有了 COBOL。 COBOL 很快就流行起來了，部分原因是美國國防部強制規定他們購買的任何機器都必須"},{"id":"seg-26","start":140.44,"end":145.32,"en":"bought had a COBOL compiler, meaning that if you didn't get with the program, literally, you were missing out on","zh":"國防部強制規定他們購買的任何機器都必須配備 COBOL 編譯器，這意味著如果你不跟上潮流，你就會錯失"},{"id":"seg-27","start":145.32,"end":151.48,"en":"federal defense contracts. And this was the Cold War. The DoD was funding whatever, needles in space, bombs to","zh":"，你就會錯失聯邦國防合約。這就是冷戰時期。國防部資助了各種各樣的東西，太空注射、"},{"id":"seg-28","start":151.48,"end":156.64,"en":"kill us all, COBOL, you name it. So, naturally, everyone made their machines COBOL compatible so they could stay on","zh":"各種各樣的東西，太空注射、毀滅人類的炸彈、COBOL 語言，你能想到的都有。所以，很自然地，每個人都讓自己的機器相容於 COBOL，這樣他們就可以繼續享受","notes":[{"word":"made","ipa":"/meɪd/","pos":"idiom","zh":"you made it!：你成功辦到了／準時趕上了！","example":"I'm so glad you made it before the rain started."}]},{"id":"seg-29","start":156.64,"end":162.48,"en":"the DoD gravy train, which I assume was literal and well-funded. And pretty soon, COBOL was all over the government,","zh":"相容於 COBOL，這樣他們就可以繼續享受國防部的福利，我猜想這筆錢是實實在在的，而且資金充足。很快，COBOL 就遍布政府部門、"},{"id":"seg-30","start":162.48,"end":167.12,"en":"the financial sector, and basically anywhere else you'd find yourself churning through tons of data. So, it's","zh":"很快，COBOL 就遍布政府部門、金融部門，以及基本上任何需要處理大量資料的領域。所以，","notes":[{"word":"else","ipa":"/els/","pos":"phr.","zh":"Can I get you anything else?：餐廳服務生標準詢問句","example":"Can I get you anything else, like water?"}]},{"id":"seg-31","start":167.12,"end":172.6,"en":"not that weird that COBOL was made, and not even that weird that it became important. What's weird is that it's","zh":"處理大量資料的領域。所以， COBOL 的出現並不奇怪，它變得重要也不奇怪。奇怪的是，它居然還","notes":[{"word":"made","ipa":"/meɪd/","pos":"idiom","zh":"you made it!：你成功辦到了／準時趕上了！","example":"I'm so glad you made it before the rain started."}]},{"id":"seg-32","start":172.6,"end":178.92,"en":"still around. After all, COBOL came out in the same decade as cassette tapes, non-rotary phones, and ARPANET, all of","zh":"。奇怪的是，它居然還存在。畢竟，COBOL 與卡帶、非旋轉式電話和 ARPANET 誕生於同一年代，而這些產品都"},{"id":"seg-33","start":178.92,"end":185.68,"en":"which have been very updated. And in some ways, COBOL has, too. In academia and the development of new computery","zh":"非旋轉式電話和 ARPANET 誕生於同一年代，而這些產品都已經獲得了極大的更新。在某些方面，COBOL 也是如此。在學術界和電腦新技術的開發中"},{"id":"seg-34","start":185.68,"end":191.48,"en":"things, modern languages have nearly totally replaced COBOL. The trouble is, the systems written in it in the first","zh":"和電腦新技術的開發中，現代語言幾乎完全取代了 COBOL。問題在於，"},{"id":"seg-35","start":191.48,"end":194.76,"en":"place persist. How paleolithic is COBOL?","zh":"最初用它編寫的系統仍然存在。 COBOL 語有多古老？"},{"id":"seg-36","start":194.76,"end":198.76,"en":"Well, when I asked engineers whether they knew anything about it for the sake of this video, most responses boiled","zh":"嗯，為了拍攝這個視頻，我問了一些工程師是否了解這方面的信息，他們的回答大多"},{"id":"seg-37","start":198.76,"end":204,"en":"down to, \"No, and I'm offended that you think I would. How old do I look?\" And then suddenly ordering $100 worth of","zh":"信息，他們的回答大多是：「不了解，你居然覺得我應該了解，這讓我很生氣。你看我多大年紀了？」 然後突然在網上訂購了價值 100 美元的"},{"id":"seg-38","start":204,"end":208.44,"en":"anti-aging creams online and not answering my questions. Though, for what it's worth, one guy did respond and","zh":"然後突然在網上訂購了價值 100 美元的抗衰老面霜，卻不回答我的問題。不過值得一提的是，確實有一位男士回應"},{"id":"seg-39","start":208.44,"end":215.24,"en":"mention that he took one COBOL class decades ago and is still, to this day, contacted for COBOL-related jobs, such","zh":"值得一提的是，確實有一位男士回應說，他幾十年前上過一門 COBOL 課程，直到今天仍然會有人聯繫他提供與 COBOL 相關的工作，可見 COBOL 人才"},{"id":"seg-40","start":215.24,"end":220.92,"en":"is the shortage. To someone familiar with modern coding languages, COBOL looks nuts. Think of the difference","zh":"聯繫他提供與 COBOL 相關的工作，可見 COBOL 人才短缺。對於熟悉現代程式語言的人來說，COBOL 看起來簡直不可思議。想想看，用"},{"id":"seg-41","start":220.92,"end":225.12,"en":"between writing in COBOL versus something like Java or Python is the difference between making something out","zh":"看起來簡直不可思議。想想看，用 COBOL 編寫程式碼和用 Java 或 Python 編寫程式碼之間的區別，就像用"},{"id":"seg-42","start":225.12,"end":231.48,"en":"of clay versus LEGO. Both can certainly be done, but clay, the modern language in this metaphor, will be more","zh":"黏土製作東西和用樂高積木製作東西之間的區別一樣。兩者都可以做到，但是用黏土（ 在這個比喻中是現代語言）會更有"},{"id":"seg-43","start":231.48,"end":236.68,"en":"efficient, and you can make the exact shape you want because the thing itself is so adaptable to your needs.","zh":"在這個比喻中是現代語言）會更有效率，而且你可以做出你想要的確切形狀，因為黏土本身非常適應你的需求。"},{"id":"seg-44","start":236.68,"end":242.24,"en":"Maybe you make a statue or a cereal bowl. Whatever you want, it can make the shape. And you can make the same stuff","zh":"非常適應你的需求。也許你會做一個雕像或一個麥片碗。無論你想要什麼形狀，它都能做出來。你也可以用樂高積木做出同樣的東西，"},{"id":"seg-45","start":242.24,"end":247.08,"en":"with LEGO, but it'll involve more painstaking assembly and will end up looking blocky because you're building","zh":"。你也可以用樂高積木做出同樣的東西，但這需要更費力地組裝，而且最終看起來會很呆板，因為你用的是比"},{"id":"seg-46","start":247.08,"end":249.84,"en":"with pieces that are more rigidly defined than a bit of clay would be.","zh":"看起來會很呆板，因為你用的是比粘土形狀更規整的積木塊。"},{"id":"seg-47","start":249.84,"end":255.52,"en":"Point being, COBOL applications run just fine, but when you look at the code, it looks completely different and many","zh":"粘土形狀更規整的積木塊。重點是，COBOL 應用程式運作良好，但當你查看程式碼時，你會發現它與用"},{"id":"seg-48","start":255.52,"end":261.28,"en":"would say clunkier and less efficient than an equivalent program in, say, Python. Perhaps my favorite COBOL quirk","zh":"Python 編寫的同等程式完全不同，許多人會說它更笨拙、效率更低。我最喜歡的 COBOL 語言特性或許是"},{"id":"seg-49","start":261.28,"end":267.6,"en":"is how important it was to its creators that it read like plain English. A line of COBOL code is called a sentence and","zh":"Python 編寫的同等程式完全不同，許多人會說它更笨拙、效率更低。我最喜歡的 COBOL 語言特性或許是它的創造者非常重視讓它讀起來像簡單的英語。"},{"id":"seg-50","start":267.6,"end":274.24,"en":"has to end with a period. While Java has 68 keywords, ones with a built-in meaning like if, else, or return, COBOL","zh":"一行 COBOL 程式碼稱為一個句子，必須以句號結尾。 Java 有 68 個關鍵字，其中一些關鍵字內建意義，例如 if、else 或 return，而 COBOL 則","notes":[{"word":"else","ipa":"/els/","pos":"phr.","zh":"Can I get you anything else?：餐廳服務生標準詢問句","example":"Can I get you anything else, like water?"}]},{"id":"seg-51","start":274.24,"end":281,"en":"has literally hundreds. Anyone can see the difference. In Java, the Hello World program looks like this, which, if you","zh":"意義，例如 if、else 或 return，而 COBOL 則有數百個關鍵字。任何人都能看出差別。在 Java 中，Hello World 程式看起來像這樣，如果你"},{"id":"seg-52","start":281,"end":286.44,"en":"know Java, is super straightforward, but if you don't, it's like, \"What on earth is public static void main?\" This is the","zh":"程式看起來像這樣，如果你懂 Java，這非常簡單明了，但如果你不懂，你就會想，「 public static void main 到底是什麼？」"},{"id":"seg-53","start":286.44,"end":291.24,"en":"same thing in COBOL, and you can probably guess what each sentence here is doing. This is the title page. The","zh":"public static void main 到底是什麼？」 COBOL 中也是如此，你大概可以猜到這裡每句話的作用。這是標題頁。該"},{"id":"seg-54","start":291.24,"end":292.8,"en":"program is called Hello World.","zh":"這是標題頁。該程式名為 Hello World。"},{"id":"seg-55","start":292.8,"end":297.84,"en":"This is where the magic happens. This is telling the computer to display. This is what's going to display. And then we","zh":"程式名為 Hello World。這就是奇蹟發生的地方。這是告訴計算機顯示內容。將顯示以下內容。然後我們"},{"id":"seg-56","start":297.84,"end":302.72,"en":"stop. Remember, this language was designed for business and government-type folks. They wanted it","zh":"將顯示以下內容。然後我們就停了下來。請記住，這種語言是為商業和政府人員設計的。他們希望它能以"},{"id":"seg-57","start":302.72,"end":308.48,"en":"understandable in a way most computer stuff at the time was not. So, they really buried the math. In early COBOL,","zh":"政府人員設計的。他們希望它能以當時大多數電腦技術無法做到的方式變得易於理解。所以，他們真的把數學知識埋沒了。在早期的 COBOL 中，"},{"id":"seg-58","start":308.48,"end":314.2,"en":"you'd do a sum by typing \"add five to six.\" Eventually, they added math symbols so you could just say \"compute","zh":"真的把數學知識埋沒了。在早期的 COBOL 中，你可以輸入「五加六」來計算總和。最終，他們添加了數學符號，這樣你就可以直接說“計算"},{"id":"seg-59","start":314.2,"end":320.48,"en":"five plus six,\" but still, that's legible English. And this is relevant outside of straight-up math. In Java, I","zh":"符號，這樣你就可以直接說“計算五加六”，但即便如此，這仍然是可讀懂的英語。而且這與純粹的數學領域之外的事情也有關。在 Java 中，我"},{"id":"seg-60","start":320.48,"end":326.52,"en":"could change a variable called name to Sam. I can do it with this mathy notation. In COBOL, I'd write the","zh":"數學領域之外的事情也有關。在 Java 中，我可以將名為 name 的變數改為 Sam。我可以用這種數學符號來表示。在 COBOL 中，我會寫出"},{"id":"seg-61","start":326.52,"end":332.72,"en":"sentence \"move Sam to name,\" like moving my name into the box labeled name. How intuitive.","zh":"符號來表示。在 COBOL 中，我會寫出 「move Sam to name」這樣的句子，就像把我的名字移到標有「name」的方塊中一樣。多麼直觀。"},{"id":"seg-62","start":332.72,"end":337.84,"en":"The trouble is, while COBOL is intuitive on a sentence level, once you have millions of lines of the stuff, it's","zh":"直觀。問題是，雖然 COBOL 在句子層面上很直觀，但一旦有了數百萬行程式碼，"},{"id":"seg-63","start":337.84,"end":344.24,"en":"nigh impossible to parse unless you built the system yourself. Because every variable is global, it's really easy to","zh":"百萬行程式碼，除非你自己建立了系統，否則幾乎不可能解析它。因為每個變數都是全域變量，所以很容易在","notes":[{"word":"unless","ipa":"/ənˈles/","pos":"conj.","zh":"除非…否則…","example":"Unless you speak out loud, shadowing won't build muscle memory."}]},{"id":"seg-64","start":344.24,"end":349.6,"en":"change one little line here and break the entire thing. Because there's a statement called go to that has the","zh":"變數都是全域變量，所以很容易在這裡更改一小行程式"},{"id":"seg-65","start":349.6,"end":355.36,"en":"program jump to completely separate and sometimes hard to find part of code, it's easy to get lost trying to read","zh":"（對照上方英文字幕跟讀）"},{"id":"seg-66","start":355.36,"end":361.48,"en":"what the thing is doing. Often programs written in COBOL are derided as being spaghetti code, aka impossible to","zh":"碼，從而破壞整個程式。因為有一個名為 go to 的語句，它可以讓程式跳到完全獨立且有時難以找到的程式碼部分，所以很容易迷失在試圖閱讀程式正在執行的操作中。用 COBOL 寫的程式經常被嘲笑為義大利麵程式碼，也就是無法"},{"id":"seg-67","start":361.48,"end":366.84,"en":"untangle and if I may add to the metaphor, easily lost in the sauce. Over the years, efforts were made to","zh":"碼，從而破壞整個程式。因為有一個名為 go to 的語句，它可以讓程式跳到完全獨立且有時難以找到的程式碼部分，所以很容易迷失在試圖閱讀程式正在執行的操作中。用 COBOL 寫的程式經常被嘲笑為義大利麵程式碼，也就是無法理清的亂碼，如果我","notes":[{"word":"made","ipa":"/meɪd/","pos":"idiom","zh":"you made it!：你成功辦到了／準時趕上了！","example":"I'm so glad you made it before the rain started."}]},{"id":"seg-68","start":366.84,"end":372.96,"en":"modernize COBOL and give it some more of the moment features that make it a more versatile or efficient tool. Trouble is,","zh":"（對照上方英文字幕跟讀）"},{"id":"seg-69","start":372.96,"end":378.4,"en":"most of the relevant COBOL programs you can use today were written before they did that, so it didn't help. But for all","zh":"可以用這個比喻來補充的話，很容易迷失在混亂之中。多年來，人們努力對"},{"id":"seg-70","start":378.4,"end":385.14,"en":"its clunk, COBOL is genuinely good at processing large amounts of data without screwing it up, which is especially important in,","zh":"。多年來，人們努力對 COBOL 進行現代化改造，並賦予它一些更現代的功能，使其成為更通用或更有效率的工具。問題是，你今天可以使用的大多數相關"},{"id":"seg-71","start":385.14,"end":387.96,"en":">> >> you know, banking and the government.","zh":"（對照上方英文字幕跟讀）"},{"id":"seg-72","start":387.96,"end":394.28,"en":"So, no, most new things aren't written in COBOL, why should they be? But the old things chug along. But with precious","zh":"COBOL 程式都是在那之前寫的，所以這並沒有幫助。儘管 COBOL 語言笨拙，但它確實擅長處理大量數據而不出錯，這在音樂、銀行和政府等領域尤其重要。所以，不，大多數新東西都不是用 COBOL 寫的，為什麼要用 COBOL 寫呢？但老物件依然運作良好。"},{"id":"seg-73","start":394.28,"end":400,"en":"few people learning it anymore, there are fewer and fewer people alive, let alone alive and not retired in Boca, who","zh":"老物件依然運作良好。"},{"id":"seg-74","start":400,"end":405.72,"en":"can maintain these systems. In fact, a lot of COBOL maintenance is handled by a cabal of 600 cool old dudes who call","zh":"（對照上方英文字幕跟讀）"},{"id":"seg-75","start":405.72,"end":412.76,"en":"themselves the COBOL Cowboys and get called for COBOL emergencies, which works, respectfully, for now.","zh":"（對照上方英文字幕跟讀）"},{"id":"seg-76","start":412.76,"end":418,"en":"But what about the future? Well, we either need to start teaching COBOL to people who don't remember 9/11 or start","zh":"但由於現在學習這項技術的人越來越少，能夠維護這些系統的人也越來越少，更不用說在博卡還活著且沒有退休的人了。事實上，COBOL 的許多維護工作都是由 600 位自稱 COBOL 牛仔的"},{"id":"seg-77","start":418,"end":423.24,"en":"the extremely expensive laborious process of rewriting these programs before we find ourselves with no idea","zh":"酷老頭組成的秘密小組負責的，他們負責處理 COBOL 的緊急情況，目前來看，這種方式還算有效。"},{"id":"seg-78","start":423.24,"end":428.32,"en":"how the ATM works. Well, I say we, but I won't be doing any of that.","zh":"但未來會怎麼樣呢？要嘛我們得開始教那些"},{"id":"seg-79","start":428.32,"end":433.84,"en":"Instead, I'll be watching Day Pass, a new show by Jason from Not Just Bikes where he explores cities via their","zh":"不記得 9/11 事件的人學習 COBOL 語言，要嘛就得開始極其昂貴且費力的程式重寫過程，以免我們最終發現自己完全不知道 ATM 是如何運作的"},{"id":"seg-80","start":433.84,"end":439.6,"en":"public transportation networks. And I'll be watching it on this video's sponsor, Nebula. Nebula is a creator-owned and","zh":"學習 COBOL 語言，要嘛就得開始極其昂貴且費力的程式重寫過程，以免我們最終發現自己完全不知道 ATM 是如何運作的。我說“我們”，但我不會做任何那些事。相反，我會觀看 Jason（來自 Not Just Bikes）的"},{"id":"seg-81","start":439.6,"end":445.28,"en":"operated streaming service that's home to, among many, many other things, original series like Day Pass, early","zh":"（對照上方英文字幕跟讀）"},{"id":"seg-82","start":445.28,"end":450.56,"en":"releases of new episodes of Jetlag: The Game and Tom Scott's England, and of course, every Half as Interesting video,","zh":"新節目《Day Pass》，他在節目中透過公共交通網絡探索各個城市。我會在本次影片的"},{"id":"seg-83","start":450.56,"end":456.8,"en":"downloadable and ad-free. It's the single best way to support me and the other creators on there. Because, yes, I","zh":"影片的贊助商 Nebula 上觀看。 Nebula 是一個由創作者擁有和運營的串流媒體服務，其中包含眾多內容，例如原創劇集《Day Pass》、搶先觀看《Jetlag: The Game》","notes":[{"word":"best","ipa":"/best/","pos":"phr.","zh":"the best part of my day：我一天中最美好的片刻","example":"Morning coffee by the window is the best part of my day."}]},{"id":"seg-84","start":456.8,"end":461.08,"en":"mean, you get a cut of your subscription and blah blah blah blah blah, but also it gives you exclusive access to our","zh":"。 Nebula 是一個由創作者擁有和運營的串流媒體服務，其中包含眾多內容，例如原創劇集《Day Pass》、搶先觀看《Jetlag: The Game》 和《Tom Scott's England》的新劇集，當然還有所有 Half as Interesting 的視頻，均可"},{"id":"seg-85","start":461.08,"end":467.24,"en":"best, most ambitious work. Work that's only possible through the support of Nebula's viewers. So, if you want to get","zh":"（對照上方英文字幕跟讀）","notes":[{"word":"best","ipa":"/best/","pos":"phr.","zh":"the best part of my day：我一天中最美好的片刻","example":"Morning coffee by the window is the best part of my day."}]},{"id":"seg-86","start":467.24,"end":472.48,"en":"in on that, there's no time like the present. Sign up using the link in the description and you'll get half off an","zh":"下載且無廣告。這是支持我和其他創作者的最佳方式。因為，是的，我的意思是，你會從訂閱中獲得分成等等等等，但它也讓"},{"id":"seg-87","start":472.48,"end":479.88,"en":"annual subscription, meaning you pay just $30 for a whole year of Nebula. So, go do that, check out Day Past, and I'll","zh":"你會從訂閱中獲得分成等等等等，但它也讓你獨家獲得我們最好、最有雄心的作品。這項工作只有在星雲觀眾的支持下才能完成。所以，如果你想參與其中，現在就是最佳時機。使用說明中的連結註冊，即可享受年度訂閱半價優惠，這意味著您只需支付 30 美元即可獲得一整年的 Nebula 會員資格。所以，去看看 Day Past 吧，我們在"},{"id":"seg-88","start":479.88,"end":482.64,"en":"see you over there.","zh":"那裡見。"}]
+[
+  {
+    "id": "seg-1",
+    "start": 0.48,
+    "end": 4.36,
+    "en": "Identification division, program ID HAI557.",
+    "zh": "識別部門，程序 ID HAI557。"
+  },
+  {
+    "id": "seg-2",
+    "start": 4.36,
+    "end": 7.34,
+    "en": "Procedure division, display Sorry, are you not following?",
+    "zh": "程式劃分、顯示抱歉，您沒有註意嗎？"
+  },
+  {
+    "id": "seg-3",
+    "start": 7.34,
+    "end": 10.48,
+    "en": "If not, don't blame yourself because that wasn't in English.",
+    "zh": "如果不是，請不要責怪自己，因為那不是英文。"
+  },
+  {
+    "id": "seg-4",
+    "start": 10.48,
+    "end": 24.2,
+    "en": "I was speaking COBOL, a computer language that almost nobody knows anymore, but also underpins over 40% of online banking systems, 80% of in-person credit card transactions, and 95% of ATM transactions to this day.",
+    "zh": "我說的是 COBOL，這是一種幾乎沒人知道的電腦語言，但至今仍支撐著超過 40% 的線上銀行系統、80% 的面對面信用卡交易和 95% 的 ATM 交易。"
+  },
+  {
+    "id": "seg-5",
+    "start": 24.2,
+    "end": 29.16,
+    "en": "By one estimate, COBOL programs handle $3 trillion worth of transactions a day.",
+    "zh": "據估計，COBOL 程序每天處理價值 3 兆美元的交易。"
+  },
+  {
+    "id": "seg-6",
+    "start": 29.16,
+    "end": 38.91,
+    "en": "According to the MIT Technology Review, the oldest verified currently running computer program in the world is in COBOL, managing defense contracts for the United States Department of Defense.",
+    "zh": "根據《麻省理工學院技術評論》，世界上目前運行的最古老的經過驗證的電腦程式是 COBOL，用於管理美國國防部的國防合約。"
+  },
+  {
+    "id": "seg-7",
+    "start": 38.91,
+    "end": 42.68,
+    "en": "or war, or the Trump Kennedy Center for the war arts, or whatever we have to call these days.",
+    "zh": "或戰爭，或川普甘迺迪戰爭藝術中心，或任何我們現在必須稱呼的東西。"
+  },
+  {
+    "id": "seg-8",
+    "start": 42.68,
+    "end": 55.15,
+    "en": "If you've applied for federal student loans or filed for unemployment during COVID in one of at least 12 US states, that most likely got run through many of the 220 to 800 billion lines of COBOL code still in use these days.",
+    "zh": "如果您在新冠疫情期間在美國至少 12 個州之一申請了聯邦學生貸款或申請了失業救濟，那麼很可能會遇到目前仍在使用的 220 至 8000 億行 COBOL 代碼中的許多代碼。"
+  },
+  {
+    "id": "seg-9",
+    "start": 55.15,
+    "end": 64.83,
+    "en": "And if the system kept running into problems while you tried to use it, it may have been because there weren't enough COBOL engineers on hand to help the system handle a huge influx in applications.",
+    "zh": "如果在您嘗試使用系統時不斷遇到問題，可能是因為沒有足夠的 COBOL 工程師來幫助系統處理大量湧入的應用程式。"
+  },
+  {
+    "id": "seg-10",
+    "start": 64.83,
+    "end": 74.47,
+    "en": "Yet, despite being so widely used, this once populous coding language is now a skill so special that Indeed is running ads making fun of how hard it is to find a COBOL engineer.",
+    "zh": "然而，儘管使用如此廣泛，這種曾經流行的編碼語言現在卻成為一種非常特殊的技能，以至於 Indeed 正在投放廣告來嘲笑尋找 COBOL 工程師有多麼困難。"
+  },
+  {
+    "id": "seg-11",
+    "start": 74.47,
+    "end": 78.28,
+    "en": "If coding languages were mythical creatures, COBOL would be a vampire.",
+    "zh": "如果編碼語言是神話生物，那麼 COBOL 就是吸血鬼。"
+  },
+  {
+    "id": "seg-12",
+    "start": 78.28,
+    "end": 83.38,
+    "en": "It's somehow both immortal and dead, and tends to suck the life out of people who get too close to it.",
+    "zh": "它在某種程度上既是不朽的又是死亡的，並且往往會吸走離它太近的人的生命。"
+  },
+  {
+    "id": "seg-13",
+    "start": 83.38,
+    "end": 84.58,
+    "en": "So, how did we get here?",
+    "zh": "那麼，我們是怎麼到這裡的呢？"
+  },
+  {
+    "id": "seg-14",
+    "start": 84.58,
+    "end": 85.78,
+    "en": "Why do we still rely on it?",
+    "zh": "為什麼我們仍然依賴它？"
+  },
+  {
+    "id": "seg-15",
+    "start": 85.78,
+    "end": 89.95,
+    "en": "And if I drive a wooden stake through a mainframe at the Department of Defense, will it die?",
+    "zh": "如果我用木樁穿過國防部的大型主機，它會死嗎？"
+  },
+  {
+    "id": "seg-16",
+    "start": 89.95,
+    "end": 92.97,
+    "en": "Today, I will try to answer two of those questions.",
+    "zh": "今天，我將嘗試回答其中兩個問題。"
+  },
+  {
+    "id": "seg-17",
+    "start": 92.97,
+    "end": 100.2,
+    "en": "COBOL, or the Common Business Oriented Language, dates back to the late '50s when this whole computer thing was really starting to catch on.",
+    "zh": "COBOL（通用面向商業的語言）的歷史可以追溯到 20 世紀 50 年代末，當時整個電腦領域才真正開始流行。"
+  },
+  {
+    "id": "seg-18",
+    "start": 100.2,
+    "end": 106.83,
+    "en": "Back then, most programming was done in languages made by a particular mainframe's manufacturer to use on their mainframes.",
+    "zh": "當時，大多數程式設計都是由特定大型主機製造商製作並在其大型主機上使用的語言完成的。",
+    "notes": [
+      {
+        "word": "made",
+        "ipa": "/meɪd/",
+        "pos": "idiom",
+        "zh": "you made it!：你成功辦到了／準時趕上了！",
+        "example": "I'm so glad you made it before the rain started."
+      }
+    ]
+  },
+  {
+    "id": "seg-19",
+    "start": 106.83,
+    "end": 116.2,
+    "en": "So, unlike now, when you can jot down a few lines in Java and run your code on whatever computer you wish, programs in the late '50s were basically bespoke to the machines they were made for.",
+    "zh": "因此，與現在不同的是，當您可以用 Java 寫下幾行程式碼並在任何您想要的電腦上執行程式碼時，50 年代末的程式基本上是為它們所針對的機器量身定制的。",
+    "notes": [
+      {
+        "word": "made",
+        "ipa": "/meɪd/",
+        "pos": "idiom",
+        "zh": "you made it!：你成功辦到了／準時趕上了！",
+        "example": "I'm so glad you made it before the rain started."
+      }
+    ]
+  },
+  {
+    "id": "seg-20",
+    "start": 116.2,
+    "end": 122.29,
+    "en": "which is fine unless, say, you want to update or change your hardware, or write a program that involves multiple machines.",
+    "zh": "這很好，除非您想要更新或更改硬件，或者編寫涉及多台機器的程式。",
+    "notes": [
+      {
+        "word": "unless",
+        "ipa": "/ənˈles/",
+        "pos": "conj.",
+        "zh": "除非…否則…",
+        "example": "Unless you speak out loud, shadowing won't build muscle memory."
+      }
+    ]
+  },
+  {
+    "id": "seg-21",
+    "start": 122.29,
+    "end": 129.88,
+    "en": "In 1959, people across the computer industry decided they'd like to have one language that they could use on whatever hardware or operating system they pleased.",
+    "zh": "1959 年，整個電腦產業的人們決定希望擁有一種可以在他們喜歡的任何硬體或作業系統上使用的語言。",
+    "notes": [
+      {
+        "word": "across",
+        "ipa": "/əˈkrɔːs/",
+        "pos": "phr. v.",
+        "zh": "run across someone：偶然遇見某人",
+        "example": "I ran across an old friend at the bookstore."
+      }
+    ]
+  },
+  {
+    "id": "seg-22",
+    "start": 129.88,
+    "end": 133.17,
+    "en": "And the United States Department of Defense was like, \"That's a good idea.",
+    "zh": "美國國防部說：「這是個好主意。"
+  },
+  {
+    "id": "seg-23",
+    "start": 133.17,
+    "end": 134.1,
+    "en": "We want in on that.\"",
+    "zh": "我們希望參與其中。 」"
+  },
+  {
+    "id": "seg-24",
+    "start": 134.1,
+    "end": 135.75,
+    "en": "And a year later, we had COBOL.",
+    "zh": "一年後，我們有了 COBOL。"
+  },
+  {
+    "id": "seg-25",
+    "start": 135.75,
+    "end": 146.82,
+    "en": "It didn't take long to catch on, in part because the DoD mandated that any machine they bought had a COBOL compiler, meaning that if you didn't get with the program, literally, you were missing out on federal defense contracts.",
+    "zh": "它很快就流行起來，部分原因是國防部要求他們購買的任何機器都必須配備 COBOL 編譯器，這意味著如果您沒有使用該程序，從字面上看，您就錯過了聯邦國防合約。"
+  },
+  {
+    "id": "seg-26",
+    "start": 146.82,
+    "end": 148.32,
+    "en": "And this was the Cold War.",
+    "zh": "這就是冷戰。"
+  },
+  {
+    "id": "seg-27",
+    "start": 148.32,
+    "end": 152.95,
+    "en": "The DoD was funding whatever, needles in space, bombs to kill us all, COBOL, you name it.",
+    "zh": "國防部正在資助任何東西，太空中的針、殺死我們所有人的炸彈、COBOL，凡是你能想到的。"
+  },
+  {
+    "id": "seg-28",
+    "start": 152.95,
+    "end": 159.88,
+    "en": "So, naturally, everyone made their machines COBOL compatible so they could stay on the DoD gravy train, which I assume was literal and well-funded.",
+    "zh": "因此，很自然地，每個人都讓他們的機器兼容 COBOL，這樣他們就可以留在 DoD 肉汁列車上，我認為這是字面上的並且資金充足。",
+    "notes": [
+      {
+        "word": "made",
+        "ipa": "/meɪd/",
+        "pos": "idiom",
+        "zh": "you made it!：你成功辦到了／準時趕上了！",
+        "example": "I'm so glad you made it before the rain started."
+      }
+    ]
+  },
+  {
+    "id": "seg-29",
+    "start": 159.88,
+    "end": 166.74,
+    "en": "And pretty soon, COBOL was all over the government, the financial sector, and basically anywhere else you'd find yourself churning through tons of data.",
+    "zh": "很快，COBOL 遍及整個政府、金融部門，以及基本上任何您會發現自己需要處理大量資料的地方。",
+    "notes": [
+      {
+        "word": "else",
+        "ipa": "/els/",
+        "pos": "phr.",
+        "zh": "Can I get you anything else?：餐廳服務生標準詢問句",
+        "example": "Can I get you anything else, like water?"
+      }
+    ]
+  },
+  {
+    "id": "seg-30",
+    "start": 166.74,
+    "end": 171.33,
+    "en": "So, it's not that weird that COBOL was made, and not even that weird that it became important.",
+    "zh": "所以，COBOL 的誕生並不奇怪，甚至連它變得重要也不奇怪。",
+    "notes": [
+      {
+        "word": "made",
+        "ipa": "/meɪd/",
+        "pos": "idiom",
+        "zh": "you made it!：你成功辦到了／準時趕上了！",
+        "example": "I'm so glad you made it before the rain started."
+      }
+    ]
+  },
+  {
+    "id": "seg-31",
+    "start": 171.33,
+    "end": 173.36,
+    "en": "What's weird is that it's still around.",
+    "zh": "奇怪的是它仍然存在。"
+  },
+  {
+    "id": "seg-32",
+    "start": 173.36,
+    "end": 180.71,
+    "en": "After all, COBOL came out in the same decade as cassette tapes, non-rotary phones, and ARPANET, all of which have been very updated.",
+    "zh": "畢竟，COBOL 與盒式磁帶、非旋轉電話和阿帕網在同一十年問世，所有這些都已經得到了很大的更新。"
+  },
+  {
+    "id": "seg-33",
+    "start": 180.71,
+    "end": 182.75,
+    "en": "And in some ways, COBOL has, too.",
+    "zh": "在某些方面，COBOL 也是如此。"
+  },
+  {
+    "id": "seg-34",
+    "start": 182.75,
+    "end": 188.73,
+    "en": "In academia and the development of new computery things, modern languages have nearly totally replaced COBOL.",
+    "zh": "在學術界和新電腦事物的發展中，現代語言幾乎完全取代了 COBOL。"
+  },
+  {
+    "id": "seg-35",
+    "start": 188.73,
+    "end": 192.68,
+    "en": "The trouble is, the systems written in it in the first place persist.",
+    "zh": "問題是，最初用它編寫的系統仍然存在。"
+  },
+  {
+    "id": "seg-36",
+    "start": 192.68,
+    "end": 194.76,
+    "en": "How paleolithic is COBOL?",
+    "zh": "COBOL 的舊石器時代有多遠？"
+  },
+  {
+    "id": "seg-37",
+    "start": 194.76,
+    "end": 201.24,
+    "en": "Well, when I asked engineers whether they knew anything about it for the sake of this video, most responses boiled down to, \"No, and I'm offended that you think I would.",
+    "zh": "好吧，當我問工程師是否因為這段影片而了解任何相關資訊時，大多數回答都歸結為：「不，而且你認為我會了解，這讓我很生氣。"
+  },
+  {
+    "id": "seg-38",
+    "start": 201.24,
+    "end": 202.15,
+    "en": "How old do I look?\"",
+    "zh": "我看起來幾歲了？ 」"
+  },
+  {
+    "id": "seg-39",
+    "start": 202.15,
+    "end": 206.3,
+    "en": "And then suddenly ordering $100 worth of anti-aging creams online and not answering my questions.",
+    "zh": "然後突然在網上訂購了價值 100 美元的抗衰老面霜，但不回答我的問題。"
+  },
+  {
+    "id": "seg-40",
+    "start": 206.3,
+    "end": 216.13,
+    "en": "Though, for what it's worth, one guy did respond and mention that he took one COBOL class decades ago and is still, to this day, contacted for COBOL-related jobs, such is the shortage.",
+    "zh": "不過，值得一提的是，有一個人確實回覆並提到他幾十年前參加過一門 COBOL 課程，直到今天仍然有人聯繫他尋求 COBOL 相關的工作，這就是短缺。"
+  },
+  {
+    "id": "seg-41",
+    "start": 216.13,
+    "end": 219.67,
+    "en": "To someone familiar with modern coding languages, COBOL looks nuts.",
+    "zh": "對於熟悉現代編碼語言的人來說，COBOL 看起來很瘋狂。"
+  },
+  {
+    "id": "seg-42",
+    "start": 219.67,
+    "end": 226.33,
+    "en": "Think of the difference between writing in COBOL versus something like Java or Python is the difference between making something out of clay versus LEGO.",
+    "zh": "想想用 COBOL 編寫與 Java 或 Python 之類的東西之間的區別就像用黏土製作東西與用樂高積木製作東西之間的區別一樣。"
+  },
+  {
+    "id": "seg-43",
+    "start": 226.33,
+    "end": 236.68,
+    "en": "Both can certainly be done, but clay, the modern language in this metaphor, will be more efficient, and you can make the exact shape you want because the thing itself is so adaptable to your needs.",
+    "zh": "兩者當然都可以做到，但是黏土，這個比喻中的現代語言，會更有效率，而且你可以做出你想要的確切形狀，因為東西本身非常適合你的需要。"
+  },
+  {
+    "id": "seg-44",
+    "start": 236.68,
+    "end": 238.69,
+    "en": "Maybe you make a statue or a cereal bowl.",
+    "zh": "也許你會製作一個雕像或一個麥片碗。"
+  },
+  {
+    "id": "seg-45",
+    "start": 238.69,
+    "end": 240.71,
+    "en": "Whatever you want, it can make the shape.",
+    "zh": "無論你想要什麼形狀，它都可以塑造出來。"
+  },
+  {
+    "id": "seg-46",
+    "start": 240.71,
+    "end": 249.84,
+    "en": "And you can make the same stuff with LEGO, but it'll involve more painstaking assembly and will end up looking blocky because you're building with pieces that are more rigidly defined than a bit of clay would be.",
+    "zh": "你可以用樂高積木製作同樣的東西，但它會涉及到更艱苦的組裝，並且最終會看起來很塊狀，因為你使用的部件比一點粘土的定義更嚴格。"
+  },
+  {
+    "id": "seg-47",
+    "start": 249.84,
+    "end": 259.66,
+    "en": "Point being, COBOL applications run just fine, but when you look at the code, it looks completely different and many would say clunkier and less efficient than an equivalent program in, say, Python.",
+    "zh": "重點是，COBOL 應用程式運作得很好，但當您查看程式碼時，它看起來完全不同，許多人會說它比 Python 中的等效程式更笨重且效率更低。"
+  },
+  {
+    "id": "seg-48",
+    "start": 259.66,
+    "end": 265.16,
+    "en": "Perhaps my favorite COBOL quirk is how important it was to its creators that it read like plain English.",
+    "zh": "也許我最喜歡的 COBOL 怪癖是它讀起來像簡單的英語對其創建者來說是多麼重要。"
+  },
+  {
+    "id": "seg-49",
+    "start": 265.16,
+    "end": 269.1,
+    "en": "A line of COBOL code is called a sentence and has to end with a period.",
+    "zh": "一行 COBOL 程式碼稱為一個句子，必須以句點結尾。"
+  },
+  {
+    "id": "seg-50",
+    "start": 269.1,
+    "end": 275.6,
+    "en": "While Java has 68 keywords, ones with a built-in meaning like if, else, or return, COBOL has literally hundreds.",
+    "zh": "Java 有 68 個關鍵字，其中一些關鍵字有 if、else 或 return 等內建意義，而 COBOL 有數百個。",
+    "notes": [
+      {
+        "word": "else",
+        "ipa": "/els/",
+        "pos": "phr.",
+        "zh": "Can I get you anything else?：餐廳服務生標準詢問句",
+        "example": "Can I get you anything else, like water?"
+      }
+    ]
+  },
+  {
+    "id": "seg-51",
+    "start": 275.6,
+    "end": 277.36,
+    "en": "Anyone can see the difference.",
+    "zh": "任何人都可以看出其中的差異。"
+  },
+  {
+    "id": "seg-52",
+    "start": 277.36,
+    "end": 285.9,
+    "en": "In Java, the Hello World program looks like this, which, if you know Java, is super straightforward, but if you don't, it's like, \"What on earth is public static void main?\"",
+    "zh": "在 Java 中，Hello World 程式看起來像這樣，如果您了解 Java，這將是非常簡單的，但如果您不了解，就會像「public static void main 到底是什麼？ 」"
+  },
+  {
+    "id": "seg-53",
+    "start": 285.9,
+    "end": 290.02,
+    "en": "This is the same thing in COBOL, and you can probably guess what each sentence here is doing.",
+    "zh": "這在 COBOL 中也是一樣的，你大概可以猜到這裡每個句子的作用。"
+  },
+  {
+    "id": "seg-54",
+    "start": 290.02,
+    "end": 291.07,
+    "en": "This is the title page.",
+    "zh": "這是扉頁。"
+  },
+  {
+    "id": "seg-55",
+    "start": 291.07,
+    "end": 292.8,
+    "en": "The program is called Hello World.",
+    "zh": "該程式稱為“Hello World”。"
+  },
+  {
+    "id": "seg-56",
+    "start": 292.8,
+    "end": 294.2,
+    "en": "This is where the magic happens.",
+    "zh": "這就是奇蹟發生的地方。"
+  },
+  {
+    "id": "seg-57",
+    "start": 294.2,
+    "end": 295.93,
+    "en": "This is telling the computer to display.",
+    "zh": "這是告訴計算機要顯示。"
+  },
+  {
+    "id": "seg-58",
+    "start": 295.93,
+    "end": 297.33,
+    "en": "This is what's going to display.",
+    "zh": "這就是將要顯示的內容。"
+  },
+  {
+    "id": "seg-59",
+    "start": 297.33,
+    "end": 298.14,
+    "en": "And then we stop.",
+    "zh": "然後我們停下來。"
+  },
+  {
+    "id": "seg-60",
+    "start": 298.14,
+    "end": 301.97,
+    "en": "Remember, this language was designed for business and government-type folks.",
+    "zh": "請記住，這種語言是為企業和政府類型的人員設計的。"
+  },
+  {
+    "id": "seg-61",
+    "start": 301.97,
+    "end": 306,
+    "en": "They wanted it understandable in a way most computer stuff at the time was not.",
+    "zh": "他們希望它能夠以一種當時大多數電腦產品無法理解的方式被理解。"
+  },
+  {
+    "id": "seg-62",
+    "start": 306,
+    "end": 307.67,
+    "en": "So, they really buried the math.",
+    "zh": "所以，他們真的埋葬了數學。"
+  },
+  {
+    "id": "seg-63",
+    "start": 307.67,
+    "end": 310.75,
+    "en": "In early COBOL, you'd do a sum by typing \"add five to six.\"",
+    "zh": "在早期的 COBOL 中，您可以輸入「五加六」來求和。"
+  },
+  {
+    "id": "seg-64",
+    "start": 310.75,
+    "end": 317.06,
+    "en": "Eventually, they added math symbols so you could just say \"compute five plus six,\" but still, that's legible English.",
+    "zh": "最終，他們添加了數學符號，這樣你就可以說“計算五加六”，但這仍然是清晰的英語。"
+  },
+  {
+    "id": "seg-65",
+    "start": 317.06,
+    "end": 319.86,
+    "en": "And this is relevant outside of straight-up math.",
+    "zh": "這與直接數學無關。"
+  },
+  {
+    "id": "seg-66",
+    "start": 319.86,
+    "end": 322.99,
+    "en": "In Java, I could change a variable called name to Sam.",
+    "zh": "在 Java 中，我可以將名為 name 的變數改為 Sam。"
+  },
+  {
+    "id": "seg-67",
+    "start": 322.99,
+    "end": 325.15,
+    "en": "I can do it with this mathy notation.",
+    "zh": "我可以用這個數學符號來做到這一點。"
+  },
+  {
+    "id": "seg-68",
+    "start": 325.15,
+    "end": 331.7,
+    "en": "In COBOL, I'd write the sentence \"move Sam to name,\" like moving my name into the box labeled name.",
+    "zh": "在 COBOL 中，我會寫下「將 Sam 移到名字」這句話，就像將我的名字移到標有名字的框中一樣。"
+  },
+  {
+    "id": "seg-69",
+    "start": 331.7,
+    "end": 332.72,
+    "en": "How intuitive.",
+    "zh": "多麼直觀。"
+  },
+  {
+    "id": "seg-70",
+    "start": 332.72,
+    "end": 341.29,
+    "en": "The trouble is, while COBOL is intuitive on a sentence level, once you have millions of lines of the stuff, it's nigh impossible to parse unless you built the system yourself.",
+    "zh": "問題是，雖然 COBOL 在句子層面上很直觀，但一旦你有數百萬行的東西，除非你自己建立系統，否則幾乎不可能解析。",
+    "notes": [
+      {
+        "word": "unless",
+        "ipa": "/ənˈles/",
+        "pos": "conj.",
+        "zh": "除非…否則…",
+        "example": "Unless you speak out loud, shadowing won't build muscle memory."
+      }
+    ]
+  },
+  {
+    "id": "seg-71",
+    "start": 341.29,
+    "end": 346.97,
+    "en": "Because every variable is global, it's really easy to change one little line here and break the entire thing.",
+    "zh": "因為每個變數都是全局的，所以很容易改變這裡的一小行並破壞整個事情。"
+  },
+  {
+    "id": "seg-72",
+    "start": 346.97,
+    "end": 356.73,
+    "en": "Because there's a statement called go to that has the program jump to completely separate and sometimes hard to find part of code, it's easy to get lost trying to read what the thing is doing.",
+    "zh": "因為有一個名為 go to 的語句，它使程式跳到完全獨立的部分，有時很難找到程式碼的一部分，所以很容易在嘗試閱讀該東西正在做什麼時迷失方向。"
+  },
+  {
+    "id": "seg-73",
+    "start": 356.73,
+    "end": 364.97,
+    "en": "Often programs written in COBOL are derided as being spaghetti code, aka impossible to untangle and if I may add to the metaphor, easily lost in the sauce.",
+    "zh": "用 COBOL 編寫的程式經常被嘲笑為意大利麵條程式碼，也就是無法解開的，如果我可以添加一個比喻的話，很容易迷失在醬汁中。"
+  },
+  {
+    "id": "seg-74",
+    "start": 364.97,
+    "end": 372.36,
+    "en": "Over the years, efforts were made to modernize COBOL and give it some more of the moment features that make it a more versatile or efficient tool.",
+    "zh": "多年來，人們一直在努力實現 COBOL 的現代化，並賦予它更多當下的功能，使其成為更通用或更有效率的工具。",
+    "notes": [
+      {
+        "word": "made",
+        "ipa": "/meɪd/",
+        "pos": "idiom",
+        "zh": "you made it!：你成功辦到了／準時趕上了！",
+        "example": "I'm so glad you made it before the rain started."
+      }
+    ]
+  },
+  {
+    "id": "seg-75",
+    "start": 372.36,
+    "end": 377.86,
+    "en": "Trouble is, most of the relevant COBOL programs you can use today were written before they did that, so it didn't help.",
+    "zh": "問題是，您今天可以使用的大多數相關 COBOL 程式都是在他們這樣做之前編寫的，所以它沒有幫助。"
+  },
+  {
+    "id": "seg-76",
+    "start": 377.86,
+    "end": 387.96,
+    "en": "But for all its clunk, COBOL is genuinely good at processing large amounts of data without screwing it up, which is especially important in, >> >> you know, banking and the government.",
+    "zh": "儘管 COBOL 很笨重，但它確實擅長處理大量數據，而不會搞砸，這對銀行和政府尤其重要。 >>>>"
+  },
+  {
+    "id": "seg-77",
+    "start": 387.96,
+    "end": 391.66,
+    "en": "So, no, most new things aren't written in COBOL, why should they be?",
+    "zh": "所以，不，大多數新東西不是用 COBOL 寫的，為什麼要這樣？"
+  },
+  {
+    "id": "seg-78",
+    "start": 391.66,
+    "end": 393.32,
+    "en": "But the old things chug along.",
+    "zh": "但舊事依然在繼續。"
+  },
+  {
+    "id": "seg-79",
+    "start": 393.32,
+    "end": 401.37,
+    "en": "But with precious few people learning it anymore, there are fewer and fewer people alive, let alone alive and not retired in Boca, who can maintain these systems.",
+    "zh": "但隨著學習它的人越來越少，活著的人也越來越少，更不用說在博卡活著並且沒有退休的人，能夠維護這些系統了。"
+  },
+  {
+    "id": "seg-80",
+    "start": 401.37,
+    "end": 412.76,
+    "en": "In fact, a lot of COBOL maintenance is handled by a cabal of 600 cool old dudes who call themselves the COBOL Cowboys and get called for COBOL emergencies, which works, respectfully, for now.",
+    "zh": "事實上，大量的 COBOL 維護工作是由 600 名很酷的老傢伙組成的小集團來處理的，他們自稱為 COBOL 牛仔，並在 COBOL 緊急情況下接到電話，目前這還算有效。"
+  },
+  {
+    "id": "seg-81",
+    "start": 412.76,
+    "end": 413.99,
+    "en": "But what about the future?",
+    "zh": "但未來呢？"
+  },
+  {
+    "id": "seg-82",
+    "start": 413.99,
+    "end": 424.64,
+    "en": "Well, we either need to start teaching COBOL to people who don't remember 9/11 or start the extremely expensive laborious process of rewriting these programs before we find ourselves with no idea how the ATM works.",
+    "zh": "好吧，我們要么需要開始向那些不記得 9/11 的人教授 COBOL，要么開始重寫這些程序的極其昂貴的費力過程，然後我們會發現自己不知道 ATM 是如何工作的。"
+  },
+  {
+    "id": "seg-83",
+    "start": 424.64,
+    "end": 428.32,
+    "en": "Well, I say we, but I won't be doing any of that.",
+    "zh": "好吧，我說我們，但我不會做任何那樣的事。"
+  },
+  {
+    "id": "seg-84",
+    "start": 428.32,
+    "end": 435.39,
+    "en": "Instead, I'll be watching Day Pass, a new show by Jason from Not Just Bikes where he explores cities via their public transportation networks.",
+    "zh": "相反，我會觀看《Day Pass》，這是來自 Not Just Bikes 的 Jason 的新節目，他透過公共交通網絡探索城市。"
+  },
+  {
+    "id": "seg-85",
+    "start": 435.39,
+    "end": 438.15,
+    "en": "And I'll be watching it on this video's sponsor, Nebula.",
+    "zh": "我將在該影片的贊助商 Nebula 上觀看。"
+  },
+  {
+    "id": "seg-86",
+    "start": 438.15,
+    "end": 448.41,
+    "en": "Nebula is a creator-owned and operated streaming service that's home to, among many, many other things, original series like Day Pass, early releases of new episodes of Jetlag: The Game and Tom Scott's England.",
+    "zh": "Nebula 是一個由創作者擁有和經營的串流媒體服務，其中包括《Day Pass》等原創劇集、《時差：遊戲》新劇集的早期發布以及《湯姆·斯科特的英格蘭》等。"
+  },
+  {
+    "id": "seg-87",
+    "start": 448.41,
+    "end": 451.98,
+    "en": "and of course, every Half as Interesting video, downloadable and ad-free.",
+    "zh": "當然，每一個「一半有趣」的影片都可下載且無廣告。"
+  },
+  {
+    "id": "seg-88",
+    "start": 451.98,
+    "end": 455.92,
+    "en": "It's the single best way to support me and the other creators on there.",
+    "zh": "這是支持我和其他創作者的最佳方式。",
+    "notes": [
+      {
+        "word": "best",
+        "ipa": "/best/",
+        "pos": "phr.",
+        "zh": "the best part of my day：我一天中最美好的片刻",
+        "example": "Morning coffee by the window is the best part of my day."
+      }
+    ]
+  },
+  {
+    "id": "seg-89",
+    "start": 455.92,
+    "end": 462.5,
+    "en": "Because, yes, I mean, you get a cut of your subscription and blah blah blah blah blah, but also it gives you exclusive access to our best, most ambitious work.",
+    "zh": "因為，是的，我的意思是，你可以獲得訂閱的分成，等等等等，但它也讓你能夠獨家訪問我們最好、最雄心勃勃的作品。",
+    "notes": [
+      {
+        "word": "best",
+        "ipa": "/best/",
+        "pos": "phr.",
+        "zh": "the best part of my day：我一天中最美好的片刻",
+        "example": "Morning coffee by the window is the best part of my day."
+      }
+    ]
+  },
+  {
+    "id": "seg-90",
+    "start": 462.5,
+    "end": 466.03,
+    "en": "Work that's only possible through the support of Nebula's viewers.",
+    "zh": "只有透過星雲觀眾的支持才能完成工作。"
+  },
+  {
+    "id": "seg-91",
+    "start": 466.03,
+    "end": 469.34,
+    "en": "So, if you want to get in on that, there's no time like the present.",
+    "zh": "所以，如果你想參與其中，現在就是最好的時機。"
+  },
+  {
+    "id": "seg-92",
+    "start": 469.34,
+    "end": 477.08,
+    "en": "Sign up using the link in the description and you'll get half off an annual subscription, meaning you pay just $30 for a whole year of Nebula.",
+    "zh": "使用說明中的連結進行註冊，您將獲得年度訂閱的一半折扣，這意味著您只需支付 30 美元即可使用全年的 Nebula。"
+  },
+  {
+    "id": "seg-93",
+    "start": 477.08,
+    "end": 482.64,
+    "en": "So, go do that, check out Day Past, and I'll see you over there.",
+    "zh": "那麼，去吧，看看《過去的日子》，我們在那裡見。"
+  }
+]

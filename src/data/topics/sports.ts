@@ -10,7 +10,7 @@ export const SPORTS_LESSONS: Lesson[] = [
     "level": "B1",
     "category": "Sports",
     "durationSec": 483,
-    "segmentCount": 85,
+    "segmentCount": 150,
     "accent": "US",
     "tapeNumber": "GQ · SPORTS B1",
     "tags": [
@@ -29,7 +29,7 @@ export const SPORTS_LESSONS: Lesson[] = [
     "level": "B1",
     "category": "Sports",
     "durationSec": 513,
-    "segmentCount": 145,
+    "segmentCount": 144,
     "accent": "US",
     "tapeNumber": "GQ · SPORTS B1",
     "tags": [
@@ -48,7 +48,7 @@ export const SPORTS_LESSONS: Lesson[] = [
     "level": "B1",
     "category": "Sports",
     "durationSec": 539,
-    "segmentCount": 84,
+    "segmentCount": 126,
     "accent": "Global",
     "tapeNumber": "GQ · SPORTS B1",
     "tags": [
@@ -67,7 +67,7 @@ export const SPORTS_LESSONS: Lesson[] = [
     "level": "B2",
     "category": "Sports",
     "durationSec": 480,
-    "segmentCount": 73,
+    "segmentCount": 59,
     "accent": "UK",
     "tapeNumber": "GQ · SPORTS B2",
     "tags": [
@@ -86,7 +86,7 @@ export const SPORTS_LESSONS: Lesson[] = [
     "level": "B2",
     "category": "Sports",
     "durationSec": 339,
-    "segmentCount": 61,
+    "segmentCount": 86,
     "accent": "Global",
     "tapeNumber": "GQ · SPORTS B2",
     "tags": [

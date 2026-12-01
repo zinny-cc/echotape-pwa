@@ -18,7 +18,7 @@ export const WORLD_LESSONS: Lesson[] = [
       "日常觀點"
     ],
     "segments": [],
-    "segmentCount": 37
+    "segmentCount": 32
   },
   {
     "id": "doha-debates-movement-b1",
@@ -37,7 +37,7 @@ export const WORLD_LESSONS: Lesson[] = [
       "多元英語"
     ],
     "segments": [],
-    "segmentCount": 85
+    "segmentCount": 80
   },
   {
     "id": "vox-global-perspectives-b2",
@@ -56,7 +56,7 @@ export const WORLD_LESSONS: Lesson[] = [
       "思辨表達"
     ],
     "segments": [],
-    "segmentCount": 101
+    "segmentCount": 74
   },
   {
     "id": "economist-taxing-rich-b2",
@@ -75,7 +75,7 @@ export const WORLD_LESSONS: Lesson[] = [
       "英式報導"
     ],
     "segments": [],
-    "segmentCount": 47
+    "segmentCount": 61
   },
   {
     "id": "bbc-climate-summit-c1",
@@ -94,7 +94,7 @@ export const WORLD_LESSONS: Lesson[] = [
       "高階聽說"
     ],
     "segments": [],
-    "segmentCount": 104
+    "segmentCount": 91
   },
   {
     "id": "economist-ai-chips-c1",
@@ -113,7 +113,7 @@ export const WORLD_LESSONS: Lesson[] = [
       "高階財經"
     ],
     "segments": [],
-    "segmentCount": 31
+    "segmentCount": 30
   },
   {
     "id": "dw-world-order-trade-c2",
@@ -132,7 +132,7 @@ export const WORLD_LESSONS: Lesson[] = [
       "C2外交英文"
     ],
     "segments": [],
-    "segmentCount": 48
+    "segmentCount": 39
   },
   {
     "id": "dw-grand-strategy-c2",
@@ -151,6 +151,6 @@ export const WORLD_LESSONS: Lesson[] = [
       "C2政治修辭"
     ],
     "segments": [],
-    "segmentCount": 68
+    "segmentCount": 75
   }
 ];

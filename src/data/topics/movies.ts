@@ -18,7 +18,7 @@ export const MOVIES_LESSONS: Lesson[] = [
       "自然連音"
     ],
     "segments": [],
-    "segmentCount": 84
+    "segmentCount": 118
   },
   {
     "id": "good-will-hunting-best-part-b1",
@@ -37,7 +37,7 @@ export const MOVIES_LESSONS: Lesson[] = [
       "感人對白"
     ],
     "segments": [],
-    "segmentCount": 22
+    "segmentCount": 45
   },
   {
     "id": "good-will-hunting-bench-b2",
@@ -56,7 +56,7 @@ export const MOVIES_LESSONS: Lesson[] = [
       "語氣層次"
     ],
     "segments": [],
-    "segmentCount": 38
+    "segmentCount": 49
   },
   {
     "id": "dead-poets-carpe-diem-b2",
@@ -75,7 +75,7 @@ export const MOVIES_LESSONS: Lesson[] = [
       "經典名片"
     ],
     "segments": [],
-    "segmentCount": 18
+    "segmentCount": 13
   },
   {
     "id": "devil-wears-prada-cerulean-c1",
@@ -94,7 +94,7 @@ export const MOVIES_LESSONS: Lesson[] = [
       "優雅毒舌"
     ],
     "segments": [],
-    "segmentCount": 39
+    "segmentCount": 38
   },
   {
     "id": "social-network-cease-desist-c1",
@@ -113,7 +113,7 @@ export const MOVIES_LESSONS: Lesson[] = [
       "索金台詞"
     ],
     "segments": [],
-    "segmentCount": 30
+    "segmentCount": 57
   },
   {
     "id": "social-network-deposition-c2",
@@ -132,7 +132,7 @@ export const MOVIES_LESSONS: Lesson[] = [
       "冷峻諷刺"
     ],
     "segments": [],
-    "segmentCount": 38
+    "segmentCount": 40
   },
   {
     "id": "oppenheimer-strauss-c2",
@@ -151,7 +151,7 @@ export const MOVIES_LESSONS: Lesson[] = [
       "C2精準修辭"
     ],
     "segments": [],
-    "segmentCount": 12
+    "segmentCount": 22
   },
   {
     "id": "gq-tom-holland-actually-me-b2",
@@ -162,7 +162,7 @@ export const MOVIES_LESSONS: Lesson[] = [
     "level": "B2",
     "category": "Movies",
     "durationSec": 555,
-    "segmentCount": 86,
+    "segmentCount": 157,
     "accent": "UK",
     "tapeNumber": "GQ · MOVIE B2",
     "tags": [

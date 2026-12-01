@@ -18,7 +18,7 @@ export const BUSINESS_LESSONS: Lesson[] = [
       "實用美音"
     ],
     "segments": [],
-    "segmentCount": 23
+    "segmentCount": 34
   },
   {
     "id": "cnbc-graza-brand-b1",
@@ -37,7 +37,7 @@ export const BUSINESS_LESSONS: Lesson[] = [
       "商業案例"
     ],
     "segments": [],
-    "segmentCount": 124
+    "segmentCount": 111
   },
   {
     "id": "yc-10-minutes-b2",
@@ -56,7 +56,7 @@ export const BUSINESS_LESSONS: Lesson[] = [
       "效率表達"
     ],
     "segments": [],
-    "segmentCount": 28
+    "segmentCount": 30
   },
   {
     "id": "yc-michael-seibel-product-b2",
@@ -75,7 +75,7 @@ export const BUSINESS_LESSONS: Lesson[] = [
       "職場實用"
     ],
     "segments": [],
-    "segmentCount": 16
+    "segmentCount": 13
   },
   {
     "id": "hbr-plan-not-strategy-c1",
@@ -94,7 +94,7 @@ export const BUSINESS_LESSONS: Lesson[] = [
       "管理思維"
     ],
     "segments": [],
-    "segmentCount": 119
+    "segmentCount": 91
   },
   {
     "id": "economist-ai-economy-c1",
@@ -113,7 +113,7 @@ export const BUSINESS_LESSONS: Lesson[] = [
       "財經英音"
     ],
     "segments": [],
-    "segmentCount": 86
+    "segmentCount": 73
   },
   {
     "id": "ft-governments-debt-c2",
@@ -132,7 +132,7 @@ export const BUSINESS_LESSONS: Lesson[] = [
       "C2總經英文"
     ],
     "segments": [],
-    "segmentCount": 88
+    "segmentCount": 51
   },
   {
     "id": "ft-martin-wolf-policy-c2",
@@ -151,6 +151,6 @@ export const BUSINESS_LESSONS: Lesson[] = [
       "C2英式菁英"
     ],
     "segments": [],
-    "segmentCount": 108
+    "segmentCount": 113
   }
 ];

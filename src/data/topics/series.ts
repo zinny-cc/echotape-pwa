@@ -18,7 +18,7 @@ export const SERIES_LESSONS: Lesson[] = [
       "美式幽默"
     ],
     "segments": [],
-    "segmentCount": 10
+    "segmentCount": 16
   },
   {
     "id": "modern-family-restaurant",
@@ -37,7 +37,7 @@ export const SERIES_LESSONS: Lesson[] = [
       "日常口語"
     ],
     "segments": [],
-    "segmentCount": 25
+    "segmentCount": 49
   },
   {
     "id": "the-office-time-prank",
@@ -56,7 +56,7 @@ export const SERIES_LESSONS: Lesson[] = [
       "敘事口語"
     ],
     "segments": [],
-    "segmentCount": 24
+    "segmentCount": 28
   },
   {
     "id": "b99-not-involved-b2",
@@ -75,7 +75,7 @@ export const SERIES_LESSONS: Lesson[] = [
       "職場吐槽"
     ],
     "segments": [],
-    "segmentCount": 66
+    "segmentCount": 151
   },
   {
     "id": "sherlock-deduction-c1",
@@ -94,7 +94,7 @@ export const SERIES_LESSONS: Lesson[] = [
       "密集連音"
     ],
     "segments": [],
-    "segmentCount": 25
+    "segmentCount": 60
   },
   {
     "id": "suits-harvey-negotiation-c1",
@@ -113,7 +113,7 @@ export const SERIES_LESSONS: Lesson[] = [
       "職場交鋒"
     ],
     "segments": [],
-    "segmentCount": 35
+    "segmentCount": 54
   },
   {
     "id": "succession-kendall-logan-c2",
@@ -132,7 +132,7 @@ export const SERIES_LESSONS: Lesson[] = [
       "C2潛台詞"
     ],
     "segments": [],
-    "segmentCount": 60
+    "segmentCount": 72
   },
   {
     "id": "succession-logan-ewan-c2",
@@ -151,7 +151,7 @@ export const SERIES_LESSONS: Lesson[] = [
       "C2高階詞彙"
     ],
     "segments": [],
-    "segmentCount": 27
+    "segmentCount": 48
   },
   {
     "id": "gq-neil-patrick-harris-b2",
@@ -162,7 +162,7 @@ export const SERIES_LESSONS: Lesson[] = [
     "level": "B2",
     "category": "Series",
     "durationSec": 408,
-    "segmentCount": 59,
+    "segmentCount": 66,
     "accent": "US",
     "tapeNumber": "GQ · SERIES B2",
     "tags": [
@@ -181,7 +181,7 @@ export const SERIES_LESSONS: Lesson[] = [
     "level": "C1",
     "category": "Series",
     "durationSec": 529,
-    "segmentCount": 78,
+    "segmentCount": 75,
     "accent": "US",
     "tapeNumber": "GQ · SERIES C1",
     "tags": [

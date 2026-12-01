@@ -2,659 +2,897 @@
   {
     "id": "seg-1",
     "start": 0.08,
-    "end": 4.24,
-    "en": "hi i'm astronaut nicole stott and i'm going to answer your questions about space",
-    "zh": "嗨，我是太空人妮可·斯托特，我將回答您有關太空的問題"
+    "end": 5.12,
+    "en": "Hi, I'm astronaut Nicole Stott, and I'm going to answer your questions about space on Twitter.",
+    "zh": "大家好，我是太空人妮可·斯托特，我將在 Twitter 上回答你們有關太空的問題。"
   },
   {
     "id": "seg-2",
-    "start": 4.24,
-    "end": 12.64,
-    "en": "on twitter this is space support from zara are we saying then that tanning in space would happen just in",
-    "zh": "在推特上，這是來自 zara 的太空支持，那麼我們是說太空中的曬黑會發生在"
+    "start": 5.12,
+    "end": 7.68,
+    "en": "This is Space Support. From Zara.",
+    "zh": "這是太空支援。來自札拉。"
   },
   {
     "id": "seg-3",
-    "start": 12.64,
-    "end": 19.04,
-    "en": "virtue of being in space because cosmic radiation and unfiltered uv rays when you're in space of course you're",
-    "zh": "由於處於太空中，因為宇宙輻射和未經過濾的紫外線，當你在太空中時，你當然會"
+    "start": 7.68,
+    "end": 16.85,
+    "en": "Are we saying then that tanning in space would happen just in virtue of being in space because cosmic radiation and unfiltered UV rays?",
+    "zh": "那么我们是不是说，在太空中晒黑只是因为在太空中，因为宇宙辐射和未经过滤的紫外线而发生？"
   },
   {
     "id": "seg-4",
-    "start": 19.04,
-    "end": 25.36,
-    "en": "above you know the bulk of the atmosphere and that makes it a lot more dangerous to be exposed to",
-    "zh": "上面你知道大氣的大部分，這使得暴露在大氣中更加危險"
+    "start": 16.85,
+    "end": 26.48,
+    "en": "When you're in space, of course, you're above, you know, the bulk of the atmosphere, and that makes it a lot more dangerous to be exposed to the sun's radiation.",
+    "zh": "当然，当你在太空中时，你知道，你处于大气层的上方，这使得暴露在太阳辐射下变得更加危险。"
   },
   {
     "id": "seg-5",
-    "start": 25.36,
-    "end": 31.04,
-    "en": "the sun's radiation so we try to protect ourselves from that for the windows that we do look through",
-    "zh": "太陽輻射，所以我們盡量保護自己免受我們透過窗戶看到的輻射的影響"
+    "start": 26.48,
+    "end": 28.79,
+    "en": "So we try to protect ourselves from that.",
+    "zh": "所以我們努力保護自己免受這種影響。"
   },
   {
     "id": "seg-6",
-    "start": 31.04,
-    "end": 37.52,
-    "en": "most of them have a uv filter on them which helps protect us but there are some windows that don't so",
-    "zh": "大多數窗戶上都有紫外線過濾器，有助於保護我們，但也有一些窗戶沒有。"
+    "start": 28.79,
+    "end": 34.92,
+    "en": "For the windows that we do look through, most of them have a UV filter on them, which helps protect us.",
+    "zh": "对于我们透过的窗户来说，大多数都有紫外线过滤器，这有助于保护我们。"
   },
   {
     "id": "seg-7",
-    "start": 37.52,
-    "end": 45.12,
-    "en": "we know in particular what those are and we try to really limit our time in front of them all right joey pavinelli is there wi-fi",
-    "zh": "我們特別知道那些是什麼，我們盡力限制我們在他們面前的時間，好吧，喬伊·帕維內利，那裡有無線網路嗎？"
+    "start": 34.92,
+    "end": 42.78,
+    "en": "But there are some windows that don't, so we know in particular what those are, and we try to really limit our time in front of them.",
+    "zh": "但有些窗戶沒有，所以我們特別知道那些窗戶是什麼，我們盡力限制在它們面前的時間。"
   },
   {
     "id": "seg-8",
-    "start": 45.12,
-    "end": 53.04,
-    "en": "in space yes there's wi-fi in space you might not be happy with it because it's not dial up slow but it is pretty slow",
-    "zh": "在太空中是的，太空中有 Wi-Fi，你可能對此不滿意，因為它的撥號速度並不慢，但速度相當慢"
+    "start": 42.78,
+    "end": 44.24,
+    "en": "All right, Joey Pavinelli.",
+    "zh": "好吧，喬伊·帕維內利。"
   },
   {
     "id": "seg-9",
-    "start": 53.04,
-    "end": 61.2,
-    "en": "ah kevin gomez age limit for space travel i hope not because i'd really like to go back",
-    "zh": "啊，凱文·戈麥斯太空旅行有年齡限制，我希望沒有，因為我真的很想回去"
+    "start": 44.24,
+    "end": 45.72,
+    "en": "Is there Wi-Fi in space?",
+    "zh": "太空中有Wi-Fi嗎？"
   },
   {
     "id": "seg-10",
-    "start": 61.2,
-    "end": 68.32,
-    "en": "there really isn't one set i think that the criteria is associated more with your education",
-    "zh": "確實沒有一套我認為該標準與您的教育更多相關"
+    "start": 45.72,
+    "end": 47.52,
+    "en": "Yes, there's Wi-Fi in space.",
+    "zh": "是的，太空中有 Wi-Fi。"
   },
   {
     "id": "seg-11",
-    "start": 68.32,
-    "end": 75.68,
-    "en": "with the career and work you've done and also from you know just a medical and psychological evaluation",
-    "zh": "與您所做的職業和工作以及您所知道的只是醫學和心理評估"
+    "start": 47.52,
+    "end": 53.04,
+    "en": "You might not be happy with it, because it's not dial up slow, but it is pretty slow.",
+    "zh": "您可能對此不滿意，因為它的撥號速度不是慢，而是相當慢。"
   },
   {
     "id": "seg-12",
-    "start": 75.68,
-    "end": 82.32,
-    "en": "how can we detect and track space debris which sensors were used and where are they located",
-    "zh": "我們如何偵測和追蹤空間碎片使用了哪些感測器以及它們位於何處"
+    "start": 53.04,
+    "end": 54.43,
+    "en": "Ah, Kevin Gomez.",
+    "zh": "啊，凱文·戈麥斯。"
   },
   {
     "id": "seg-13",
-    "start": 82.32,
-    "end": 90.32,
-    "en": "all of that tracking is done from the ground and through other satellite resources that we have they have a whole unit that",
-    "zh": "所有這些追蹤都是從地面和透過我們擁有的其他衛星資源完成的，他們有一個完整的單元"
+    "start": 54.43,
+    "end": 56.93,
+    "en": "Age limit for space travel?",
+    "zh": "太空旅行有年齡限制嗎？"
   },
   {
     "id": "seg-14",
-    "start": 90.32,
-    "end": 96.48,
-    "en": "tracks debris in space for us and then communicates with nasa about it one of my greatest memories",
-    "zh": "為我們追蹤太空中的碎片，然後與美國太空總署溝通這是我最美好的回憶之一"
+    "start": 56.93,
+    "end": 61.2,
+    "en": "I hope not, because I'd really like to go back.",
+    "zh": "我希望不會，因為我真的很想回去。"
   },
   {
     "id": "seg-15",
-    "start": 96.48,
-    "end": 103.76,
-    "en": "of things that i really remember is being at the window it was nighttime outside and watching this",
-    "zh": "我真正記得的事情就是在外面的夜晚，在窗邊觀看這個"
+    "start": 61.2,
+    "end": 63.29,
+    "en": "There really isn't one set.",
+    "zh": "確實沒有一套。"
   },
   {
     "id": "seg-16",
-    "start": 103.76,
-    "end": 109.44,
-    "en": "streak of light go below me and floating down to the other end of the station and asking my crewmates hey what you know i",
-    "zh": "一道光從我下面飄過，飄到太空站的另一端，問我的船員，嘿，你知道什麼？"
+    "start": 63.29,
+    "end": 75.68,
+    "en": "I think that the criteria is associated more with your education, with the career and work you've done, and also from, you know, just a medical and psychological evaluation.",
+    "zh": "我認為這個標準與你的教育、你所做的職業和工作有關，也與你所知道的醫學和心理評估有關。"
   },
   {
     "id": "seg-17",
-    "start": 109.44,
-    "end": 113.68,
-    "en": "just saw this oh yeah that's just you know a micro meteorite you know probably entering the",
-    "zh": "剛剛看到這個，哦，是的，這就是你知道的微型隕石，你知道它可能正在進入"
+    "start": 75.68,
+    "end": 78.64,
+    "en": "How can we detect and track space debris?",
+    "zh": "我們如何探測和追蹤太空碎片？"
   },
   {
     "id": "seg-18",
-    "start": 113.68,
-    "end": 118.48,
-    "en": "atmosphere or a piece of debris entering the atmosphere i'm like like a shooting star is basically what",
-    "zh": "大氣層或進入大氣層的碎片我就像流星基本上是什麼"
+    "start": 78.64,
+    "end": 82.32,
+    "en": "Which sensors were used, and where are they located?",
+    "zh": "使用了哪些感測器，它們位於哪裡？"
   },
   {
     "id": "seg-19",
-    "start": 118.48,
-    "end": 126.32,
-    "en": "they told me and i remember floating there and thinking wow that was really beautiful and then i also remember thinking man",
-    "zh": "他們告訴我，我記得漂浮在那裡，心想哇，那真的很漂亮，然後我也記得我在想，夥計"
+    "start": 82.32,
+    "end": 88.51,
+    "en": "All of that tracking is done from the ground and through other satellite resources that we have.",
+    "zh": "所有這些追蹤都是從地面和我們擁有的其他衛星資源完成的。"
   },
   {
     "id": "seg-20",
-    "start": 126.32,
-    "end": 130.96,
-    "en": "i'm really glad i saw that because that means it didn't hit my spaceship and that's a really good thing i don't want",
-    "zh": "我真的很高興我看到了這一點，因為這意味著它沒有擊中我的太空船，這是我不想要的好事"
+    "start": 88.51,
+    "end": 94.74,
+    "en": "They have a whole unit that tracks debris in space for us and then communicates with NASA about it.",
+    "zh": "他們有一整套設備可以為我們追蹤太空中的碎片，然後與美國太空總署就此事進行溝通。"
   },
   {
     "id": "seg-21",
-    "start": 130.96,
-    "end": 136.96,
-    "en": "that hitting position adam asks what is the coordinate system used in orbits",
-    "zh": "亚当击中位置询问轨道中使用的坐标系是什么"
+    "start": 94.74,
+    "end": 103.7,
+    "en": "One of my greatest memories of things that I really remember is being at the window, it was nighttime outside, and watching this streak of light go below me.",
+    "zh": "我真正記得的最偉大的記憶之一就是在窗前，外面是夜晚，看著這道光從我下面消失。"
   },
   {
     "id": "seg-22",
-    "start": 136.96,
-    "end": 144.08,
-    "en": "and is it the same as non-orbit journeys such as that to the moon and mars this you know this is a really great question",
-    "zh": "它与非轨道旅行（例如前往月球和火星）相同吗？你知道這是一個非常好的問題"
+    "start": 103.7,
+    "end": 110.09,
+    "en": "And floating down to the other end of the station and asking my crewmates, hey, what, you know, I just saw this.",
+    "zh": "然後飄到太空站的另一端，問我的船員，嘿，什麼，你知道，我剛剛看到了這個。"
   },
   {
     "id": "seg-23",
-    "start": 144.08,
-    "end": 151.12,
-    "en": "on the space station for instance we're flying around the earth you can see this model here and the way we fly you can see this",
-    "zh": "例如，在空间站上，我们绕地球飞行，您可以在这里看到这个模型，以及我们飞行的方式，您可以看到这个"
+    "start": 110.09,
+    "end": 116.26,
+    "en": "Oh yeah, that's just, you know, a micro meteorite, you know, probably entering the atmosphere, or a piece of debris entering the atmosphere.",
+    "zh": "哦，是的，那隻是，你知道，一顆微型隕石，你知道，可能進入大氣層，或一塊進入大氣層的碎片。"
   },
   {
     "id": "seg-24",
-    "start": 151.12,
-    "end": 156.88,
-    "en": "little space station at the end so this whole space station this is like forward the whole space station is",
-    "zh": "最後的小太空站所以整個太空站就像向前整個太空站一樣"
+    "start": 116.26,
+    "end": 119.3,
+    "en": "I'm like, like a shooting star, is basically what they told me.",
+    "zh": "我就像一顆流星，基本上就是他們告訴我的。"
   },
   {
     "id": "seg-25",
-    "start": 156.88,
-    "end": 164.88,
-    "en": "moving around the earth with that point pointing forward the whole time and we have a coordinate system associated with that to",
-    "zh": "圍繞地球移動，該點始終指向前方，我們有一個與之相關的坐標系"
+    "start": 119.3,
+    "end": 123.92,
+    "en": "And I remember floating there and thinking, wow, that was really beautiful.",
+    "zh": "我記得漂浮在那裡並想，哇，那真的很美。"
   },
   {
     "id": "seg-26",
-    "start": 164.88,
-    "end": 172.16,
-    "en": "you know let us know locations and how the station is moving you can apply the same one that we use with the space",
-    "zh": "您知道，請告訴我們位置以及太空站的移動方式，您可以應用我們在該空間中使用的相同方法"
+    "start": 123.92,
+    "end": 130.44,
+    "en": "And then I also remember thinking, man, I'm really glad I saw that, because that means it didn't hit my spaceship, and that's a really good thing.",
+    "zh": "然後我還記得我在想，夥計，我真的很高興我看到了這一點，因為這意味著它沒有擊中我的太空船，這真是一件好事。"
   },
   {
     "id": "seg-27",
-    "start": 172.16,
-    "end": 179.76,
-    "en": "station flying around the earth to fly other like non-orbit journeys it can work for you there's also specialized coordinate",
-    "zh": "環繞地球飛行的太空站以進行其他類似的非軌道旅行，它可以為您服務，還有專門的座標"
+    "start": 130.44,
+    "end": 132.67,
+    "en": "I don't want that hitting position.",
+    "zh": "我不要那個擊球位置。"
   },
   {
     "id": "seg-28",
-    "start": 179.76,
-    "end": 187.36,
-    "en": "systems all different kinds of them sam anderson do you think eating a large messy sandwich should be harder or easier in space",
-    "zh": "各种不同类型的系统萨姆·安德森你认为在太空中吃一个又大又乱的三明治应该更难还是更容易"
+    "start": 132.67,
+    "end": 141.37,
+    "en": "Adam asks, what is the coordinate system used in orbits, and is it the same as non-orbit journeys, such as that to the Moon and Mars?",
+    "zh": "Adam 問，軌道上使用的座標係是什麼？它與非軌道旅行（例如前往月球和火星）相同嗎？"
   },
   {
     "id": "seg-29",
-    "start": 187.36,
-    "end": 193.2,
-    "en": "i don't know that would be harder or easier but it probably would be messier things tend to float around so if you",
-    "zh": "我不知道這會更難或更容易，但可能會更混亂，事情往往會漂浮在周圍，所以如果你"
+    "start": 141.37,
+    "end": 144.08,
+    "en": "This, you know, this is a really great question.",
+    "zh": "你知道，這是一個非常好的問題。"
   },
   {
     "id": "seg-30",
-    "start": 193.2,
-    "end": 196.72,
-    "en": "let go of your sandwich it's probably going to come apart and the bread will float and the",
-    "zh": "放开你的三明治，它可能会散开，面包会漂浮起来，"
+    "start": 144.08,
+    "end": 147.6,
+    "en": "On the space station, for instance, we're flying around the Earth.",
+    "zh": "例如，在太空站上，我們正​​在繞著地球飛行。"
   },
   {
     "id": "seg-31",
-    "start": 196.72,
-    "end": 204.08,
-    "en": "stuff inside will float around of course we do silly astronaut tricks with food and drink all the time van slater how long",
-    "zh": "裡面的東西會漂浮在周圍當然我們總是用食物和飲料做愚蠢的宇航員特技范斯萊特多久"
+    "start": 147.6,
+    "end": 152.83,
+    "en": "You can see this model here, and the way we fly, you can see this little space station at the end.",
+    "zh": "你可以在這裡看到這個模型，以及我們飛行的方式，你可以在最後看到這個小太空站。"
   },
   {
     "id": "seg-32",
-    "start": 204.08,
-    "end": 210.4,
-    "en": "does it take to get to the moon and how fast can you go in space now this is a really great question you know it",
-    "zh": "到達月球需要多長時間？現在在太空中能走多快，這是一個非常好的問題，你知道嗎"
+    "start": 152.83,
+    "end": 155.44,
+    "en": "So this whole space station, this is like forward.",
+    "zh": "所以這整個太空站，就像前進一樣。"
   },
   {
     "id": "seg-33",
-    "start": 210.4,
-    "end": 216.72,
-    "en": "it takes about two days to get to the moon the way we fly to the moon so we launch off the earth we get going",
-    "zh": "到达月球大约需要两天时间，就像我们飞往月球的方式一样，所以我们从地球发射升空，我们就出发了"
+    "start": 155.44,
+    "end": 161.38,
+    "en": "The whole space station is moving around the Earth with that point pointing forward the whole time.",
+    "zh": "整個太空站繞著地球運行，該點始終指向前方。"
   },
   {
     "id": "seg-34",
-    "start": 216.72,
-    "end": 223.6,
-    "en": "really fast and we circle the earth and we do this what they call slingshot method of then accelerating ourselves toward",
-    "zh": "速度非常快，我们绕地球一圈，我们用他们所说的弹弓方法，然后加速我们自己"
+    "start": 161.38,
+    "end": 168.74,
+    "en": "And we have a coordinate system associated with that to, you know, let us know locations and how the station is moving.",
+    "zh": "我們有一個與之相關的座標系，讓我們知道太空站的位置以及移動方式。"
   },
   {
     "id": "seg-35",
-    "start": 223.6,
-    "end": 229.28,
-    "en": "toward and then around the moon that's all really cool orbital mechanics that goes on there and it's really",
-    "zh": "朝著月球然後繞月球運行，這些都是非常酷的軌道力學，而且真的很酷"
+    "start": 168.74,
+    "end": 176.36,
+    "en": "You can apply the same one that we use with the space station flying around the Earth to fly other, like, non-orbit journeys.",
+    "zh": "您可以應用我們在繞地球飛行的太空站中使用的相同方法來進行其他飛行，例如非軌道旅行。"
   },
   {
     "id": "seg-36",
-    "start": 229.28,
-    "end": 236.72,
-    "en": "neat to me how we can use the gravity and spin of our own planet to accelerate a spaceship off into space",
-    "zh": "對我來說很巧妙的是我們如何利用我們自己星球的重力和自轉來加速太空船進入太空"
+    "start": 176.36,
+    "end": 177.57,
+    "en": "It can work for you.",
+    "zh": "它可以為你工作。"
   },
   {
     "id": "seg-37",
-    "start": 236.72,
-    "end": 244.96,
-    "en": "on the space shuttle we traveled at 17 500 miles an hour the guys that went to the moon about 24 000 miles an hour",
-    "zh": "在航天飞机上，我们以每小时 17 500 英里的速度飞行，而飞往月球的人则以每小时 24 000 英里的速度飞行"
+    "start": 177.57,
+    "end": 182.67,
+    "en": "There's also specialized coordinate systems, all different kinds of them. Sam Anderson.",
+    "zh": "還有各種不同類型的專門座標系。山姆·安德森."
   },
   {
     "id": "seg-38",
-    "start": 244.96,
-    "end": 251.52,
-    "en": "hen basert what do you do if you're an astronaut and you experience serious health problem while in space",
-    "zh": "母雞巴塞特如果你是太空人並且在太空中遇到嚴重的健康問題你會怎麼做"
+    "start": 182.67,
+    "end": 187.36,
+    "en": "Do you think eating a large, messy sandwich should be harder or easier in space?",
+    "zh": "你認為在太空中吃一個又大又亂的三明治應該更難還是更容易？"
   },
   {
     "id": "seg-39",
-    "start": 251.52,
-    "end": 257.92,
-    "en": "well hopefully your crewmates will be able to take care of you a number of us trained to be medical officers on board a mission",
-    "zh": "希望你的船員能夠照顧你，我們中的一些人接受過任務醫療官培訓"
+    "start": 187.36,
+    "end": 191.27,
+    "en": "I don't know that would be harder or easier, but it probably would be messier.",
+    "zh": "我不知道這會更難還是更容易，但可能會更混亂。"
   },
   {
     "id": "seg-40",
-    "start": 257.92,
-    "end": 264.8,
-    "en": "and we have probably any supply you could possibly need to take care of anything and we are in constant communication",
-    "zh": "我們可能有您可能需要處理的任何供應，並且我們一直保持溝通"
+    "start": 191.27,
+    "end": 198.57,
+    "en": "Things tend to float around, so if you let go of your sandwich, it's probably going to come apart, and the bread will float, and the stuff inside will float around.",
+    "zh": "東西往往會漂浮起來，所以如果你放開三明治，它可能會散開，麵包會漂浮起來，裡面的東西也會漂浮起來。"
   },
   {
     "id": "seg-41",
-    "start": 264.8,
-    "end": 272.08,
-    "en": "with our medical team on the ground worst case if we needed to get somebody home we could we could do that in our rescue vehicle",
-    "zh": "我們的醫療團隊在現場，最糟糕的情況是，如果我們需要送某人回家，我們可以用救援車來完成"
+    "start": 198.57,
+    "end": 203.54,
+    "en": "Of course, we do silly astronaut tricks with food and drink all the time. Van Slater.",
+    "zh": "當然，我們總是用食物和飲料來表演愚蠢的太空人把戲。範·斯萊特."
   },
   {
     "id": "seg-42",
-    "start": 272.08,
-    "end": 277.28,
-    "en": "or the soyuz spacecraft i never received any training about what to do if somebody dies in space i guess",
-    "zh": "或者聯盟號飛船我從來沒有接受過任何關於如果有人在太空中死亡該怎麼辦的培訓我猜"
+    "start": 203.54,
+    "end": 207.72,
+    "en": "How long does it take to get to the Moon, and how fast can you go in space?",
+    "zh": "到達月球需要多長時間？在太空中能走多快？"
   },
   {
     "id": "seg-43",
-    "start": 277.28,
-    "end": 283.36,
-    "en": "you deal with that real time but we can always get somebody home if we have to all right from jesus what",
-    "zh": "你要即時處理這個問題，但如果我們必須從耶穌那裡得到什麼，我們總可以讓某人回家"
+    "start": 207.72,
+    "end": 209.73,
+    "en": "Now, this is a really great question.",
+    "zh": "現在，這是一個非常好的問題。"
   },
   {
     "id": "seg-44",
-    "start": 283.36,
-    "end": 289.6,
-    "en": "happens to astronauts when they come back from space do they have any health problems or things they have to greatly readjust to",
-    "zh": "太空人從太空回來時會遇到什麼情況，他們是否有任何健康問題或需要大力調整適應的事情"
+    "start": 209.73,
+    "end": 214.42,
+    "en": "You know, it, it takes about two days to get to the Moon, the way we fly to the Moon.",
+    "zh": "你知道，它大約需要兩天才能到達月球，就像我們飛向月球的方式一樣。"
   },
   {
     "id": "seg-45",
-    "start": 289.6,
-    "end": 296.64,
-    "en": "well the main thing that you greatly have to readjust to is gravity your body just i think forgets at first what",
-    "zh": "好吧，你必須重新調整的主要事情是你的身體的重力，我認為一開始會忘記什麼"
+    "start": 214.42,
+    "end": 225.28,
+    "en": "So we launch off the Earth, we get going really fast, and we circle the Earth, and we do this what they call slingshot method of then accelerating ourselves toward, toward and then around the Moon.",
+    "zh": "因此，我們從地球發射升空，我們的速度非常快，我們繞著地球飛行，我們採用他們所謂的彈弓方法，然後加速我們向月球前進，然後繞著月球飛行。"
   },
   {
     "id": "seg-46",
-    "start": 296.64,
-    "end": 303.2,
-    "en": "being in this load of gravity is like and so you feel really really heavy there are other things that go on with our bodies that",
-    "zh": "處於這種重力狀態就像，所以你感覺真的很重，還有其他一些事情與我們的身體有關"
+    "start": 225.28,
+    "end": 228.44,
+    "en": "That's all really cool orbital mechanics that goes on there.",
+    "zh": "這就是那裡發生的所有非常酷的軌道力學。"
   },
   {
     "id": "seg-47",
-    "start": 303.2,
-    "end": 310.48,
-    "en": "we try to um counteract while we're in space so that we're healthy when we get home like your you know bones and muscles really",
-    "zh": "我們在太空中時會嘗試進行抵消，這樣當我們回到家時我們就會像你一樣健康，你真的知道骨骼和肌肉"
+    "start": 228.44,
+    "end": 236.72,
+    "en": "And it's really neat to me how we can use the gravity and spin of our own planet to accelerate a spaceship off into space.",
+    "zh": "對我來說，如何利用我們自己星球的重力和自轉來加速太空船進入太空真是太棒了。"
   },
   {
     "id": "seg-48",
-    "start": 310.48,
-    "end": 317.6,
-    "en": "starting to you know go away because you don't need them when you're working in space so we exercise a couple hours a day up there",
-    "zh": "開始你知道走開，因為當你在太空工作時不需要它們，所以我們每天在那裡鍛煉幾個小時"
+    "start": 236.72,
+    "end": 240.8,
+    "en": "On the space shuttle, we traveled at 17 500 miles an hour.",
+    "zh": "我們乘坐太空梭的速度為每小時 17 500 英里。"
   },
   {
     "id": "seg-49",
-    "start": 317.6,
-    "end": 323.52,
-    "en": "to try to stay in shape so when we come home we're we're feeling good and there are things that we really",
-    "zh": "努力保持體形，這樣當我們回家時我們感覺很好，並且有些事情我們真的"
+    "start": 240.8,
+    "end": 245.64,
+    "en": "The guys that went to the Moon, about 24 000 miles an hour. Hen Basert.",
+    "zh": "那些去月球的人，時速大約是 24000 英里。母雞雞塞特."
   },
   {
     "id": "seg-50",
-    "start": 323.52,
-    "end": 329.76,
-    "en": "don't quite understand yet about the way radiation affects us and also you know we're seeing things",
-    "zh": "還不太了解輻射如何影響我們，而且你知道我們正在看到一些東西"
+    "start": 245.64,
+    "end": 251.52,
+    "en": "What do you do if you're an astronaut and you experience serious health problem while in space?",
+    "zh": "如果您是太空人並且在太空中遇到嚴重的健康問題，您會怎麼做？"
   },
   {
     "id": "seg-51",
-    "start": 329.76,
-    "end": 335.04,
-    "en": "with people's eyes where vision is changing and we think it's because of this pressure that you get on the back",
-    "zh": "人們的眼睛的視力正在發生變化，我們認為這是因為你背部受到的壓力"
+    "start": 251.52,
+    "end": 254.67,
+    "en": "Well, hopefully your crewmates will be able to take care of you.",
+    "zh": "好吧，希望你的船員能夠照顧你。"
   },
   {
     "id": "seg-52",
-    "start": 335.04,
-    "end": 341.04,
-    "en": "of your eye but we're really trying to figure that out too the question is how can i be hired in nasa and what is it like",
-    "zh": "你的眼睛，但我們真的想弄清楚這一點，問題是我如何被美國宇航局僱用以及它是什麼樣的"
+    "start": 254.67,
+    "end": 266.83,
+    "en": "A number of us trained to be medical officers on board a mission, and we have probably any supply you could possibly need to take care of anything, and we are in constant communication with our medical team on the ground.",
+    "zh": "我們中的許多人都接受過執行任務的醫療官員的培訓，我們可能擁有您可能需要處理的任何物資，並且我們與當地的醫療團隊保持持續的溝通。"
   },
   {
     "id": "seg-53",
-    "start": 341.04,
-    "end": 349.04,
-    "en": "i strongly encourage you to apply for a job at nasa working at nasa was absolutely it's the best job i could",
-    "zh": "我強烈鼓勵你申請美國宇航局的工作，在美國宇航局工作絕對是我能做的最好的工作"
+    "start": 266.83,
+    "end": 273.27,
+    "en": "Worst case, if we needed to get somebody home, we could, we could do that in our rescue vehicle or the Soyuz spacecraft.",
+    "zh": "最糟糕的情況是，如果我們需要讓某人回家，我們可以，我們可以用我們的救援車或聯盟號太空船來做到這一點。"
   },
   {
     "id": "seg-54",
-    "start": 349.04,
-    "end": 354.8,
-    "en": "think of i started out at the kennedy space center working on the shuttle program and helping getting the space shuttles",
-    "zh": "想想我開始在甘迺迪太空中心從事太空梭計劃並幫助獲得太空梭"
+    "start": 273.27,
+    "end": 276.88,
+    "en": "I never received any training about what to do if somebody dies in space.",
+    "zh": "我從未接受過任何關於如果有人在太空中死亡該怎麼辦的培訓。"
   },
   {
     "id": "seg-55",
-    "start": 354.8,
-    "end": 361.6,
-    "en": "ready to fly for for crews and in that one job i got to move around kennedy space center",
-    "zh": "準備好為機組人員飛行，在這項工作中我必須在甘迺迪太空中心周圍走動"
+    "start": 276.88,
+    "end": 278.96,
+    "en": "I guess you deal with that real time.",
+    "zh": "我猜你是即時處理的。"
   },
   {
     "id": "seg-56",
-    "start": 361.6,
-    "end": 367.28,
-    "en": "and work in the launch control center and then move and work in the orbiter processing facility which",
-    "zh": "在發射控制中心工作，然後在軌道器處理設施中移動和工作"
+    "start": 278.96,
+    "end": 281.85,
+    "en": "But we can always get somebody home if we have to.",
+    "zh": "但如果有必要的話，我們總是能送人回家。"
   },
   {
     "id": "seg-57",
-    "start": 367.28,
-    "end": 372.16,
-    "en": "was like this big hanger where the orbiter came back in and you got it the vehicle ready to fly again",
-    "zh": "就像這個大吊架，軌道飛行器回來了，你就可以讓飛行器準備好再次飛行"
+    "start": 281.85,
+    "end": 283.07,
+    "en": "All right, from Jesus.",
+    "zh": "好吧，來自耶穌。"
   },
   {
     "id": "seg-58",
-    "start": 372.16,
-    "end": 379.04,
-    "en": "and so through that one job with nasa i got to see all aspects of how we get spaceships ready to fly and then before",
-    "zh": "因此，透過在美國宇航局的一項工作，我了解了我們如何讓太空船做好飛行準備的各個方面，然後在此之前"
+    "start": 283.07,
+    "end": 285.92,
+    "en": "What happens to astronauts when they come back from space?",
+    "zh": "太空人從太空回來後會發生什麼事？"
   },
   {
     "id": "seg-59",
-    "start": 379.04,
-    "end": 384.16,
-    "en": "becoming an astronaut i moved out to the johnson space center in houston and for two years i got to work",
-    "zh": "成為太空人後，我搬到了休士頓的約翰遜航天中心，並在那裡工作了兩年"
+    "start": 285.92,
+    "end": 289.6,
+    "en": "Do they have any health problems or things they have to greatly readjust to?",
+    "zh": "他們是否有任何健康問題或需要大力調整的事情？"
   },
   {
     "id": "seg-60",
-    "start": 384.16,
-    "end": 390.8,
-    "en": "on the shuttle training aircraft which was this modified corporate jet that we used to basically dive at the",
-    "zh": "在太空梭訓練機上，這是一架經過改裝的公務機，我們過去基本上都是在"
+    "start": 289.6,
+    "end": 293.84,
+    "en": "Well, the main thing that you greatly have to readjust to is gravity.",
+    "zh": "嗯，你必須重新適應的主要事情是重力。"
   },
   {
     "id": "seg-61",
-    "start": 390.8,
-    "end": 396.72,
-    "en": "runway and train astronauts how to land the space shuttle and in doing that job i got to wear this really cool helmet",
-    "zh": "跑道和訓練太空人如何降落太空梭，在做這項工作時我必須戴上這個非常酷的頭盔"
+    "start": 293.84,
+    "end": 300.4,
+    "en": "Your body just, I think, forgets at first what being in this load of gravity is like, and so you feel really, really heavy.",
+    "zh": "我認為，你的身體一開始會忘記處於這種重力狀態下是什麼樣子，所以你會感覺非常非常沉重。"
   },
   {
     "id": "seg-62",
-    "start": 396.72,
-    "end": 404.8,
-    "en": "in the t-38 trainer jets and in the shuttle training aircraft as we flew and trained astronauts and then applied",
-    "zh": "在 t-38 教練機和太空梭教練機中，我們飛行並訓練太空人，然後應用"
+    "start": 300.4,
+    "end": 307.03,
+    "en": "There are other things that go on with our bodies that we try to, um, counteract while we're in space so that we're healthy.",
+    "zh": "當我們在太空中時，我們的身體還會發生其他一些事情，我們試圖抵消這些事情，以便我們保持健康。"
   },
   {
     "id": "seg-63",
-    "start": 404.8,
-    "end": 411.12,
-    "en": "to be an astronaut and was selected and for 15 years i worked in the astronaut office and had the opportunity to fly in",
-    "zh": "成為太空人並被選中，我在太空人辦公室工作了 15 年，並有機會飛入太空"
+    "start": 307.03,
+    "end": 315.15,
+    "en": "When we get home, like your, you know, bones and muscles really starting to, you know, go away because you don't need them when you're working in space.",
+    "zh": "當我們回到家時，就像你的，你知道的，骨骼和肌肉真的開始消失，因為當你在太空工作時不需要它們。"
   },
   {
     "id": "seg-64",
-    "start": 411.12,
-    "end": 417.92,
-    "en": "space twice and spend over three months living and working on the space station everything about it is ultimately about",
-    "zh": "兩次太空旅行並在太空站上生活和工作了三個多月，關於它的一切最終都是關於"
+    "start": 315.15,
+    "end": 321.51,
+    "en": "So we exercise a couple hours a day up there to try to stay in shape, so when we come home, we're, we're feeling good.",
+    "zh": "所以我們每天在那裡鍛煉幾個小時，試圖保持體形，所以當我們回家時，我們感覺很好。"
   },
   {
     "id": "seg-65",
-    "start": 417.92,
-    "end": 424.24,
-    "en": "improving life on earth and i think there's no better place to work than one where you know you're doing some kind of greater good",
-    "zh": "改善地球上的生活，我認為沒有比你知道自己正在做某種更大的好事的地方更好的工作場所了"
+    "start": 321.51,
+    "end": 326.77,
+    "en": "And there are things that we really don't quite understand yet about the way radiation affects us.",
+    "zh": "關於輻射影響我們的方式，我們還不太了解。"
   },
   {
     "id": "seg-66",
-    "start": 424.24,
-    "end": 432.08,
-    "en": "work for not just yourself and your family but for everybody that we share this planet with so highly recommend it how often",
-    "zh": "不僅為自己和您的家人工作，而且為我們共享這個星球的每個人工作，因此強烈建議您經常這樣做"
+    "start": 326.77,
+    "end": 335.63,
+    "en": "And also, you know, we're seeing things with people's eyes where vision is changing, and we think it's because of this pressure that you get on the back of your eye.",
+    "zh": "而且，你知道，我們用人們的眼睛看東西，視力正在發生變化，我們認為這是因為你的眼睛後面受到了這種壓力。"
   },
   {
     "id": "seg-67",
-    "start": 432.08,
-    "end": 439.36,
-    "en": "are additional supplies sent up to aid the iss okay pretty regularly actually and",
-    "zh": "實際上，定期發送額外的物資來援助國際太空站是否還好？"
+    "start": 335.63,
+    "end": 337.94,
+    "en": "But we're really trying to figure that out too.",
+    "zh": "但我們也確實在努力解決這個問題。"
   },
   {
     "id": "seg-68",
-    "start": 439.36,
-    "end": 445.76,
-    "en": "we do that with a number of different of cargo ships that get sent to the station i would say it's once every couple",
-    "zh": "我們用許多不同的貨船來做到這一點，這些貨船被送到太空站我想說這是每對夫婦一次"
+    "start": 337.94,
+    "end": 341.04,
+    "en": "The question is, how can I be hired in NASA, and what is it like?",
+    "zh": "問題是，我怎麼能被 NASA 聘用，那是什麼樣的呢？"
   },
   {
     "id": "seg-69",
-    "start": 445.76,
-    "end": 452.64,
-    "en": "months that we're sending things we've got two u.s vehicles that we use to get supplies to the space station",
-    "zh": "在我們發送物資的幾個月裡，我們有兩輛美國車輛，我們用它們來向太空站運送物資"
+    "start": 341.04,
+    "end": 344.86,
+    "en": "I strongly encourage you to apply for a job at NASA.",
+    "zh": "我強烈鼓勵您申請 NASA 的工作。"
   },
   {
     "id": "seg-70",
-    "start": 452.64,
-    "end": 459.6,
-    "en": "one of them can actually bring things home too we have a japanese cargo vehicle and",
-    "zh": "其中一個實際上也可以帶東西回家，我們有一輛日本貨車，"
+    "start": 344.86,
+    "end": 349.47,
+    "en": "Working at NASA was absolutely, it's the best job I could think of.",
+    "zh": "在 NASA 工作絕對是我能想到的最好的工作。"
   },
   {
     "id": "seg-71",
-    "start": 459.6,
-    "end": 465.84,
-    "en": "a russian cargo vehicle so there's pretty regular resupply going on the five space programs that are",
-    "zh": "俄羅斯貨運車輛，因此五個太空計畫的補給非常定期"
+    "start": 349.47,
+    "end": 356.86,
+    "en": "I started out at the Kennedy Space Center, working on the shuttle program and helping getting the space shuttles ready to fly for, for crews.",
+    "zh": "我從甘迺迪太空中心開始，從事太空梭計畫並幫助太空梭為機組人員做好飛行準備。"
   },
   {
     "id": "seg-72",
-    "start": 465.84,
-    "end": 474.16,
-    "en": "involved with the international space station are the u.s through nasa the russian space agency the japanese space agency",
-    "zh": "參與國際太空站的有美國太空總署、俄羅斯太空總署、日本太空總署"
+    "start": 356.86,
+    "end": 365.93,
+    "en": "And in that one job, I got to move around Kennedy Space Center and work in the Launch Control Center, and then move and work in the Orbiter Processing Facility.",
+    "zh": "在這份工作中，我必須在甘迺迪太空中心周圍走動，在發射控制中心工作，然後在軌道飛行器處理設施中工作。"
   },
   {
     "id": "seg-73",
-    "start": 474.16,
-    "end": 481.04,
-    "en": "canadian and european it's really great because we have this international partnership we share food we share supplies we",
-    "zh": "加拿大和歐洲，這真的很棒，因為我們有這種國際夥伴關係，我們分享食物，我們分享物資，我們"
+    "start": 365.93,
+    "end": 372.16,
+    "en": "Which was like this big hanger where the orbiter came back in and you got it, the vehicle, ready to fly again.",
+    "zh": "就像這個大吊架一樣，軌道器回來了，你得到了它，飛行器，準備再次飛行。"
   },
   {
     "id": "seg-74",
-    "start": 481.04,
-    "end": 486.96,
-    "en": "distribute that across the station as necessary and the russians can fly things on the u.s vehicles",
-    "zh": "必要時將其分發到整個太空站，俄羅斯人可以在美國車輛上飛行"
+    "start": 372.16,
+    "end": 378.1,
+    "en": "And so through that one job with NASA, I got to see all aspects of how we get spaceships ready to fly.",
+    "zh": "因此，透過在 NASA 的這份工作，我了解了我們如何讓太空船做好飛行準備的各個方面。"
   },
   {
     "id": "seg-75",
-    "start": 486.96,
-    "end": 492.56,
-    "en": "and the same is true for all the other countries as well this is from danny skarka and he",
-    "zh": "對於所有其他國家也是如此，這是來自丹尼·斯卡卡和他的"
+    "start": 378.1,
+    "end": 386.52,
+    "en": "And then before becoming an astronaut, I moved out to the Johnson Space Center in Houston, and for two years, I got to work on the Shuttle Training Aircraft.",
+    "zh": "在成為太空人之前，我搬到了休士頓的約翰遜太空中心，在太空梭訓練機上工作了兩年。"
   },
   {
     "id": "seg-76",
-    "start": 492.56,
-    "end": 499.12,
-    "en": "asks what will power sls once the old shuttle engines are used up that is an",
-    "zh": "詢問一旦舊太空梭引擎用完，將為 SL 提供動力"
+    "start": 386.52,
+    "end": 393.71,
+    "en": "Which was this modified corporate jet that we used to basically dive at the runway and train astronauts how to land the space shuttle.",
+    "zh": "這就是我們用來在跑道上潛水並訓練太空人如何降落太空梭的改裝公務機。"
   },
   {
     "id": "seg-77",
-    "start": 499.12,
-    "end": 506.4,
-    "en": "excellent question you know sadly the way sls is being developed those engines wouldn't be reused so i think that right now",
-    "zh": "這是一個很好的問題，遺憾的是你知道 sls 的開發方式，這些引擎不會被重複使用，所以我認為現在"
+    "start": 393.71,
+    "end": 403.58,
+    "en": "And in doing that job, I got to wear this really cool helmet in the T-38 trainer jets and in the Shuttle Training Aircraft as we flew and trained astronauts.",
+    "zh": "在完成這項工作時，當我們飛行和訓練太空人時，我必須在 T-38 教練機和太空梭訓練機中佩戴這款非常酷的頭盔。"
   },
   {
     "id": "seg-78",
-    "start": 506.4,
-    "end": 512,
-    "en": "they're looking at how do they build more of them and the amount of time that we'll have between",
-    "zh": "他們正在考慮如何建造更多這樣的飛機以及我們之間的時間"
+    "start": 403.58,
+    "end": 415.65,
+    "en": "And then applied to be an astronaut and was selected, and for 15 years, I worked in the Astronaut Office and had the opportunity to fly in space twice and spend over three months living and working on the space station.",
+    "zh": "然後申請成為太空人並被選中，在太空人辦公室工作了15年，有機會兩次飛上太空，並在太空站生活和工作了三個多月。"
   },
   {
     "id": "seg-79",
-    "start": 512,
-    "end": 519.28,
-    "en": "sls missions i think they'll they'll have the time to build new engines to power sls and hopefully we'll have",
-    "zh": "sls任務我認為他們會有時間建造新的引擎來為sls提供動力，希望我們能夠"
+    "start": 415.65,
+    "end": 419.08,
+    "en": "Everything about it is ultimately about improving life on Earth.",
+    "zh": "它的一切最終都是為了改善地球上的生活。"
   },
   {
     "id": "seg-80",
-    "start": 519.28,
-    "end": 524.8,
-    "en": "new kinds of propulsion coming along as well michael marino wondering if the astronauts on the",
-    "zh": "新的推進方式也隨之而來，邁克爾馬裡諾想知道太空人是否"
+    "start": 419.08,
+    "end": 430.01,
+    "en": "And I think there's no better place to work than one where, you know, you're doing some kind of greater good work for not just yourself and your family, but for everybody that we share this planet with.",
+    "zh": "我認為沒有比這裡更好的工作場所了，你知道，你不僅為你自己和你的家人，而且為我們共同生活在這個星球上的每個人做一些更偉大的好事。"
   },
   {
     "id": "seg-81",
-    "start": 524.8,
-    "end": 533.04,
-    "en": "international space station ever get bored i hope not i was never bored in space there's the window to look out see earth",
-    "zh": "國際太空站永遠不會感到無聊，我希望不會，我在太空中從來沒有感到無聊，有一個窗戶可以向外看地球"
+    "start": 430.01,
+    "end": 431.45,
+    "en": "So highly recommend it.",
+    "zh": "所以強烈推薦它。"
   },
   {
     "id": "seg-82",
-    "start": 533.04,
-    "end": 539.76,
-    "en": "below you sharing stories with your crewmates floating around flying and you can even bring things that you",
-    "zh": "在下面，您可以與漂浮在空中的機組人員分享故事，您甚至可以帶上您想要的東西"
+    "start": 431.45,
+    "end": 436.25,
+    "en": "How often are additional supplies sent up to aid the ISS?",
+    "zh": "多久發送一次額外物資來援助國際太空站？"
   },
   {
     "id": "seg-83",
-    "start": 539.76,
-    "end": 545.68,
-    "en": "enjoy doing on earth i had the chance to paint while i was in space my crewmates played music in space",
-    "zh": "享受在地球上做的事我在太空時有機會畫畫我的船員在太空中演奏音樂"
+    "start": 436.25,
+    "end": 439,
+    "en": "Okay, pretty regularly, actually.",
+    "zh": "好吧，實際上很經常。"
   },
   {
     "id": "seg-84",
-    "start": 545.68,
-    "end": 551.84,
-    "en": "this is not a place where you get bored when a ship blows up in space where do the pieces go do they just",
-    "zh": "當一艘船在太空中爆炸時，這不是一個讓你感到無聊的地方，碎片去了哪裡？"
+    "start": 439,
+    "end": 443.85,
+    "en": "And we do that with a number of different of cargo ships that get sent to the station.",
+    "zh": "我們用許多發送到太空站的不同貨船來做到這一點。"
   },
   {
     "id": "seg-85",
-    "start": 551.84,
-    "end": 558,
-    "en": "float around in the abyss forever and ever well some of them might i suppose depending on how fast they went",
-    "zh": "我認為其中一些可能會永遠漂浮在深淵中，這取決於它們移動的速度"
+    "start": 443.85,
+    "end": 447.84,
+    "en": "I would say it's once every couple months that we're sending things.",
+    "zh": "我想說的是，我們每隔幾個月就會寄一次東西。"
   },
   {
     "id": "seg-86",
-    "start": 558,
-    "end": 565.36,
-    "en": "away from the explosion but ultimately like if something blew up in low earth orbit it would orbit for some period of time",
-    "zh": "遠離爆炸，但最終就像有東西在近地軌道上爆炸一樣，它會繞著軌道運行一段時間"
+    "start": 447.84,
+    "end": 452.64,
+    "en": "We've got two U.S. vehicles that we use to get supplies to the space station.",
+    "zh": "我們有兩輛美國車輛，用來運送物資到太空站。"
   },
   {
     "id": "seg-87",
-    "start": 565.36,
-    "end": 572,
-    "en": "it would eventually slow down and get dragged into the atmosphere and burn up so this is my helmet that i wore",
-    "zh": "它最終會減速並被拖入大氣層並燃燒，所以這是我戴的頭盔"
+    "start": 452.64,
+    "end": 456.53,
+    "en": "One of them can actually bring things home too.",
+    "zh": "其中一個實際上也可以把東西帶回家。"
   },
   {
     "id": "seg-88",
-    "start": 572,
-    "end": 579.84,
-    "en": "when i flew in the t-38 trainer jets which are the little nasa jets uh it's a air force trainer jet two seats it's got",
-    "zh": "當我乘坐 t-38 教練機飛行時，這是美國宇航局的小型噴氣機，呃，這是一架空軍教練機，有兩個座位"
+    "start": 456.53,
+    "end": 461.08,
+    "en": "We have a Japanese cargo vehicle and a Russian cargo vehicle.",
+    "zh": "我們有一輛日本貨車和一輛俄羅斯貨車。"
   },
   {
     "id": "seg-89",
-    "start": 579.84,
-    "end": 588.08,
-    "en": "a visor that is like a sun visor and also a clear visor you always want to keep that down a lot of times in the movies you'll see",
-    "zh": "一個類似於遮陽板的遮陽板，也是一個透明的遮陽板，您總是希望在您將看到的電影中多次將其保持下來"
+    "start": 461.08,
+    "end": 463.8,
+    "en": "So there's pretty regular resupply going on.",
+    "zh": "因此，補給工作非常定期進行。"
   },
   {
     "id": "seg-90",
-    "start": 588.08,
-    "end": 595.92,
-    "en": "the actors without their oxygen mask on there's not a time unless you're on the ground in a jet that you don't wear your",
-    "zh": "演員們沒有戴氧氣面罩，除非你在飛機上，否則任何時候你都不戴氧氣面罩"
+    "start": 463.8,
+    "end": 475.4,
+    "en": "The five space programs that are involved with the International Space Station are the U.S. through NASA, the Russian space agency, the Japanese space agency, Canadian, and European.",
+    "zh": "參與國際太空站的五個太空計畫是美國太空總署、俄羅斯太空總署、日本太空總署、加拿大和歐洲。"
   },
   {
     "id": "seg-91",
-    "start": 595.92,
-    "end": 602.24,
-    "en": "oxygen mask nasa was really great they um they would provide these helmets to you and they kind of customized them to you",
-    "zh": "氧氣面罩美國太空總署真的很棒，他們會為您提供這些頭盔，並且他們為您定制了它們"
+    "start": 475.4,
+    "end": 479.07,
+    "en": "It's really great because we have this international partnership.",
+    "zh": "這真的很棒，因為我們有這種國際合作關係。"
   },
   {
     "id": "seg-92",
-    "start": 602.24,
-    "end": 607.2,
-    "en": "you could pretty much get anything you wanted on the back i just did my name which i thought was simple and nice",
-    "zh": "你幾乎可以在背面得到你想要的任何東西，我只是寫了我的名字，我認為這簡單又漂亮"
+    "start": 479.07,
+    "end": 479.86,
+    "en": "We share food.",
+    "zh": "我們分享食物。"
   },
   {
     "id": "seg-93",
-    "start": 607.2,
-    "end": 612.4,
-    "en": "and i really like the color blue thanks for watching i'm astronaut nicole stott and i hope you learned a little",
-    "zh": "我真的很喜歡藍色，謝謝您的觀看，我是太空人妮可·斯托特，我希望您學到了一些東西"
+    "start": 479.86,
+    "end": 480.87,
+    "en": "We share supplies.",
+    "zh": "我們共享物資。"
   },
   {
     "id": "seg-94",
-    "start": 612.4,
+    "start": 480.87,
+    "end": 483.88,
+    "en": "We distribute that across the station as necessary.",
+    "zh": "我們根據需要將其分發到整個車站。"
+  },
+  {
+    "id": "seg-95",
+    "start": 483.88,
+    "end": 490.51,
+    "en": "And the Russians can fly things on the U.S. vehicles, and the same is true for all the other countries as well.",
+    "zh": "俄羅斯人可以用美國的車輛來飛行，所有其他國家也是如此。"
+  },
+  {
+    "id": "seg-96",
+    "start": 490.51,
+    "end": 498.18,
+    "en": "This is from Danny Skarka, and he asks, what will power SLS once the old shuttle engines are used up?",
+    "zh": "這是丹尼·斯卡卡 (Danny Skarka) 發來的，他問道，一旦舊航天飛機發動機用完，SLS 將用什麼來驅動？"
+  },
+  {
+    "id": "seg-97",
+    "start": 498.18,
+    "end": 500.24,
+    "en": "That is an excellent question.",
+    "zh": "這是一個很好的問題。"
+  },
+  {
+    "id": "seg-98",
+    "start": 500.24,
+    "end": 504.87,
+    "en": "You know, sadly, the way SLS is being developed, those engines wouldn't be reused.",
+    "zh": "你知道，遺憾的是，按照 SLS 的開發方式，這些引擎將無法重複使用。"
+  },
+  {
+    "id": "seg-99",
+    "start": 504.87,
+    "end": 512.86,
+    "en": "So I think that right now they're looking at how do they build more of them, and the amount of time that we'll have between SLS missions.",
+    "zh": "所以我認為他們現在正在考慮如何建造更多這樣的飛機，以及我們在 SLS 任務之間的時間間隔。"
+  },
+  {
+    "id": "seg-100",
+    "start": 512.86,
+    "end": 517.63,
+    "en": "I think they'll, they'll have the time to build new engines to power SLS.",
+    "zh": "我認為他們會有時間製造新引擎來為 SLS 提供動力。"
+  },
+  {
+    "id": "seg-101",
+    "start": 517.63,
+    "end": 521.89,
+    "en": "And hopefully we'll have new kinds of propulsion coming along as well.",
+    "zh": "希望我們也能擁有新的推動力。"
+  },
+  {
+    "id": "seg-102",
+    "start": 521.89,
+    "end": 522.77,
+    "en": "Michael Marino.",
+    "zh": "麥可·馬裡諾."
+  },
+  {
+    "id": "seg-103",
+    "start": 522.77,
+    "end": 527.7,
+    "en": "Wondering if the astronauts on the International Space Station ever get bored?",
+    "zh": "想知道國際太空站上的太空人是否會感到無聊？"
+  },
+  {
+    "id": "seg-104",
+    "start": 527.7,
+    "end": 528.45,
+    "en": "I hope not.",
+    "zh": "我希望不會。"
+  },
+  {
+    "id": "seg-105",
+    "start": 528.45,
+    "end": 530.27,
+    "en": "I was never bored in space.",
+    "zh": "我在太空中從不感到無聊。"
+  },
+  {
+    "id": "seg-106",
+    "start": 530.27,
+    "end": 537.33,
+    "en": "There's the window to look out, see Earth below you, sharing stories with your crewmates, floating around, flying.",
+    "zh": "有窗戶可以向外看，看到腳下的地球，與你的船員分享故事，漂浮，飛行。"
+  },
+  {
+    "id": "seg-107",
+    "start": 537.33,
+    "end": 540.97,
+    "en": "And you can even bring things that you enjoy doing on Earth.",
+    "zh": "你甚至可以把你喜歡做的事情帶到地球。"
+  },
+  {
+    "id": "seg-108",
+    "start": 540.97,
+    "end": 543.67,
+    "en": "I had the chance to paint while I was in space.",
+    "zh": "當我在太空時，我有機會畫畫。"
+  },
+  {
+    "id": "seg-109",
+    "start": 543.67,
+    "end": 545.68,
+    "en": "My crewmates played music in space.",
+    "zh": "我的船員在太空中演奏音樂。"
+  },
+  {
+    "id": "seg-110",
+    "start": 545.68,
+    "end": 548,
+    "en": "This is not a place where you get bored.",
+    "zh": "這不是一個讓你感到無聊的地方。"
+  },
+  {
+    "id": "seg-111",
+    "start": 548,
+    "end": 551.08,
+    "en": "When a ship blows up in space, where do the pieces go?",
+    "zh": "當一艘船在太空中爆炸時，碎片去了哪裡？"
+  },
+  {
+    "id": "seg-112",
+    "start": 551.08,
+    "end": 554.27,
+    "en": "Do they just float around in the abyss forever and ever?",
+    "zh": "難道他們就永遠在深淵裡漂流嗎？"
+  },
+  {
+    "id": "seg-113",
+    "start": 554.27,
+    "end": 559.44,
+    "en": "Well, some of them might, I suppose, depending on how fast they went away from the explosion.",
+    "zh": "嗯，我想，其中一些可能會發生，這取決於他們離開爆炸的速度。"
+  },
+  {
+    "id": "seg-114",
+    "start": 559.44,
+    "end": 565.36,
+    "en": "But ultimately, like, if something blew up in low Earth orbit, it would orbit for some period of time.",
+    "zh": "但最終，如果有東西在近地軌道上爆炸，它會繞著軌道運行一段時間。"
+  },
+  {
+    "id": "seg-115",
+    "start": 565.36,
+    "end": 570.03,
+    "en": "It would eventually slow down and get dragged into the atmosphere and burn up.",
+    "zh": "它最終會減慢速度並被拖入大氣層並燃燒。"
+  },
+  {
+    "id": "seg-116",
+    "start": 570.03,
+    "end": 576.48,
+    "en": "So this is my helmet that I wore when I flew in the T-38 trainer jets, which are the little NASA jets.",
+    "zh": "這是我乘坐 T-38 教練機（NASA 的小型噴射機）飛行時所戴的頭盔。"
+  },
+  {
+    "id": "seg-117",
+    "start": 576.48,
+    "end": 579.25,
+    "en": "Uh, it's a Air Force trainer jet, two seats.",
+    "zh": "呃，這是一架空軍教練機，有兩個座位。"
+  },
+  {
+    "id": "seg-118",
+    "start": 579.25,
+    "end": 583.39,
+    "en": "It's got a visor that is like a sun visor and also a clear visor.",
+    "zh": "它有一個類似於遮陽板的遮陽板，也是一個透明的遮陽板。"
+  },
+  {
+    "id": "seg-119",
+    "start": 583.39,
+    "end": 585.54,
+    "en": "You always want to keep that down.",
+    "zh": "你總是想把它壓下來。"
+  },
+  {
+    "id": "seg-120",
+    "start": 585.54,
+    "end": 590.67,
+    "en": "A lot of times in the movies, you'll see the actors without their oxygen mask on.",
+    "zh": "在電影中，很多時候你會看到演員沒有戴氧氣面罩。"
+  },
+  {
+    "id": "seg-121",
+    "start": 590.67,
+    "end": 596.54,
+    "en": "There's not a time, unless you're on the ground in a jet, that you don't wear your oxygen mask.",
+    "zh": "除非您在地面上乘坐噴射機，否則任何時候您都必須佩戴氧氣面罩。"
+  },
+  {
+    "id": "seg-122",
+    "start": 596.54,
+    "end": 597.68,
+    "en": "NASA was really great.",
+    "zh": "NASA 真的很棒。"
+  },
+  {
+    "id": "seg-123",
+    "start": 597.68,
+    "end": 602.24,
+    "en": "They, um, they would provide these helmets to you, and they kind of customized them to you.",
+    "zh": "他們，嗯，他們會向你提供這些頭盔，並且他們會為你訂製它們。"
+  },
+  {
+    "id": "seg-124",
+    "start": 602.24,
+    "end": 604.79,
+    "en": "You could pretty much get anything you wanted on the back.",
+    "zh": "你幾乎可以在背面得到任何你想要的東西。"
+  },
+  {
+    "id": "seg-125",
+    "start": 604.79,
+    "end": 607.2,
+    "en": "I just did my name, which I thought was simple and nice.",
+    "zh": "我只是寫了我的名字，我覺得這個名字既簡單又好聽。"
+  },
+  {
+    "id": "seg-126",
+    "start": 607.2,
+    "end": 608.73,
+    "en": "And I really like the color blue.",
+    "zh": "我真的很喜歡藍色。"
+  },
+  {
+    "id": "seg-127",
+    "start": 608.73,
+    "end": 609.66,
+    "en": "Thanks for watching.",
+    "zh": "感謝您的觀看。"
+  },
+  {
+    "id": "seg-128",
+    "start": 609.66,
     "end": 615.92,
-    "en": "something about space",
-    "zh": "關於空間的一些東西"
+    "en": "I'm astronaut Nicole Stott, and I hope you learned a little something about space.",
+    "zh": "我是太空人妮可·斯托特，我希望你能了解一些關於太空的知識。"
   }
 ]

@@ -18,7 +18,7 @@ export const MUSIC_LESSONS: Lesson[] = [
       "音樂日常"
     ],
     "segments": [],
-    "segmentCount": 82
+    "segmentCount": 98
   },
   {
     "id": "olivia-rodrigo-deja-vu-b1",
@@ -37,7 +37,7 @@ export const MUSIC_LESSONS: Lesson[] = [
       "口語美音"
     ],
     "segments": [],
-    "segmentCount": 48
+    "segmentCount": 31
   },
   {
     "id": "vox-radiohead-rhythm-b2",
@@ -56,7 +56,7 @@ export const MUSIC_LESSONS: Lesson[] = [
       "深度解析"
     ],
     "segments": [],
-    "segmentCount": 90
+    "segmentCount": 74
   },
   {
     "id": "mick-jagger-open-tunings-b2",
@@ -75,7 +75,7 @@ export const MUSIC_LESSONS: Lesson[] = [
       "樂器編曲"
     ],
     "segments": [],
-    "segmentCount": 10
+    "segmentCount": 11
   },
   {
     "id": "vox-jazz-giant-steps-c1",
@@ -94,7 +94,7 @@ export const MUSIC_LESSONS: Lesson[] = [
       "高階敘事"
     ],
     "segments": [],
-    "segmentCount": 43
+    "segmentCount": 31
   },
   {
     "id": "thom-yorke-songwriting-c1",
@@ -113,7 +113,7 @@ export const MUSIC_LESSONS: Lesson[] = [
       "內斂英音"
     ],
     "segments": [],
-    "segmentCount": 60
+    "segmentCount": 48
   },
   {
     "id": "rick-beato-hardest-breakdown-c2",
@@ -132,7 +132,7 @@ export const MUSIC_LESSONS: Lesson[] = [
       "C2樂評"
     ],
     "segments": [],
-    "segmentCount": 74
+    "segmentCount": 61
   },
   {
     "id": "adam-neely-music-frameworks-c2",
@@ -151,7 +151,7 @@ export const MUSIC_LESSONS: Lesson[] = [
       "C2學術口語"
     ],
     "segments": [],
-    "segmentCount": 52
+    "segmentCount": 36
   },
   {
     "id": "gq-jennie-10-essentials-b1",
@@ -162,7 +162,7 @@ export const MUSIC_LESSONS: Lesson[] = [
     "level": "B1",
     "category": "Music",
     "durationSec": 548,
-    "segmentCount": 79,
+    "segmentCount": 71,
     "accent": "Global",
     "tapeNumber": "GQ · MUSIC B1",
     "tags": [
@@ -181,7 +181,7 @@ export const MUSIC_LESSONS: Lesson[] = [
     "level": "B2",
     "category": "Music",
     "durationSec": 431,
-    "segmentCount": 68,
+    "segmentCount": 116,
     "accent": "US",
     "tapeNumber": "GQ · MUSIC B2",
     "tags": [
@@ -200,7 +200,7 @@ export const MUSIC_LESSONS: Lesson[] = [
     "level": "B2",
     "category": "Music",
     "durationSec": 332,
-    "segmentCount": 58,
+    "segmentCount": 88,
     "accent": "US",
     "tapeNumber": "GQ · MUSIC B2+",
     "tags": [

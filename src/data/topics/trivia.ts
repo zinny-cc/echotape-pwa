@@ -18,7 +18,7 @@ export const TRIVIA_LESSONS: Lesson[] = [
       "輕快美音"
     ],
     "segments": [],
-    "segmentCount": 76
+    "segmentCount": 77
   },
   {
     "id": "ted-ed-bridge-riddle-b1",
@@ -37,7 +37,7 @@ export const TRIVIA_LESSONS: Lesson[] = [
       "趣味挑戰"
     ],
     "segments": [],
-    "segmentCount": 40
+    "segmentCount": 32
   },
   {
     "id": "ted-ed-octopus-brain-b2",
@@ -56,7 +56,7 @@ export const TRIVIA_LESSONS: Lesson[] = [
       "生動用詞"
     ],
     "segments": [],
-    "segmentCount": 43
+    "segmentCount": 32
   },
   {
     "id": "hai-ancient-atm-code-b2",
@@ -75,7 +75,7 @@ export const TRIVIA_LESSONS: Lesson[] = [
       "機智旁白"
     ],
     "segments": [],
-    "segmentCount": 88
+    "segmentCount": 93
   },
   {
     "id": "tom-scott-english-features-c1",
@@ -94,7 +94,7 @@ export const TRIVIA_LESSONS: Lesson[] = [
       "跨文化"
     ],
     "segments": [],
-    "segmentCount": 50
+    "segmentCount": 57
   },
   {
     "id": "ted-ed-prisoner-hat-c1",
@@ -113,7 +113,7 @@ export const TRIVIA_LESSONS: Lesson[] = [
       "條件句型"
     ],
     "segments": [],
-    "segmentCount": 45
+    "segmentCount": 34
   },
   {
     "id": "qi-sean-lock-stephen-fry-c2",
@@ -132,7 +132,7 @@ export const TRIVIA_LESSONS: Lesson[] = [
       "C2脫口秀"
     ],
     "segments": [],
-    "segmentCount": 20
+    "segmentCount": 24
   },
   {
     "id": "qi-stephen-fry-wit-c2",
@@ -151,6 +151,6 @@ export const TRIVIA_LESSONS: Lesson[] = [
       "C2語感"
     ],
     "segments": [],
-    "segmentCount": 17
+    "segmentCount": 19
   }
 ];
