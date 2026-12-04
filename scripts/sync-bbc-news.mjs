@@ -1,0 +1,361 @@
+import fs from "node:fs";
+import path from "node:path";
+
+const NEWS_DIR = path.resolve("public/news");
+const INDEX_PATH = path.join(NEWS_DIR, "index.json");
+const MAX_STORED_ARTICLES = 30;
+
+const FEEDS = [
+  {
+    category: "World",
+    url: "https://feeds.bbci.co.uk/news/world/rss.xml",
+  },
+  {
+    category: "Tech",
+    url: "https://feeds.bbci.co.uk/news/technology/rss.xml",
+  },
+];
+
+const USER_AGENT =
+  "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36";
+
+function getArgInt(flag, fallback) {
+  const found = process.argv.find((a) => a.startsWith(`${flag}=`));
+  if (!found) return fallback;
+  const n = Number(found.split("=")[1]);
+  return Number.isFinite(n) && n > 0 ? Math.floor(n) : fallback;
+}
+
+function getTaipeiDateKey(date = new Date()) {
+  const parts = new Intl.DateTimeFormat("en-CA", {
+    timeZone: "Asia/Taipei",
+    year: "numeric",
+    month: "2-digit",
+    day: "2-digit",
+  }).formatToParts(date);
+  const y = parts.find((p) => p.type === "year")?.value ?? "2026";
+  const m = parts.find((p) => p.type === "month")?.value ?? "01";
+  const d = parts.find((p) => p.type === "day")?.value ?? "01";
+  return `${y}-${m}-${d}`;
+}
+
+function decodeHtml(str) {
+  return str
+    .replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, "$1")
+    .replace(/&amp;/g, "&")
+    .replace(/&lt;/g, "<")
+    .replace(/&gt;/g, ">")
+    .replace(/&quot;/g, '"')
+    .replace(/&#x27;|&#39;|&apos;/g, "'")
+    .replace(/&#x2019;|&#8217;|&rsquo;/g, "’")
+    .replace(/&#x2018;|&#8216;|&lsquo;/g, "‘")
+    .replace(/&#x201C;|&#8220;|&ldquo;/g, "“")
+    .replace(/&#x201D;|&#8221;|&rdquo;/g, "”")
+    .replace(/&#x2014;|&#8212;|&mdash;/g, "—")
+    .replace(/&#x2013;|&#8211;|&ndash;/g, "–")
+    .replace(/&nbsp;/g, " ")
+    .replace(/\u200B/g, "")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+function cleanZh(str) {
+  return str
+    .replace(/([\u4e00-\u9fff，。！？、：；])\s+([\u4e00-\u9fff，。！？、：；])/g, "$1$2")
+    .replace(/([\u4e00-\u9fff，。！？、：；])\s+([\u4e00-\u9fff，。！？、：；])/g, "$1$2")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+function parseRssItems(xml) {
+  const items = [];
+  const itemRe = /<item\b[^>]*>([\s\S]*?)<\/item>/gi;
+  let m;
+  while ((m = itemRe.exec(xml)) !== null) {
+    const block = m[1];
+    const title = decodeHtml((block.match(/<title>([\s\S]*?)<\/title>/i) || [])[1] || "");
+    const link = decodeHtml((block.match(/<link>([\s\S]*?)<\/link>/i) || [])[1] || "").split("?")[0];
+    const description = decodeHtml(
+      (block.match(/<description>([\s\S]*?)<\/description>/i) || [])[1] || ""
+    );
+    const pubDate = decodeHtml((block.match(/<pubDate>([\s\S]*?)<\/pubDate>/i) || [])[1] || "");
+    const thumbMatch =
+      block.match(/<media:thumbnail[^>]*\burl="([^"]+)"/i) ||
+      block.match(/<media:content[^>]*\burl="([^"]+)"/i);
+    let imageUrl = thumbMatch ? decodeHtml(thumbMatch[1]) : undefined;
+    // Upgrade small BBC RSS thumbnails (e.g. /240/) to crisp 640px editorial width
+    if (imageUrl && /ichef\.bbci\.co\.uk\/ace\/standard\/\d+\//.test(imageUrl)) {
+      imageUrl = imageUrl.replace(/\/ace\/standard\/\d+\//, "/ace/standard/640/");
+    }
+
+    if (!title || !link) continue;
+    // Keep only genuine readable BBC News articles (skip live blogs, video/audio clips, iPlayer)
+    if (!/bbc\.(?:co\.uk|com)\/news\/articles\/[a-z0-9]+/i.test(link)) continue;
+    if (/\/live\/|\/videos\/|\/av\//i.test(link)) continue;
+
+    const slugMatch = link.match(/\/articles\/([a-z0-9]+)/i);
+    if (!slugMatch) continue;
+
+    items.push({
+      slug: slugMatch[1].toLowerCase(),
+      title,
+      link,
+      description,
+      pubDate,
+      imageUrl,
+    });
+  }
+  return items;
+}
+
+function extractTextFromNextData(obj, acc = []) {
+  if (!obj || typeof obj !== "object") return acc;
+  if (Array.isArray(obj)) {
+    for (const item of obj) extractTextFromNextData(item, acc);
+    return acc;
+  }
+  // BBC News Next.js article blocks use type: "paragraph" with model.text
+  if (obj.type === "paragraph" && obj.model && typeof obj.model.text === "string") {
+    const cleaned = decodeHtml(obj.model.text);
+    if (cleaned.length >= 25) acc.push(cleaned);
+    return acc;
+  }
+  for (const val of Object.values(obj)) {
+    if (val && typeof val === "object") extractTextFromNextData(val, acc);
+  }
+  return acc;
+}
+
+const BOILERPLATE_RE =
+  /^(?:image source|image caption|media caption|getty images|reuters|bbc news|sign up|subscribe|follow bbc|listen to|watch:|read more:|related topics|more on this story|this video can not be played|copyright)/i;
+
+function extractParagraphsFromHtml(html) {
+  let paragraphs = [];
+
+  // Strategy 1: BBC News __NEXT_DATA__ structured JSON (cleanest, zero nav/ads)
+  const nextDataMatch = html.match(
+    /<script\s+id="__NEXT_DATA__"\s+type="application\/json">([\s\S]*?)<\/script>/i
+  );
+  if (nextDataMatch) {
+    try {
+      const json = JSON.parse(nextDataMatch[1]);
+      paragraphs = extractTextFromNextData(json);
+    } catch {
+      // Fall through to HTML parsing
+    }
+  }
+
+  // Strategy 2: <article> <p> blocks fallback
+  if (paragraphs.length < 4) {
+    const articleHtml = (html.match(/<article\b[^>]*>([\s\S]*?)<\/article>/i) || [])[1] || html;
+    const pRe = /<p\b[^>]*>([\s\S]*?)<\/p>/gi;
+    const found = [];
+    let m;
+    while ((m = pRe.exec(articleHtml)) !== null) {
+      const txt = decodeHtml(m[1].replace(/<[^>]+>/g, " "));
+      if (txt.length >= 30 && !BOILERPLATE_RE.test(txt)) {
+        found.push(txt);
+      }
+    }
+    if (found.length > paragraphs.length) paragraphs = found;
+  }
+
+  // Deduplicate & filter boilerplate / photo credits / promos
+  const seen = new Set();
+  const clean = [];
+  for (const p of paragraphs) {
+    const t = p.trim();
+    if (t.length < 25) continue;
+    if (BOILERPLATE_RE.test(t)) continue;
+    if (/BBC InDepth|BBC Verify|BBC Sport|newsletter|WhatsApp|YouTube channel/i.test(t)) continue;
+    const key = t.toLowerCase();
+    if (seen.has(key)) continue;
+    seen.add(key);
+    clean.push(t);
+  }
+
+  // Keep a crisp, enjoyable reading length (up to 14 paragraphs, ~300-650 words)
+  const selected = [];
+  let words = 0;
+  for (const p of clean) {
+    const wc = p.split(/\s+/).length;
+    if (selected.length >= 14 || (selected.length >= 6 && words + wc > 680)) break;
+    selected.push(p);
+    words += wc;
+  }
+  return selected;
+}
+
+function extractOgImage(html) {
+  const m =
+    html.match(/<meta[^>]+property="og:image"[^>]+content="([^"]+)"/i) ||
+    html.match(/<meta[^>]+content="([^"]+)"[^>]+property="og:image"/i);
+  return m ? decodeHtml(m[1]) : undefined;
+}
+
+async function translateSingleZh(text) {
+  for (let attempt = 0; attempt < 3; attempt++) {
+    try {
+      const res = await fetch(
+        `https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=zh-TW&dt=t&q=${encodeURIComponent(text)}`
+      );
+      if (res.ok) {
+        const data = await res.json();
+        const out = cleanZh((data[0] || []).map((x) => x[0]).join(""));
+        if (out) return out;
+      }
+    } catch {}
+    await new Promise((r) => setTimeout(r, 350 * (attempt + 1)));
+  }
+  return "";
+}
+
+async function translateManyZh(texts) {
+  const out = [];
+  for (const t of texts) {
+    out.push(await translateSingleZh(t));
+    await new Promise((r) => setTimeout(r, 120));
+  }
+  return out;
+}
+
+async function main() {
+  const perCategory = getArgInt("--per-category", 1);
+  fs.mkdirSync(NEWS_DIR, { recursive: true });
+
+  let existingIndex = [];
+  if (fs.existsSync(INDEX_PATH)) {
+    try {
+      existingIndex = JSON.parse(fs.readFileSync(INDEX_PATH, "utf8"));
+    } catch {
+      existingIndex = [];
+    }
+  }
+  const existingIds = new Set(existingIndex.map((a) => a.id));
+  const added = [];
+
+  for (const feed of FEEDS) {
+    console.log(`Fetching BBC ${feed.category} RSS...`);
+    let rssXml = "";
+    try {
+      const res = await fetch(feed.url, { headers: { "User-Agent": USER_AGENT } });
+      if (!res.ok) {
+        console.warn(`RSS HTTP ${res.status} for ${feed.category}`);
+        continue;
+      }
+      rssXml = await res.text();
+    } catch (err) {
+      console.warn(`Failed to fetch RSS for ${feed.category}:`, err.message);
+      continue;
+    }
+
+    const candidates = parseRssItems(rssXml);
+    let pickedForCategory = 0;
+
+    for (const item of candidates) {
+      if (pickedForCategory >= perCategory) break;
+      const id = `bbc-${feed.category.toLowerCase()}-${item.slug}`;
+      if (existingIds.has(id) || added.some((a) => a.sourceUrl === item.link)) {
+        continue;
+      }
+
+      try {
+        const artRes = await fetch(item.link, {
+          headers: {
+            "User-Agent": USER_AGENT,
+            "Accept-Language": "en-GB,en;q=0.9",
+          },
+        });
+        if (!artRes.ok) continue;
+        const html = await artRes.text();
+        const paragraphsEn = extractParagraphsFromHtml(html);
+        if (paragraphsEn.length < 4) {
+          console.log(`Skip short/non-article ${item.slug} (${paragraphsEn.length} paras)`);
+          continue;
+        }
+
+        const publishedDate = item.pubDate ? new Date(item.pubDate) : new Date();
+        const validDate = Number.isNaN(publishedDate.getTime())
+          ? new Date()
+          : publishedDate;
+        const dateStr = getTaipeiDateKey(validDate);
+        const imageUrl = item.imageUrl || extractOgImage(html);
+        const summaryEn = item.description || paragraphsEn[0];
+
+        const [titleZh, summaryZh, ...paragraphsZh] = await translateManyZh([
+          item.title,
+          summaryEn,
+          ...paragraphsEn,
+        ]);
+
+        const paragraphs = paragraphsEn.map((en, idx) => ({
+          id: `p-${idx + 1}`,
+          en,
+          zh: paragraphsZh[idx] || "（對照上方英文段落閱讀）",
+        }));
+
+        const wordCount = paragraphsEn
+          .join(" ")
+          .trim()
+          .split(/\s+/)
+          .filter(Boolean).length;
+        const readMinutes = Math.max(2, Math.round(wordCount / 160));
+
+        const fullArticle = {
+          id,
+          category: feed.category,
+          date: dateStr,
+          publishedAt: validDate.toISOString(),
+          titleEn: item.title,
+          titleZh: titleZh || item.title,
+          summaryEn,
+          summaryZh: summaryZh || summaryEn,
+          imageUrl,
+          sourceUrl: item.link,
+          readMinutes,
+          wordCount,
+          paragraphs,
+        };
+
+        fs.writeFileSync(
+          path.join(NEWS_DIR, `${id}.json`),
+          JSON.stringify(fullArticle, null, 2)
+        );
+
+        const { paragraphs: _omit, ...meta } = fullArticle;
+        added.push({ ...meta, paragraphCount: paragraphs.length });
+        existingIds.add(id);
+        pickedForCategory++;
+        console.log(
+          `Saved [${feed.category}] ${id} (${paragraphs.length} paras, ${wordCount} words)`
+        );
+      } catch (err) {
+        console.warn(`Error processing ${item.link}:`, err.message);
+      }
+    }
+  }
+
+  // Merge, sort newest first, keep latest MAX_STORED_ARTICLES
+  const merged = [...added, ...existingIndex]
+    .sort((a, b) => new Date(b.publishedAt).getTime() - new Date(a.publishedAt).getTime())
+    .slice(0, MAX_STORED_ARTICLES);
+
+  fs.writeFileSync(INDEX_PATH, JSON.stringify(merged, null, 2));
+
+  // Prune old article files no longer in index.json
+  const keepFiles = new Set(["index.json", ...merged.map((a) => `${a.id}.json`)]);
+  for (const file of fs.readdirSync(NEWS_DIR)) {
+    if (file.endsWith(".json") && !keepFiles.has(file)) {
+      fs.unlinkSync(path.join(NEWS_DIR, file));
+    }
+  }
+
+  console.log(
+    `BBC Sync complete! Added ${added.length} new article(s); total stored: ${merged.length}.`
+  );
+}
+
+main().catch((err) => {
+  console.error(err);
+  process.exit(1);
+});

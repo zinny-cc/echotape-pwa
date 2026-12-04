@@ -1,5 +1,5 @@
-const CACHE_NAME = "meowtape-pwa-v5";
-const APP_SHELL = ["/", "/vocab", "/pets", "/manifest.webmanifest", "/dict-zh.json", "/icons/icon-192.svg"];
+const CACHE_NAME = "meowtape-pwa-v6";
+const APP_SHELL = ["/", "/news", "/news/index.json", "/vocab", "/pets", "/manifest.webmanifest", "/dict-zh.json", "/icons/icon-192.svg"];
 
 self.addEventListener("install", (event) => {
   event.waitUntil(

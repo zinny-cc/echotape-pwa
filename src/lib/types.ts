@@ -134,3 +134,31 @@ export interface PetGameState {
   cats: Record<CatId, CatStatus>;
   daily: DailyWordRewardState;
 }
+
+export type NewsCategory = "World" | "Tech";
+
+export interface NewsParagraph {
+  id: string;
+  en: string;
+  zh: string;
+}
+
+export interface NewsArticleMeta {
+  id: string;
+  category: NewsCategory;
+  date: string; // YYYY-MM-DD (Asia/Taipei)
+  publishedAt: string; // ISO timestamp
+  titleEn: string;
+  titleZh: string;
+  summaryEn: string;
+  summaryZh: string;
+  imageUrl?: string;
+  sourceUrl: string;
+  readMinutes: number;
+  wordCount: number;
+  paragraphCount: number;
+}
+
+export interface NewsArticle extends Omit<NewsArticleMeta, "paragraphCount"> {
+  paragraphs: NewsParagraph[];
+}

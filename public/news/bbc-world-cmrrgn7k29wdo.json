@@ -1,0 +1,86 @@
+{
+  "id": "bbc-world-cmrrgn7k29wdo",
+  "category": "World",
+  "date": "2026-12-04",
+  "publishedAt": "2026-12-04T07:16:32.000Z",
+  "titleEn": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+  "titleZh": "黃仁勳在參議院聽證會上稱人工智慧晶片被走私到中國",
+  "summaryEn": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
+  "summaryZh": "這位英偉達老闆因人工智慧晶片走私、與涉嫌中國間諜的事件以及國家安全問題而面臨美國立法者的嚴厲質詢。",
+  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/e49d/live/89358800-efb2-11f1-99b6-a35a62fa4264.jpg",
+  "sourceUrl": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo",
+  "readMinutes": 2,
+  "wordCount": 383,
+  "paragraphs": [
+    {
+      "id": "p-1",
+      "en": "Nvidia boss Jensen Huang has told US senators he believes the firm's AI chips were smuggled into China, during a fierce three-hour grilling on Capitol Hill.",
+      "zh": "英偉達老闆黃仁勳在國會山莊進行了長達三個小時的激烈拷問期間告訴美國參議員，他認為該公司的人工智慧晶片被走私到中國。"
+    },
+    {
+      "id": "p-2",
+      "en": "In his first public questioning since he admitted having an affair with a woman suspected of being a Chinese spy, the tech billionaire was accused by lawmakers of lying, corruption and endangering national security.",
+      "zh": "自從承認與一名涉嫌中國間諜的女性有染以來，這位科技億萬富翁在首次公開訊問中被立法者指控撒謊、腐敗和危害國家安全。"
+    },
+    {
+      "id": "p-3",
+      "en": "Huang told the hearing that \"regretfully, I do believe that computers are being smuggled with our chips in it\", but argued such activity did not stem directly from the company, but from customers.",
+      "zh": "黃在聽證會上表示，“遺憾的是，我確實相信裝有我們晶片的電腦正在被走私”，但他辯稱此類活動並非直接源於該公司，而是來自客戶。"
+    },
+    {
+      "id": "p-4",
+      "en": "Held just over a week after Nvidia's board reinstated Huang as its CEO at the urging of President Donald Trump, the hearing at times appeared deeply emotional and damaging for the Nvidia boss.",
+      "zh": "英偉達董事會在唐納德·特朗普總統的敦促下恢復黃仁勳的首席執行官職務僅一周多後舉行，聽證會有時顯得情緒激動，對英偉達老闆造成了損害。"
+    },
+    {
+      "id": "p-5",
+      "en": "The biggest revelations of Jensen Huang's week in Washington",
+      "zh": "黃仁勳在華盛頓一週最大的爆料"
+    },
+    {
+      "id": "p-6",
+      "en": "In an interview during the hearing, Trump told the New York Times that he still supported Huang, but he could \"very easily change my mind\" in the coming days.",
+      "zh": "在聽證會期間接受採訪時，川普告訴《紐約時報》，他仍然支持黃，但他可能在未來幾天「很容易改變我的想法」。"
+    },
+    {
+      "id": "p-7",
+      "en": "Senators asked repeatedly about Alice Huang, with whom he had an extramarital affair and who US officials have accused of having links to Chinese intelligence.",
+      "zh": "參議員們多次詢問有關黃愛麗的問題，他與黃愛麗有婚外情，美國官員指責她與中國情報部門有聯繫。"
+    },
+    {
+      "id": "p-8",
+      "en": "Huang had stepped down from his job as CEO when his affairs came to light, but was reinstated to the top job just 11 days after leaving.",
+      "zh": "事件曝光後，黃先生辭去了執行長一職，但在卸任僅 11 天后，黃先生又恢復了執行長職務。"
+    },
+    {
+      "id": "p-9",
+      "en": "Acknowledging the affair, the tech billionaire told lawmakers he had had a sexual relationship with her, but denied sharing sensitive information or having any knowledge that she was a Chinese spy.",
+      "zh": "這位科技億萬富翁承認了這件事，並告訴立法者他與她發生了性關係，但否認分享敏感資訊或知道她是中國間諜。"
+    },
+    {
+      "id": "p-10",
+      "en": "Asked if he believed Megaspeed, the company linked to Alice Huang, had transferred chips to companies in China, Huang replied: \"Based on our investigation, we found no evidence that the claims were true.\"",
+      "zh": "當被問及他是否相信與 Alice Huang 有關的公司 Megaspeed 已將晶片轉移給中國的公司時，黃回答說：“根據我們的調查，我們沒有發現任何證據表明這些說法屬實。”"
+    },
+    {
+      "id": "p-11",
+      "en": "US authorities have been investigating Megaspeed, the biggest buyer of Nvidia chips in South East Asia, since 2024 over suspicions it had helped to ship Nvidia's advanced chips to China.",
+      "zh": "自 2024 年以來，美國當局一直在調查 Nvidia 晶片在東南亞的最大買家 Megaspeed，懷疑其幫助將 Nvidia 的先進晶片運送到中國。"
+    },
+    {
+      "id": "p-12",
+      "en": "He said Nvidia employees had carried out site visits in Malaysia, where Megaspeed had data centre operations, and had found no evidence of chips being diverted.",
+      "zh": "他表示，Nvidia 員工已對 Megaspeed 在馬來西亞設有資料中心營運的地點進行了實地考察，沒有發現晶片被轉移的證據。"
+    },
+    {
+      "id": "p-13",
+      "en": "However Huang added that during a site visit in 2025 \"we got the impression they did not want us to look at some of the boxes, for whatever reason\".",
+      "zh": "不過，黃補充說，在 2025 年的一次現場訪問中，「我們得到的印像是，無論出於何種原因，他們都不希望我們查看某些盒子」。"
+    },
+    {
+      "id": "p-14",
+      "en": "\"So when [Nvidia's lawyer] Tim Teter learned about that, he put them on the no-ship list,\" he added.",
+      "zh": "「因此，當（Nvidia 的律師）蒂姆·泰特（Tim Teter）了解到這一情況時，他將它們列入了禁止發貨名單，」他補充道。"
+    }
+  ]
+}

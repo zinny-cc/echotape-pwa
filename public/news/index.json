@@ -1,0 +1,62 @@
+[
+  {
+    "id": "bbc-world-cmrrgn7k29wdo",
+    "category": "World",
+    "date": "2026-12-04",
+    "publishedAt": "2026-12-04T07:16:32.000Z",
+    "titleEn": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+    "titleZh": "黃仁勳在參議院聽證會上稱人工智慧晶片被走私到中國",
+    "summaryEn": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
+    "summaryZh": "這位英偉達老闆因人工智慧晶片走私、與涉嫌中國間諜的事件以及國家安全問題而面臨美國立法者的嚴厲質詢。",
+    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/e49d/live/89358800-efb2-11f1-99b6-a35a62fa4264.jpg",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo",
+    "readMinutes": 2,
+    "wordCount": 383,
+    "paragraphCount": 14
+  },
+  {
+    "id": "bbc-tech-cw5y12262y5no",
+    "category": "Tech",
+    "date": "2026-12-04",
+    "publishedAt": "2026-12-04T05:45:05.000Z",
+    "titleEn": "Bitcoin hits two-year low over AI encryption fears",
+    "titleZh": "人工智慧加密擔憂導致比特幣跌至兩年低點",
+    "summaryEn": "Some of the world's biggest tech firms have urged organisations to update their encryption systems.",
+    "summaryZh": "全球一些最大的科技公司已敦促組織更新其加密系統。",
+    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/8bdc/live/41140540-ef96-11f1-81a6-2daf15df7efa.jpg",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/cw5y12262y5no",
+    "readMinutes": 2,
+    "wordCount": 332,
+    "paragraphCount": 14
+  },
+  {
+    "id": "bbc-world-ckm2my74gn6ro",
+    "category": "World",
+    "date": "2026-12-04",
+    "publishedAt": "2026-12-04T04:38:48.000Z",
+    "titleEn": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her murder",
+    "titleZh": "香港影響者蔡碧兒的前夫和姻親被判謀殺罪名成立",
+    "summaryEn": "The case sent shockwaves through Hong Kong due to Choi's prominence and the grisly nature of her death.",
+    "summaryZh": "由於崔氏的聲望及其死亡的恐怖性質，該案在香港引起了軒然大波。",
+    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/c48f/live/251f4960-eefd-11f1-a5b4-fff2d6983830.jpg",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro",
+    "readMinutes": 2,
+    "wordCount": 327,
+    "paragraphCount": 14
+  },
+  {
+    "id": "bbc-tech-cwn70dlxn31vo",
+    "category": "Tech",
+    "date": "2026-12-04",
+    "publishedAt": "2026-12-04T00:14:54.000Z",
+    "titleEn": "Why people see totally different social media comments",
+    "titleZh": "為什麼人們看到完全不同的社群媒體評論",
+    "summaryEn": "Why do Facebook and Instagram show different comments to different people and does it matter?",
+    "summaryZh": "為什麼 Facebook 和 Instagram 會向不同的人顯示不同的評論，這很重要嗎？",
+    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/6078/live/02f217d0-e81a-11f1-99a1-253766e7ad8b.jpg",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo",
+    "readMinutes": 3,
+    "wordCount": 443,
+    "paragraphCount": 14
+  }
+]

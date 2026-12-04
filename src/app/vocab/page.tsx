@@ -646,10 +646,15 @@ export default function VocabPage() {
                         </p>
                         {item.lessonId && (
                           <Link
-                            href={`/lesson/${item.lessonId}`}
+                            href={
+                              item.lessonId.startsWith("bbc-")
+                                ? `/news/${item.lessonId}`
+                                : `/lesson/${item.lessonId}`
+                            }
                             className="mt-1 inline-block text-[11px] font-medium text-sage-dark hover:underline"
                           >
-                            回到磁帶：{item.lessonTitle || item.lessonId} →
+                            {item.lessonId.startsWith("bbc-") ? "回到報紙" : "回到磁帶"}：
+                            {item.lessonTitle || item.lessonId} →
                           </Link>
                         )}
                       </div>

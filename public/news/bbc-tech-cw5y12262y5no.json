@@ -1,0 +1,86 @@
+{
+  "id": "bbc-tech-cw5y12262y5no",
+  "category": "Tech",
+  "date": "2026-12-04",
+  "publishedAt": "2026-12-04T05:45:05.000Z",
+  "titleEn": "Bitcoin hits two-year low over AI encryption fears",
+  "titleZh": "人工智慧加密擔憂導致比特幣跌至兩年低點",
+  "summaryEn": "Some of the world's biggest tech firms have urged organisations to update their encryption systems.",
+  "summaryZh": "全球一些最大的科技公司已敦促組織更新其加密系統。",
+  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/8bdc/live/41140540-ef96-11f1-81a6-2daf15df7efa.jpg",
+  "sourceUrl": "https://www.bbc.co.uk/news/articles/cw5y12262y5no",
+  "readMinutes": 2,
+  "wordCount": 332,
+  "paragraphs": [
+    {
+      "id": "p-1",
+      "en": "Why are tech firms worried about our online security?",
+      "zh": "為什麼科技公司要擔心我們的網路安全？"
+    },
+    {
+      "id": "p-2",
+      "en": "Bitcoin has hit a two-year low due to concerns about the potential impact of artificial intelligence (AI) on online security systems.",
+      "zh": "由於擔心人工智慧（AI）對線上安全系統的潛在影響，比特幣跌至兩年低點。"
+    },
+    {
+      "id": "p-3",
+      "en": "The world's biggest cryptocurrency fell by more than 10% over the last 24 hours after some of the world's biggest tech firms urged organisations to update their encryption systems \"as soon as possible\".",
+      "zh": "在一些全球最大的科技公司敦促組織「盡快」更新其加密系統後，全球最大的加密貨幣在過去 24 小時內下跌了 10% 以上。"
+    },
+    {
+      "id": "p-4",
+      "en": "On Thursday, the Trump administration said it had agreed a timeline with six leading tech firms for voluntary standards to govern AI.",
+      "zh": "週四，川普政府表示，已與六家領先科技公司就管理人工智慧的自願標準達成了時間表。"
+    },
+    {
+      "id": "p-5",
+      "en": "The warning has added to fears that AI-assisted technology or advanced quantum computers could be used by hackers to crack the complex mathematics used to secure cryptocurrency wallets and allow them to steal their contents.",
+      "zh": "這項警告加劇了人們的擔憂，即駭客可能會利用人工智慧輔助技術或先進的量子電腦來破解用於保護加密貨幣錢包的複雜數學，並讓他們竊取其中的內容。"
+    },
+    {
+      "id": "p-6",
+      "en": "Bitcoin was priced at $51,575 (£39,842) at 0545 GMT, according to the crypto trading platform Binance.",
+      "zh": "根據加密貨幣交易平台幣安的數據，截至格林威治標準時間 0545，比特幣的價格為 51,575 美元（39,842 英鎊）。"
+    },
+    {
+      "id": "p-7",
+      "en": "Shares in several cybersecurity firms and AI lab Anthropic, which made its stock market debut last month , surged after the announcement.",
+      "zh": "消息公佈後，幾家網路安全公司和上個月首次上市的人工智慧實驗室 Anthropic 的股價飆升。"
+    },
+    {
+      "id": "p-8",
+      "en": "It came as concerns grow about the risks posed by increasingly powerful AI models, which US President Donald Trump refers to as \"superintelligence\" or \"SI\".",
+      "zh": "同時，人們越來越擔心日益強大的人工智慧模型所帶來的風險，美國總統唐納德·川普稱之為「超級智慧」或「SI」。"
+    },
+    {
+      "id": "p-9",
+      "en": "Representatives of SpaceXSI, Google, Meta, Nvidia, OpenAI, and Anthropic met members of the Trump administration's AI task force to discuss the details of an accord in relation to the technology, the White House said.",
+      "zh": "白宮表示，SpaceXSI、Google、Meta、Nvidia、OpenAI 和 Anthropic 的代表會見了川普政府人工智慧工作小組的成員，討論了與該技術相關的協議細節。"
+    },
+    {
+      "id": "p-10",
+      "en": "The companies agreed to \"form an internal team and hire an external auditor to monitor model safety by December 31, 2026,\" it said in a statement posted on X.",
+      "zh": "該公司在 X 上發布的聲明中表示，兩家公司同意「在 2026 年 12 月 31 日之前組建內部團隊並聘請外部審計師來監控模型安全性」。"
+    },
+    {
+      "id": "p-11",
+      "en": "The signatories of the accord have also committed to \"establish technical internal controls to ensure models are safe\".",
+      "zh": "該協議的簽署方還承諾「建立技術內部控制以確保模型安全」。"
+    },
+    {
+      "id": "p-12",
+      "en": "The call by tech firms for updated encryption systems came after the US National Security Agency (NSA) warned that recent but undisclosed discoveries by leading AI companies could pose \"a significant threat\" to encryption systems protecting sensitive information.",
+      "zh": "在美國國家安全局（NSA）警告稱，領先的人工智慧公司最近但未公開的發現可能對保護敏感資訊的加密系統構成「重大威脅」之後，科技公司呼籲更新加密系統。"
+    },
+    {
+      "id": "p-13",
+      "en": "The NSA said the findings did not pose an \"immediate and widespread threat\".",
+      "zh": "美國國家安全局表示，調查結果並未構成「直接和廣泛的威脅」。"
+    },
+    {
+      "id": "p-14",
+      "en": "Following the warning, Downing Street insisted the UK had \"some of the strongest defences in the world\".",
+      "zh": "發出警告後，唐寧街堅稱英國擁有「世界上最強大的防禦能力」。"
+    }
+  ]
+}
