@@ -26,12 +26,12 @@ jobs:
 
       - name: Commit and push updated news
         run: |
-          if [ -z "$(git status --porcelain public/news)" ]; then
+          if [ -z "$(git status --porcelain public/news public/dict-zh.json)" ]; then
             echo "No new BBC articles to commit."
             exit 0
           fi
           git config user.name "MeowTape News Bot"
           git config user.email "bot@meowtape.local"
-          git add public/news
+          git add public/news public/dict-zh.json
           git commit -m "Daily BBC News sync ($(TZ=Asia/Taipei date +%Y-%m-%d))"
           git push

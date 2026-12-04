@@ -63,12 +63,31 @@ function lookupOfflineWord(
   rawWord: string
 ): string | null {
   const w = rawWord.replace(/[’‘]/g, "'").toLowerCase().trim();
+  if (!w) return null;
   if (dict[w]) return dict[w];
-  // Simple fallback for inflected forms or hyphenated halves
-  if (w.endsWith("s") && dict[w.slice(0, -1)]) return dict[w.slice(0, -1)];
-  if (w.endsWith("es") && dict[w.slice(0, -2)]) return dict[w.slice(0, -2)];
-  if (w.endsWith("ed") && dict[w.slice(0, -2)]) return dict[w.slice(0, -2)];
-  if (w.endsWith("ing") && dict[w.slice(0, -3)]) return dict[w.slice(0, -3)];
+  const candidates: string[] = [];
+  if (w.endsWith("'s") || w.endsWith("s'")) candidates.push(w.slice(0, -2));
+  if (w.endsWith("ies") && w.length > 4) candidates.push(w.slice(0, -3) + "y");
+  if (w.endsWith("es") && w.length > 3) candidates.push(w.slice(0, -2));
+  if (w.endsWith("s") && w.length > 2) candidates.push(w.slice(0, -1));
+  if (w.endsWith("ied") && w.length > 4) candidates.push(w.slice(0, -3) + "y");
+  if (w.endsWith("ed") && w.length > 3) {
+    candidates.push(w.slice(0, -1)); // smuggled -> smuggle
+    candidates.push(w.slice(0, -2)); // convicted -> convict
+    if (w.length > 4 && w[w.length - 3] === w[w.length - 4]) {
+      candidates.push(w.slice(0, -3)); // stopped -> stop
+    }
+  }
+  if (w.endsWith("ing") && w.length > 4) {
+    candidates.push(w.slice(0, -3)); // grilling -> grill
+    candidates.push(w.slice(0, -3) + "e"); // smuggling -> smuggle
+    if (w.length > 5 && w[w.length - 4] === w[w.length - 5]) {
+      candidates.push(w.slice(0, -4)); // running -> run
+    }
+  }
+  for (const c of candidates) {
+    if (dict[c]) return dict[c];
+  }
   return null;
 }
 

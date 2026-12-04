@@ -3,6 +3,7 @@ import path from "node:path";
 
 const NEWS_DIR = path.resolve("public/news");
 const INDEX_PATH = path.join(NEWS_DIR, "index.json");
+const DICT_PATH = path.resolve("public/dict-zh.json");
 const MAX_STORED_ARTICLES = 30;
 
 const FEEDS = [
@@ -221,6 +222,7 @@ async function translateManyZh(texts) {
 
 async function main() {
   const perCategory = getArgInt("--per-category", 1);
+  const dictOnly = process.argv.includes("--dict-only");
   fs.mkdirSync(NEWS_DIR, { recursive: true });
 
   let existingIndex = [];
@@ -234,7 +236,7 @@ async function main() {
   const existingIds = new Set(existingIndex.map((a) => a.id));
   const added = [];
 
-  for (const feed of FEEDS) {
+  for (const feed of dictOnly ? [] : FEEDS) {
     console.log(`Fetching BBC ${feed.category} RSS...`);
     let rssXml = "";
     try {
@@ -347,6 +349,71 @@ async function main() {
   for (const file of fs.readdirSync(NEWS_DIR)) {
     if (file.endsWith(".json") && !keepFiles.has(file)) {
       fs.unlinkSync(path.join(NEWS_DIR, file));
+    }
+  }
+
+  // Enrich offline dictionary (public/dict-zh.json) with any unseen words from current BBC articles
+  if (fs.existsSync(DICT_PATH)) {
+    const dict = JSON.parse(fs.readFileSync(DICT_PATH, "utf8"));
+    const unseen = new Set();
+    for (const meta of merged) {
+      const artPath = path.join(NEWS_DIR, `${meta.id}.json`);
+      if (!fs.existsSync(artPath)) continue;
+      const art = JSON.parse(fs.readFileSync(artPath, "utf8"));
+      const fullText = [art.titleEn, ...(art.paragraphs || []).map((p) => p.en)].join(" ");
+      for (const m of fullText.matchAll(/\b[A-Za-z][A-Za-z'-]{1,24}\b/g)) {
+        const w = m[0].replace(/^['-]+|['-]+$/g, "").toLowerCase();
+        if (w.length >= 2 && !dict[w]) unseen.add(w);
+      }
+    }
+    const missingWords = Array.from(unseen).sort();
+    if (missingWords.length > 0) {
+      console.log(`Enriching public/dict-zh.json with ${missingWords.length} BBC news words...`);
+      const CHUNK = 35;
+      let addedDict = 0;
+      let networkDead = false;
+      for (let i = 0; i < missingWords.length && !networkDead; i += CHUNK) {
+        const slice = missingWords.slice(i, i + CHUNK);
+        try {
+          const res = await fetch(
+            `https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=zh-TW&dt=t&q=${encodeURIComponent(
+              slice.join("\n")
+            )}`
+          );
+          if (res.ok) {
+            const data = await res.json();
+            const lines = (data[0] || [])
+              .map((x) => x[0])
+              .join("")
+              .split("\n")
+              .map(cleanZh);
+            if (lines.length === slice.length) {
+              for (let k = 0; k < slice.length; k++) {
+                if (lines[k] && lines[k].toLowerCase() !== slice[k]) {
+                  dict[slice[k]] = lines[k];
+                  addedDict++;
+                }
+              }
+              continue;
+            }
+          }
+        } catch {
+          networkDead = true;
+          console.warn("Network unavailable for dictionary enrichment; skipping.");
+          break;
+        }
+        for (const w of slice) {
+          const zh = await translateSingleZh(w);
+          if (zh && zh.toLowerCase() !== w) {
+            dict[w] = zh;
+            addedDict++;
+          }
+        }
+      }
+      if (addedDict > 0) {
+        fs.writeFileSync(DICT_PATH, JSON.stringify(dict));
+        console.log(`Added ${addedDict} new words to public/dict-zh.json (total: ${Object.keys(dict).length}).`);
+      }
     }
   }
 

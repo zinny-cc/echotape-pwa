@@ -1,4 +1,4 @@
-const CACHE_NAME = "meowtape-pwa-v6";
+const CACHE_NAME = "meowtape-pwa-v7";
 const APP_SHELL = ["/", "/news", "/news/index.json", "/vocab", "/pets", "/manifest.webmanifest", "/dict-zh.json", "/icons/icon-192.svg"];
 
 self.addEventListener("install", (event) => {
