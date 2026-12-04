@@ -35,11 +35,16 @@ export function SubtitleList({
   onTapWord,
 }: SubtitleListProps) {
   const activeRef = useRef<HTMLDivElement | null>(null);
+  const mountedRef = useRef(false);
 
   useEffect(() => {
+    if (!mountedRef.current) {
+      mountedRef.current = true;
+      return;
+    }
     activeRef.current?.scrollIntoView({
       behavior: "smooth",
-      block: "nearest",
+      block: "center",
     });
   }, [activeIndex]);
 

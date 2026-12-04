@@ -47,7 +47,7 @@ export default function LessonStudioPage() {
   const [activeIndex, setActiveIndex] = useState(0);
   const [playbackRate, setPlaybackRate] = useState(1.0);
   const [isLooping, setIsLooping] = useState(false);
-  const [autoPause, setAutoPause] = useState(true);
+  const [autoPause, setAutoPause] = useState(false);
   const [subtitleMode, setSubtitleMode] = useState<SubtitleMode>("bilingual");
   const [isPlaying, setIsPlaying] = useState(false);
   const [isComparing, setIsComparing] = useState(false);
@@ -213,15 +213,38 @@ export default function LessonStudioPage() {
 
   const handleTimeUpdate = useCallback(
     (currentSec: number) => {
-      if (!lesson || isLooping || autoPause) return;
-      const idx = lesson.segments.findIndex(
-        (seg) => currentSec >= seg.start && currentSec < seg.end
+      if (!lesson || lesson.segments.length === 0) return;
+      const curSeg = lesson.segments[activeIndex];
+      // While looping a single sentence, stay locked to it unless user manually scrubbed elsewhere
+      if (
+        isLooping &&
+        curSeg &&
+        currentSec >= curSeg.start - 0.6 &&
+        currentSec <= curSeg.end + 0.6
+      ) {
+        return;
+      }
+
+      const segs = lesson.segments;
+      let idx = segs.findIndex(
+        (seg) => currentSec >= seg.start - 0.12 && currentSec < seg.end
       );
-      if (idx !== -1 && idx !== activeIndex) {
+      if (idx === -1) {
+        // In a natural pause between sentences: highlight the latest sentence that has started
+        for (let i = segs.length - 1; i >= 0; i--) {
+          if (currentSec >= segs[i].start - 0.12) {
+            idx = i;
+            break;
+          }
+        }
+        if (idx === -1) idx = 0;
+      }
+
+      if (idx !== activeIndex) {
         setActiveIndex(idx);
       }
     },
-    [lesson, isLooping, autoPause, activeIndex]
+    [lesson, isLooping, activeIndex]
   );
 
   const handleReplaySegment = () => {
@@ -377,21 +400,23 @@ export default function LessonStudioPage() {
         </div>
       </header>
 
-      <div className="space-y-4 px-4 pt-3">
-        {/* Inline YouTube Player (iOS playsinline safe) */}
-        <YouTubePlayer
-          ref={playerRef}
-          youtubeId={lesson.youtubeId}
-          initialStart={lesson.segments[0]?.start ?? 0}
-          playbackRate={playbackRate}
-          isLooping={isLooping}
-          autoPause={autoPause}
-          activeStart={activeSegment.start}
-          activeEnd={activeSegment.end}
-          onTimeUpdate={handleTimeUpdate}
-          onPlayingChange={setIsPlaying}
-          onSegmentEnd={() => setShadowPrompt("輪到你了！按下下方紅色麥克風開始跟讀")}
-        />
+      <div className="space-y-4 px-4 pt-2">
+        {/* Sticky Inline YouTube Player so synced subtitles stay right underneath */}
+        <div className="sticky top-[60px] z-20 -mx-4 bg-paper/95 px-4 pt-1 pb-2.5 backdrop-blur-md">
+          <YouTubePlayer
+            ref={playerRef}
+            youtubeId={lesson.youtubeId}
+            initialStart={lesson.segments[0]?.start ?? 0}
+            playbackRate={playbackRate}
+            isLooping={isLooping}
+            autoPause={autoPause}
+            activeStart={activeSegment.start}
+            activeEnd={activeSegment.end}
+            onTimeUpdate={handleTimeUpdate}
+            onPlayingChange={setIsPlaying}
+            onSegmentEnd={() => setShadowPrompt("輪到你了！按下下方紅色麥克風開始跟讀")}
+          />
+        </div>
 
         {/* CC Coin Daily Word Reward Banner */}
         {coinToast && (

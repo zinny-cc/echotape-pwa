@@ -105,7 +105,7 @@ export const YouTubePlayer = forwardRef<YouTubePlayerHandle, YouTubePlayerProps>
     const playerRef = useRef<YTPlayerInstance | null>(null);
     const [ready, setReady] = useState(false);
 
-    // Keep fresh state in refs for the 100ms sync interval
+    // Keep fresh state in refs for the 80ms sync interval
     const loopRef = useRef(isLooping);
     const autoPauseRef = useRef(autoPause);
     const activeRangeRef = useRef({ start: activeStart, end: activeEnd });
@@ -113,6 +113,8 @@ export const YouTubePlayer = forwardRef<YouTubePlayerHandle, YouTubePlayerProps>
     const onTimeUpdateRef = useRef(onTimeUpdate);
     const onPlayingChangeRef = useRef(onPlayingChange);
     const onSegmentEndRef = useRef(onSegmentEnd);
+    const prevTimeRef = useRef<number>(-1);
+    const pausedForEndRef = useRef<number | null>(null);
 
     loopRef.current = isLooping;
     autoPauseRef.current = autoPause;
@@ -164,19 +166,40 @@ export const YouTubePlayer = forwardRef<YouTubePlayerHandle, YouTubePlayerProps>
         pollId = window.setInterval(() => {
           const p = playerRef.current;
           if (!p || typeof p.getCurrentTime !== "function" || !window.YT) return;
-          const isCurrentlyPlaying =
-            typeof p.getPlayerState === "function"
-              ? p.getPlayerState() === window.YT.PlayerState.PLAYING
-              : true;
-          if (!isCurrentlyPlaying) return;
 
           const t = p.getCurrentTime();
           if (typeof t !== "number" || Number.isNaN(t)) return;
 
-          onTimeUpdateRef.current(t);
+          const state =
+            typeof p.getPlayerState === "function"
+              ? p.getPlayerState()
+              : window.YT.PlayerState.PLAYING;
+          const isCurrentlyPlaying = state === window.YT.PlayerState.PLAYING;
+
+          // Sync subtitle even when user scrubs the timeline while paused
+          const prevT = prevTimeRef.current;
+          if (isCurrentlyPlaying || Math.abs(t - prevT) > 0.2) {
+            onTimeUpdateRef.current(t);
+          }
+
+          if (!isCurrentlyPlaying) {
+            prevTimeRef.current = t;
+            return;
+          }
 
           const { start, end } = activeRangeRef.current;
-          if (end > start && t >= end - 0.04) {
+          // Only trigger end-of-segment loop/auto-pause when playback naturally crosses `end`
+          // (not when user manually scrubbed past `end` or resumed after an auto-pause)
+          const naturallyCrossedEnd =
+            end > start &&
+            prevT >= start - 0.5 &&
+            prevT < end - 0.04 &&
+            t >= end - 0.04 &&
+            t <= end + 1.2;
+
+          prevTimeRef.current = t;
+
+          if (naturallyCrossedEnd) {
             if (segmentCallbackRef.current) {
               const cb = segmentCallbackRef.current;
               segmentCallbackRef.current = null;
@@ -186,8 +209,10 @@ export const YouTubePlayer = forwardRef<YouTubePlayerHandle, YouTubePlayerProps>
             }
             if (loopRef.current) {
               p.seekTo(start, true);
+              prevTimeRef.current = start;
               p.playVideo();
-            } else if (autoPauseRef.current) {
+            } else if (autoPauseRef.current && pausedForEndRef.current !== end) {
+              pausedForEndRef.current = end;
               p.pauseVideo();
               onSegmentEndRef.current?.();
             }
@@ -221,6 +246,8 @@ export const YouTubePlayer = forwardRef<YouTubePlayerHandle, YouTubePlayerProps>
     useImperativeHandle(ref, () => ({
       playSegment(start: number, end: number, onEnded?: () => void) {
         activeRangeRef.current = { start, end };
+        pausedForEndRef.current = null;
+        prevTimeRef.current = start;
         segmentCallbackRef.current = onEnded ?? null;
         const p = playerRef.current;
         if (!p) return;
@@ -229,6 +256,8 @@ export const YouTubePlayer = forwardRef<YouTubePlayerHandle, YouTubePlayerProps>
       },
       seekTo(seconds: number) {
         segmentCallbackRef.current = null;
+        pausedForEndRef.current = null;
+        prevTimeRef.current = seconds;
         playerRef.current?.seekTo(seconds, true);
       },
       play() {
