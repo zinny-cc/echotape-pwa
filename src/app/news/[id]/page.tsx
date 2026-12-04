@@ -360,7 +360,7 @@ export default function NewsReaderPage() {
                 ? "國際 WORLD"
                 : article.category === "Tech"
                 ? "科技 TECH"
-                : "文化 CULTURE"}
+                : "藝文 CULTURE"}
             </span>
             <span className="font-mono text-[11px] text-ink-muted">
               {article.date}

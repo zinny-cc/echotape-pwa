@@ -107,7 +107,7 @@ export default function NewsstandPage() {
           閱讀報紙
         </h1>
         <p className="mt-0.5 text-xs text-ink-muted">
-          每天精選 BBC 國際＋科技＋Culture 報導，點字查繁中字典也能賺 CC 幣
+          每天精選 BBC 國際＋科技＋藝文（影視／音樂）報導，點字查繁中也能賺 CC 幣
         </p>
       </header>
 
@@ -118,7 +118,7 @@ export default function NewsstandPage() {
             { id: "ALL", label: `全部 (${counts.ALL})` },
             { id: "World", label: `國際 (${counts.World})` },
             { id: "Tech", label: `科技 (${counts.Tech})` },
-            { id: "Culture", label: `文化 (${counts.Culture})` },
+            { id: "Culture", label: `藝文 (${counts.Culture})` },
           ] as const
         ).map((tab) => {
           const active = filter === tab.id;
@@ -182,7 +182,7 @@ export default function NewsstandPage() {
                     ? "國際 WORLD"
                     : leadArticle.category === "Tech"
                     ? "科技 TECH"
-                    : "文化 CULTURE"}
+                    : "藝文 CULTURE"}
                 </span>
                 <span className="font-mono text-[10px] font-medium text-ink-muted">
                   {formatDateLabel(leadArticle.date, todayStr)}
@@ -286,7 +286,7 @@ export default function NewsstandPage() {
                               ? "國際"
                               : art.category === "Tech"
                               ? "科技"
-                              : "文化"}
+                              : "藝文"}
                           </span>
                           <span className="font-mono text-[10px] text-ink-subtle">
                             {formatDateLabel(art.date, todayStr)}

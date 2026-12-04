@@ -134,6 +134,26 @@ function extractTextFromNextData(obj, acc = []) {
 const BOILERPLATE_RE =
   /^(?:image source|image caption|media caption|getty images|reuters|bbc news|sign up|subscribe|follow bbc|listen to|watch:|read more:|related topics|more on this story|this video can not be played|copyright)/i;
 
+const CULTURE_EXCLUDE_RE =
+  /\b(?:licence fee|license fee|sexual assault|sexual predator|rape|convicted|sentenced|prison|jail|court|police|arrested|speeding|driving ban|inquest|weather presenter|newsreader|prime minister|pm says|parliament|levy|lawsuit|allegations|cs spray|victims|mp\b|mps\b|government|hospital|cancer|chemo|death aged)\b/i;
+
+const CULTURE_BOOST_RE =
+  /\b(?:film|movie|cinema|director|series|netflix|album|song|songs|track|music|musician|songwriter|singer|concert|tour|band|grammy|oscar|oscars|bafta|cannes|eurovision|theatre|theater|broadway|west end|exhibition|museum|gallery|painting|artist|artists|book|novel|author|adaptation|festival|fashion|design|anime|soundtrack|box office|megastar|pop star|drama|cast|starring|release|premiere|award|awards)\b/gi;
+
+function rankCultureCandidates(items) {
+  return items
+    .map((item, idx) => {
+      const hay = `${item.title} ${item.description}`;
+      if (CULTURE_EXCLUDE_RE.test(hay)) return null;
+      const matches = hay.match(CULTURE_BOOST_RE) || [];
+      const score = matches.length * 3 - idx * 0.15;
+      return { item, score, hits: matches.length };
+    })
+    .filter((entry) => entry && entry.hits > 0)
+    .sort((a, b) => b.score - a.score)
+    .map((entry) => entry.item);
+}
+
 function extractParagraphsFromHtml(html) {
   let paragraphs = [];
 
@@ -255,7 +275,11 @@ async function main() {
       continue;
     }
 
-    const candidates = parseRssItems(rssXml);
+    let candidates = parseRssItems(rssXml);
+    if (feed.category === "Culture") {
+      const ranked = rankCultureCandidates(candidates);
+      if (ranked.length > 0) candidates = ranked;
+    }
     let pickedForCategory = 0;
 
     for (const item of candidates) {
