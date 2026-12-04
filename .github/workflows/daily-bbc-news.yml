@@ -21,7 +21,7 @@ jobs:
         with:
           node-version: "20"
 
-      - name: Fetch 1 BBC World + 1 BBC Tech article
+      - name: Fetch 1 BBC World + 1 BBC Tech + 1 BBC Culture article
         run: node scripts/sync-bbc-news.mjs --per-category=1
 
       - name: Commit and push updated news

@@ -14,6 +14,7 @@ import {
   Eye,
   Globe2,
   Languages,
+  Sparkles,
   Square,
   Volume2,
 } from "lucide-react";
@@ -342,15 +343,24 @@ export default function NewsReaderPage() {
               className={`inline-flex items-center gap-1 rounded-md border px-2 py-0.5 font-mono text-[10px] font-semibold ${
                 article.category === "World"
                   ? "border-terracotta/30 bg-terracotta-soft text-terracotta-dark"
-                  : "border-slate-retro/30 bg-slate-soft text-slate-retro"
+                  : article.category === "Tech"
+                  ? "border-slate-retro/30 bg-slate-soft text-slate-retro"
+                  : "border-ochre/35 bg-ochre-soft text-[#8B6824]"
               }`}
             >
               {article.category === "World" ? (
                 <Globe2 className="h-3 w-3" />
-              ) : (
+              ) : article.category === "Tech" ? (
                 <Cpu className="h-3 w-3" />
+              ) : (
+                <Sparkles className="h-3 w-3" />
               )}
-              BBC {article.category === "World" ? "國際 WORLD" : "科技 TECH"}
+              BBC{" "}
+              {article.category === "World"
+                ? "國際 WORLD"
+                : article.category === "Tech"
+                ? "科技 TECH"
+                : "文化 CULTURE"}
             </span>
             <span className="font-mono text-[11px] text-ink-muted">
               {article.date}

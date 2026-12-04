@@ -10,6 +10,7 @@ import {
   Cpu,
   Globe2,
   Newspaper,
+  Sparkles,
 } from "lucide-react";
 import { getAllSavedWords } from "@/lib/db";
 import { hasAnyUrgentCat, loadPetState } from "@/lib/pets";
@@ -77,6 +78,7 @@ export default function NewsstandPage() {
       ALL: articles.length,
       World: articles.filter((a) => a.category === "World").length,
       Tech: articles.filter((a) => a.category === "Tech").length,
+      Culture: articles.filter((a) => a.category === "Culture").length,
     };
   }, [articles]);
 
@@ -105,17 +107,18 @@ export default function NewsstandPage() {
           閱讀報紙
         </h1>
         <p className="mt-0.5 text-xs text-ink-muted">
-          每天精選 BBC 國際＋科技新聞，點字查繁中字典也能賺 CC 幣
+          每天精選 BBC 國際＋科技＋Culture 報導，點字查繁中字典也能賺 CC 幣
         </p>
       </header>
 
       {/* Category Filter Strip */}
-      <div className="mb-4 grid grid-cols-3 gap-2">
+      <div className="mb-4 grid grid-cols-4 gap-1.5">
         {(
           [
             { id: "ALL", label: `全部 (${counts.ALL})` },
             { id: "World", label: `國際 (${counts.World})` },
             { id: "Tech", label: `科技 (${counts.Tech})` },
+            { id: "Culture", label: `文化 (${counts.Culture})` },
           ] as const
         ).map((tab) => {
           const active = filter === tab.id;
@@ -163,15 +166,23 @@ export default function NewsstandPage() {
                   className={`inline-flex items-center gap-1 rounded-md border px-2 py-0.5 font-mono text-[10px] font-semibold ${
                     leadArticle.category === "World"
                       ? "border-terracotta/30 bg-terracotta-soft text-terracotta-dark"
-                      : "border-slate-retro/30 bg-slate-soft text-slate-retro"
+                      : leadArticle.category === "Tech"
+                      ? "border-slate-retro/30 bg-slate-soft text-slate-retro"
+                      : "border-ochre/35 bg-ochre-soft text-[#8B6824]"
                   }`}
                 >
                   {leadArticle.category === "World" ? (
                     <Globe2 className="h-3 w-3" />
-                  ) : (
+                  ) : leadArticle.category === "Tech" ? (
                     <Cpu className="h-3 w-3" />
+                  ) : (
+                    <Sparkles className="h-3 w-3" />
                   )}
-                  {leadArticle.category === "World" ? "國際 WORLD" : "科技 TECH"}
+                  {leadArticle.category === "World"
+                    ? "國際 WORLD"
+                    : leadArticle.category === "Tech"
+                    ? "科技 TECH"
+                    : "文化 CULTURE"}
                 </span>
                 <span className="font-mono text-[10px] font-medium text-ink-muted">
                   {formatDateLabel(leadArticle.date, todayStr)}
@@ -266,10 +277,16 @@ export default function NewsstandPage() {
                             className={`inline-flex items-center gap-1 rounded px-1.5 py-0.5 font-mono text-[9px] font-semibold ${
                               art.category === "World"
                                 ? "bg-terracotta-soft text-terracotta-dark"
-                                : "bg-slate-soft text-slate-retro"
+                                : art.category === "Tech"
+                                ? "bg-slate-soft text-slate-retro"
+                                : "bg-ochre-soft text-[#8B6824]"
                             }`}
                           >
-                            {art.category === "World" ? "國際" : "科技"}
+                            {art.category === "World"
+                              ? "國際"
+                              : art.category === "Tech"
+                              ? "科技"
+                              : "文化"}
                           </span>
                           <span className="font-mono text-[10px] text-ink-subtle">
                             {formatDateLabel(art.date, todayStr)}

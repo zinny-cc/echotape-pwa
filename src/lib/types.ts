@@ -135,7 +135,7 @@ export interface PetGameState {
   daily: DailyWordRewardState;
 }
 
-export type NewsCategory = "World" | "Tech";
+export type NewsCategory = "World" | "Tech" | "Culture";
 
 export interface NewsParagraph {
   id: string;

@@ -4,7 +4,7 @@ import path from "node:path";
 const NEWS_DIR = path.resolve("public/news");
 const INDEX_PATH = path.join(NEWS_DIR, "index.json");
 const DICT_PATH = path.resolve("public/dict-zh.json");
-const MAX_STORED_ARTICLES = 30;
+const MAX_STORED_ARTICLES = 45;
 
 const FEEDS = [
   {
@@ -14,6 +14,10 @@ const FEEDS = [
   {
     category: "Tech",
     url: "https://feeds.bbci.co.uk/news/technology/rss.xml",
+  },
+  {
+    category: "Culture",
+    url: "https://feeds.bbci.co.uk/news/entertainment_and_arts/rss.xml",
   },
 ];
 
