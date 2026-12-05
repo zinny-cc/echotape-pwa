@@ -451,7 +451,9 @@ export function inferContextPos(
     "can", "can't", "cannot", "could", "couldn't", "will", "won't", "would", "wouldn't",
     "should", "shouldn't", "must", "mustn't", "may", "might", "shall",
     "do", "don't", "does", "doesn't", "did", "didn't", "to", "let's",
+    "have", "has", "had", "haven't", "hasn't", "hadn't",
   ]);
+  const BE_VERBS = new Set(["am", "is", "are", "was", "were", "be", "been", "being"]);
   const SUBJECT_PRONOUNS = new Set(["i", "you", "we", "they", "he", "she", "it"]);
   const DETERMINERS = new Set([
     "the", "a", "an", "this", "that", "these", "those",
@@ -460,6 +462,7 @@ export function inferContextPos(
   const ADJ_MODIFIERS = new Set(["very", "so", "quite", "rather", "extremely", "too", "more", "most", "less"]);
 
   if (MODALS_AND_AUX.has(prev)) return "v.";
+  if (BE_VERBS.has(prev) && (target.endsWith("ed") || target.endsWith("ing"))) return "v.";
   if (SUBJECT_PRONOUNS.has(prev) && next && !DETERMINERS.has(prev)) return "v.";
   if (DETERMINERS.has(prev)) {
     // "the [word] [noun]" -> could be adj, otherwise noun

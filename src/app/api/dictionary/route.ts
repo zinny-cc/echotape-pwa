@@ -117,12 +117,28 @@ async function fetchEnglishDetails(word: string, signal: AbortSignal) {
         }
       }
 
-      return { ipa, meaningsByPos };
+      return { ipa, matchedLemma: candidate, meaningsByPos };
     } catch {
       return null;
     }
   }
   return null;
+}
+
+function sanitizeZhTerms(terms: string[], primary: string): string[] {
+  const cleaned = terms
+    .map((t) => t.trim())
+    .filter(Boolean)
+    .filter((t) => {
+      // Drop ambiguous single-character archaic fragments (e.g. "私" for "smuggled")
+      // whenever primary is a clearer multi-character translation containing it
+      if (t.length === 1 && primary.length >= 2 && primary.includes(t)) {
+        return false;
+      }
+      return true;
+    });
+  if (cleaned.length === 0 && primary) return [primary];
+  return cleaned;
 }
 
 async function fetchZhRich(query: string, signal: AbortSignal) {
@@ -196,19 +212,64 @@ export async function GET(request: NextRequest) {
         ? fetchZhRich(context, controller.signal)
         : Promise.resolve(null),
     ]);
-    clearTimeout(timer);
 
-    // Build structured multi-POS meanings list merging Google Translate dt=bd + dictionaryapi.dev
-    const meaningMap = new Map<string, PosMeaningGroup>();
+    // If the word is an inflected form (e.g. "smuggled" -> "smuggle", "grilling" -> "grill"),
+    // also fetch the base lemma's rich Chinese POS groups so verb/noun meanings are never missing!
+    let lemmaZhResult: {
+      primary: string;
+      posGroups: Array<{ pos: string; terms: string[] }>;
+    } | null = null;
 
-    if (zhResult?.posGroups) {
-      for (const g of zhResult.posGroups) {
-        meaningMap.set(g.pos, {
-          pos: g.pos,
-          zhTerms: g.terms,
-        });
+    if (!isPhraseQuery) {
+      const lemmaCandidates: string[] = [];
+      if (enResult?.matchedLemma && enResult.matchedLemma !== query) {
+        lemmaCandidates.push(enResult.matchedLemma);
+      }
+      if (query.endsWith("ed") && query.length > 4) {
+        lemmaCandidates.push(query.slice(0, -1)); // smuggled -> smuggle
+        lemmaCandidates.push(query.slice(0, -2)); // convicted -> convict
+      } else if (query.endsWith("ing") && query.length > 5) {
+        lemmaCandidates.push(query.slice(0, -3) + "e"); // smuggling -> smuggle
+        lemmaCandidates.push(query.slice(0, -3)); // grilling -> grill
+      }
+      for (const cand of Array.from(new Set(lemmaCandidates)).slice(0, 2)) {
+        if (cand === query) continue;
+        const res = await fetchZhRich(cand, controller.signal);
+        if (res && res.posGroups.length > 0) {
+          lemmaZhResult = res;
+          break;
+        }
       }
     }
+
+    clearTimeout(timer);
+
+    // Build structured multi-POS meanings list merging base lemma + surface + dictionaryapi.dev
+    const meaningMap = new Map<string, PosMeaningGroup>();
+
+    const mergePosGroups = (
+      res: { primary: string; posGroups: Array<{ pos: string; terms: string[] }> } | null
+    ) => {
+      if (!res) return;
+      for (const g of res.posGroups) {
+        const safeTerms = sanitizeZhTerms(g.terms, res.primary);
+        const existing = meaningMap.get(g.pos);
+        if (existing) {
+          for (const t of safeTerms) {
+            if (!existing.zhTerms.includes(t)) existing.zhTerms.push(t);
+          }
+        } else {
+          meaningMap.set(g.pos, {
+            pos: g.pos,
+            zhTerms: safeTerms,
+          });
+        }
+      }
+    };
+
+    // Prioritize base lemma's clean dictionary meanings first, then merge surface inflected meanings
+    mergePosGroups(lemmaZhResult);
+    mergePosGroups(zhResult);
 
     if (enResult?.meaningsByPos) {
       for (const [posKey, details] of enResult.meaningsByPos.entries()) {
@@ -219,7 +280,10 @@ export async function GET(request: NextRequest) {
         } else {
           meaningMap.set(posKey, {
             pos: posKey,
-            zhTerms: [],
+            zhTerms:
+              lemmaZhResult?.primary && posKey === "v."
+                ? [lemmaZhResult.primary]
+                : [],
             enDefinitions: details.enDefinitions,
             example: details.example,
           });
