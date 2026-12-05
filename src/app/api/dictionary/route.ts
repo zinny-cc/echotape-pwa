@@ -148,7 +148,11 @@ async function fetchGoogleRich(
         for (const item of rawItems.slice(0, 4)) {
           const en = typeof item?.[0] === "string" ? stripHtmlTags(item[0]) : "";
           const ex = typeof item?.[2] === "string" ? stripHtmlTags(item[2]) : "";
-          if (en && !/^(?:simple past|past participle|present participle|plural|third-person)\b/i.test(en)) {
+          if (
+            en &&
+            !/^(?:simple past|past participle|present participle|plural|third-person)\b/i.test(en) &&
+            !WIKTIONARY_VARIANT_RE.test(en)
+          ) {
             senses.push({ en, example: ex || undefined });
           }
         }
@@ -234,6 +238,10 @@ function extractWiktionaryZhTw(translations?: FreeDictTranslation[]): string[] {
 const WIKTIONARY_INFLECTION_RE =
   /^(?:simple past(?: and past participle)?|past participle|present participle(?: and gerund)?|third-person singular[^.]*?|plural)\s+of\s+([a-zA-Z][a-zA-Z'-]{1,30})\b/i;
 
+// Matches spelling-variant pointers (e.g. "American standard spelling of wilful.", "US spelling of cancelled.", "Alternative form of ...")
+const WIKTIONARY_VARIANT_RE =
+  /^(?:(?:(?:American|US|U\.S\.|British|UK|U\.K\.|Canadian|Australian|Commonwealth|North American|Oxford|standard|nonstandard|alternative|archaic|dated|rare|chiefly\s+[a-zA-Z]+)\s+)*?(?:spelling|form|variant)\s+of)\s+([a-zA-Z][a-zA-Z'-]{1,30})\b/i;
+
 function cleanExampleText(raw: string): string {
   return stripHtmlTags(raw)
     .replace(/\s*https?:\/\/\S+/gi, "")
@@ -267,7 +275,7 @@ async function fetchFreeDictionary(word: string, signal: AbortSignal) {
 
     let ipa = "";
     const meaningsByPos = new Map<string, RawSenseCandidate[]>();
-    const inflections: Array<{ pos: string; lemma: string }> = [];
+    const inflections: Array<{ pos: string; lemma: string; isVariant?: boolean }> = [];
 
     for (const entry of entries) {
       if (!ipa) {
@@ -281,16 +289,17 @@ async function fetchFreeDictionary(word: string, signal: AbortSignal) {
       for (const s of (entry.senses || []).slice(0, 15)) {
         const def = s.definition?.trim();
         if (!def) continue;
-        // Capture inflection lemma (e.g. soaring v. -> soar) so we can resolve missing verb/noun meanings!
+        // Capture inflection lemma (e.g. soaring v. -> soar) or US/UK spelling variant (willful -> wilful)
         const inflMatch = def.match(WIKTIONARY_INFLECTION_RE);
-        if (inflMatch) {
-          const lemma = inflMatch[1].toLowerCase().trim();
+        const variantMatch = !inflMatch ? def.match(WIKTIONARY_VARIANT_RE) : null;
+        if (inflMatch || variantMatch) {
+          const lemma = ((inflMatch || variantMatch)![1] ?? "").toLowerCase().trim();
           if (
             lemma &&
             lemma !== word.toLowerCase() &&
             !inflections.some((x) => x.pos === shortPos && x.lemma === lemma)
           ) {
-            inflections.push({ pos: shortPos, lemma });
+            inflections.push({ pos: shortPos, lemma, isVariant: Boolean(variantMatch) });
           }
           continue;
         }
@@ -380,7 +389,8 @@ function isValidHeadwordMatch(returnedHw: string, query: string): boolean {
  */
 async function fetchYahooTwDict(
   query: string,
-  signal: AbortSignal
+  signal: AbortSignal,
+  depth = 0
 ): Promise<Array<{ pos: string; terms: string[] }> | null> {
   try {
     const url = `https://tw.dictionary.search.yahoo.com/search?p=${encodeURIComponent(
@@ -408,16 +418,28 @@ async function fetchYahooTwDict(
     const pairRe =
       /class="pos_button[^"]*"[^>]*>([\s\S]*?)<\/div>\s*<div class="fz-16 fl-l dictionaryExplanation"[^>]*>([\s\S]*?)<\/div>/g;
     const groups: Array<{ pos: string; terms: string[] }> = [];
+    let variantRedirect = "";
     let m: RegExpExecArray | null;
     while ((m = pairRe.exec(html)) !== null) {
       const pos = normalizePos(stripHtmlTags(m[1]));
       const rawExp = stripHtmlTags(m[2]);
       // Skip Yahoo cross-reference stub rows like `pp ▶break`
       if (!rawExp || pos === "pp" || pos === "pt" || rawExp.startsWith("▶")) continue;
+
+      // Detect US->UK spelling cross-references (e.g. `willful` -> `wilful`, `skeptical` -> `sceptical`, `color` -> `colour`)
+      const bareAscii = rawExp.replace(/^[=▶\s]+/, "").trim();
+      if (/^[a-zA-Z][a-zA-Z'-]{1,30}$/.test(bareAscii)) {
+        if (!variantRedirect && bareAscii.toLowerCase() !== query.toLowerCase()) {
+          variantRedirect = bareAscii.toLowerCase();
+        }
+        continue;
+      }
+
       const terms = rawExp
         .split(/[;；,，]+/)
         .map((t) => t.trim())
-        .filter(Boolean);
+        // Keep only actual Chinese explanations (never leak raw ASCII cross-references into zhTerms)
+        .filter((t) => /[\u4e00-\u9fff]/.test(t));
       if (terms.length === 0) continue;
       const existing = groups.find((g) => g.pos === pos);
       if (existing) {
@@ -427,6 +449,11 @@ async function fetchYahooTwDict(
       } else {
         groups.push({ pos, terms });
       }
+    }
+
+    // Follow Yahoo's US->UK spelling variant redirect once (e.g. willful -> wilful, skeptical -> sceptical)
+    if (groups.length === 0 && variantRedirect && depth === 0) {
+      return fetchYahooTwDict(variantRedirect, signal, 1);
     }
 
     return groups.length > 0 ? groups : null;
@@ -618,15 +645,20 @@ export async function GET(request: NextRequest) {
       }
     }
 
-    // 2.5. Resolve missing inflected POS from its base lemma!
-    // e.g. "was soaring" -> `soaring` only has standalone `adj.`/`n.` entries, while Wiktionary marks
-    // `[v.] present participle of soar`. Fetch `soar`'s `v.` meanings so `was soaring` accurately shows `v.` FIRST!
+    // 2.5. Resolve missing inflected POS or US/UK spelling variant from its base lemma!
+    // e.g. "was soaring" -> `soaring` [v.] present participle of `soar`
+    // e.g. "willful" -> `willful` [adj.] American standard spelling of `wilful`
+    let resolvedIpa = freeDictResult?.ipa || "";
     if (!isPhraseQuery && freeDictResult && freeDictResult.inflections.length > 0) {
+      const needsResolution = (inf: { pos: string; lemma: string; isVariant?: boolean }) =>
+        !rawPosSenses.has(inf.pos) ||
+        (inf.isVariant && (rawPosSenses.get(inf.pos)?.rawSenses.length ?? 0) === 0);
+
       const missingInflection =
         freeDictResult.inflections.find(
-          (inf) => inf.pos === contextPosHint && !rawPosSenses.has(inf.pos)
+          (inf) => inf.pos === contextPosHint && needsResolution(inf)
         ) ??
-        freeDictResult.inflections.find((inf) => !rawPosSenses.has(inf.pos));
+        freeDictResult.inflections.find(needsResolution);
 
       if (missingInflection) {
         const [lemmaYahoo, lemmaGoogle, lemmaFreeDict] = await Promise.all([
@@ -636,6 +668,11 @@ export async function GET(request: NextRequest) {
         ]);
         const targetPos = missingInflection.pos;
         const bucket = getBucket(targetPos);
+
+        // Same-word spelling variants (willful <-> wilful) share exact pronunciation!
+        if (missingInflection.isVariant && !resolvedIpa && lemmaFreeDict?.ipa) {
+          resolvedIpa = lemmaFreeDict.ipa;
+        }
 
         if (lemmaYahoo) {
           for (const g of lemmaYahoo) {
@@ -891,7 +928,7 @@ export async function GET(request: NextRequest) {
     return NextResponse.json({
       word: curatedPhrase ? curatedPhrase.phrase : query,
       surfaceQuery: query,
-      ipa: freeDictResult?.ipa || "",
+      ipa: resolvedIpa,
       pos,
       zh,
       contextPosHint: contextPosHint || undefined,
