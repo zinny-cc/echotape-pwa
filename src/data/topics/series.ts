@@ -97,63 +97,6 @@ export const SERIES_LESSONS: Lesson[] = [
     "segmentCount": 52
   },
   {
-    "id": "nobody-wants-this-deep-over-soup",
-    "title": "Nobody Wants This — Adam Brody & Kristen Bell Get Deep Over Soup",
-    "subtitleZh": "沒人要的我們男女主角對談：真實不照稿的幽默閒聊與道地反應",
-    "channel": "Netflix · Nobody Wants This",
-    "youtubeId": "JXV6LAGGGfI",
-    "level": "B2",
-    "durationSec": 285,
-    "accent": "US",
-    "tapeNumber": "SERIES · NWT-03",
-    "tags": [
-      "Nobody Wants This",
-      "演員對談",
-      "自然閒聊"
-    ],
-    "category": "Series",
-    "segments": [],
-    "segmentCount": 94
-  },
-  {
-    "id": "nobody-wants-this-trailer",
-    "title": "Nobody Wants This — When Joanne Meets Noah",
-    "subtitleZh": "沒人要的我們初遇片段：輕鬆自然的 2020 年代美式浪漫喜劇口語",
-    "channel": "Netflix · Nobody Wants This",
-    "youtubeId": "Xn2PsXD8m4A",
-    "level": "B1",
-    "durationSec": 182,
-    "accent": "US",
-    "tapeNumber": "SERIES · NWT-02",
-    "tags": [
-      "Nobody Wants This",
-      "浪漫喜劇",
-      "日常口語"
-    ],
-    "category": "Series",
-    "segments": [],
-    "segmentCount": 42
-  },
-  {
-    "id": "nobody-wants-this-noah-joanne",
-    "title": "Nobody Wants This — Noah & Joanne's Best Moments",
-    "subtitleZh": "沒人要的我們精選名場面：現代洛杉磯約會調情與機智日常互嗆",
-    "channel": "Netflix · Nobody Wants This",
-    "youtubeId": "2avsuS0VMQE",
-    "level": "B1",
-    "durationSec": 192,
-    "accent": "US",
-    "tapeNumber": "SERIES · NWT-01",
-    "tags": [
-      "Nobody Wants This",
-      "現代戀愛",
-      "機智對話"
-    ],
-    "category": "Series",
-    "segments": [],
-    "segmentCount": 40
-  },
-  {
     "id": "shameless-fiona-monologue",
     "title": "Shameless — Fiona's Most Powerful Monologue",
     "subtitleZh": "無恥之徒經典獨白：爆發力十足的連珠炮美式口語與情感重音",
