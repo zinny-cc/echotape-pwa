@@ -1,5 +1,35 @@
 [
   {
+    "id": "bbc-tech-cqgm340l8x41o",
+    "category": "Tech",
+    "date": "2026-12-05",
+    "publishedAt": "2026-12-04T21:14:42.000Z",
+    "titleEn": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+    "titleZh": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+    "summaryEn": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
+    "summaryZh": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
+    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/cdaa/live/282eaa60-effc-11f1-9413-21c989950c18.jpg",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o",
+    "readMinutes": 2,
+    "wordCount": 378,
+    "paragraphCount": 14
+  },
+  {
+    "id": "bbc-world-c8zx9325q13eo",
+    "category": "World",
+    "date": "2026-12-05",
+    "publishedAt": "2026-12-04T18:19:52.000Z",
+    "titleEn": "Five killed in explosion at Russian nuclear centre, officials say",
+    "titleZh": "Five killed in explosion at Russian nuclear centre, officials say",
+    "summaryEn": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility.",
+    "summaryZh": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility.",
+    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/7e8a/live/ca0dab10-eff7-11f1-99b6-a35a62fa4264.jpg",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo",
+    "readMinutes": 2,
+    "wordCount": 360,
+    "paragraphCount": 14
+  },
+  {
     "id": "bbc-tech-cw5y12262y5no",
     "category": "Tech",
     "date": "2026-12-04",
@@ -42,6 +72,21 @@
     "sourceUrl": "https://www.bbc.co.uk/news/articles/cqd01yg10xz0o",
     "readMinutes": 2,
     "wordCount": 329,
+    "paragraphCount": 14
+  },
+  {
+    "id": "bbc-culture-c90k6deryjrpo",
+    "category": "Culture",
+    "date": "2026-12-03",
+    "publishedAt": "2026-12-02T17:59:37.000Z",
+    "titleEn": "How Sir Michael Caine had the last laugh with his film flops",
+    "titleZh": "How Sir Michael Caine had the last laugh with his film flops",
+    "summaryEn": "\"You get paid the same for a bad film as you do for a good one,\" said the actor, who joked about his film flops.",
+    "summaryZh": "\"You get paid the same for a bad film as you do for a good one,\" said the actor, who joked about his film flops.",
+    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/5728/live/1efcb480-ee78-11f1-99b6-a35a62fa4264.jpg",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/c90k6deryjrpo",
+    "readMinutes": 2,
+    "wordCount": 345,
     "paragraphCount": 14
   }
 ]
