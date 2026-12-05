@@ -2,48 +2,48 @@
   {
     "id": "seg-1",
     "start": 3.57,
-    "end": 6.14,
+    "end": 5.77,
     "en": "Hey, you guys, you guys, Chandler's coming.",
     "zh": "嘿，你們，你們，錢德要來了。"
   },
   {
     "id": "seg-2",
-    "start": 6.14,
-    "end": 8.07,
+    "start": 5.77,
+    "end": 8.05,
     "en": "And he says he has like, this incredible news.",
     "zh": "他說他有很棒的消息要告訴我。"
   },
   {
     "id": "seg-3",
-    "start": 8.07,
-    "end": 13.08,
+    "start": 8.05,
+    "end": 12.76,
     "en": "So when he comes, let's all act like, you know-- Hey. - Okay, never mind.",
     "zh": "所以當他來的時候，我們就都裝作……你懂的。嘿。好吧，算了。"
   },
   {
     "id": "seg-4",
-    "start": 13.08,
-    "end": 16.08,
+    "start": 12.76,
+    "end": 14.26,
     "en": "But it was gonna be really good.",
     "zh": "但那一定會很棒。"
   },
   {
     "id": "seg-5",
     "start": 16.08,
-    "end": 17.65,
+    "end": 17.01,
     "en": "What's going on? - What's up?",
     "zh": "怎麼回事？- 發生什麼事？"
   },
   {
     "id": "seg-6",
-    "start": 17.65,
-    "end": 19.42,
+    "start": 17.01,
+    "end": 19.57,
     "en": "So, it's a typical day at work.",
     "zh": "所以，這是一個典型的工作日。"
   },
   {
     "id": "seg-7",
-    "start": 19.42,
+    "start": 19.57,
     "end": 25.82,
     "en": "I'm in putting my numbers, and Big Al calls me into his office and tells me, he wants to make me \"processing supervisor\".",
     "zh": "我正在輸入數字，大艾爾把我叫到他的辦公室，告訴我他想讓我當「處理主管」。"
@@ -51,62 +51,62 @@
   {
     "id": "seg-8",
     "start": 25.82,
-    "end": 28.33,
+    "end": 27.63,
     "en": "That is great! - Congratulations.",
     "zh": "太棒了！恭喜你。"
   },
   {
     "id": "seg-9",
-    "start": 28.33,
-    "end": 32.43,
+    "start": 27.63,
+    "end": 31.77,
     "en": "So... I quit. What? Why? - Why?",
     "zh": "所以……我辭職了。什麼？為什麼？——為什麼？"
   },
   {
     "id": "seg-10",
-    "start": 32.43,
-    "end": 34.93,
+    "start": 31.77,
+    "end": 34.75,
     "en": "Why? This was supposed to be a temp job!",
     "zh": "為什麼？這本來應該只是一份臨時工作！"
   },
   {
     "id": "seg-11",
-    "start": 34.93,
-    "end": 38.1,
+    "start": 34.75,
+    "end": 37.41,
     "en": "Yeah, Chandler, you've been there for five years.",
     "zh": "對啊，錢德，你已經在那裡五年了。"
   },
   {
     "id": "seg-12",
-    "start": 38.1,
-    "end": 42.51,
+    "start": 37.41,
+    "end": 41.74,
     "en": "But, if I took this promotion it'd be like admitting that this is what I actually do!",
     "zh": "但是，如果我接受這項升遷，就等於承認這就是我真正的工作！"
   },
   {
     "id": "seg-13",
-    "start": 42.51,
-    "end": 44.01,
+    "start": 41.74,
+    "end": 43.42,
     "en": "So, is it a lot more money?",
     "zh": "所以，錢多很多嗎？"
   },
   {
     "id": "seg-14",
-    "start": 44.01,
-    "end": 47.85,
+    "start": 43.42,
+    "end": 48.07,
     "en": "It doesn't matter, I just don't wanna be one of those guys that's in his office until 12 o'clock at night.",
     "zh": "沒關係，我只是不想成為那種在辦公室待到晚上 12 點的人。"
   },
   {
     "id": "seg-15",
-    "start": 47.85,
-    "end": 49.45,
+    "start": 48.07,
+    "end": 49.18,
     "en": "Worrying about the WENUS.",
     "zh": "擔心 WENUS。"
   },
   {
     "id": "seg-16",
-    "start": 53.19,
+    "start": 52.5,
     "end": 57.29,
     "en": "The... the \"WENUS\"? Weekly Estimated Net Usage Systems.",
     "zh": "那個……「WENUS」？每週預估淨用量系統。"
@@ -121,147 +121,147 @@
   {
     "id": "seg-18",
     "start": 59.52,
-    "end": 62.86,
+    "end": 62.04,
     "en": "Oh...that WEENUS.",
     "zh": "噢……那個小弟弟。"
   },
   {
     "id": "seg-19",
-    "start": 62.86,
-    "end": 64.4,
+    "start": 62.04,
+    "end": 63.76,
     "en": "So, what are you gonna do?",
     "zh": "你打算怎樣做？"
   },
   {
     "id": "seg-20",
-    "start": 64.4,
-    "end": 66.57,
+    "start": 63.76,
+    "end": 66.4,
     "en": "I don't know. That's the thing. I don't know what I wanna do...",
     "zh": "我不知道。問題就在這裡。我不知道我想做什麼……"
   },
   {
     "id": "seg-21",
-    "start": 66.57,
-    "end": 68.87,
+    "start": 66.4,
+    "end": 68.62,
     "en": "I just know I'm not gona figure it out working there.",
     "zh": "我只知道，我不會在那裡工作時想通。"
   },
   {
     "id": "seg-22",
-    "start": 68.87,
-    "end": 71.4,
+    "start": 68.62,
+    "end": 70.57,
     "en": "Oh! I have something you can do.",
     "zh": "哦！我有件事可以讓你做。"
   },
   {
     "id": "seg-23",
-    "start": 71.4,
-    "end": 75.21,
+    "start": 70.57,
+    "end": 73.54,
     "en": "I have this new massage client, Steve.",
     "zh": "我有一個新的按摩客戶，叫史蒂夫。"
   },
   {
     "id": "seg-24",
-    "start": 75.21,
-    "end": 80.88,
+    "start": 74.49,
+    "end": 80.29,
     "en": "Anyway, um.. he's opening up a restaurant and he's looking for a head chef.",
     "zh": "總之，嗯……他要開一家餐廳，正在找主廚。"
   },
   {
     "id": "seg-25",
-    "start": 82.81,
-    "end": 86.48,
+    "start": 82.65,
+    "end": 83.92,
     "en": "Um...hi, there. - Hi.",
     "zh": "嗯……嗨。- 嗨。"
   },
   {
     "id": "seg-26",
-    "start": 86.48,
-    "end": 88.02,
+    "start": 83.92,
+    "end": 87.91,
     "en": "Oh, yeah, I know, I know, you're a chef.",
     "zh": "哦，對，我知道，我知道，你是廚師。"
   },
   {
     "id": "seg-27",
-    "start": 88.02,
-    "end": 89.66,
+    "start": 87.91,
+    "end": 89.14,
     "en": "I know and I thought of you first.",
     "zh": "我知道，我第一個就想到你了。"
   },
   {
     "id": "seg-28",
-    "start": 89.66,
-    "end": 92.66,
+    "start": 89.14,
+    "end": 92.41,
     "en": "But, um, Chandler's the one who needs a job right now. So..",
     "zh": "不過，嗯，現在需要工作的是錢德。所以……"
   },
   {
     "id": "seg-29",
-    "start": 95.33,
-    "end": 98.73,
+    "start": 94.5,
+    "end": 97.68,
     "en": "Yeah, I just don't have a lot of cheffing experience.",
     "zh": "對，我只是沒有很多當廚師的經驗。"
   },
   {
     "id": "seg-30",
-    "start": 98.73,
-    "end": 101.57,
+    "start": 97.68,
+    "end": 100.65,
     "en": "Unless it's an all-toast restaurant.",
     "zh": "除非是專賣吐司的餐廳。"
   },
   {
     "id": "seg-31",
-    "start": 101.57,
-    "end": 104.84,
+    "start": 100.65,
+    "end": 103.99,
     "en": "Yeah, yeah. What kind of food is he looking for?",
     "zh": "對，對。他想找哪種食物？"
   },
   {
     "id": "seg-32",
-    "start": 104.84,
-    "end": 106.57,
+    "start": 103.99,
+    "end": 106.51,
     "en": "Well, he wants to do something eclectic.",
     "zh": "嗯，他想做一些風格多元的東西。"
   },
   {
     "id": "seg-33",
-    "start": 106.57,
-    "end": 110.17,
+    "start": 106.51,
+    "end": 109.6,
     "en": "So he's looking for someone who can create the entire menu.",
     "zh": "所以他正在尋找能夠設計整份菜單的人。"
   },
   {
     "id": "seg-34",
-    "start": 110.17,
-    "end": 112.34,
+    "start": 109.6,
+    "end": 111.49,
     "en": "Oh, my God! - Yeah, I know.",
     "zh": "天啊！- 對，我知道。"
   },
   {
     "id": "seg-35",
-    "start": 112.34,
-    "end": 113.75,
+    "start": 111.49,
+    "end": 113.2,
     "en": "So, what do you think?",
     "zh": "你覺得如何？"
   },
   {
     "id": "seg-36",
-    "start": 115.35,
-    "end": 118.95,
+    "start": 114.66,
+    "end": 118.27,
     "en": "Thanks, Phoebe, I just don't really see myself in a big white hat.",
     "zh": "謝謝你，菲比，我真的不覺得自己適合戴大頂白色帽子。"
   },
   {
     "id": "seg-37",
-    "start": 118.95,
-    "end": 120.25,
+    "start": 118.27,
+    "end": 119.02,
     "en": "Okay.",
     "zh": "好"
   },
   {
     "id": "seg-38",
-    "start": 121.92,
-    "end": 124.06,
+    "start": 119.02,
+    "end": 123.28,
     "en": "Oh, Monica, guess what!?",
     "zh": "噢，莫妮卡，猜猜看發生了什麼事？"
   }

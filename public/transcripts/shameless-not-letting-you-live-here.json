@@ -1,15 +1,15 @@
 [
   {
     "id": "seg-1",
-    "start": 4.87,
-    "end": 7.6,
+    "start": 4.64,
+    "end": 5.91,
     "en": "These are my clothes.",
     "zh": "這些是我的衣服。"
   },
   {
     "id": "seg-2",
-    "start": 7.6,
-    "end": 10.73,
+    "start": 7.44,
+    "end": 9.91,
     "en": "I'll take that chair if you don't want it.",
     "zh": "如果你不想要那張椅子，我就拿走。"
   },
@@ -18,7 +18,7 @@
     "start": 10.73,
     "end": 12.94,
     "en": "Fucking Lip! God.",
-    "zh": "該死的嘴唇！天啊。"
+    "zh": "該死的 Lip！天啊。"
   },
   {
     "id": "seg-4",
@@ -53,7 +53,7 @@
     "start": 27.98,
     "end": 29.53,
     "en": "This is my house!",
-    "zh": "「這是我的家，小子！"
+    "zh": "這是我的房子！"
   },
   {
     "id": "seg-9",
@@ -79,13 +79,13 @@
   {
     "id": "seg-12",
     "start": 35.95,
-    "end": 37.52,
+    "end": 37.36,
     "en": "The title is my name!",
-    "zh": "標題就是我的名字！"
+    "zh": "房契上寫的是我的名字！"
   },
   {
     "id": "seg-13",
-    "start": 37.52,
+    "start": 37.36,
     "end": 38.84,
     "en": "I'm not letting you live here.",
     "zh": "我不會讓你住在這裡。"
@@ -93,78 +93,78 @@
   {
     "id": "seg-14",
     "start": 38.84,
-    "end": 42.24,
+    "end": 42.4,
     "en": "OK. All right, not with William, and not with Frannie, no fucking way.",
     "zh": "好吧。不是跟威廉，也不是跟芙蘭妮，絕對不可能。"
   },
   {
     "id": "seg-15",
-    "start": 42.24,
-    "end": 43.97,
+    "start": 42.4,
+    "end": 43.76,
     "en": "Fuck you! Look at you!",
     "zh": "去你的！看看你這副德性！"
   },
   {
     "id": "seg-16",
-    "start": 43.97,
-    "end": 45.86,
+    "start": 43.76,
+    "end": 45.6,
     "en": "All right? You are fucking pathetic.",
     "zh": "好嗎？你他媽的真可悲。"
   },
   {
     "id": "seg-17",
-    "start": 45.86,
-    "end": 48.74,
+    "start": 45.6,
+    "end": 47.75,
     "en": "You need to take a personal fucking inventory.",
     "zh": "你他媽的需要好好檢討一下自己。"
   },
   {
     "id": "seg-18",
-    "start": 48.74,
-    "end": 52.88,
+    "start": 48.48,
+    "end": 52.64,
     "en": "Did you say invent-- you-- you AA people are all the same.",
-    "zh": "你說發明嗎？你們這些匿名戒酒會的人都一樣。"
+    "zh": "你說檢討——你們這些匿名戒酒會的人都一個樣。"
   },
   {
     "id": "seg-19",
-    "start": 52.88,
-    "end": 58.25,
+    "start": 52.64,
+    "end": 58.08,
     "en": "You want a goddamn parade because you stand in front of the other alcoholics and state the galactically obvious.",
     "zh": "你想要一場該死的遊行，因為你站在其他酒癮患者面前，說出再明顯不過的事實。"
   },
   {
     "id": "seg-20",
-    "start": 58.25,
-    "end": 60.89,
+    "start": 58.08,
+    "end": 60.56,
     "en": "It's the very definition of narcissism.",
     "zh": "這就是自戀的定義。"
   },
   {
     "id": "seg-21",
-    "start": 60.89,
-    "end": 63.08,
+    "start": 60.56,
+    "end": 62.16,
     "en": "Will you please take a drink and shut the fuck up?",
     "zh": "你能不能喝一杯然後他媽的閉嘴？"
   },
   {
     "id": "seg-22",
-    "start": 63.08,
-    "end": 63.89,
+    "start": 62.16,
+    "end": 63.35,
     "en": "Shut the fuck up!",
     "zh": "閉嘴"
   },
   {
     "id": "seg-23",
-    "start": 63.89,
-    "end": 64.69,
+    "start": 64.08,
+    "end": 64.87,
     "en": "All right.",
     "zh": "好的"
   },
   {
     "id": "seg-24",
-    "start": 67.65,
-    "end": 68.45,
+    "start": 67.6,
+    "end": 71.39,
     "en": "Get to a meeting.",
-    "zh": "前往會議地點。"
+    "zh": "去參加戒酒會吧。"
   }
 ]

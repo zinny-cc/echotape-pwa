@@ -132,7 +132,7 @@ export const SERIES_LESSONS: Lesson[] = [
     ],
     "category": "Series",
     "segments": [],
-    "segmentCount": 11
+    "segmentCount": 19
   },
   {
     "id": "shameless-not-letting-you-live-here",

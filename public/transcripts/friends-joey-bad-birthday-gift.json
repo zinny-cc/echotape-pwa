@@ -1,189 +1,189 @@
 [
   {
     "id": "seg-1",
-    "start": 4.67,
-    "end": 7.21,
+    "start": 4.72,
+    "end": 6.39,
     "en": "You know what we should all do?",
     "zh": "你知道我們都應該做什麼嗎？"
   },
   {
     "id": "seg-2",
-    "start": 7.21,
-    "end": 8.8,
+    "start": 7.28,
+    "end": 8.79,
     "en": "Go see a musical.",
     "zh": "去看音樂劇。"
   },
   {
     "id": "seg-3",
-    "start": 11.93,
-    "end": 13.01,
+    "start": 12.08,
+    "end": 12.71,
     "en": "Sure.",
     "zh": "當然。"
   },
   {
     "id": "seg-4",
-    "start": 14.6,
-    "end": 17.35,
+    "start": 14.8,
+    "end": 16.31,
     "en": "You know which one we should see?",
     "zh": "你知道我們應該看哪一部嗎？"
   },
   {
     "id": "seg-5",
-    "start": 17.35,
-    "end": 20.56,
+    "start": 17.36,
+    "end": 20.55,
     "en": "The 1996 Tony Award winner.",
     "zh": "1996 年東尼獎得主。"
   },
   {
     "id": "seg-6",
-    "start": 22.06,
-    "end": 24.4,
+    "start": 22.16,
+    "end": 24.48,
     "en": "Do you happen to know the name of that one?",
     "zh": "您剛好知道那本書的書名嗎？"
   },
   {
     "id": "seg-7",
-    "start": 24.4,
-    "end": 26.4,
+    "start": 24.48,
+    "end": 25.67,
     "en": "I don't know, um, \"Grease?\"",
     "zh": "我不知道，嗯，「火爆浪子」？"
   },
   {
     "id": "seg-8",
-    "start": 28.24,
-    "end": 29.4,
+    "start": 28.76,
+    "end": 29.39,
     "en": "No.",
     "zh": "無"
   },
   {
     "id": "seg-9",
-    "start": 31.78,
-    "end": 36.29,
+    "start": 31.76,
+    "end": 35.03,
     "en": "\"Rent?\" Yes! \"Rent!\"",
     "zh": "「租？」對！「租！」"
   },
   {
     "id": "seg-10",
-    "start": 36.29,
-    "end": 37.83,
+    "start": 36.32,
+    "end": 37.92,
     "en": "Okay, so when do you want to go?",
     "zh": "好的，那你想什麼時候去？"
   },
   {
     "id": "seg-11",
-    "start": 37.83,
-    "end": 40.66,
+    "start": 37.92,
+    "end": 43.39,
     "en": "What? Oh, I'm sorry. I can't, I'm busy.",
     "zh": "什麼？噢，對不起。我沒空，我很忙。"
   },
   {
     "id": "seg-12",
-    "start": 43.84,
-    "end": 49.26,
+    "start": 45.2,
+    "end": 49.2,
     "en": "Hey. - 'Hey.' Man, it is so hard to shop for girls.",
     "zh": "嘿。-「嘿。」天啊，要幫女生買東西實在太難了。"
   },
   {
     "id": "seg-13",
-    "start": 49.26,
-    "end": 52.97,
+    "start": 49.2,
+    "end": 52.79,
     "en": "Oh! Yes, it is, at Office Max!",
     "zh": "噢！對，就在 Office Max！"
   },
   {
     "id": "seg-14",
-    "start": 55.64,
-    "end": 56.81,
+    "start": 55.6,
+    "end": 56.71,
     "en": "What did you get her?",
     "zh": "你送她什麼？"
   },
   {
     "id": "seg-15",
     "start": 58.64,
-    "end": 64.65,
+    "end": 64.64,
     "en": "A pen. It's two gifts in one. It's a pen that's also a clock.",
     "zh": "一支筆。這是兩合一的禮物。這是一支筆，也是一只時鐘。"
   },
   {
     "id": "seg-16",
-    "start": 64.65,
-    "end": 67.44,
+    "start": 64.64,
+    "end": 65.27,
     "en": "Huh?",
     "zh": "“咦？"
   },
   {
     "id": "seg-17",
-    "start": 67.44,
-    "end": 69.15,
+    "start": 67.36,
+    "end": 69.12,
     "en": "You can't give her that.",
     "zh": "你不能給她那個。"
   },
   {
     "id": "seg-18",
-    "start": 69.15,
-    "end": 71.03,
+    "start": 69.12,
+    "end": 71.39,
     "en": "Why not? - Because she's not 11!",
     "zh": "為什麼不行？ - 因為她不是 11 歲！"
   },
   {
     "id": "seg-19",
-    "start": 72.61,
-    "end": 74.82,
+    "start": 72.64,
+    "end": 74.31,
     "en": "And it's not the seventh night of Chanukah!",
     "zh": "而且今天也不是光明節的第七晚！"
   },
   {
     "id": "seg-20",
-    "start": 77.95,
-    "end": 80.25,
+    "start": 77.84,
+    "end": 80.48,
     "en": "Okay, honey, what he means by that is..",
     "zh": "好吧，親愛的，他的意思是……"
   },
   {
     "id": "seg-21",
-    "start": 80.25,
-    "end": 84.79,
+    "start": 80.48,
+    "end": 84.8,
     "en": "Well, this is a very nice gift maybe it's just not something a boyfriend gives.",
     "zh": "嗯，這是一份很棒的禮物，但可能不是男朋友會送的禮物。"
   },
   {
     "id": "seg-22",
-    "start": 84.79,
-    "end": 87.96,
+    "start": 84.8,
+    "end": 88.08,
     "en": "Sure it is. She needs a pen for work.",
     "zh": "當然是。她工作需要用到筆。"
   },
   {
     "id": "seg-23",
-    "start": 87.96,
-    "end": 89.71,
+    "start": 88.08,
+    "end": 89.68,
     "en": "She's writing, she turns it over.",
     "zh": "她在寫字，然後把紙翻過來。"
   },
   {
     "id": "seg-24",
-    "start": 89.71,
-    "end": 92.05,
+    "start": 89.68,
+    "end": 91.83,
     "en": "Whoa! It's time for my date with Joey!",
     "zh": "哇！該去跟喬伊約會了！"
   },
   {
     "id": "seg-25",
-    "start": 94.64,
-    "end": 96.47,
+    "start": 94.8,
+    "end": 96.48,
     "en": "Alright, look, look. What..",
     "zh": "好吧，你看，你看。什麼……"
   },
   {
     "id": "seg-26",
-    "start": 96.47,
-    "end": 99.52,
+    "start": 96.48,
+    "end": 99.6,
     "en": "What did you get for Angela Del Veccio for her birthday?",
     "zh": "你送了什麼生日禮物給安琪拉·德維奇歐？"
   },
   {
     "id": "seg-27",
-    "start": 99.52,
+    "start": 99.6,
     "end": 101.6,
     "en": "She didn't have a birthday while we were going out.",
     "zh": "我們交往期間，她沒有過生日。"
@@ -191,49 +191,49 @@
   {
     "id": "seg-28",
     "start": 101.6,
-    "end": 102.94,
+    "end": 102.79,
     "en": "For three years?",
     "zh": "三年？"
   },
   {
     "id": "seg-29",
-    "start": 105.94,
-    "end": 108.98,
+    "start": 106.16,
+    "end": 108.88,
     "en": "Look, it's too late, and I got an audition.",
     "zh": "聽著，太晚了，我還有試鏡。"
   },
   {
     "id": "seg-30",
-    "start": 108.98,
-    "end": 111.94,
+    "start": 108.88,
+    "end": 112.8,
     "en": "I can't shop anymore. I..",
     "zh": "我不能再買東西了。我……"
   },
   {
     "id": "seg-31",
-    "start": 111.94,
-    "end": 116.62,
+    "start": 112.8,
+    "end": 116.72,
     "en": "Alright, I will go out and I will try to find something for her, okay?",
     "zh": "好吧，我會出去試著幫她找點東西，好嗎？"
   },
   {
     "id": "seg-32",
-    "start": 116.62,
-    "end": 121.87,
+    "start": 116.72,
+    "end": 120.79,
     "en": "Thanks, man. And oh, while you're at it could you get her a card?",
     "zh": "謝謝你。對了，既然你要去，能不能順便幫她買一張卡片？"
   },
   {
     "id": "seg-33",
-    "start": 121.87,
-    "end": 125.17,
+    "start": 122,
+    "end": 124.63,
     "en": "Would you like me to write her a little poem as well?",
     "zh": "您也希望我為她寫一首小詩嗎？"
   },
   {
     "id": "seg-34",
-    "start": 125.17,
-    "end": 128.29,
+    "start": 125.44,
+    "end": 141.39,
     "en": "Or just get a card that has a poem already in it.",
     "zh": "或者直接買一張已經寫好詩的卡片。"
   }
