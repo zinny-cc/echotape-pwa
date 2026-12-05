@@ -136,7 +136,6 @@ export function WordSheet({
   const [rangeEnd, setRangeEnd] = useState<number>(-1);
 
   const [data, setData] = useState<LookupData | null>(null);
-  const [selectedMeaningIdx, setSelectedMeaningIdx] = useState<number>(0);
   const [loading, setLoading] = useState(false);
   const [pickedCollectionId, setPickedCollectionId] = useState<string>(
     DEFAULT_COLLECTION_ID
@@ -217,7 +216,6 @@ export function WordSheet({
   // Resolve lookup whenever activeQuery changes (supports single word OR multi-word phrase!)
   useEffect(() => {
     if (!selectedWord || !activeQuery) return;
-    setSelectedMeaningIdx(0);
 
     const queryClean = activeQuery.trim();
     const isInitialWord =
@@ -429,26 +427,15 @@ export function WordSheet({
       example: "",
     };
 
-    // Save ONLY the selected contextual POS meaning (concise 1-3 glosses) instead of dumping all POS blocks
-    const chosenGroup =
-      entry.meanings[selectedMeaningIdx] ?? entry.meanings[0] ?? null;
-    let conciseZh = entry.zh;
-    if (chosenGroup) {
-      if (chosenGroup.zhTerms.length > 0) {
-        conciseZh = chosenGroup.zhTerms.slice(0, 3).join("、");
-      } else if (chosenGroup.senses && chosenGroup.senses.length > 0) {
-        const firstZh = chosenGroup.senses.find((s) => s.zh)?.zh;
-        if (firstZh) conciseZh = firstZh;
-      }
-    }
-
+    // Save ALL parts of speech & meanings so the learner can study the complete word in Vocab Book
+    // (article's contextual POS is stored in `pos` and placed first so VocabQuiz tests only the contextual meaning!)
     return {
       id: entry.word.toLowerCase(),
       word: entry.word,
       ipa: entry.ipa || undefined,
-      pos: chosenGroup?.pos || entry.pos,
-      zh: conciseZh,
-      example: chosenGroup?.example || entry.example || undefined,
+      pos: entry.pos,
+      zh: entry.zh,
+      example: entry.example || undefined,
       contextSentence: selectedWord.contextSentence,
       lessonId,
       lessonTitle,
@@ -643,28 +630,13 @@ export function WordSheet({
 
                 {data?.meanings && data.meanings.length > 0 ? (
                   <div className="space-y-2">
-                    {data.meanings.map((group, idx) => {
-                      const isPickedMeaning =
-                        idx ===
-                        Math.min(selectedMeaningIdx, data.meanings.length - 1);
-                      const hasMultiple = data.meanings.length > 1;
-                      return (
+                    {data.meanings.map((group, idx) => (
                       <div
                         key={`${group.pos}-${idx}`}
-                        onClick={
-                          hasMultiple
-                            ? () => {
-                                setSelectedMeaningIdx(idx);
-                                setSavedNotice(null);
-                              }
-                            : undefined
-                        }
-                        className={`rounded-2xl border px-3 py-2.5 transition-colors ${
-                          hasMultiple ? "cursor-pointer" : ""
-                        } ${
-                          isPickedMeaning
-                            ? "border-sage/50 bg-sage-soft/35"
-                            : "border-paper-border/75 bg-paper/70 hover:border-paper-border-strong"
+                        className={`rounded-2xl border px-3 py-2.5 ${
+                          idx === 0
+                            ? "border-sage/40 bg-sage-soft/30"
+                            : "border-paper-border/75 bg-paper/70"
                         }`}
                       >
                         <div className="flex items-start gap-2">
@@ -672,26 +644,11 @@ export function WordSheet({
                             {group.pos}
                           </span>
                           <div className="min-w-0 flex-1">
-                            <div className="flex items-start justify-between gap-2">
-                              {group.zhTerms.length > 0 ? (
-                                <p className="text-sm font-semibold leading-snug text-ink">
-                                  {group.zhTerms.join("、")}
-                                </p>
-                              ) : (
-                                <span />
-                              )}
-                              {hasMultiple && (
-                                <span
-                                  className={`shrink-0 rounded-full px-2 py-0.5 font-mono text-[9px] font-semibold ${
-                                    isPickedMeaning
-                                      ? "bg-sage text-paper-card"
-                                      : "border border-paper-border bg-paper-card text-ink-subtle"
-                                  }`}
-                                >
-                                  {isPickedMeaning ? "✓ 收藏此義項" : "點選改存"}
-                                </span>
-                              )}
-                            </div>
+                            {group.zhTerms.length > 0 && (
+                              <p className="text-sm font-semibold leading-snug text-ink">
+                                {group.zhTerms.join("、")}
+                              </p>
+                            )}
                             {group.senses && group.senses.length > 0 ? (
                               <ol className={`${group.zhTerms.length > 0 ? "mt-1.5" : ""} space-y-2`}>
                                 {group.senses.map((sense, si) => (
@@ -736,8 +693,7 @@ export function WordSheet({
                           </div>
                         </div>
                       </div>
-                      );
-                    })}
+                    ))}
                   </div>
                 ) : (
                   <p className="text-[15px] font-medium leading-relaxed text-ink">

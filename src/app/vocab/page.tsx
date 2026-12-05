@@ -580,7 +580,28 @@ export default function VocabPage() {
                             {item.pos}
                           </span>
                         </div>
-                        <p className="mt-1 text-sm text-ink">{item.zh}</p>
+                        {item.zh.includes("｜") ? (
+                          <ul className="mt-1.5 space-y-0.5">
+                            {item.zh
+                              .split("｜")
+                              .map((seg) => seg.trim())
+                              .filter(Boolean)
+                              .map((seg, si) => (
+                                <li
+                                  key={si}
+                                  className={
+                                    si === 0
+                                      ? "text-sm font-medium text-ink"
+                                      : "text-xs text-ink-muted"
+                                  }
+                                >
+                                  {seg}
+                                </li>
+                              ))}
+                          </ul>
+                        ) : (
+                          <p className="mt-1 text-sm text-ink">{item.zh}</p>
+                        )}
                       </div>
 
                       <div className="flex shrink-0 items-center gap-1">

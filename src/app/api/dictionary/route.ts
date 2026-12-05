@@ -593,7 +593,8 @@ export async function GET(request: NextRequest) {
       };
     });
 
-    // Build concise summary `zh` for saving to the Vocab Book
+    // Build full multi-POS Traditional Chinese summary for complete Vocab Book study
+    // (article's contextual POS always placed FIRST so VocabQuiz extracts it cleanly!)
     let zh = "";
     let pos = isPhraseQuery ? "phrase" : contextPosHint || "word";
 
@@ -614,13 +615,15 @@ export async function GET(request: NextRequest) {
         }
         return "";
       };
-      const topSum = summarizeGroup(top);
-      const second = meanings[1];
-      const secondSum = second ? summarizeGroup(second) : "";
-      if (topSum) {
-        zh = secondSum
-          ? `${top.pos} ${topSum} ｜ ${second.pos} ${secondSum}`
-          : `${top.pos} ${topSum}`;
+      const segments = meanings
+        .slice(0, 4)
+        .map((m) => {
+          const sum = summarizeGroup(m);
+          return sum ? `${m.pos} ${sum}` : "";
+        })
+        .filter(Boolean);
+      if (segments.length > 0) {
+        zh = segments.join(" ｜ ");
       } else if (googleResult?.primary) {
         zh = googleResult.primary;
       }
