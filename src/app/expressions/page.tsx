@@ -4,6 +4,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import {
   ArrowLeft,
+  ArrowRight,
   Bookmark,
   BookmarkCheck,
   Check,
@@ -14,6 +15,7 @@ import {
   MessageCircle,
   RotateCcw,
   RotateCw,
+  Shuffle,
   Sparkles,
   Trophy,
   Undo2,
@@ -60,6 +62,72 @@ const PACK_BADGE: Record<string, string> = {
   espresso: "bg-[#EFE8E1] text-[#664833] border-[#8A654A]/30",
 };
 
+const PACK_CARD_STYLE: Record<
+  string,
+  { card: string; bar: string; badge: string }
+> = {
+  terracotta: {
+    card: "border-terracotta/35 bg-[#F6EAE5]",
+    bar: "bg-terracotta",
+    badge: "bg-terracotta/15 text-terracotta-dark border-terracotta/30",
+  },
+  sage: {
+    card: "border-sage/35 bg-[#EEF3EE]",
+    bar: "bg-sage",
+    badge: "bg-sage/15 text-sage-dark border-sage/30",
+  },
+  slate: {
+    card: "border-slate-retro/35 bg-[#EAEFF3]",
+    bar: "bg-slate-retro",
+    badge: "bg-slate-retro/15 text-slate-retro border-slate-retro/30",
+  },
+  ochre: {
+    card: "border-ochre/40 bg-[#F7F1E2]",
+    bar: "bg-ochre",
+    badge: "bg-ochre/20 text-[#8B6824] border-ochre/35",
+  },
+  olive: {
+    card: "border-[#7A8252]/35 bg-[#F0F2E6]",
+    bar: "bg-[#7A8252]",
+    badge: "bg-[#7A8252]/15 text-[#565D36] border-[#7A8252]/30",
+  },
+  rose: {
+    card: "border-[#B8787D]/35 bg-[#F6ECEC]",
+    bar: "bg-[#B8787D]",
+    badge: "bg-[#B8787D]/15 text-[#8B5055] border-[#B8787D]/30",
+  },
+  espresso: {
+    card: "border-[#8A654A]/35 bg-[#F2ECE6]",
+    bar: "bg-[#8A654A]",
+    badge: "bg-[#8A654A]/15 text-[#664833] border-[#8A654A]/30",
+  },
+  plum: {
+    card: "border-[#86647B]/35 bg-[#F2EBF0]",
+    bar: "bg-[#86647B]",
+    badge: "bg-[#86647B]/15 text-[#634659] border-[#86647B]/30",
+  },
+};
+
+const PACK_EMOJI: Record<ExpressionPackId, string> = {
+  banter: "🔥",
+  comeback: "⚡",
+  workplace: "💼",
+  feelings: "💭",
+  social: "🍻",
+  dating: "💘",
+  daily: "☕",
+  opinions: "🎙️",
+};
+
+function shuffleCards<T>(items: T[]): T[] {
+  const arr = [...items];
+  for (let i = arr.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [arr[i], arr[j]] = [arr[j], arr[i]];
+  }
+  return arr;
+}
+
 function loadMemorizedSet(): Set<string> {
   try {
     const raw = window.localStorage.getItem(MEMORIZED_KEY);
@@ -86,7 +154,8 @@ interface HistoryEntry {
 }
 
 export default function ExpressionsPage() {
-  const [selectedPack, setSelectedPack] = useState<"ALL" | ExpressionPackId>("ALL");
+  // null = 2-column Scenario Pack Selection Grid; "ALL" or packId = Active Pack Studio
+  const [selectedPack, setSelectedPack] = useState<null | "ALL" | ExpressionPackId>(null);
   const [viewMode, setViewMode] = useState<"cards" | "list">("cards");
   const [accent, setAccent] = useState<AccentPreference>("us");
   const [memorizedIds, setMemorizedIds] = useState<Set<string>>(new Set());
@@ -94,8 +163,8 @@ export default function ExpressionsPage() {
   const [savedWordCount, setSavedWordCount] = useState(0);
   const [petAlert, setPetAlert] = useState(false);
 
-  // Flashcard state
-  const [deck, setDeck] = useState<NativeExpression[]>(NATIVE_EXPRESSIONS);
+  // Flashcard state (always shuffled on entry!)
+  const [deck, setDeck] = useState<NativeExpression[]>([]);
   const [currentIdx, setCurrentIdx] = useState(0);
   const [flipped, setFlipped] = useState(false);
   const [dragX, setDragX] = useState(0);
@@ -140,12 +209,13 @@ export default function ExpressionsPage() {
   }, []);
 
   const packExpressions = useMemo(() => {
-    if (selectedPack === "ALL") return NATIVE_EXPRESSIONS;
+    if (!selectedPack || selectedPack === "ALL") return NATIVE_EXPRESSIONS;
     return NATIVE_EXPRESSIONS.filter((e) => e.packId === selectedPack);
   }, [selectedPack]);
 
   const resetDeck = useCallback((cards: NativeExpression[]) => {
-    setDeck([...cards]);
+    // Always shuffle randomly so Scenario Flip cards never repeat the same fixed order
+    setDeck(shuffleCards(cards));
     setCurrentIdx(0);
     setFlipped(false);
     setDragX(0);
@@ -158,11 +228,13 @@ export default function ExpressionsPage() {
 
   const handleSelectPack = (nextPack: "ALL" | ExpressionPackId) => {
     setSelectedPack(nextPack);
+    setViewMode("cards");
     const filtered =
       nextPack === "ALL"
         ? NATIVE_EXPRESSIONS
         : NATIVE_EXPRESSIONS.filter((e) => e.packId === nextPack);
     resetDeck(filtered);
+    window.scrollTo({ top: 0, behavior: "smooth" });
   };
 
   const handleAccentChange = (next: AccentPreference) => {
@@ -401,113 +473,201 @@ export default function ExpressionsPage() {
     ? currentCard.line.replace(/[.!?…]+$/, "").trim().toLowerCase()
     : "";
 
+  const activePackMeta =
+    selectedPack && selectedPack !== "ALL"
+      ? EXPRESSION_PACKS.find((p) => p.id === selectedPack) ?? null
+      : null;
+
   return (
     <main className="min-h-dvh px-4 pt-5 pb-28">
-      {/* Header */}
-      <header className="mb-3.5 flex items-start justify-between gap-2">
-        <div>
-          <div className="mb-1 inline-flex items-center gap-1.5 rounded-full border border-paper-border bg-paper-card px-2.5 py-0.5 font-mono text-[10px] uppercase tracking-widest text-ink-muted">
-            <MessageCircle className="h-3 w-3 text-terracotta" />
-            NATIVE EXPRESSIONS
-          </div>
-          <h1 className="font-serif text-2xl font-semibold text-ink">
-            影集道地口語
-          </h1>
-        </div>
+      {selectedPack === null ? (
+        /* ======================== LEVEL 1: 2-COLUMN SCENARIO PACK GRID ======================== */
+        <>
+          <header className="mb-4 flex items-start justify-between gap-2">
+            <div>
+              <div className="mb-1 inline-flex items-center gap-1.5 rounded-full border border-paper-border bg-paper-card px-2.5 py-0.5 font-mono text-[10px] uppercase tracking-widest text-ink-muted">
+                <MessageCircle className="h-3 w-3 text-terracotta" />
+                NATIVE EXPRESSIONS
+              </div>
+              <h1 className="font-serif text-2xl font-semibold text-ink">
+                影集道地口語
+              </h1>
+            </div>
 
-        <div className="flex items-center gap-1.5">
-          <div className="inline-flex rounded-full border border-paper-border bg-paper-card p-0.5 font-mono text-[10px]">
-            <button
-              type="button"
-              onClick={() => handleAccentChange("us")}
-              className={`rounded-full px-2 py-0.5 font-semibold ${
-                accent === "us" ? "bg-ink text-paper-card" : "text-ink-muted"
-              }`}
+            <Link
+              href="/"
+              className="retro-pill inline-flex items-center gap-1 rounded-full bg-paper-card px-3 py-1.5 text-xs font-medium text-ink"
             >
-              US
-            </button>
-            <button
-              type="button"
-              onClick={() => handleAccentChange("uk")}
-              className={`rounded-full px-2 py-0.5 font-semibold ${
-                accent === "uk" ? "bg-ink text-paper-card" : "text-ink-muted"
-              }`}
-            >
-              UK
-            </button>
-          </div>
-          <Link
-            href="/"
-            className="retro-pill inline-flex items-center gap-1 rounded-full bg-paper-card px-2.5 py-1 text-xs font-medium text-ink"
+              <ArrowLeft className="h-3.5 w-3.5" />
+              首頁
+            </Link>
+          </header>
+
+          {/* All 200 Random Flip CTA */}
+          <button
+            type="button"
+            onClick={() => handleSelectPack("ALL")}
+            className="retro-pill mb-4 flex w-full items-center justify-between gap-3 rounded-2xl bg-terracotta px-4 py-3.5 text-paper-card transition-colors hover:bg-terracotta-dark"
           >
-            <ArrowLeft className="h-3.5 w-3.5" />
-            首頁
-          </Link>
-        </div>
-      </header>
+            <div className="flex items-center gap-2.5">
+              <Shuffle className="h-4 w-4 shrink-0" />
+              <span className="text-sm font-semibold">
+                全部 {NATIVE_EXPRESSIONS.length} 句隨機翻卡
+              </span>
+            </div>
+            <ArrowRight className="h-4 w-4 shrink-0" />
+          </button>
 
-      {/* Scenario Pack Filter Pills */}
-      <div className="no-scrollbar mb-3 flex gap-1.5 overflow-x-auto pb-1">
-        <button
-          type="button"
-          onClick={() => handleSelectPack("ALL")}
-          className={`shrink-0 rounded-full px-3 py-1 text-xs font-medium transition-colors ${
-            selectedPack === "ALL"
-              ? "border border-ink bg-ink text-paper-card"
-              : "border border-paper-border bg-paper-card text-ink-muted hover:text-ink"
-          }`}
-        >
-          全部 ({NATIVE_EXPRESSIONS.length})
-        </button>
-        {EXPRESSION_PACKS.map((pack) => {
-          const active = selectedPack === pack.id;
-          const count = NATIVE_EXPRESSIONS.filter(
-            (e) => e.packId === pack.id
-          ).length;
-          return (
+          {/* 2-Column Color-Coded Pack Grid */}
+          <section className="space-y-2.5" aria-label="情境分類">
+            <div className="flex items-center justify-between px-0.5">
+              <span className="font-mono text-[10px] font-semibold uppercase tracking-wider text-ink-subtle">
+                SCENARIO PACKS · 8 大情境主題
+              </span>
+              <span className="font-mono text-[10px] text-sage-dark">
+                已記 {memorizedIds.size} / {NATIVE_EXPRESSIONS.length}
+              </span>
+            </div>
+
+            <div className="grid grid-cols-2 gap-3">
+              {EXPRESSION_PACKS.map((pack) => {
+                const items = NATIVE_EXPRESSIONS.filter(
+                  (e) => e.packId === pack.id
+                );
+                const memCount = items.filter((e) =>
+                  memorizedIds.has(e.id)
+                ).length;
+                const style =
+                  PACK_CARD_STYLE[pack.tone] ?? PACK_CARD_STYLE.sage;
+                return (
+                  <button
+                    key={pack.id}
+                    type="button"
+                    onClick={() => handleSelectPack(pack.id)}
+                    className={`group relative flex min-h-[132px] flex-col justify-between overflow-hidden rounded-3xl border p-4 pt-5 text-left shadow-[0_2px_0_0_rgba(47,44,39,0.06)] transition-all hover:brightness-[0.98] active:translate-y-[1px] ${style.card}`}
+                  >
+                    <span
+                      aria-hidden="true"
+                      className={`absolute inset-x-0 top-0 h-1.5 ${style.bar}`}
+                    />
+                    <div className="flex items-center justify-between gap-2">
+                      <span
+                        className="flex h-9 w-9 items-center justify-center rounded-xl border border-paper-card/80 bg-paper-card/90 text-lg leading-none shadow-sm"
+                        aria-hidden="true"
+                      >
+                        {PACK_EMOJI[pack.id]}
+                      </span>
+                      <span
+                        className={`rounded-full border px-2 py-0.5 font-mono text-[10px] font-semibold ${style.badge}`}
+                      >
+                        {memCount}/{items.length}
+                      </span>
+                    </div>
+
+                    <div className="mt-3">
+                      <div className="flex items-center justify-between gap-1">
+                        <h2 className="font-serif text-base font-semibold text-ink">
+                          {pack.label}
+                        </h2>
+                        <ArrowRight className="h-3.5 w-3.5 shrink-0 text-ink-muted transition-transform group-hover:translate-x-0.5 group-hover:text-ink" />
+                      </div>
+                      <p className="mt-1 line-clamp-1 font-serif text-[11px] text-ink-muted">
+                        {items[0]?.line}
+                      </p>
+                    </div>
+                  </button>
+                );
+              })}
+            </div>
+          </section>
+        </>
+      ) : (
+        /* ======================== LEVEL 2: ACTIVE PACK STUDIO ======================== */
+        <>
+          <header className="mb-3.5 flex items-center justify-between gap-2">
+            <div className="flex min-w-0 items-center gap-2">
+              <button
+                type="button"
+                onClick={() => setSelectedPack(null)}
+                className="retro-pill inline-flex shrink-0 items-center gap-1 rounded-full bg-paper-card px-3 py-1.5 text-xs font-medium text-ink"
+              >
+                <ArrowLeft className="h-3.5 w-3.5" />
+                分類
+              </button>
+              <div className="flex min-w-0 items-center gap-1.5">
+                {activePackMeta && (
+                  <span className="text-lg leading-none" aria-hidden="true">
+                    {PACK_EMOJI[activePackMeta.id]}
+                  </span>
+                )}
+                <h1 className="truncate font-serif text-xl font-semibold text-ink">
+                  {activePackMeta ? activePackMeta.label : "全部隨機"}
+                </h1>
+              </div>
+            </div>
+
+            <div className="flex shrink-0 items-center gap-1.5">
+              {viewMode === "cards" && (
+                <button
+                  type="button"
+                  onClick={() => resetDeck(packExpressions)}
+                  className="flex h-8 w-8 items-center justify-center rounded-full border border-paper-border bg-paper-card text-ink-muted hover:text-ink"
+                  aria-label="重新隨機洗牌"
+                  title="重新隨機洗牌"
+                >
+                  <Shuffle className="h-3.5 w-3.5" />
+                </button>
+              )}
+              <div className="inline-flex rounded-full border border-paper-border bg-paper-card p-0.5 font-mono text-[10px]">
+                <button
+                  type="button"
+                  onClick={() => handleAccentChange("us")}
+                  className={`rounded-full px-2 py-0.5 font-semibold ${
+                    accent === "us" ? "bg-ink text-paper-card" : "text-ink-muted"
+                  }`}
+                >
+                  US
+                </button>
+                <button
+                  type="button"
+                  onClick={() => handleAccentChange("uk")}
+                  className={`rounded-full px-2 py-0.5 font-semibold ${
+                    accent === "uk" ? "bg-ink text-paper-card" : "text-ink-muted"
+                  }`}
+                >
+                  UK
+                </button>
+              </div>
+            </div>
+          </header>
+
+          {/* Mode Switch: Scenario Flip vs List */}
+          <div className="mb-3.5 grid grid-cols-2 gap-2">
             <button
-              key={pack.id}
               type="button"
-              onClick={() => handleSelectPack(pack.id)}
-              className={`shrink-0 rounded-full px-3 py-1 text-xs font-medium transition-colors ${
-                active
-                  ? "border border-ink bg-ink text-paper-card"
-                  : "border border-paper-border bg-paper-card text-ink-muted hover:text-ink"
+              onClick={() => setViewMode("cards")}
+              className={`inline-flex items-center justify-center gap-1.5 rounded-2xl border py-2 text-xs font-semibold transition-colors ${
+                viewMode === "cards"
+                  ? "border-sage bg-sage-soft text-sage-dark"
+                  : "border-paper-border bg-paper-card text-ink-muted"
               }`}
             >
-              {pack.label} ({count})
+              <Layers className="h-3.5 w-3.5" />
+              情境翻卡
             </button>
-          );
-        })}
-      </div>
-
-      {/* Mode Switch: Scenario Flip vs List */}
-      <div className="mb-3.5 grid grid-cols-2 gap-2">
-        <button
-          type="button"
-          onClick={() => setViewMode("cards")}
-          className={`inline-flex items-center justify-center gap-1.5 rounded-2xl border py-2 text-xs font-semibold transition-colors ${
-            viewMode === "cards"
-              ? "border-sage bg-sage-soft text-sage-dark"
-              : "border-paper-border bg-paper-card text-ink-muted"
-          }`}
-        >
-          <Layers className="h-3.5 w-3.5" />
-          情境翻卡
-        </button>
-        <button
-          type="button"
-          onClick={() => setViewMode("list")}
-          className={`inline-flex items-center justify-center gap-1.5 rounded-2xl border py-2 text-xs font-semibold transition-colors ${
-            viewMode === "list"
-              ? "border-sage bg-sage-soft text-sage-dark"
-              : "border-paper-border bg-paper-card text-ink-muted"
-          }`}
-        >
-          <List className="h-3.5 w-3.5" />
-          口語清單
-        </button>
-      </div>
+            <button
+              type="button"
+              onClick={() => setViewMode("list")}
+              className={`inline-flex items-center justify-center gap-1.5 rounded-2xl border py-2 text-xs font-semibold transition-colors ${
+                viewMode === "list"
+                  ? "border-sage bg-sage-soft text-sage-dark"
+                  : "border-paper-border bg-paper-card text-ink-muted"
+              }`}
+            >
+              <List className="h-3.5 w-3.5" />
+              口語清單 ({packExpressions.length})
+            </button>
+          </div>
 
       {/* ======================== MODE 1: SCENARIO FLIP CARDS ======================== */}
       {viewMode === "cards" ? (
@@ -942,6 +1102,8 @@ export default function ExpressionsPage() {
             );
           })}
         </ul>
+      )}
+        </>
       )}
 
       <BottomNav savedCount={savedWordCount} petAlert={petAlert} />
