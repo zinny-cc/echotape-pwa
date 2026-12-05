@@ -11,7 +11,7 @@ import {
   FolderPlus,
   GraduationCap,
   Layers,
-  Palette,
+  Pencil,
   Plus,
   Sparkles,
   Trash2,
@@ -235,6 +235,9 @@ export default function VocabPage() {
   const [newColTone, setNewColTone] = useState<CollectionTone>("terracotta");
   const [newColEmoji, setNewColEmoji] = useState<string>("📌");
   const [editingStyle, setEditingStyle] = useState(false);
+  const [editColName, setEditColName] = useState("");
+  const [nameSavedNotice, setNameSavedNotice] = useState(false);
+  const [confirmDelete, setConfirmDelete] = useState(false);
 
   const [tab, setTab] = useState<FilterTab>("all");
   const [loading, setLoading] = useState(true);
@@ -276,9 +279,7 @@ export default function VocabPage() {
 
   const wordsInSelectedCollection = useMemo(() => {
     if (activeScopeId === "ALL") return words;
-    return words.filter(
-      (w) => (w.collectionId || DEFAULT_COLLECTION_ID) === activeScopeId
-    );
+    return words.filter((w) => (w.collectionId ?? "") === activeScopeId);
   }, [words, activeScopeId]);
 
   const filteredWords = useMemo(() => {
@@ -309,15 +310,24 @@ export default function VocabPage() {
 
   const handleUpdateCollectionStyle = async (
     colId: string,
-    patch: { tone?: CollectionTone; emoji?: string }
+    patch: { name?: string; tone?: CollectionTone; emoji?: string }
   ) => {
     const updated = await updateCollection(colId, patch);
     if (!updated) return;
     setCollections((prev) => prev.map((c) => (c.id === colId ? updated : c)));
   };
 
+  const handleRenameCollection = async (e: React.FormEvent) => {
+    e.preventDefault();
+    if (!activeCollection) return;
+    const trimmed = editColName.trim();
+    if (!trimmed) return;
+    await handleUpdateCollectionStyle(activeCollection.id, { name: trimmed });
+    setNameSavedNotice(true);
+    window.setTimeout(() => setNameSavedNotice(false), 1600);
+  };
+
   const handleDeleteCollection = async (colId: string) => {
-    if (colId === DEFAULT_COLLECTION_ID) return;
     await deleteCollection(colId);
     const [refreshedWords, refreshedCols] = await Promise.all([
       getAllSavedWords(),
@@ -325,6 +335,8 @@ export default function VocabPage() {
     ]);
     setWords(refreshedWords);
     setCollections(refreshedCols);
+    setConfirmDelete(false);
+    setEditingStyle(false);
     setOpenedBoxId(null);
   };
 
@@ -367,7 +379,7 @@ export default function VocabPage() {
   const handleSeedStarterWords = async () => {
     const now = Date.now();
     const targetColId =
-      activeScopeId === "ALL" ? DEFAULT_COLLECTION_ID : activeScopeId;
+      activeScopeId === "ALL" ? collections[0]?.id ?? "" : activeScopeId;
     for (let i = 0; i < STARTER_SAMPLE_WORDS.length; i++) {
       await saveWord({
         ...STARTER_SAMPLE_WORDS[i],
@@ -405,6 +417,7 @@ export default function VocabPage() {
                   onClick={() => {
                     setOpenedBoxId(null);
                     setEditingStyle(false);
+                    setConfirmDelete(false);
                   }}
                   className="retro-pill inline-flex shrink-0 items-center gap-1 rounded-full bg-paper-card px-3 py-1.5 text-xs font-medium text-ink"
                 >
@@ -424,30 +437,47 @@ export default function VocabPage() {
               </div>
 
               <div className="flex shrink-0 items-center gap-1.5">
-                {activeCollection && (
-                  <button
-                    type="button"
-                    onClick={() => setEditingStyle((v) => !v)}
-                    className={`inline-flex items-center gap-1 rounded-full border px-2.5 py-1 text-[11px] font-medium transition-colors ${
-                      editingStyle
-                        ? "border-ink bg-ink text-paper-card"
-                        : "border-paper-border bg-paper-card text-ink-muted hover:text-ink"
-                    }`}
-                  >
-                    <Palette className="h-3 w-3" />
-                    樣式
-                  </button>
-                )}
-                {activeCollection && activeCollection.id !== DEFAULT_COLLECTION_ID ? (
-                  <button
-                    type="button"
-                    onClick={() => handleDeleteCollection(activeCollection.id)}
-                    className="inline-flex items-center gap-1 rounded-full border border-terracotta/25 bg-terracotta-soft/60 px-2.5 py-1 text-[11px] font-medium text-terracotta-dark hover:bg-terracotta-soft"
-                    title="刪除集合（裡面的單字會保留在預設卡片盒）"
-                  >
-                    <Trash2 className="h-3 w-3" />
-                    刪除
-                  </button>
+                {activeCollection ? (
+                  <>
+                    <button
+                      type="button"
+                      onClick={() => {
+                        setConfirmDelete(false);
+                        setEditingStyle((v) => {
+                          const next = !v;
+                          if (next) {
+                            setEditColName(activeCollection.name);
+                            setNameSavedNotice(false);
+                          }
+                          return next;
+                        });
+                      }}
+                      className={`inline-flex items-center gap-1 rounded-full border px-2.5 py-1 text-[11px] font-medium transition-colors ${
+                        editingStyle
+                          ? "border-ink bg-ink text-paper-card"
+                          : "border-paper-border bg-paper-card text-ink-muted hover:text-ink"
+                      }`}
+                    >
+                      <Pencil className="h-3 w-3" />
+                      編輯
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => {
+                        setEditingStyle(false);
+                        setConfirmDelete((v) => !v);
+                      }}
+                      className={`inline-flex items-center gap-1 rounded-full border px-2.5 py-1 text-[11px] font-medium transition-colors ${
+                        confirmDelete
+                          ? "border-terracotta bg-terracotta text-paper-card"
+                          : "border-terracotta/25 bg-terracotta-soft/60 text-terracotta-dark hover:bg-terracotta-soft"
+                      }`}
+                      title="刪除卡片盒（裡面的單字會保留在「全部」裡）"
+                    >
+                      <Trash2 className="h-3 w-3" />
+                      刪除
+                    </button>
+                  </>
                 ) : (
                   <span className="rounded-2xl border border-paper-border bg-paper-card px-2.5 py-1 font-mono text-xs font-semibold text-sage-dark">
                     {wordsInSelectedCollection.length} 字
@@ -456,8 +486,64 @@ export default function VocabPage() {
               </div>
             </div>
 
+            {confirmDelete && activeCollection && (
+              <div className="retro-card flex items-center justify-between gap-2 rounded-2xl border-terracotta/35 bg-terracotta-soft/45 px-3.5 py-2.5">
+                <p className="text-xs leading-snug text-ink">
+                  確定刪除「{activeCollection.name}」？裡面的單字仍會保留在「全部」裡。
+                </p>
+                <div className="flex shrink-0 items-center gap-1.5">
+                  <button
+                    type="button"
+                    onClick={() => setConfirmDelete(false)}
+                    className="rounded-xl border border-paper-border bg-paper-card px-2.5 py-1 text-[11px] font-medium text-ink-muted"
+                  >
+                    取消
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => void handleDeleteCollection(activeCollection.id)}
+                    className="rounded-xl bg-terracotta px-2.5 py-1 text-[11px] font-semibold text-paper-card"
+                  >
+                    確認刪除
+                  </button>
+                </div>
+              </div>
+            )}
+
             {editingStyle && activeCollection && (
-              <div className="retro-card space-y-2.5 rounded-2xl p-3.5">
+              <div className="retro-card space-y-3 rounded-2xl p-3.5">
+                <form onSubmit={handleRenameCollection} className="space-y-1.5">
+                  <div className="flex items-center justify-between">
+                    <p className="text-[11px] font-medium text-ink-muted">
+                      卡片盒名稱
+                    </p>
+                    {nameSavedNotice && (
+                      <span className="font-mono text-[10px] font-semibold text-sage-dark">
+                        ✓ 已更新名稱
+                      </span>
+                    )}
+                  </div>
+                  <div className="flex gap-2">
+                    <input
+                      type="text"
+                      value={editColName}
+                      onChange={(e) => setEditColName(e.target.value)}
+                      placeholder="輸入新的卡片盒名稱"
+                      className="min-w-0 flex-1 rounded-xl border border-paper-border bg-paper px-3 py-1.5 text-xs text-ink placeholder:text-ink-subtle focus:border-sage focus:outline-none"
+                    />
+                    <button
+                      type="submit"
+                      disabled={
+                        !editColName.trim() ||
+                        editColName.trim() === activeCollection.name
+                      }
+                      className="retro-pill shrink-0 rounded-xl bg-sage px-3 py-1.5 text-xs font-semibold text-paper-card disabled:opacity-45"
+                    >
+                      儲存
+                    </button>
+                  </div>
+                </form>
+
                 <div>
                   <p className="mb-1.5 text-[11px] font-medium text-ink-muted">
                     選擇 Emoji 圖示
@@ -732,7 +818,7 @@ export default function VocabPage() {
                 {/* Individual Collection Card Boxes */}
                 {collections.map((col) => {
                   const boxWords = wordsMatchingTab.filter(
-                    (w) => (w.collectionId || DEFAULT_COLLECTION_ID) === col.id
+                    (w) => (w.collectionId ?? "") === col.id
                   );
                   const style = TONE_CARD[col.tone] ?? TONE_CARD.sage;
                   return (
@@ -840,8 +926,8 @@ export default function VocabPage() {
           ) : (
             <ul className="space-y-3">
               {filteredWords.map((item) => {
-                const colId = item.collectionId || DEFAULT_COLLECTION_ID;
-                const col = collectionMap.get(colId);
+                const colId = item.collectionId ?? "";
+                const col = colId ? collectionMap.get(colId) : undefined;
                 return (
                   <li
                     key={item.id}
@@ -926,12 +1012,13 @@ export default function VocabPage() {
                         <Folder className="h-3 w-3 text-ink-subtle" />
                         <select
                           aria-label={`切換 ${item.word} 所屬集合`}
-                          value={colId}
+                          value={col ? col.id : ""}
                           onChange={(e) => handleMoveWord(item.id, e.target.value)}
                           className={`rounded-full border px-2.5 py-0.5 text-[11px] font-medium focus:outline-none ${
-                            col ? TONE_PILL[col.tone] : TONE_PILL.sage
+                            col ? TONE_PILL[col.tone] : "border-paper-border bg-paper-soft text-ink-muted"
                           }`}
                         >
+                          {!col && <option value="">未分類（全部）</option>}
                           {collections.map((c) => (
                             <option key={c.id} value={c.id}>
                               {getCollectionEmoji(c)} {c.name}

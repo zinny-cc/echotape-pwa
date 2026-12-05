@@ -12,7 +12,6 @@ import {
   Volume2,
   X,
 } from "lucide-react";
-import { DEFAULT_COLLECTION_ID } from "@/lib/db";
 import {
   detectPhraseAroundWord,
   inferContextPos,
@@ -147,7 +146,7 @@ export function WordSheet({
   const [data, setData] = useState<LookupData | null>(null);
   const [loading, setLoading] = useState(false);
   const [pickedCollectionId, setPickedCollectionId] = useState<string>(
-    DEFAULT_COLLECTION_ID
+    () => collections[0]?.id ?? ""
   );
   const [creatingNew, setCreatingNew] = useState(false);
   const [newColName, setNewColName] = useState("");
@@ -193,8 +192,12 @@ export function WordSheet({
       return;
     }
 
+    const fallbackColId = collections[0]?.id ?? "";
+    const existingColValid =
+      existingSavedWord?.collectionId &&
+      collections.some((c) => c.id === existingSavedWord.collectionId);
     setPickedCollectionId(
-      existingSavedWord?.collectionId || DEFAULT_COLLECTION_ID
+      existingColValid ? existingSavedWord!.collectionId! : fallbackColId
     );
     setSavedNotice(null);
     setCreatingNew(false);
@@ -220,7 +223,7 @@ export function WordSheet({
       setRangeStart(ribbon.tappedLocalIdx);
       setRangeEnd(ribbon.tappedLocalIdx);
     }
-  }, [selectedWord, detectedPhrase, ribbon.winStart, ribbon.words.length, ribbon.tappedLocalIdx, existingSavedWord?.collectionId]);
+  }, [selectedWord, detectedPhrase, ribbon.winStart, ribbon.words.length, ribbon.tappedLocalIdx, existingSavedWord?.collectionId, collections]);
 
   // Resolve lookup whenever activeQuery changes (supports single word OR multi-word phrase!)
   useEffect(() => {
@@ -365,8 +368,8 @@ export function WordSheet({
     existingSavedWord && existingSavedWord.id.toLowerCase() === activeSaveId;
   const isSaved = Boolean(matchesParentSaved || justSavedIds.has(activeSaveId));
   const currentSavedColId = matchesParentSaved
-    ? existingSavedWord.collectionId || DEFAULT_COLLECTION_ID
-    : DEFAULT_COLLECTION_ID;
+    ? existingSavedWord.collectionId ?? ""
+    : "";
   const collectionChanged =
     Boolean(matchesParentSaved) && pickedCollectionId !== currentSavedColId;
 
@@ -459,7 +462,7 @@ export function WordSheet({
     await onSaveWord(payload);
     setJustSavedIds((prev) => new Set(prev).add(payload.id));
     const colName =
-      collections.find((c) => c.id === pickedCollectionId)?.name ?? "預設卡片盒";
+      collections.find((c) => c.id === pickedCollectionId)?.name ?? "全部單字";
     setSavedNotice(
       collectionChanged
         ? `已移至「${colName}」`
@@ -479,7 +482,7 @@ export function WordSheet({
   };
 
   const selectedColName =
-    collections.find((c) => c.id === pickedCollectionId)?.name ?? "預設卡片盒";
+    collections.find((c) => c.id === pickedCollectionId)?.name ?? "全部單字";
 
   return (
     <div

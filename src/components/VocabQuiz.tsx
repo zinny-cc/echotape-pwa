@@ -17,7 +17,6 @@ import {
   Volume2,
   XCircle,
 } from "lucide-react";
-import { DEFAULT_COLLECTION_ID } from "@/lib/db";
 import { OFFLINE_QUIZ_DISTRACTORS } from "@/data/lessons";
 import { DAILY_WORD_GOAL, recordDailyWordLearned } from "@/lib/pets";
 import {
@@ -205,9 +204,7 @@ export function VocabQuiz({
 
   const scopedWords = useMemo(() => {
     if (selectedCollectionId === "ALL") return words;
-    return words.filter(
-      (w) => (w.collectionId || DEFAULT_COLLECTION_ID) === selectedCollectionId
-    );
+    return words.filter((w) => (w.collectionId ?? "") === selectedCollectionId);
   }, [words, selectedCollectionId]);
 
   const [onlyUnmastered, setOnlyUnmastered] = useState(
@@ -247,8 +244,8 @@ export function VocabQuiz({
   const countsByCollection = useMemo(() => {
     const counts: Record<string, number> = { ALL: words.length };
     for (const w of words) {
-      const cid = w.collectionId || DEFAULT_COLLECTION_ID;
-      counts[cid] = (counts[cid] || 0) + 1;
+      const cid = w.collectionId ?? "";
+      if (cid) counts[cid] = (counts[cid] || 0) + 1;
     }
     return counts;
   }, [words]);

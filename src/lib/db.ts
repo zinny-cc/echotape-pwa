@@ -47,8 +47,29 @@ const DB_VERSION = 2;
 const PET_STORAGE_KEY = "echotape_pet_state_v1";
 const LS_WORDS_KEY = "meowtape_saved_words_v1";
 const LS_COLLECTIONS_KEY = "meowtape_collections_v1";
+const LS_DEFAULT_COL_DELETED_KEY = "meowtape_default_col_deleted_v1";
 const LS_PROGRESS_KEY = "meowtape_progress_v1";
 const LS_CUSTOM_KEY = "meowtape_custom_lessons_v1";
+
+function isDefaultCollectionDeleted(): boolean {
+  if (typeof window === "undefined") return false;
+  try {
+    return window.localStorage.getItem(LS_DEFAULT_COL_DELETED_KEY) === "1";
+  } catch {
+    return false;
+  }
+}
+
+function setDefaultCollectionDeleted(deleted: boolean): void {
+  if (typeof window === "undefined") return;
+  try {
+    if (deleted) {
+      window.localStorage.setItem(LS_DEFAULT_COL_DELETED_KEY, "1");
+    } else {
+      window.localStorage.removeItem(LS_DEFAULT_COL_DELETED_KEY);
+    }
+  } catch {}
+}
 
 let dbPromise: Promise<IDBPDatabase<EchoTapeDB> | null> | null = null;
 let memoryPetState: PetGameState | null = null;
@@ -145,11 +166,16 @@ export async function getAllCollections(): Promise<VocabCollection[]> {
       writeLs(LS_COLLECTIONS_KEY, customCols);
     } catch {}
   }
+
+  const filtered = customCols.filter((c) => c.id !== DEFAULT_COLLECTION_ID);
+  if (isDefaultCollectionDeleted()) {
+    return filtered;
+  }
+
   const savedDefault = customCols.find((c) => c.id === DEFAULT_COLLECTION_ID);
   const defaultCol: VocabCollection = savedDefault
     ? { ...DEFAULT_COLLECTION, ...savedDefault, id: DEFAULT_COLLECTION_ID }
     : { ...DEFAULT_COLLECTION, emoji: "📚" };
-  const filtered = customCols.filter((c) => c.id !== DEFAULT_COLLECTION_ID);
   return [defaultCol, ...filtered];
 }
 
@@ -211,21 +237,23 @@ export async function updateCollection(
 }
 
 export async function deleteCollection(collectionId: string): Promise<void> {
-  if (collectionId === DEFAULT_COLLECTION_ID) return;
+  if (collectionId === DEFAULT_COLLECTION_ID) {
+    setDefaultCollectionDeleted(true);
+  }
 
   const lsCols = readLs<VocabCollection[]>(LS_COLLECTIONS_KEY, []);
   writeLs(
     LS_COLLECTIONS_KEY,
     lsCols.filter((c) => c.id !== collectionId)
   );
+  // Keep all words safely preserved in "全部" (unassigned collectionId: "")
   const lsWords = readLs<SavedWord[]>(LS_WORDS_KEY, []);
   writeLs(
     LS_WORDS_KEY,
-    lsWords.map((w) =>
-      (w.collectionId ?? DEFAULT_COLLECTION_ID) === collectionId
-        ? { ...w, collectionId: DEFAULT_COLLECTION_ID }
-        : w
-    )
+    lsWords.map((w) => {
+      const wCol = w.collectionId ?? (isDefaultCollectionDeleted() ? "" : DEFAULT_COLLECTION_ID);
+      return wCol === collectionId ? { ...w, collectionId: "" } : w;
+    })
   );
 
   const db = await getDb();
@@ -234,10 +262,11 @@ export async function deleteCollection(collectionId: string): Promise<void> {
       const allWords = await db.getAll("savedWords");
       const tx = db.transaction(["savedWords", "collections"], "readwrite");
       for (const w of allWords) {
-        if ((w.collectionId ?? DEFAULT_COLLECTION_ID) === collectionId) {
+        const wCol = w.collectionId ?? (isDefaultCollectionDeleted() ? "" : DEFAULT_COLLECTION_ID);
+        if (wCol === collectionId) {
           await tx.objectStore("savedWords").put({
             ...w,
-            collectionId: DEFAULT_COLLECTION_ID,
+            collectionId: "",
           });
         }
       }
@@ -263,19 +292,35 @@ export async function getAllSavedWords(): Promise<SavedWord[]> {
       writeLs(LS_WORDS_KEY, combined);
     } catch {}
   }
+  const defaultDeleted = isDefaultCollectionDeleted();
   return combined
     .map((w) => ({
       ...w,
-      collectionId: w.collectionId || DEFAULT_COLLECTION_ID,
+      collectionId:
+        w.collectionId === undefined
+          ? defaultDeleted
+            ? ""
+            : DEFAULT_COLLECTION_ID
+          : defaultDeleted && w.collectionId === DEFAULT_COLLECTION_ID
+          ? ""
+          : w.collectionId,
     }))
     .sort((a, b) => b.savedAt - a.savedAt);
 }
 
 export async function saveWord(word: SavedWord): Promise<void> {
+  const defaultDeleted = isDefaultCollectionDeleted();
   const normalized: SavedWord = {
     ...word,
     id: word.id.toLowerCase(),
-    collectionId: word.collectionId || DEFAULT_COLLECTION_ID,
+    collectionId:
+      word.collectionId !== undefined
+        ? defaultDeleted && word.collectionId === DEFAULT_COLLECTION_ID
+          ? ""
+          : word.collectionId
+        : defaultDeleted
+        ? ""
+        : DEFAULT_COLLECTION_ID,
   };
   const lsWords = readLs<SavedWord[]>(LS_WORDS_KEY, []);
   writeLs(LS_WORDS_KEY, [
@@ -296,11 +341,10 @@ export async function moveWordToCollection(
   collectionId: string
 ): Promise<SavedWord | null> {
   const key = wordId.toLowerCase();
-  const nextCol = collectionId || DEFAULT_COLLECTION_ID;
   const all = await getAllSavedWords();
   const existing = all.find((w) => w.id.toLowerCase() === key);
   if (!existing) return null;
-  const updated: SavedWord = { ...existing, collectionId: nextCol };
+  const updated: SavedWord = { ...existing, collectionId };
   await saveWord(updated);
   return updated;
 }
