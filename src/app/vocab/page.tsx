@@ -8,6 +8,7 @@ import {
   Folder,
   FolderPlus,
   GraduationCap,
+  Layers,
   Plus,
   Search,
   Sparkles,
@@ -31,6 +32,7 @@ import type { CollectionTone, SavedWord, VocabCollection } from "@/lib/types";
 import { hasAnyUrgentCat, loadPetState } from "@/lib/pets";
 import { speakNaturalEnglish } from "@/lib/speech";
 import { BottomNav } from "@/components/BottomNav";
+import { VocabFlashcards } from "@/components/VocabFlashcards";
 import { VocabQuiz } from "@/components/VocabQuiz";
 
 type FilterTab = "all" | "learning" | "mastered";
@@ -147,7 +149,7 @@ export default function VocabPage() {
   const [query, setQuery] = useState("");
   const [tab, setTab] = useState<FilterTab>("all");
   const [loading, setLoading] = useState(true);
-  const [quizOpen, setQuizOpen] = useState(false);
+  const [studyMode, setStudyMode] = useState<"list" | "flashcards" | "quiz">("list");
   const [petAlert, setPetAlert] = useState(false);
 
   const refreshPetAlert = () => {
@@ -247,6 +249,14 @@ export default function VocabPage() {
     setWords((prev) => prev.map((w) => (w.id === id ? updated : w)));
   };
 
+  const handleSetWordMastered = async (id: string, mastered: boolean) => {
+    const existing = words.find((w) => w.id === id);
+    if (!existing || existing.mastered === mastered) return;
+    const updated = await toggleWordMastered(id);
+    if (!updated) return;
+    setWords((prev) => prev.map((w) => (w.id === id ? updated : w)));
+  };
+
   const handleMarkMasteredBatch = async (ids: string[]) => {
     for (const id of ids) {
       const existing = words.find((w) => w.id === id);
@@ -276,7 +286,7 @@ export default function VocabPage() {
     }
     const refreshed = await getAllSavedWords();
     setWords(refreshed);
-    setQuizOpen(true);
+    setStudyMode("flashcards");
   };
 
   return (
@@ -289,7 +299,7 @@ export default function VocabPage() {
           </div>
           <h1 className="font-serif text-2xl font-semibold text-ink">離線單字卡片盒</h1>
           <p className="mt-0.5 text-xs text-ink-muted">
-            依主題建立專屬單字集合，並支援拼字、聽音、閱讀 3 種隨堂測驗
+            翻卡滑動學習、依主題分盒整理，並支援拼字／聽音／閱讀隨堂測驗
           </p>
         </div>
         <span className="shrink-0 rounded-2xl border border-paper-border bg-paper-card px-3 py-1.5 font-mono text-xs font-semibold text-sage-dark">
@@ -297,11 +307,20 @@ export default function VocabPage() {
         </span>
       </header>
 
-      {quizOpen ? (
+      {studyMode === "flashcards" ? (
+        <VocabFlashcards
+          words={wordsInSelectedCollection}
+          scopeLabel={activeCollection ? activeCollection.name : "全部集合"}
+          onExit={() => setStudyMode("list")}
+          onOpenQuiz={() => setStudyMode("quiz")}
+          onSetWordMastered={handleSetWordMastered}
+          onPetStateChange={refreshPetAlert}
+        />
+      ) : studyMode === "quiz" ? (
         <VocabQuiz
           words={wordsInSelectedCollection}
           scopeLabel={activeCollection ? activeCollection.name : "全部集合"}
-          onExit={() => setQuizOpen(false)}
+          onExit={() => setStudyMode("list")}
           onMarkMasteredBatch={handleMarkMasteredBatch}
           onPetStateChange={refreshPetAlert}
         />
@@ -443,30 +462,58 @@ export default function VocabPage() {
             )}
           </section>
 
-          {/* Quiz Launcher Banner (scoped to current collection!) */}
+          {/* Learning & Quiz Dock (scoped to current collection!) */}
           {wordsInSelectedCollection.length > 0 && (
-            <section className="retro-card mb-4 flex items-center justify-between gap-3 rounded-3xl p-4">
-              <div className="flex items-center gap-3">
-                <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl border border-terracotta/25 bg-terracotta-soft text-terracotta">
-                  <GraduationCap className="h-5 w-5" />
-                </span>
-                <div>
-                  <h2 className="font-serif text-base font-semibold text-ink">
-                    {activeCollection
-                      ? `測驗「${activeCollection.name}」`
-                      : "離線單字隨堂測驗"}
-                  </h2>
-                  <p className="mt-0.5 text-[11px] text-ink-muted">
-                    看中拼英 · 聽音選中 · 看英選中（共 {wordsInSelectedCollection.length} 字）
-                  </p>
-                </div>
-              </div>
+            <section
+              className="mb-4 grid grid-cols-2 gap-2.5"
+              aria-label="學習與測驗入口"
+            >
               <button
                 type="button"
-                onClick={() => setQuizOpen(true)}
-                className="retro-pill shrink-0 rounded-2xl bg-terracotta px-4 py-2.5 text-xs font-semibold text-paper-card hover:bg-terracotta-dark"
+                onClick={() => setStudyMode("flashcards")}
+                className="retro-card group flex flex-col justify-between rounded-3xl p-4 text-left transition-all hover:border-sage"
               >
-                開始測驗
+                <div className="flex items-center justify-between gap-2">
+                  <span className="flex h-10 w-10 items-center justify-center rounded-2xl border border-sage/30 bg-sage-soft text-sage-dark transition-colors group-hover:bg-sage group-hover:text-paper-card">
+                    <Layers className="h-5 w-5" />
+                  </span>
+                  <span className="rounded-full bg-sage-soft px-2 py-0.5 font-mono text-[10px] font-semibold text-sage-dark">
+                    {wordsInSelectedCollection.length} 卡
+                  </span>
+                </div>
+                <div className="mt-3">
+                  <h2 className="font-serif text-base font-semibold text-ink">
+                    單字卡學習
+                  </h2>
+                  <p className="mt-0.5 text-[11px] leading-snug text-ink-muted">
+                    點卡翻面 · 右滑記得 / 左滑重學
+                  </p>
+                </div>
+              </button>
+
+              <button
+                type="button"
+                onClick={() => setStudyMode("quiz")}
+                className="retro-card group flex flex-col justify-between rounded-3xl p-4 text-left transition-all hover:border-terracotta"
+              >
+                <div className="flex items-center justify-between gap-2">
+                  <span className="flex h-10 w-10 items-center justify-center rounded-2xl border border-terracotta/25 bg-terracotta-soft text-terracotta transition-colors group-hover:bg-terracotta group-hover:text-paper-card">
+                    <GraduationCap className="h-5 w-5" />
+                  </span>
+                  <span className="rounded-full bg-terracotta-soft px-2 py-0.5 font-mono text-[10px] font-semibold text-terracotta-dark">
+                    3 模式
+                  </span>
+                </div>
+                <div className="mt-3">
+                  <h2 className="font-serif text-base font-semibold text-ink">
+                    隨堂測驗
+                  </h2>
+                  <p className="mt-0.5 text-[11px] leading-snug text-ink-muted">
+                    {activeCollection
+                      ? `測驗「${activeCollection.name}」`
+                      : "拼寫 · 聽音 · 看英選中"}
+                  </p>
+                </div>
               </button>
             </section>
           )}
