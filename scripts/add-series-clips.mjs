@@ -274,7 +274,7 @@ async function fetchSrv3Segments(videoId) {
 async function main() {
   const seriesPath = path.resolve("src/data/topics/series.ts");
   const src = fs.readFileSync(seriesPath, "utf8");
-  const jsonStart = src.indexOf("[");
+  const jsonStart = src.indexOf("= [") + 2;
   const jsonEnd = src.lastIndexOf("]");
   const existing = JSON.parse(src.slice(jsonStart, jsonEnd + 1));
   const existingIds = new Set(existing.map((l) => l.id));
