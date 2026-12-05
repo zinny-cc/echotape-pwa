@@ -1,8 +1,8 @@
 [
   {
     "id": "seg-1",
-    "start": 0,
-    "end": 3.38,
+    "start": 0.0,
+    "end": 4.0,
     "en": "How much American AI tech has China got hold of?",
     "zh": "中國掌握了多少美國人工智慧技術？",
     "notes": [
@@ -17,7 +17,7 @@
   },
   {
     "id": "seg-2",
-    "start": 3.38,
+    "start": 4.0,
     "end": 12.8,
     "en": "An affair between AI Titan Jensen Huang and a suspected Chinese agent has thrown the subject into the spotlight.",
     "zh": "人工智慧巨頭黃仁勳與一名疑似中國特工之間的戀情使這個話題成為人們關注的焦點。"
@@ -32,20 +32,20 @@
   {
     "id": "seg-4",
     "start": 14.6,
-    "end": 20.99,
+    "end": 21.3,
     "en": "About 1 million American chips are estimated to have been snuck into China in defiance of American restrictions.",
     "zh": "據估計，約有 100 萬枚美國晶片不顧美國的限制偷偷進入中國。"
   },
   {
     "id": "seg-5",
-    "start": 20.99,
-    "end": 24.01,
+    "start": 21.3,
+    "end": 24.4,
     "en": "These CCTV pictures show one such example.",
     "zh": "這些中央電視台的圖片就是這樣一個例子。"
   },
   {
     "id": "seg-6",
-    "start": 24.01,
+    "start": 24.4,
     "end": 32.4,
     "en": "They suggest people associated with the US company Super Micro placed fake equipment in boxes to fool inspectors.",
     "zh": "他們建議與美國超微公司有關的人將假設備放入盒子中以欺騙檢查人員。"
@@ -74,13 +74,13 @@
   {
     "id": "seg-10",
     "start": 47.5,
-    "end": 53,
+    "end": 53.0,
     "en": "It only provides an estimated 22% of China's AI data center capacity.",
     "zh": "在人工智慧領域取得領先地位的需求。它僅佔中國AI資料中心容量的約22%。"
   },
   {
     "id": "seg-11",
-    "start": 53,
+    "start": 53.0,
     "end": 59.5,
     "en": "Instead, a more reliable workaround has been to rent American chips in other countries' data centers.",
     "zh": "中國AI資料中心容量的約22%。相反，更可靠的解決方法是在其他國家的資料中心租用美國晶片。"
@@ -88,13 +88,13 @@
   {
     "id": "seg-12",
     "start": 59.5,
-    "end": 61.59,
+    "end": 61.8,
     "en": "This is called remote access.",
     "zh": "這稱為遠端存取。"
   },
   {
     "id": "seg-13",
-    "start": 61.59,
+    "start": 61.8,
     "end": 69.7,
     "en": "In many cases, it's legal and it makes up as much as a quarter of China's overall AI compute capacity.",
     "zh": "在許多情況下，它是合法的，並且佔中國整體人工智慧運算能力的四分之一。"
@@ -153,13 +153,13 @@
   {
     "id": "seg-20",
     "start": 102.6,
-    "end": 106,
+    "end": 106.0,
     "en": "But that's getting a lot harder to defend now.",
     "zh": "相信這種說法。但現在這種音樂越來越難辯護了。"
   },
   {
     "id": "seg-21",
-    "start": 106,
+    "start": 106.0,
     "end": 114.4,
     "en": "The Commerce Department has since announced new rules to restrict China's use of American AI chips including through remote access.",
     "zh": "此後，商務部宣布了新規則，限制中國使用美國人工智慧晶片，包括透過遠端存取。"
@@ -167,20 +167,20 @@
   {
     "id": "seg-22",
     "start": 114.4,
-    "end": 117.24,
+    "end": 117.8,
     "en": "Still, these restrictions might be too late.",
     "zh": "不過，這些限制可能為時已晚。"
   },
   {
     "id": "seg-23",
-    "start": 117.24,
-    "end": 120.65,
+    "start": 117.8,
+    "end": 120.59,
     "en": "It's difficult to clamp down on remote and smuggling.",
     "zh": "要打擊遠程走私是很困難的。"
   },
   {
     "id": "seg-24",
-    "start": 120.65,
+    "start": 120.59,
     "end": 124.89,
     "en": "Chinese firms are very capable of hiding behind shell companies.",
     "zh": "中國企業非常有能力躲在空殼公司後面。"
@@ -223,7 +223,7 @@
   {
     "id": "seg-30",
     "start": 157.89,
-    "end": 164.69,
+    "end": 165.19,
     "en": "But with many other routes of securing compute and a rapidly growing domestic industry, China has many ways of keeping.",
     "zh": "但由於有許多其他保護計算安全的途徑和快速成長的國內產業，中國有許多保持計算安全的方法。"
   }

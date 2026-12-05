@@ -2,69 +2,69 @@
   {
     "id": "seg-1",
     "start": 5.52,
-    "end": 6.3,
+    "end": 6.24,
     "en": "Hello everyone.",
     "zh": "大家好。"
   },
   {
     "id": "seg-2",
-    "start": 6.3,
-    "end": 19.88,
+    "start": 6.24,
+    "end": 20.4,
     "en": "I am Charles Clerk and these are 10 things I can't live without. Let's go. My sunglasses.",
     "zh": "我是查爾斯·克拉克（Charles Clerk），這些是我離不開的十件事。我們走吧。我的太陽眼鏡。"
   },
   {
     "id": "seg-3",
-    "start": 19.88,
-    "end": 20.87,
+    "start": 20.4,
+    "end": 21.84,
     "en": "Here they are.",
     "zh": "他們在這裡。"
   },
   {
     "id": "seg-4",
-    "start": 20.87,
-    "end": 23.6,
+    "start": 21.84,
+    "end": 24.08,
     "en": "But I never wear them during interviews.",
     "zh": "但我在面試時從不戴它們。"
   },
   {
     "id": "seg-5",
-    "start": 23.6,
-    "end": 26.12,
+    "start": 24.08,
+    "end": 26.32,
     "en": "Don't feel it's very polite to do so.",
     "zh": "不覺得這樣做很有禮貌。"
   },
   {
     "id": "seg-6",
-    "start": 26.12,
-    "end": 27.04,
+    "start": 26.32,
+    "end": 27.36,
     "en": "They are cool.",
     "zh": "他們很酷。"
   },
   {
     "id": "seg-7",
-    "start": 27.04,
-    "end": 28.11,
+    "start": 27.36,
+    "end": 28.4,
     "en": "They are beautiful.",
     "zh": "他們很漂亮。"
   },
   {
     "id": "seg-8",
-    "start": 28.11,
-    "end": 29.72,
+    "start": 28.4,
+    "end": 30.0,
     "en": "They protect me from the sun.",
     "zh": "他們保護我免受陽光照射。"
   },
   {
     "id": "seg-9",
-    "start": 29.72,
-    "end": 31.22,
+    "start": 30.0,
+    "end": 31.36,
     "en": "They are not the meta ones.",
     "zh": "它們不是元的。"
   },
   {
     "id": "seg-10",
-    "start": 31.22,
+    "start": 31.36,
     "end": 34.72,
     "en": "I do have the metal ones and I actually wear them in some occasions.",
     "zh": "我確實有金屬的，而且在某些場合我確實戴著它們。"
@@ -72,41 +72,41 @@
   {
     "id": "seg-11",
     "start": 34.72,
-    "end": 39.23,
+    "end": 39.2,
     "en": "It's very cool like when I'm driving carting sometimes I wear them and you can shoot at the same time.",
     "zh": "這非常酷，就像當我駕駛卡丁車時，有時我戴著它們，你可以同時拍攝。"
   },
   {
     "id": "seg-12",
-    "start": 39.23,
-    "end": 41.84,
+    "start": 39.2,
+    "end": 41.92,
     "en": "But for the everyday use, I go for those ones.",
     "zh": "但對於日常使用，我會選擇那些。"
   },
   {
     "id": "seg-13",
-    "start": 41.84,
-    "end": 45.29,
+    "start": 41.92,
+    "end": 45.52,
     "en": "I actually should wear prescription glasses, but I don't.",
     "zh": "我實際上應該戴處方眼鏡，但我沒有。"
   },
   {
     "id": "seg-14",
-    "start": 45.29,
-    "end": 47.22,
+    "start": 45.52,
+    "end": 47.36,
     "en": "I've got like a perfect view.",
     "zh": "我有一個完美的視野。"
   },
   {
     "id": "seg-15",
-    "start": 47.22,
-    "end": 50.38,
+    "start": 47.36,
+    "end": 50.4,
     "en": "I just struggle a bit more to see perfectly.",
     "zh": "我只是更加努力才能看到​​完美。"
   },
   {
     "id": "seg-16",
-    "start": 50.38,
+    "start": 50.4,
     "end": 54.24,
     "en": "So, I might have like headaches at the end of the day.",
     "zh": "所以，一天結束時我可能會感到頭痛。"
@@ -114,76 +114,76 @@
   {
     "id": "seg-17",
     "start": 54.24,
-    "end": 55.85,
+    "end": 56.64,
     "en": "My watch and my jewels.",
     "zh": "我的手錶和我的珠寶。"
   },
   {
     "id": "seg-18",
-    "start": 55.85,
-    "end": 59.34,
+    "start": 56.64,
+    "end": 60.4,
     "en": "This bracelet is a date of my Monaco win last year.",
     "zh": "這條手環是我去年在摩納哥奪冠的日期。"
   },
   {
     "id": "seg-19",
-    "start": 59.34,
-    "end": 60.55,
+    "start": 60.4,
+    "end": 61.28,
     "en": "Very special one.",
     "zh": "非常特別的一個。"
   },
   {
     "id": "seg-20",
-    "start": 60.55,
-    "end": 63.82,
+    "start": 61.28,
+    "end": 63.92,
     "en": "A race that I've always dreamed of winning one day.",
     "zh": "一場我一直夢想有一天能獲勝的比賽。"
   },
   {
     "id": "seg-21",
-    "start": 63.82,
-    "end": 67.54,
+    "start": 63.92,
+    "end": 67.6,
     "en": "And along some other bracelets, sometimes it can be fan brlet.",
     "zh": "和其他一些手鐲一樣，有時它也可以是扇形手鐲。"
   },
   {
     "id": "seg-22",
-    "start": 67.54,
-    "end": 71.26,
+    "start": 67.6,
+    "end": 71.2,
     "en": "This one is actually my girlfriend that gifted me this one.",
     "zh": "這個其實是我女朋友送我的。"
   },
   {
     "id": "seg-23",
-    "start": 71.26,
-    "end": 80.06,
+    "start": 71.2,
+    "end": 79.84,
     "en": "And my watch for the time, but I actually I use it more for the style than for the time because I always forget to put it at the right hour.",
     "zh": "還有我的時間手錶，但實際上我用它更多的是為了風格而不是時間，因為我總是忘記把它放在正確的時間。"
   },
   {
     "id": "seg-24",
-    "start": 80.06,
-    "end": 81.93,
+    "start": 79.84,
+    "end": 81.28,
     "en": "I'm always traveling too much.",
     "zh": "我總是旅行太多。"
   },
   {
     "id": "seg-25",
-    "start": 81.93,
-    "end": 87.47,
+    "start": 81.28,
+    "end": 87.36,
     "en": "It is a model that we've actually just released with Richard Mill which is the Charles Clerk model.",
     "zh": "實際上，這是我們剛剛與 Richard Mill 一起發布的型號，即 Charles Clerk 型號。"
   },
   {
     "id": "seg-26",
-    "start": 87.47,
-    "end": 90.55,
+    "start": 87.36,
+    "end": 91.04,
     "en": "So it's the first uh model that has been done for myself.",
     "zh": "這是我為自己製作的第一個模型。"
   },
   {
     "id": "seg-27",
-    "start": 90.55,
+    "start": 91.04,
     "end": 97.36,
     "en": "Richard has actually been the very first person that believed in me and and financed my career and helped me to get to where I am today.",
     "zh": "事實上，理查德是第一個相信我、資助我職業生涯並幫助我取得今天成就的人。"
@@ -191,34 +191,34 @@
   {
     "id": "seg-28",
     "start": 97.36,
-    "end": 100.21,
+    "end": 99.12,
     "en": "They are making 150.",
     "zh": "他們正在製作 150 個。"
   },
   {
     "id": "seg-29",
-    "start": 100.21,
-    "end": 104.28,
+    "start": 99.12,
+    "end": 100.64,
     "en": "I do think they are sold out.",
     "zh": "我確實認為它們已經賣完了。"
   },
   {
     "id": "seg-30",
-    "start": 104.28,
-    "end": 107.46,
+    "start": 100.64,
+    "end": 107.04,
     "en": "Yes, that's exactly what Leo does.",
     "zh": "是的，這正是利奧所做的。"
   },
   {
     "id": "seg-31",
-    "start": 107.46,
-    "end": 108.7,
+    "start": 107.04,
+    "end": 108.8,
     "en": "Here's my dog.",
     "zh": "這是我的狗。"
   },
   {
     "id": "seg-32",
-    "start": 108.7,
+    "start": 108.8,
     "end": 114.4,
     "en": "It's a mini dashen long hair, blonde, beautiful, perfect personality.",
     "zh": "這是一個迷你大神，長髮，金髮，美麗，完美的個性。"
@@ -226,48 +226,48 @@
   {
     "id": "seg-33",
     "start": 114.4,
-    "end": 115.9,
+    "end": 115.36,
     "en": "He's my best friend.",
     "zh": "他是我最好的朋友。"
   },
   {
     "id": "seg-34",
-    "start": 115.9,
-    "end": 118.34,
+    "start": 115.36,
+    "end": 117.12,
     "en": "I bring him in most of the races.",
     "zh": "我帶他參加大部分比賽。"
   },
   {
     "id": "seg-35",
-    "start": 118.34,
-    "end": 119.77,
+    "start": 117.12,
+    "end": 119.12,
     "en": "And that's his toy.",
     "zh": "那是他的玩具。"
   },
   {
     "id": "seg-36",
-    "start": 119.77,
-    "end": 120.71,
+    "start": 119.12,
+    "end": 120.72,
     "en": "He loves it.",
     "zh": "他喜歡它。"
   },
   {
     "id": "seg-37",
-    "start": 120.71,
-    "end": 123.55,
+    "start": 120.72,
+    "end": 123.36,
     "en": "This noise is his favorite noise in the world.",
     "zh": "這種聲音是他在世界上最喜歡的聲音。"
   },
   {
     "id": "seg-38",
-    "start": 123.55,
-    "end": 124.56,
+    "start": 123.36,
+    "end": 124.64,
     "en": "He gets very excited.",
     "zh": "他變得非常興奮。"
   },
   {
     "id": "seg-39",
-    "start": 124.56,
+    "start": 124.64,
     "end": 127.76,
     "en": "Last year, he did got a paddock pass, but he doesn't need it anymore.",
     "zh": "去年，他確實獲得了圍場通行證，但他不再需要了。"
@@ -275,20 +275,20 @@
   {
     "id": "seg-40",
     "start": 127.76,
-    "end": 131.43,
+    "end": 131.68,
     "en": "People know him actually more than me, so he's fine without pass.",
     "zh": "人們實際上比我更了解他，所以他沒有通過就好了。"
   },
   {
     "id": "seg-41",
-    "start": 131.43,
-    "end": 135.28,
+    "start": 131.68,
+    "end": 134.8,
     "en": "He can still get into the paddock at every races he come to.",
     "zh": "他仍然可以在他參加的每場比賽中進入圍場。"
   },
   {
     "id": "seg-42",
-    "start": 135.28,
+    "start": 134.8,
     "end": 136.88,
     "en": "He's the best.",
     "zh": "他是最好的。"
@@ -303,13 +303,13 @@
   {
     "id": "seg-44",
     "start": 139.92,
-    "end": 141.87,
+    "end": 141.92,
     "en": "I'm a very very competitive person.",
     "zh": "我是一個非常非常有競爭力的人。"
   },
   {
     "id": "seg-45",
-    "start": 141.87,
+    "start": 141.92,
     "end": 145.92,
     "en": "So whenever I'm not on track, I need to find some kind of competitiveness.",
     "zh": "所以每當我不在正軌上時，我就需要尋找某種競爭力。"
@@ -317,27 +317,27 @@
   {
     "id": "seg-46",
     "start": 145.92,
-    "end": 148.86,
+    "end": 148.8,
     "en": "Paddle is probably one of the few sports I'm good at.",
     "zh": "槳可​​能是我擅長的少數運動之一。"
   },
   {
     "id": "seg-47",
-    "start": 148.86,
-    "end": 151.8,
+    "start": 148.8,
+    "end": 151.84,
     "en": "I'm not very good at apart from actually racing cars.",
     "zh": "除了實際賽車之外，我不太擅長。"
   },
   {
     "id": "seg-48",
-    "start": 151.8,
-    "end": 153.25,
+    "start": 151.84,
+    "end": 153.44,
     "en": "But paddle I'm acceptable.",
     "zh": "但劃槳我可以接受。"
   },
   {
     "id": "seg-49",
-    "start": 153.25,
+    "start": 153.44,
     "end": 156.48,
     "en": "So I always bring my racket around to play around the world.",
     "zh": "所以我總是帶著我的球拍去世界各地打球。"
@@ -345,27 +345,27 @@
   {
     "id": "seg-50",
     "start": 156.48,
-    "end": 161.75,
+    "end": 160.72,
     "en": "Whenever we are on races outside the car, you cannot do high intensity trainings.",
     "zh": "每當我們在車外比賽時，就無法進行高強度的訓練。"
   },
   {
     "id": "seg-51",
-    "start": 161.75,
-    "end": 168.56,
+    "start": 160.72,
+    "end": 169.04,
     "en": "And paddle is actually a really good sport because it's not so intense and also for coordination reflexes.",
     "zh": "劃槳實際上是一項非常好的運動，因為它不是那麼激烈，而且還可以鍛鍊協調反應。"
   },
   {
     "id": "seg-52",
-    "start": 168.56,
-    "end": 171.19,
+    "start": 169.04,
+    "end": 171.04,
     "en": "I wouldn't say I play paddle for those things.",
     "zh": "我不會說我玩槳是為了這些事。"
   },
   {
     "id": "seg-53",
-    "start": 171.19,
+    "start": 171.04,
     "end": 173.92,
     "en": "I play paddle mostly because it's fun and because I enjoy it.",
     "zh": "我玩槳主要是因為它很有趣並且因為我喜歡它。"
@@ -373,20 +373,20 @@
   {
     "id": "seg-54",
     "start": 173.92,
-    "end": 176.88,
+    "end": 176.24,
     "en": "Best paddle player on the grid.",
     "zh": "網格上最好的槳手。"
   },
   {
     "id": "seg-55",
-    "start": 176.88,
-    "end": 179.84,
+    "start": 176.24,
+    "end": 180.08,
     "en": "I rate myself amongst the best.",
     "zh": "我認為自己是最好的。"
   },
   {
     "id": "seg-56",
-    "start": 179.84,
+    "start": 180.08,
     "end": 188.4,
     "en": "I do believe that Carlos Science is probably the best me second best and the rest behind.",
     "zh": "我確實相信卡洛斯科學可能是最好的，我次之，其餘的都落後。"
@@ -394,13 +394,13 @@
   {
     "id": "seg-57",
     "start": 188.4,
-    "end": 192.43,
+    "end": 192.16,
     "en": "Czecho wouldn't been me, but I like confidence and I like competition.",
     "zh": "捷克不會是我，但我喜歡自信，喜歡競爭。"
   },
   {
     "id": "seg-58",
-    "start": 192.43,
+    "start": 192.16,
     "end": 195.84,
     "en": "So, Czecho, if you see that, we can play whenever you want.",
     "zh": "所以，捷克，如果你看到了，我們可以隨時比賽。"
@@ -408,27 +408,27 @@
   {
     "id": "seg-59",
     "start": 195.84,
-    "end": 196.77,
+    "end": 196.8,
     "en": "My ice cream.",
     "zh": "我的冰淇淋。"
   },
   {
     "id": "seg-60",
-    "start": 196.77,
-    "end": 197.97,
+    "start": 196.8,
+    "end": 197.68,
     "en": "I love ice cream.",
     "zh": "我喜歡冰淇淋。"
   },
   {
     "id": "seg-61",
-    "start": 197.97,
-    "end": 199.9,
+    "start": 197.68,
+    "end": 199.2,
     "en": "I've always loved ice cream.",
     "zh": "我一直很喜歡冰淇淋。"
   },
   {
     "id": "seg-62",
-    "start": 199.9,
+    "start": 199.2,
     "end": 203.76,
     "en": "Being an athlete and weight is important in a racing car.",
     "zh": "作為一名運動員，體重對於賽車來說很重要。"
@@ -443,272 +443,272 @@
   {
     "id": "seg-64",
     "start": 205.36,
-    "end": 210.88,
+    "end": 210.32,
     "en": "And for that, obviously, lots of sport, but not only the diet is an important part of it.",
     "zh": "為此，顯然，大量的運動是其中的重要組成部分，但飲食不僅僅是其中的重要組成部分。"
   },
   {
     "id": "seg-65",
-    "start": 210.88,
-    "end": 214.81,
+    "start": 210.32,
+    "end": 214.08,
     "en": "So I decided to create my own brand of ice cream called Le.",
     "zh": "所以我決定創立自己的冰淇淋品牌，叫做Le。"
   },
   {
     "id": "seg-66",
-    "start": 214.81,
-    "end": 222.8,
+    "start": 214.08,
+    "end": 223.28,
     "en": "Now available in France, Italy, and UK with reduced calories, which was very important for me, but still tasting exactly like I wanted.",
     "zh": "現在在法國、義大利和英國有售，熱量減少了，這對我來說非常重要，但味道仍然完全符合我想要的。"
   },
   {
     "id": "seg-67",
-    "start": 222.8,
-    "end": 233.9,
+    "start": 223.28,
+    "end": 234.0,
     "en": "When you think about ice cream, and I've always loved ice cream, that always came with that feeling guilty because you don't actually want to eat that ice cream if you're on a diet.",
     "zh": "當你想到冰淇淋時，我一直很喜歡冰淇淋，這總是伴隨著一種內疚感，因為如果你正在節食，你實際上並不想吃冰淇淋。"
   },
   {
     "id": "seg-68",
-    "start": 233.9,
-    "end": 235.96,
+    "start": 234.0,
+    "end": 236.08,
     "en": "And I didn't like that particular feeling.",
     "zh": "我不喜歡那種特殊的感覺。"
   },
   {
     "id": "seg-69",
-    "start": 235.96,
-    "end": 242.69,
+    "start": 236.08,
+    "end": 241.84,
     "en": "And so I was like, okay, I need to try and do a product where I don't have this kind of filling whenever I eat it.",
     "zh": "所以我想，好吧，我需要嘗試做一種產品，每次我吃的時候都沒有這種填充物。"
   },
   {
     "id": "seg-70",
-    "start": 242.69,
-    "end": 247.72,
+    "start": 241.84,
+    "end": 245.62,
     "en": "Now I can eat ice cream a lot more often.",
     "zh": "現在我可以更頻繁地吃冰淇淋了。"
   },
   {
     "id": "seg-71",
     "start": 248.24,
-    "end": 250.37,
+    "end": 251.68,
     "en": "My next essential is a keyboard.",
     "zh": "我的下一個必需品是鍵盤。"
   },
   {
     "id": "seg-72",
-    "start": 250.37,
-    "end": 263.4,
+    "start": 251.68,
+    "end": 261.3,
     "en": "To be completely honest, this is not the exact piano I'm bringing around because this has actually very small keys, so it's a bit more difficult to play.",
     "zh": "說實話，這不是我帶來的鋼琴，因為它的琴鍵實際上很小，所以演奏起來有點困難。"
   },
   {
     "id": "seg-73",
     "start": 264.56,
-    "end": 267.88,
+    "end": 267.36,
     "en": "Anyway, I'm not going to do a concert right now.",
     "zh": "無論如何，我現在不打算開演唱會。"
   },
   {
     "id": "seg-74",
-    "start": 267.88,
-    "end": 278.1,
+    "start": 267.36,
+    "end": 277.68,
     "en": "My life is about speed obviously most of the time and music is a way for me to just disconnect from that, slow down, focus on one thing only, which is the music.",
     "zh": "顯然，我的生活大部分時間都是關於速度的，而音樂是我擺脫速度的一種方式，放慢速度，只專注於一件事，那就是音樂。"
   },
   {
     "id": "seg-75",
-    "start": 278.1,
-    "end": 284.83,
+    "start": 277.68,
+    "end": 285.04,
     "en": "I started to play piano during co I started to put stories on Instagram of music I will come up with.",
     "zh": "我在合作期間開始彈鋼琴，我開始在 Instagram 上發布我將想出的音樂故事。"
   },
   {
     "id": "seg-76",
-    "start": 284.83,
-    "end": 290.06,
+    "start": 285.04,
+    "end": 290.16,
     "en": "People liked it and then I thought it will be cool to post it to put them on Spotify.",
     "zh": "人們喜歡它，然後我認為將其發佈到 Spotify 上會很酷。"
   },
   {
     "id": "seg-77",
-    "start": 290.06,
-    "end": 291.56,
+    "start": 290.16,
+    "end": 291.92,
     "en": "It had some good success.",
     "zh": "它取得了一些良好的成功。"
   },
   {
     "id": "seg-78",
-    "start": 291.56,
-    "end": 297.55,
+    "start": 291.92,
+    "end": 297.44,
     "en": "The tricky thing with music is that obviously there's this there's the technical aspect also attached to it.",
     "zh": "音樂的棘手之處在於，顯然它還附帶技術方面的內容。"
   },
   {
     "id": "seg-79",
-    "start": 297.55,
-    "end": 300.52,
+    "start": 297.44,
+    "end": 300.64,
     "en": "On the technical side, I've got quite a bit of limits.",
     "zh": "在技​​術方面，我有很多限制。"
   },
   {
     "id": "seg-80",
-    "start": 300.52,
-    "end": 310.14,
+    "start": 300.64,
+    "end": 310.32,
     "en": "So most of the time I'm very very creative, but then I I cannot actually reproduce exactly what I have in mind just because I'm not as good as I would want to on on the piano.",
     "zh": "所以大多數時候我非常非常有創造力，但是我實際上無法準確地再現我的想法，因為我在鋼琴上的表現不如我想要的那麼好。"
   },
   {
     "id": "seg-81",
-    "start": 310.14,
-    "end": 317,
+    "start": 310.32,
+    "end": 314.9,
     "en": "But it's a process that I really really enjoy, which is the most important thing to me.",
     "zh": "但這是一個我非常享受的過程，這對我來說是最重要的。"
   },
   {
     "id": "seg-82",
     "start": 319.2,
-    "end": 322.93,
+    "end": 324.0,
     "en": "My next essential is this beauty.",
     "zh": "我的下一個必需品就是這種美麗。"
   },
   {
     "id": "seg-83",
-    "start": 322.93,
-    "end": 325.46,
+    "start": 324.0,
+    "end": 325.52,
     "en": "I'm a big big sleeper.",
     "zh": "我是一個大睡者。"
   },
   {
     "id": "seg-84",
-    "start": 325.46,
-    "end": 328.16,
+    "start": 325.52,
+    "end": 327.84,
     "en": "I think I broke my record 2 weeks ago.",
     "zh": "我想我兩週前打破了我的記錄。"
   },
   {
     "id": "seg-85",
-    "start": 328.16,
-    "end": 333.4,
+    "start": 327.84,
+    "end": 333.28,
     "en": "I was in Japan and I slept for 12 hours and 15 minutes straight in one night.",
     "zh": "我在日本，一晚連續睡了12小時15分鐘。"
   },
   {
     "id": "seg-86",
-    "start": 333.4,
-    "end": 335.28,
+    "start": 333.28,
+    "end": 334.88,
     "en": "Uh probably too much.",
     "zh": "呃，可能太多了。"
   },
   {
     "id": "seg-87",
-    "start": 335.28,
-    "end": 340.22,
+    "start": 334.88,
+    "end": 340.32,
     "en": "Uh but most of the time 8 9 hours which is quite a lot.",
     "zh": "呃，但大部分時間是 8 到 9 個小時，這已經相當多了。"
   },
   {
     "id": "seg-88",
-    "start": 340.22,
-    "end": 345.8,
+    "start": 340.32,
+    "end": 345.68,
     "en": "So this is a this is something that I bring everywhere as formula one driver.",
     "zh": "所以這是我作為一級方程式賽車手帶到任何地方的東西。"
   },
   {
     "id": "seg-89",
-    "start": 345.8,
-    "end": 347.08,
+    "start": 345.68,
+    "end": 346.96,
     "en": "Races are tiring.",
     "zh": "比賽很累。"
   },
   {
     "id": "seg-90",
-    "start": 347.08,
-    "end": 349.39,
+    "start": 346.96,
+    "end": 349.6,
     "en": "Recovery is basically everything.",
     "zh": "恢復基本上就是一切。"
   },
   {
     "id": "seg-91",
-    "start": 349.39,
-    "end": 352.2,
+    "start": 349.6,
+    "end": 352.16,
     "en": "And sleep is obviously the base of recovery.",
     "zh": "睡眠顯然是恢復的基礎。"
   },
   {
     "id": "seg-92",
-    "start": 352.2,
-    "end": 360.27,
+    "start": 352.16,
+    "end": 359.84,
     "en": "It's basically a sheet that you put on the bed that gives you all the data while you are sleeping without wearing anything.",
     "zh": "它基本上是一張放在床上的床單，可以在您不穿任何衣服睡覺時提供所有數據。"
   },
   {
     "id": "seg-93",
-    "start": 360.27,
-    "end": 362.92,
+    "start": 359.84,
+    "end": 363.44,
     "en": "And second, it cools the bed down.",
     "zh": "其次，它可以使床降溫。"
   },
   {
     "id": "seg-94",
-    "start": 362.92,
-    "end": 370.97,
+    "start": 363.44,
+    "end": 371.12,
     "en": "I think probably the thing that is most useful for me, my girlfriend always wants to be as warm as possible in the bed.",
     "zh": "我想可能對我來說最有用的事情是，我的女朋友總是希望在床上盡可能地溫暖。"
   },
   {
     "id": "seg-95",
-    "start": 370.97,
-    "end": 373.74,
+    "start": 371.12,
+    "end": 373.76,
     "en": "I always want to be as cold as possible in the bed.",
     "zh": "我總是想在床上盡可能保持寒冷。"
   },
   {
     "id": "seg-96",
-    "start": 373.74,
-    "end": 375.6,
+    "start": 373.76,
+    "end": 375.44,
     "en": "And you can split both side.",
     "zh": "而且你可以把兩邊分開。"
   },
   {
     "id": "seg-97",
-    "start": 375.6,
-    "end": 377.66,
+    "start": 375.44,
+    "end": 377.04,
     "en": "And this is the game changer.",
     "zh": "這就是遊戲規則的改變者。"
   },
   {
     "id": "seg-98",
-    "start": 377.66,
-    "end": 382.62,
+    "start": 377.04,
+    "end": 383.52,
     "en": "Before I remember I used to always try and find for the fresh side of bed.",
     "zh": "在我記事之前，我總是試著尋找床新鮮的一面。"
   },
   {
     "id": "seg-99",
-    "start": 382.62,
-    "end": 385.56,
+    "start": 383.52,
+    "end": 386.16,
     "en": "Uh so I was moving all the time before falling asleep.",
     "zh": "呃，所以我睡著之前一直在動。"
   },
   {
     "id": "seg-100",
-    "start": 385.56,
-    "end": 387.33,
+    "start": 386.16,
+    "end": 387.28,
     "en": "Now that's not anymore the case.",
     "zh": "現在情況已不再是這樣了。"
   },
   {
     "id": "seg-101",
-    "start": 387.33,
-    "end": 392.63,
+    "start": 387.28,
+    "end": 391.04,
     "en": "I can just sleep stay in the same position fresh all night.",
     "zh": "我可以整夜以同樣的姿勢睡覺。"
   },
   {
     "id": "seg-102",
-    "start": 392.63,
+    "start": 391.04,
     "end": 394.88,
     "en": "Beautiful headphones.",
     "zh": "漂亮的耳機。"
@@ -716,27 +716,27 @@
   {
     "id": "seg-103",
     "start": 394.88,
-    "end": 397.58,
+    "end": 397.6,
     "en": "Music is a very important part of my life.",
     "zh": "音樂是我生活中非常重要的一部分。"
   },
   {
     "id": "seg-104",
-    "start": 397.58,
-    "end": 398.97,
+    "start": 397.6,
+    "end": 399.04,
     "en": "So are my headphones.",
     "zh": "我的耳機也是。"
   },
   {
     "id": "seg-105",
-    "start": 398.97,
-    "end": 401.67,
+    "start": 399.04,
+    "end": 401.68,
     "en": "To have these noise cancelling headphones.",
     "zh": "擁有這些降噪耳機。"
   },
   {
     "id": "seg-106",
-    "start": 401.67,
+    "start": 401.68,
     "end": 403.84,
     "en": "The music is something that I really enjoy.",
     "zh": "音樂是我真正喜歡的東西。"
@@ -744,20 +744,20 @@
   {
     "id": "seg-107",
     "start": 403.84,
-    "end": 408.19,
+    "end": 408.64,
     "en": "It just helps me to disconnect a little bit with the outside world and just think.",
     "zh": "它只是幫助我與外界脫節一點並進行思考。"
   },
   {
     "id": "seg-108",
-    "start": 408.19,
-    "end": 411.14,
+    "start": 408.64,
+    "end": 411.2,
     "en": "That's probably the best thing I like to do on a plane.",
     "zh": "這可能是我在飛機上最喜歡做的事情了。"
   },
   {
     "id": "seg-109",
-    "start": 411.14,
+    "start": 411.2,
     "end": 416.32,
     "en": "Just think about either the last race, the next race, the different projects that I have in mind.",
     "zh": "想想上一場比賽、下一場比賽以及我想到的不同項目。"
@@ -765,97 +765,97 @@
   {
     "id": "seg-110",
     "start": 416.32,
-    "end": 426.67,
+    "end": 426.64,
     "en": "Where is the Love from the Black Eyed Peas is probably the song I listen most to or the the song I have listened most to in my whole life.",
     "zh": "《黑眼豆豆的愛在哪裡》可能是我聽得最多的一首歌，或是說是我這輩子聽得最多的一首歌。"
   },
   {
     "id": "seg-111",
-    "start": 426.67,
-    "end": 433.63,
+    "start": 426.64,
+    "end": 433.28,
     "en": "It's linked to particular moments of my childhood which always remind me those kind of moments and I really enjoy this song.",
     "zh": "它與我童年的特定時刻有關，它們總是讓我想起那些時刻，我真的很喜歡這首歌。"
   },
   {
     "id": "seg-112",
-    "start": 433.63,
-    "end": 439.62,
+    "start": 433.28,
+    "end": 439.2,
     "en": "I absolutely love the songs that I've done with Sophian Pomat who is a good friend of mine and an incredible pianist.",
     "zh": "我非常喜歡我和索菲安·波馬特一起創作的歌曲，他是我的好朋友，也是一位令人難以置信的鋼琴家。"
   },
   {
     "id": "seg-113",
-    "start": 439.62,
-    "end": 448.64,
+    "start": 439.2,
+    "end": 448.4,
     "en": "And that was probably one of the only times where my creativity had no limits because Sophian was here to actually help me technically play the song himself what I had in mind.",
     "zh": "這可能是我的創造力不受限制的唯一一次，因為索菲安在這裡實際上幫助我從技術上按照我的想法演奏這首歌。"
   },
   {
     "id": "seg-114",
-    "start": 448.64,
-    "end": 451.14,
+    "start": 448.4,
+    "end": 451.04,
     "en": "I'm very curious in everything I do.",
     "zh": "我對我所做的一切都很好奇。"
   },
   {
     "id": "seg-115",
-    "start": 451.14,
-    "end": 469.09,
+    "start": 451.04,
+    "end": 472.48,
     "en": "uh but in music as well and also even when I don't actually enjoy a song I like to try and push through it and understand if at one point I like it sometimes I was surprised my phone my dog is my background he's so beautiful I love what I do and I'm.",
     "zh": "嗯，但在音樂方面也是如此，即使我實際上並不喜歡一首歌，我也喜歡嘗試並推動它並理解是否在某一時刻我喜歡它，有時我很驚訝我的手機我的狗是我的背景他是如此美麗我喜歡我所做的事情和我。"
   },
   {
     "id": "seg-116",
-    "start": 469.09,
-    "end": 486.47,
+    "start": 472.48,
+    "end": 485.92,
     "en": "So lucky to be doing what I've always dreamed of doing which is to be a Formula 1 driver and especially with Ferrari however obviously my family uh my girlfriend, my friends, uh, most of the time at home when they kind of come on a on a race.",
     "zh": "很幸運能夠做我一直夢想做的事情，那就是成為一級方程式賽車手，尤其是法拉利，但顯然我的家人，我的女朋友，我的朋友，呃，當他們參加比賽時，大部分時間都在家裡。"
   },
   {
     "id": "seg-117",
-    "start": 486.47,
-    "end": 490.38,
+    "start": 485.92,
+    "end": 490.32,
     "en": "So, obviously the phone is the only way to contact them.",
     "zh": "因此，顯然電話是聯繫他們的唯一方式。"
   },
   {
     "id": "seg-118",
-    "start": 490.38,
-    "end": 492.25,
+    "start": 490.32,
+    "end": 491.84,
     "en": "I do have my own social media.",
     "zh": "我確實有自己的社群媒體。"
   },
   {
     "id": "seg-119",
-    "start": 492.25,
-    "end": 494.55,
+    "start": 491.84,
+    "end": 494.64,
     "en": "I try to limit the time I spend on it.",
     "zh": "我嘗試限制花在這上面的時間。"
   },
   {
     "id": "seg-120",
-    "start": 494.55,
-    "end": 504.43,
+    "start": 494.64,
+    "end": 504.88,
     "en": "So, I've got like the the limit per day, which I think is set on 20 minutes, 25 minutes per day, but I do manage them myself with the team around me.",
     "zh": "所以，我有每天的限制，我認為是每天 20 分鐘、25 分鐘，但我自己和周圍的團隊一起管理它們。"
   },
   {
     "id": "seg-121",
-    "start": 504.43,
-    "end": 509.63,
+    "start": 504.88,
+    "end": 510.8,
     "en": "Actually, Antoine is just there taking all the content that you see. books.",
     "zh": "事實上，安托萬只是在那裡獲取了你所看到的所有內容。圖書。"
   },
   {
     "id": "seg-122",
-    "start": 509.63,
-    "end": 511.97,
+    "start": 510.8,
+    "end": 512.64,
     "en": "This one is the one I'm reading at the moment.",
     "zh": "這就是我現在正在讀的那一篇。"
   },
   {
     "id": "seg-123",
-    "start": 511.97,
+    "start": 512.64,
     "end": 515.36,
     "en": "I haven't done Harvard Business School, but I'm still reading that.",
     "zh": "我還沒有讀過哈佛商學院，但我仍在讀它。"
@@ -863,20 +863,20 @@
   {
     "id": "seg-124",
     "start": 515.36,
-    "end": 530.64,
+    "end": 527.38,
     "en": "Anyway, I love reading books in Yeah, in general, uh instead of spending a lot of time on my on my phone, I just prefer to learn new things and uh read as much as I can.",
     "zh": "不管怎樣，我喜歡看書，是的，總的來說，呃，而不是花很多時間在手機上，我只是更喜歡學習新東西，呃，盡可能多地閱讀。"
   },
   {
     "id": "seg-125",
     "start": 530.64,
-    "end": 532.57,
+    "end": 531.68,
     "en": "Thanks for watching.",
     "zh": "感謝您的觀看。"
   },
   {
     "id": "seg-126",
-    "start": 532.57,
+    "start": 531.68,
     "end": 538.44,
     "en": "These were my essentials and I hope to see you very soon. Ciao.",
     "zh": "這些是我的必需品，我希望很快就能見到你。再見。"

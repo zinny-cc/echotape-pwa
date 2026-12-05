@@ -1,7 +1,7 @@
 [
   {
     "id": "seg-1",
-    "start": 0,
+    "start": 0.0,
     "end": 3.72,
     "en": "Joining NATO is a bet on America, among other things.",
     "zh": "加入北約，除其他因素外，也是對美國的一次押注。"
@@ -9,13 +9,13 @@
   {
     "id": "seg-2",
     "start": 3.72,
-    "end": 5.65,
+    "end": 5.4,
     "en": "It's a bet on the strong transatlantic link.",
     "zh": "這是對強大的跨大西洋聯繫的賭注。"
   },
   {
     "id": "seg-3",
-    "start": 5.65,
+    "start": 5.4,
     "end": 10.84,
     "en": "Your own security national security documents talk about, you know, that strong transatlantic link.",
     "zh": "你們自己的國家安全文件談到了跨大西洋的強大聯繫。"
@@ -44,27 +44,27 @@
   {
     "id": "seg-7",
     "start": 29.44,
-    "end": 31.13,
+    "end": 30.36,
     "en": ">> We didn't talk about it.",
     "zh": ">> 我們沒有談論這個。"
   },
   {
     "id": "seg-8",
-    "start": 31.13,
-    "end": 34.09,
+    "start": 30.36,
+    "end": 34.44,
     "en": "It was originally secret, you know, just secret.",
     "zh": "這原本是個秘密，你知道，只是秘密。"
   },
   {
     "id": "seg-9",
-    "start": 34.09,
-    "end": 39.54,
+    "start": 34.44,
+    "end": 39.6,
     "en": "In a way that today really can discuss the legitimacy about being so secret.",
     "zh": "在某種程度上，今天確實可以討論如此秘密的合法性。"
   },
   {
     "id": "seg-10",
-    "start": 39.54,
+    "start": 39.6,
     "end": 47.36,
     "en": "Formally neutral, but secretly extremely Western, but nobody should know, not even our own population.",
     "zh": "表面上是中立的，但私下是極端西方的，但沒有人應該知道，甚至我們自己的人民也不應該知道。"
@@ -72,20 +72,20 @@
   {
     "id": "seg-11",
     "start": 47.36,
-    "end": 49.79,
+    "end": 49.48,
     "en": "I'm not that proud of that legacy.",
     "zh": "我對這份遺產並不感到自豪。"
   },
   {
     "id": "seg-12",
-    "start": 49.79,
-    "end": 55.87,
+    "start": 49.48,
+    "end": 56.4,
     "en": "So, the dependency on the US was extremely big in very many as to very many aspects.",
     "zh": "所以，在很多方面對美國的依賴是非常大的。"
   },
   {
     "id": "seg-13",
-    "start": 55.87,
+    "start": 56.4,
     "end": 59.04,
     "en": "So, my reading is the the opposite.",
     "zh": "所以，我的閱讀是相反的。"
@@ -93,14 +93,14 @@
   {
     "id": "seg-14",
     "start": 59.04,
-    "end": 65.68,
+    "end": 65.92,
     "en": "Joining NATO we join also all the other NATO members, not least the NATO allies in our own neighborhood.",
     "zh": "加入北約，我們也加入了所有其他北約成員國，尤其是我們鄰國的北約盟友。"
   },
   {
     "id": "seg-15",
-    "start": 65.68,
-    "end": 73.67,
+    "start": 65.92,
+    "end": 72.28,
     "en": "We have never been cooperating as closely with our neighbors as we do now because of the NATO membership.",
     "zh": "由於加入北約，我們與鄰國的合作從未像現在這樣密切。",
     "notes": [
@@ -115,35 +115,35 @@
   },
   {
     "id": "seg-16",
-    "start": 73.67,
-    "end": 76.59,
+    "start": 72.28,
+    "end": 76.28,
     "en": "So, so, I'm very, you know, transparent.",
     "zh": "所以，所以，我非常，你知道，透明。"
   },
   {
     "id": "seg-17",
-    "start": 76.59,
-    "end": 79.96,
+    "start": 76.28,
+    "end": 79.84,
     "en": "US presence in NATO is obviously very important.",
     "zh": "美國在北約的存在顯然非常重要。"
   },
   {
     "id": "seg-18",
-    "start": 79.96,
-    "end": 84.99,
+    "start": 79.84,
+    "end": 85.04,
     "en": "And orderly process in the burden shifting is extremely important as well.",
     "zh": "有序的負擔轉移過程也極為重要。"
   },
   {
     "id": "seg-19",
-    "start": 84.99,
-    "end": 86.29,
+    "start": 85.04,
+    "end": 86.48,
     "en": "It is Is this fair?",
     "zh": "這樣公平嗎？"
   },
   {
     "id": "seg-20",
-    "start": 86.29,
+    "start": 86.48,
     "end": 88.04,
     "en": "But, it should be orderly.",
     "zh": "但是，應該是有秩序的。"
@@ -151,20 +151,20 @@
   {
     "id": "seg-21",
     "start": 88.04,
-    "end": 91.95,
+    "end": 93.04,
     "en": "Uh but, we are now depending less on bilateral American.",
     "zh": "呃但是，我們現在對雙邊美國的依賴減少了。"
   },
   {
     "id": "seg-22",
-    "start": 91.95,
-    "end": 94.08,
+    "start": 93.04,
+    "end": 94.24,
     "en": "We don't mind the cooperation.",
     "zh": "我們不介意合作。"
   },
   {
     "id": "seg-23",
-    "start": 94.08,
+    "start": 94.24,
     "end": 100.4,
     "en": "We have quite contrary, but we are depending and relying more on partners in our own neighborhood.",
     "zh": "我們的情況恰恰相反，但我們更加依賴並更多地依賴我們鄰裡的合作夥伴。"
@@ -179,13 +179,13 @@
   {
     "id": "seg-25",
     "start": 108.16,
-    "end": 110.67,
+    "end": 110.16,
     "en": ">> Yeah, navigating this world of big bullies.",
     "zh": ">> 是的，在這個充滿大惡霸的世界中航行。"
   },
   {
     "id": "seg-26",
-    "start": 110.67,
+    "start": 110.16,
     "end": 116.88,
     "en": "But, there's a I there's a really interesting gap between, you know, at the beginning of this year you had the Canadian Prime Minister Mark Carney.",
     "zh": "但是，今年年初，加拿大總理馬克·卡尼與加拿大總理馬克·卡尼之間存在著非常有趣的差距。"
@@ -193,13 +193,13 @@
   {
     "id": "seg-27",
     "start": 116.88,
-    "end": 123.21,
+    "end": 122.64,
     "en": "He said at Davos, you know, that the middle powers need to, you know, basically stand up, push back against the big bullies.",
     "zh": "他在達沃斯說，你知道，中等強國基本上需要站起來，反擊大國惡霸。"
   },
   {
     "id": "seg-28",
-    "start": 123.21,
+    "start": 122.64,
     "end": 125.76,
     "en": "And he meant, among others, America.",
     "zh": "除此之外，他指的是美國。"
@@ -207,7 +207,7 @@
   {
     "id": "seg-29",
     "start": 125.76,
-    "end": 130.87,
+    "end": 130.48,
     "en": "Your middle powers, you know, the Nordics, the Baltics, you're all working together.",
     "zh": "你們知道，北歐國家、波羅的海國家，你們都在共同努力。",
     "notes": [
@@ -222,7 +222,7 @@
   },
   {
     "id": "seg-30",
-    "start": 130.87,
+    "start": 130.48,
     "end": 136.76,
     "en": "You seem to be much keener to avoid a direct confrontation with Donald Trump.",
     "zh": "您似乎更願意避免與唐納德·特朗普發生直接對抗。"
@@ -237,14 +237,14 @@
   {
     "id": "seg-32",
     "start": 141.92,
-    "end": 149.37,
+    "end": 149.96,
     "en": ">> I would not try to kind of, you know, to assess or even less judge on on domestic Canadian choices.",
     "zh": ">> 你知道，我不會試著評估甚至更少判斷加拿大國內的選擇。"
   },
   {
     "id": "seg-33",
-    "start": 149.37,
-    "end": 159.2,
+    "start": 149.96,
+    "end": 159.4,
     "en": "We have extremely good cooperation with Mark Carney and the Canadian government, and I really appreciate his efforts also to be very close to Nordic countries.",
     "zh": "我們與馬克·卡尼和加拿大政府有著非常良好的合作，我非常感謝他為與北歐國家保持密切關係所做的努力。",
     "notes": [
@@ -259,7 +259,7 @@
   },
   {
     "id": "seg-34",
-    "start": 159.2,
+    "start": 159.4,
     "end": 164.64,
     "en": "The most Nordic country outside the Nordics, as they and we normally call each other.",
     "zh": "北歐國家（他們和我們通常這樣稱呼對方）之外最北歐的國家。"
@@ -267,7 +267,7 @@
   {
     "id": "seg-35",
     "start": 164.64,
-    "end": 167.97,
+    "end": 167.88,
     "en": "We have regular meetings, and I really appreciate that.",
     "zh": "我們定期舉行會議，我真的很感激。",
     "notes": [
@@ -282,14 +282,14 @@
   },
   {
     "id": "seg-36",
-    "start": 167.97,
-    "end": 169.75,
+    "start": 167.88,
+    "end": 169.92,
     "en": "We are not seeking conflicts.",
     "zh": "我們並不是在尋求衝突。"
   },
   {
     "id": "seg-37",
-    "start": 169.75,
+    "start": 169.92,
     "end": 173.32,
     "en": "We can accept that we have different views on many things.",
     "zh": "我們可以接受我們對很多事情有不同的看法。"
@@ -297,35 +297,35 @@
   {
     "id": "seg-38",
     "start": 173.32,
-    "end": 180.71,
+    "end": 180.88,
     "en": "When things happen that we think are kind of challenging core values for us, then we are extremely frank.",
     "zh": "當我們認為發生的事情對我們的核心價值構成挑戰時，我們會非常坦率。"
   },
   {
     "id": "seg-39",
-    "start": 180.71,
-    "end": 184.6,
+    "start": 180.88,
+    "end": 183.88,
     "en": "Greenland, Denmark, such a case.",
     "zh": "丹麥格陵蘭島就是這樣的例子。"
   },
   {
     "id": "seg-40",
-    "start": 184.6,
-    "end": 190.65,
+    "start": 183.88,
+    "end": 190.8,
     "en": "And no American doubt doubts our opinion on that, our stance on that.",
     "zh": "毫無疑問，美國人會懷疑我們對此的看法和立場。"
   },
   {
     "id": "seg-41",
-    "start": 190.65,
-    "end": 200.29,
+    "start": 190.8,
+    "end": 199.96,
     "en": "On the same time, we do a lot to increase the possibilities for Swedish tech companies to to cooperate with American ones, to be successful on the American market.",
     "zh": "同時，我們做了很多事情來增加瑞典科技公司與美國公司合作的可能性，以在美國市場取得成功。"
   },
   {
     "id": "seg-42",
-    "start": 200.29,
-    "end": 203.61,
+    "start": 199.96,
+    "end": 203.56,
     "en": "And we we do appreciate a lot of these these cooperations.",
     "zh": "我們確實非常感謝這些合作。",
     "notes": [
@@ -340,14 +340,14 @@
   },
   {
     "id": "seg-43",
-    "start": 203.61,
-    "end": 205.67,
+    "start": 203.56,
+    "end": 205.4,
     "en": "We are very pragmatic in that sense.",
     "zh": "就這個意義上來說，我們非常務實。"
   },
   {
     "id": "seg-44",
-    "start": 205.67,
+    "start": 205.4,
     "end": 212.28,
     "en": "Speak out when necessary, but also protect Swedish national interests in relation to the US.",
     "zh": "必要時大聲疾呼，但也要保護瑞典與美國相關的國家利益。"
@@ -355,27 +355,27 @@
   {
     "id": "seg-45",
     "start": 212.28,
-    "end": 216.45,
+    "end": 216.08,
     "en": ">> But sometimes there's a kind of I say there's an edge to it, right?",
     "zh": ">> 但有時我說它有一個優勢，對嗎？"
   },
   {
     "id": "seg-46",
-    "start": 216.45,
-    "end": 223.81,
+    "start": 216.08,
+    "end": 223.44,
     "en": "I mean, when you're in Canada celebrating selling, you know, Saab surveillance planes, or you're selling Gripens to to Canada.",
     "zh": "我的意思是，當你在加拿大慶祝出售薩博偵察機時，或者你正在向加拿大出售“鷹獅”飛機時。"
   },
   {
     "id": "seg-47",
-    "start": 223.81,
-    "end": 229.08,
+    "start": 223.44,
+    "end": 229.6,
     "en": "I mean, that that's Sweden offering itself as a safe alternative to an unreliable America.",
     "zh": "我的意思是，瑞典正在將自己作為不可靠的美國的安全替代品。"
   },
   {
     "id": "seg-48",
-    "start": 229.08,
+    "start": 229.6,
     "end": 231.12,
     "en": "No, that's that's what's going on.",
     "zh": "不，事情就是這樣。"
@@ -383,13 +383,13 @@
   {
     "id": "seg-49",
     "start": 231.12,
-    "end": 232.97,
+    "end": 232.84,
     "en": ">> That's not for us to decide.",
     "zh": ">> 這不是我們能決定的。"
   },
   {
     "id": "seg-50",
-    "start": 232.97,
+    "start": 232.84,
     "end": 234.88,
     "en": "It's not We We love >> going on.",
     "zh": "這不是我們所愛>>正在發生的事情。"
@@ -411,7 +411,7 @@
   {
     "id": "seg-53",
     "start": 256.24,
-    "end": 264,
+    "end": 264.0,
     "en": "Then every country has to make their own decisions on whether to to how they kind of spread different risks and and dependencies across the world.",
     "zh": "然後，每個國家都必須自行決定是否以及如何在世界各地分散不同的風險和依賴。",
     "notes": [
@@ -426,42 +426,42 @@
   },
   {
     "id": "seg-54",
-    "start": 264,
-    "end": 273.96,
+    "start": 264.0,
+    "end": 274.32,
     "en": ">> But, you know, the things that have happened, including, as you say, the threats to take Greenland, have been such a shock that people are now saying, \"We We can't depend on America to this extent.",
     "zh": ">>但是，你知道，所發生的事情，包括你所說的，威脅奪取格陵蘭島，令人震驚，以至於人們現在說：「我們不能如此依賴美國。"
   },
   {
     "id": "seg-55",
-    "start": 273.96,
-    "end": 276.17,
+    "start": 274.32,
+    "end": 275.84,
     "en": "We're worried about American kill switches.\"",
     "zh": "我們擔心美國的殺戮開關。 」"
   },
   {
     "id": "seg-56",
-    "start": 276.17,
-    "end": 283.1,
+    "start": 275.84,
+    "end": 283.04,
     "en": "And then people often say, \"So, maybe instead of buying an F-35 from America, we need to buy a Gripen fighter from Sweden.\"",
     "zh": "然後人們經常說，“所以，也許我們不需要從美國購買 F-35，而是需要從瑞典購買一架鷹獅戰鬥機。”"
   },
   {
     "id": "seg-57",
-    "start": 283.1,
-    "end": 285.39,
+    "start": 283.04,
+    "end": 285.96,
     "en": "So, I guess >> I don't mind the reasons.",
     "zh": "所以，我想>>我不介意這些原因。"
   },
   {
     "id": "seg-58",
-    "start": 285.39,
-    "end": 288.13,
+    "start": 285.96,
+    "end": 288.12,
     "en": "I don't mind the reasons for them to buy Gripen.",
     "zh": "我不介意他們購買“鷹獅”的理由。"
   },
   {
     "id": "seg-59",
-    "start": 288.13,
+    "start": 288.12,
     "end": 291.08,
     "en": "I was I will help Saab to sell Gripen anyway.",
     "zh": "我是无论如何我都会帮助萨博出售鹰狮。"
@@ -476,21 +476,21 @@
   {
     "id": "seg-61",
     "start": 297.04,
-    "end": 298.18,
+    "end": 298.16,
     "en": ">> Absolutely.",
     "zh": ">> 絕對是。"
   },
   {
     "id": "seg-62",
-    "start": 298.18,
-    "end": 305.7,
+    "start": 298.16,
+    "end": 305.68,
     "en": "And um And different countries will always have to make up their mind on providers, on dependencies.",
     "zh": "嗯，不同的国家总是必须就供应商、依赖关系做出决定。"
   },
   {
     "id": "seg-63",
-    "start": 305.7,
-    "end": 310.19,
+    "start": 305.68,
+    "end": 309.88,
     "en": "And I think this actually goes slightly beyond the current situation.",
     "zh": "我认为这实际上稍微超出了目前的情况。",
     "notes": [
@@ -505,14 +505,14 @@
   },
   {
     "id": "seg-64",
-    "start": 310.19,
-    "end": 319.98,
+    "start": 309.88,
+    "end": 320.0,
     "en": "Uh I mean, US is a one of the is the world's biggest provider of of of military equipment, but Europe is also stepping up for good reasons because of availability.",
     "zh": "呃，我的意思是，美国是世界上最大的军事装备供应国之一，但由于可用性，欧洲也有充分的理由加紧步伐。"
   },
   {
     "id": "seg-65",
-    "start": 319.98,
+    "start": 320.0,
     "end": 320.84,
     "en": ">> Of course.",
     "zh": ">> 當然。"
@@ -527,13 +527,13 @@
   {
     "id": "seg-67",
     "start": 322.28,
-    "end": 323.42,
+    "end": 323.04,
     "en": ">> And trust, no?",
     "zh": ">> 信任，不是吗？"
   },
   {
     "id": "seg-68",
-    "start": 323.42,
+    "start": 323.04,
     "end": 324.56,
     "en": "Around the table?",
     "zh": "围着桌子转？"
@@ -541,13 +541,13 @@
   {
     "id": "seg-69",
     "start": 324.56,
-    "end": 326.4,
+    "end": 326.2,
     "en": "I mean, I hear from other European governments.",
     "zh": "我的意思是，我收到其他欧洲政府的来信。"
   },
   {
     "id": "seg-70",
-    "start": 326.4,
+    "start": 326.2,
     "end": 328.4,
     "en": "There's a There's trust has been badly damaged, no?",
     "zh": "那里的信任已严重受损，不是吗？"
@@ -555,7 +555,7 @@
   {
     "id": "seg-71",
     "start": 328.4,
-    "end": 334.01,
+    "end": 334.28,
     "en": ">> A few things you really need to be very sure that you actually can access when you need them.",
     "zh": ">> 有些事情您确实需要非常确定您在需要时确实可以访问它们。",
     "notes": [
@@ -570,7 +570,7 @@
   },
   {
     "id": "seg-72",
-    "start": 334.01,
+    "start": 334.28,
     "end": 341.92,
     "en": "There is a reason why Sweden built up a national competence on military equipment since the '30s.",
     "zh": "瑞典自20世纪30年代以来就在军事装备方面建立了国家能力，这是有原因的。"
@@ -578,20 +578,20 @@
   {
     "id": "seg-73",
     "start": 341.92,
-    "end": 342.44,
+    "end": 342.48,
     "en": ">> Mhm.",
     "zh": ">> 嗯。"
   },
   {
     "id": "seg-74",
     "start": 342.48,
-    "end": 350.85,
+    "end": 350.68,
     "en": ">> And the partly because of neutrality, we wanted to be able be self-sufficient, but also because we we we wanted to have different sources.",
     "zh": ">> 部分是因为中立，我们希望能够自给自足，但也因为我们希望拥有不同的来源。"
   },
   {
     "id": "seg-75",
-    "start": 350.85,
+    "start": 350.68,
     "end": 363.6,
     "en": "So, I think this is a mutual, you know, mutual dependency and and kind of spreading these dependencies are basically a good idea for Sweden and for other countries.",
     "zh": "所以，我認為這是一種相互的、相互的依賴，對於瑞典和其他國家來說，傳播這些依賴基本上是一個好主意。"

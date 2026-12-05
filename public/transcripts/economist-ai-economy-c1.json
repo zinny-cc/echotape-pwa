@@ -1,22 +1,22 @@
 [
   {
     "id": "seg-1",
-    "start": 0.32,
-    "end": 4.48,
+    "start": 0.2,
+    "end": 4.3,
     "en": "How happy are you with kind of where the Chinese economy is right now?",
     "zh": "您對"
   },
   {
     "id": "seg-2",
-    "start": 4.48,
-    "end": 8.98,
+    "start": 4.3,
+    "end": 8.8,
     "en": ">> China needs to enter a different phase of growth.",
     "zh": ">> 中國需要進入不同的成長階段。"
   },
   {
     "id": "seg-3",
-    "start": 8.98,
-    "end": 18.79,
+    "start": 8.8,
+    "end": 20.2,
     "en": "uh the old model which was successful for lifting poverty pedalling to prosperity through manufacturing through exports that steam has run out.",
     "zh": "呃，旧模式成功地消除了贫困，通过出口制造实现繁荣，但蒸汽已经耗尽。",
     "notes": [
@@ -31,8 +31,8 @@
   },
   {
     "id": "seg-4",
-    "start": 18.79,
-    "end": 27.36,
+    "start": 20.2,
+    "end": 28.6,
     "en": "And it's created these imbalances domestically internationally albeit some would argue that uh China exported cheap products.",
     "zh": "尽管有些人会认为中国出口了廉价产品，但它在国内和国际上造成了这些不平衡。",
     "notes": [
@@ -47,8 +47,8 @@
   },
   {
     "id": "seg-5",
-    "start": 27.36,
-    "end": 41.83,
+    "start": 28.6,
+    "end": 41.7,
     "en": "Which was good for certain income groups around the world now one can say well can China actually export cheap intelligence cheap technology that could be also so good for a number of countries around the world.",
     "zh": "這對世界各地的某些收入群體來說是件好事，現在我們可以說，中國實際上可以出口廉價的情報和廉價技術，而這對世界上許多國家來說也可能是件好事。",
     "notes": [
@@ -63,50 +63,50 @@
   },
   {
     "id": "seg-6",
-    "start": 41.83,
-    "end": 46.07,
+    "start": 41.7,
+    "end": 46.0,
     "en": "Um that depends on what China does and how how it transforms that model.",
     "zh": "嗯，这取决于中国做什么以及如何改变这种模式。"
   },
   {
     "id": "seg-7",
-    "start": 46.07,
-    "end": 55.39,
+    "start": 46.0,
+    "end": 55.4,
     "en": "But even coming back to your economic question, uh continued weakness in demand is just only going to accelerate this bifurcation of very strong technology.",
     "zh": "但即使回到你的经济问题，呃需求持续疲软只会加速非常强大的技术的分裂。"
   },
   {
     "id": "seg-8",
-    "start": 55.39,
-    "end": 63.76,
+    "start": 55.4,
+    "end": 63.8,
     "en": "But only benefiting a small part of the economy and continued drag on the economy where opportunities are much weaker for the vast majority.",
     "zh": "但这只惠及一小部分经济，并持续拖累经济，而绝大多数人的机会要少得多。"
   },
   {
     "id": "seg-9",
-    "start": 63.76,
-    "end": 67.14,
+    "start": 63.8,
+    "end": 67.1,
     "en": ">> I completely agree and that's clearly got to be a political worry for the leadership, right?",
     "zh": ">> 我完全同意，这显然是领导层的政治担忧，对吗？"
   },
   {
     "id": "seg-10",
-    "start": 67.14,
-    "end": 76.65,
+    "start": 67.1,
+    "end": 76.3,
     "en": "because there was a kind of bargain that China's growing prosperity was good for, you know, it was it was broad-based kind of moderate prosperity for the whole country.",
     "zh": "因为中国的日益繁荣有一种讨价还价的好处，你知道，那就是整个国家基础广泛的适度繁荣。"
   },
   {
     "id": "seg-11",
-    "start": 76.65,
-    "end": 83.27,
+    "start": 76.3,
+    "end": 83.5,
     "en": "If it's really only a few industries that are doing super well, what does that do to kind of social stability?",
     "zh": "如果真的只有少数行业表现得很好，那对社会稳定有什么影响呢？"
   },
   {
     "id": "seg-12",
-    "start": 83.27,
-    "end": 89.06,
+    "start": 83.5,
+    "end": 88.9,
     "en": "I as an economist observing China today compared to even three years ago when my book book was published.",
     "zh": "作为一名经济学家，我观察今天的中国，甚至与三年前我的书出版时的情况进行比较。",
     "notes": [
@@ -121,8 +121,8 @@
   },
   {
     "id": "seg-13",
-    "start": 89.06,
-    "end": 102.35,
+    "start": 88.9,
+    "end": 99.9,
     "en": "I think they're actually picking back up at the progrowth agenda because social stability is of paramount importance whether it is for the top leadership central government or at the very very local levels.",
     "zh": "我認為他們實際上正在恢復促進成長議程，因為無論是對中央政府最高領導層還是對地方各級來說，社會穩定都是至關重要的。",
     "notes": [
@@ -137,8 +137,8 @@
   },
   {
     "id": "seg-14",
-    "start": 102.35,
-    "end": 112.15,
+    "start": 99.9,
+    "end": 112.0,
     "en": "And this is why um jobs, youth unemployment uh social issues uh keeping sustaining a basic uh economic health of the economy is very important for them.",
     "zh": "这就是为什么就业、青年失业、社会问题、保持经济基本健康对他们来说非常重要。",
     "notes": [
@@ -153,22 +153,22 @@
   },
   {
     "id": "seg-15",
-    "start": 112.15,
-    "end": 124.32,
+    "start": 112.0,
+    "end": 124.69,
     "en": "But we have to understand Chinese policy and the Chinese leadership thinking as to try to pursue a slightly different path of capitalism and slash socialism compared to the US or Europe.",
     "zh": "但我們必須了解中國的政策和中國領導層的思維，試圖追求與美國或歐洲略有不同的資本主義道路並削減社會主義。"
   },
   {
     "id": "seg-16",
-    "start": 124.32,
-    "end": 129.12,
+    "start": 124.69,
+    "end": 129.09,
     "en": "What is economically efficient to them is might not be socially optimal.",
     "zh": "对他们来说经济有效的做法可能不是社会最优的。"
   },
   {
     "id": "seg-17",
-    "start": 129.12,
-    "end": 143.89,
+    "start": 129.09,
+    "end": 143.59,
     "en": "So they're treading that path of growth doesn't have to be so high but uh we have to have growth to keep people uh happy basically happy but there has to be more resources dedicated to what the leadership think is more important than property.",
     "zh": "因此，他們走的成長之路不一定要那麼高，但我們必須有成長才能讓人們基本上快樂，但必須有更多的資源專門用於領導層認為比財產更重要的事情。",
     "notes": [
@@ -183,8 +183,8 @@
   },
   {
     "id": "seg-18",
-    "start": 143.89,
-    "end": 152.46,
+    "start": 143.59,
+    "end": 152.69,
     "en": "And financialized economy which is knowledge and hard tech and how to tread that balance is very very difficult and we've seen some failures.",
     "zh": "金融化经济是知识和硬技术，如何实现这种平衡非常非常困难，我们已经看到了一些失败。",
     "notes": [
@@ -199,29 +199,29 @@
   },
   {
     "id": "seg-19",
-    "start": 152.46,
-    "end": 157.85,
+    "start": 152.69,
+    "end": 157.29,
     "en": "We're seeing some more pragmatism coming back and it's a slow and smooth adjustment path.",
     "zh": "我們看到更多的實用主義正在回歸，這是一條緩慢而平穩的調整路徑。"
   },
   {
     "id": "seg-20",
-    "start": 157.85,
-    "end": 166.48,
+    "start": 157.29,
+    "end": 166.39,
     "en": "nothing major, nothing uh crazy, but I would say the way I would describe China's economy today compared to even two years ago is basic stabilization without momentum.",
     "zh": "沒什麼大不了的，沒什麼瘋狂的，但我想說的是，與兩年前相比，我現在描述中國經濟的方式是基本穩定，沒有動力。"
   },
   {
     "id": "seg-21",
-    "start": 166.48,
-    "end": 168.22,
+    "start": 166.39,
+    "end": 167.89,
     "en": "But that is an act of choice.",
     "zh": "但這是一種選擇的行為。"
   },
   {
     "id": "seg-22",
-    "start": 168.22,
-    "end": 179.04,
+    "start": 167.89,
+    "end": 178.99,
     "en": "And in terms of just how much is at stake for the top leadership, I mean you wrote in your book about how, you know, China may not have kind of elections, but actually in its own way it's a kind of democracy.",
     "zh": "至於最高領導層面臨的風險有多大，我的意思是你在書中寫到，你知道，中國可能沒有某種選舉，但實際上以它自己的方式，這是一種民主。",
     "notes": [
@@ -236,8 +236,8 @@
   },
   {
     "id": "seg-23",
-    "start": 179.04,
-    "end": 187.9,
+    "start": 178.99,
+    "end": 187.79,
     "en": "Indeed, you would say a kind of superior form of democracy because that growing prosperity, the fact that people's lives were getting better, that was what people really wanted.",
     "zh": "事實上，你會說這是一種高級形式的民主，因為日益繁榮，人們的生活越來越好，這才是人們真正想要的。",
     "notes": [
@@ -252,85 +252,85 @@
   },
   {
     "id": "seg-24",
-    "start": 187.9,
-    "end": 192.93,
+    "start": 187.79,
+    "end": 192.79,
     "en": "So, I guess if the economy is now slowing, youth unemployment is very high.",
     "zh": "所以，我想如果現在經濟放緩，年輕人失業率就會非常高。"
   },
   {
     "id": "seg-25",
-    "start": 192.93,
-    "end": 199.04,
+    "start": 192.79,
+    "end": 199.09,
     "en": "A lot of people outside the magic circle of the tech world are feeling very uncertain.",
     "zh": "許多科技界魔法圈之外的人都感到非常不確定。"
   },
   {
     "id": "seg-26",
-    "start": 199.04,
-    "end": 204.8,
+    "start": 199.09,
+    "end": 204.79,
     "en": "Does that suddenly mean that by your kind of light, China is less democratic, that the party is less legitimate?",
     "zh": "按照你的邏輯，這意味著中國民主程度降低了，執政黨的合法性降低了嗎？"
   },
   {
     "id": "seg-27",
-    "start": 204.8,
-    "end": 208.44,
+    "start": 204.79,
+    "end": 208.49,
     "en": "Because it legitimacy came from that broad-based rise? It does.",
     "zh": "因為它的合法性來自於廣泛的崛起？確實如此。"
   },
   {
     "id": "seg-28",
-    "start": 208.44,
-    "end": 210.71,
+    "start": 208.49,
+    "end": 210.99,
     "en": "But David, it's also all very relative.",
     "zh": "但是大衛，這也是非常相關的。"
   },
   {
     "id": "seg-29",
-    "start": 210.71,
-    "end": 216.02,
+    "start": 210.99,
+    "end": 216.09,
     "en": "You know, the Chinese people are reading what's happening around the world and they're looking at lots of other places.",
     "zh": "你知道，中國人正在閱讀世界各地正在發生的事情，他們也在關注許多其他地方。"
   },
   {
     "id": "seg-30",
-    "start": 216.02,
-    "end": 217.38,
+    "start": 216.09,
+    "end": 217.19,
     "en": "What does it look like?",
     "zh": "它看起來像什麼？"
   },
   {
     "id": "seg-31",
-    "start": 217.38,
-    "end": 228.14,
+    "start": 217.19,
+    "end": 227.79,
     "en": "You know what I find one of the most striking numbers that at least gives me some comfort in knowing that China is still a place of opportunity for them is the vast vast majority.",
     "zh": "你知道我發現的最引人注目的數字之一至少讓我感到一些安慰，因為我知道中國對絕大多數人來說仍然是一個機會之地。"
   },
   {
     "id": "seg-32",
-    "start": 228.14,
-    "end": 232.59,
+    "start": 227.79,
+    "end": 232.49,
     "en": "Last time I checked, over 90% of Chinese students who study abroad go back.",
     "zh": "我上次查了一下，中國出國留學的學生90%以上都回國了。"
   },
   {
     "id": "seg-33",
-    "start": 232.59,
-    "end": 235.55,
+    "start": 232.49,
+    "end": 235.49,
     "en": "And that was not at all the case 20, 30 years ago.",
     "zh": "20、30 年前，情況完全不是這樣。"
   },
   {
     "id": "seg-34",
-    "start": 235.55,
-    "end": 238.66,
+    "start": 235.49,
+    "end": 239.19,
     "en": "most of them who could stay abroad will stay abroad.",
     "zh": "大多數能夠留在國外的人都會留在國外。"
   },
   {
     "id": "seg-35",
-    "start": 238.66,
-    "end": 244.4,
+    "start": 239.19,
+    "end": 244.29,
     "en": "So that must mean there's opportunity and probably better opportunities for them than elsewhere.",
     "zh": "因此，這必定意味著他們有機會，而且可能比其他地方有更好的機會。",
     "notes": [
@@ -345,35 +345,35 @@
   },
   {
     "id": "seg-36",
-    "start": 244.4,
-    "end": 248.16,
+    "start": 244.29,
+    "end": 248.39,
     "en": ">> Here we are talking about the leaders can pull this lever that lever.",
     "zh": ">>這裡我們講的是領導者可以拉這個槓桿那個槓桿。"
   },
   {
     "id": "seg-37",
-    "start": 248.16,
-    "end": 251.61,
+    "start": 248.39,
+    "end": 251.29,
     "en": "But let's talk about the way that th that kind of power is transmitted.",
     "zh": "但我們來談談這種能量的傳遞方式。"
   },
   {
     "id": "seg-38",
-    "start": 251.61,
-    "end": 264.16,
+    "start": 251.29,
+    "end": 263.69,
     "en": "Because you you mentioned you know a couple of times now your your big idea that China is this economy of city mayors these very dynamic city bosses who are kind of trying to attract the next big EV factory the next big kind of drone national champion or AI.",
     "zh": "因為你提到過，你現在知道好幾次了，你的大想法是，中國是一個由城市市長組成的經濟體，這些非常有活力的城市老闆試圖吸引下一個大型電動車工廠、下一個大型無人機國家冠軍或人工智慧。"
   },
   {
     "id": "seg-39",
-    "start": 264.16,
-    "end": 273.44,
+    "start": 263.69,
+    "end": 273.29,
     "en": "Now, since you wrote your book, the party is much much more visible, much more interventionist >> and the mayors have kind of disappeared as a power group.",
     "zh": "現在，自從你寫了你的書以來，該黨變得更加明顯，更加干預>>而市長們作為一個權力集團已經消失了。"
   },
   {
     "id": "seg-40",
-    "start": 273.44,
+    "start": 273.29,
     "end": 282.68,
     "en": ">> What I wanted to um write about [clears throat] in terms of the mayor economy was more um a representation, an emblem of local government.",
     "zh": ">> 我想寫的關於市長經濟的[清嗓子]更多的是嗯一種代表，一種地方政府的象徵。"
@@ -381,21 +381,21 @@
   {
     "id": "seg-41",
     "start": 282.68,
-    "end": 295.6,
+    "end": 295.39,
     "en": "And that would include, you know, um, party secretaries as well, you know, the local provincial governors at the various municipality levels because they're all aligned and the incentives are very, very similar.",
     "zh": "這將包括，你知道，嗯，黨委書記，你知道，各個市級的地方省長，因為他們都是一致的，而且激勵措施非常非常相似。"
   },
   {
     "id": "seg-42",
-    "start": 295.6,
-    "end": 307.1,
+    "start": 295.39,
+    "end": 307.09,
     "en": ">> You were making a point in your book very clearly that if foreigners thought that China was this kind of communist party country where the economy was shaped by the will of the leadership of the party, that's a big mistake.",
     "zh": ">>您在書中非常明確地指出，如果外國人認為中國是這種共產黨國家，經濟由黨的領導意志決定，那就大錯特錯了。"
   },
   {
     "id": "seg-43",
-    "start": 307.1,
-    "end": 311.09,
+    "start": 307.09,
+    "end": 311.39,
     "en": "It's actually this capitalist kind of free-for-all with city may.",
     "zh": "這其實是資本主義與城市可能的混戰。",
     "notes": [
@@ -410,8 +410,8 @@
   },
   {
     "id": "seg-44",
-    "start": 311.09,
-    "end": 322.06,
+    "start": 311.39,
+    "end": 321.69,
     "en": "But the party is actually I think more important much more important now than when you wrote your book and maybe more important than your book was letting on and a lot of the city government is now kind of bankrupt.",
     "zh": "但實際上，我認為現在的黨比你寫書時更重要，也許比你的書所透露的更重要，而且許多市政府現在都破產了。",
     "notes": [
@@ -426,15 +426,15 @@
   },
   {
     "id": "seg-45",
-    "start": 322.06,
-    "end": 324,
+    "start": 321.69,
+    "end": 323.99,
     "en": "Right. So isn't the party now in much more charge?",
     "zh": "正確的。那麼現在黨的責任不是更大了嗎？"
   },
   {
     "id": "seg-46",
-    "start": 324,
-    "end": 333.89,
+    "start": 323.99,
+    "end": 334.19,
     "en": ">> Actually I would I would I I disagree with you on one point which is I think there's been a return to economic pragmatism since I've written my book because the pragmatism was swing the other way around.",
     "zh": ">> 事實上，我會​​，我會，我在一個觀點上不同意你的觀點，那就是我認為自從我寫書以來，經濟實用主義已經回歸，因為實用主義正在向相反方向搖擺。",
     "notes": [
@@ -449,15 +449,15 @@
   },
   {
     "id": "seg-47",
-    "start": 333.89,
-    "end": 341.44,
+    "start": 334.19,
+    "end": 341.39,
     "en": "They were talking about common prosperity, social inequity and lots of other things that were less about cap cap capitalist market economy.",
     "zh": "他們談論的是共同繁榮、社會不平等以及許多其他與上限資本主義市場經濟無關的事情。"
   },
   {
     "id": "seg-48",
-    "start": 341.44,
-    "end": 354.8,
+    "start": 341.39,
+    "end": 354.49,
     "en": "And actually things I think are are coming back a bit because of the big debt issues, because of the low growth, because of the unemployment problems, the econ economic challenges is posing a real, you know, a real threat uh even on social stability.",
     "zh": "事實上，我認為由於巨額債務問題、低成長、失業問題，經濟挑戰正在對社會穩定構成真正的威脅。",
     "notes": [
@@ -472,29 +472,29 @@
   },
   {
     "id": "seg-49",
-    "start": 354.8,
-    "end": 365.44,
+    "start": 354.49,
+    "end": 365.49,
     "en": "And so I would say that we've seen a lot more return to more market incentives and um less at least from an economic perspective less hands-on.",
     "zh": "所以我想說，我們看到了更多的市場激勵措施的回報，但至少從經濟角度來看，更少的實際操作。"
   },
   {
     "id": "seg-50",
-    "start": 365.44,
-    "end": 368.8,
+    "start": 365.49,
+    "end": 368.69,
     "en": ">> So the party understands that they need to back off.",
     "zh": "人工幹預的減少。所以該黨明白他們需要退讓。"
   },
   {
     "id": "seg-51",
-    "start": 368.8,
-    "end": 376.28,
+    "start": 368.69,
+    "end": 376.8,
     "en": ">> I think the party understands to let the market do a lot of the innovation and that's what we're seeing right with the rise of deepseek with the rise of these EV cars.",
     "zh": ">> 我認為黨明白讓市場進行大量創新，這就是我們隨著 Deepseek 的興起以及這些電動車的興起所看到的。"
   },
   {
     "id": "seg-52",
-    "start": 376.28,
-    "end": 390.43,
+    "start": 376.8,
+    "end": 390.19,
     "en": "I think the model that I want that the story that it probably didn't complete or force enough is that the mayor economy we can call it mayors we can call it local governments it's only the beginning there are spectacular a jumping jump start in ecosystem.",
     "zh": "我認為我想要的模型可能沒有完成或不夠有力，那就是市長經濟，我們可以稱之為市長，我們可以稱之為地方政府，這只是一個開始，生態系統中有驚人的跳躍式起步。",
     "notes": [
@@ -509,8 +509,8 @@
   },
   {
     "id": "seg-53",
-    "start": 390.43,
-    "end": 398.7,
+    "start": 390.19,
+    "end": 399.8,
     "en": "And ecosystem has indeed been crucially important for all these major new industries but eventually they lean in on competitive uh markets and it is.",
     "zh": "生態系統確實對所有這些主要的新產業至關重要，但最終它們將依賴競爭激烈的呃市場，事實確實如此。",
     "notes": [
@@ -525,8 +525,8 @@
   },
   {
     "id": "seg-54",
-    "start": 398.7,
-    "end": 408.64,
+    "start": 399.8,
+    "end": 408.69,
     "en": "So competitive it's probably over competitive to the point that actually kills innovation a little bit but without that you don't have these globally successful Chinese companies.",
     "zh": "競爭如此激烈，可能競爭過度到了實際上扼殺創新的程度，但如果沒有這種競爭，就不會有這些在全球取得成功的中國公司。",
     "notes": [
@@ -541,78 +541,78 @@
   },
   {
     "id": "seg-55",
-    "start": 408.64,
-    "end": 411.62,
+    "start": 408.69,
+    "end": 412.1,
     "en": ">> You're in this very unusual position of you live in both worlds.",
     "zh": ">> 你處於一個非常不尋常的位置，你生活在兩個世界。"
   },
   {
     "id": "seg-56",
-    "start": 411.62,
-    "end": 413.03,
+    "start": 412.1,
+    "end": 413.3,
     "en": "You understand China perfectly.",
     "zh": "你非常了解中國。"
   },
   {
     "id": "seg-57",
-    "start": 413.03,
-    "end": 414.64,
+    "start": 413.3,
+    "end": 414.39,
     "en": "You understand the West very well.",
     "zh": "你對西方很了解。"
   },
   {
     "id": "seg-58",
-    "start": 414.64,
-    "end": 416.16,
+    "start": 414.39,
+    "end": 416.1,
     "en": "You spend a lot of time here.",
     "zh": "你在這裡度過了很多時間。"
   },
   {
     "id": "seg-59",
-    "start": 416.16,
-    "end": 425.44,
+    "start": 416.1,
+    "end": 425.1,
     "en": ">> If you had the chance to kind of give your advice directly to the top leadership in China given all of the push back, all of the suspicion, >> what's your advice to that?",
     "zh": ">> 如果你有機會直接向中國最高領導層提出建議，考慮到所有的阻力和懷疑，>> 你對此有什麼建議？"
   },
   {
     "id": "seg-60",
-    "start": 425.44,
-    "end": 428.94,
+    "start": 425.1,
+    "end": 429.0,
     "en": ">> First of all, absolutely reduce manufacturing by opening up services. Right?",
     "zh": ">> 首先，透過開放服務業絕對減少製造業。正確的？"
   },
   {
     "id": "seg-61",
-    "start": 428.94,
-    "end": 433.78,
+    "start": 429.0,
+    "end": 434.1,
     "en": "Service sector employs what less than half of the labor force and it should be at 75 80%.",
     "zh": "服務業僱用了不到一半的勞動力，應該是 75% 80%。"
   },
   {
     "id": "seg-62",
-    "start": 433.78,
-    "end": 438.06,
+    "start": 434.1,
+    "end": 438.0,
     "en": "But there are lots of barriers to service industries inside China, right?",
     "zh": "但中國國內的服務業有很多壁壘，對嗎？"
   },
   {
     "id": "seg-63",
-    "start": 438.06,
-    "end": 439.19,
+    "start": 438.0,
+    "end": 439.3,
     "en": "Strengthen demand.",
     "zh": "強化需求。"
   },
   {
     "id": "seg-64",
-    "start": 439.19,
-    "end": 452.32,
+    "start": 439.3,
+    "end": 450.7,
     "en": "If you transfer um some part of the state equity into let's say the pension funds or being able to distribute around uh the country providing these social security that will at least increase the the appetite to to consume.",
     "zh": "如果你將部分國家股權轉移到退休基金中，或能夠在全國範圍內分配，提供這些社會保障，至少會增加消費慾望。"
   },
   {
     "id": "seg-65",
-    "start": 452.32,
-    "end": 456.07,
+    "start": 450.7,
+    "end": 456.19,
     "en": "Um uh and also uh the mayor economy coming back to the American.",
     "zh": "嗯嗯，還有呃，市長經濟又回到了美國。",
     "notes": [
@@ -627,8 +627,8 @@
   },
   {
     "id": "seg-66",
-    "start": 456.07,
-    "end": 466.49,
+    "start": 456.19,
+    "end": 466.69,
     "en": "I think that's also part of the problem right because turning out so many companies and so much capacity and so much competition and uh that needs to be scaled back right you >>.",
     "zh": "我認為這也是問題的一部分，因為出現瞭如此多的公司、如此多的產能和如此多的競爭，呃，需要縮減規模，對吧，>>。",
     "notes": [
@@ -643,8 +643,8 @@
   },
   {
     "id": "seg-67",
-    "start": 466.49,
-    "end": 477.02,
+    "start": 466.69,
+    "end": 475.3,
     "en": "So if China doesn't consume more of its own stuff it's going to run into the kind of it's going to reach the end of the road because other countries just cannot buy the wave of >>.",
     "zh": "因此，如果中國不消費更多自己的東西，它就會陷入這樣的境地：因為其他國家根本買不起>>的浪潮。",
     "notes": [
@@ -659,8 +659,8 @@
   },
   {
     "id": "seg-68",
-    "start": 477.02,
-    "end": 488.84,
+    "start": 475.3,
+    "end": 489.5,
     "en": "I think the fundamental question David is whether AI is actually going to even enhance that capability ility and the of manufacturing because of this flywheel concept where it's so mutually reinforcing.",
     "zh": "我認為大衛的根本問題是人工智慧是否真的會增強這種能力和製造能力，因為飛輪概念是如此相輔相成。",
     "notes": [
@@ -675,15 +675,15 @@
   },
   {
     "id": "seg-69",
-    "start": 488.84,
-    "end": 496.99,
+    "start": 489.5,
+    "end": 496.9,
     "en": "You have these scale, you have these knowledge and AI enhances that and the speed and the scale and then it just turns and turns even faster and even more competitive.",
     "zh": "你有這些規模，你有這些知識，人工智慧增強了它的速度和規模，然後它變得越來越快，甚至更具競爭力。"
   },
   {
     "id": "seg-70",
-    "start": 496.99,
-    "end": 499.44,
+    "start": 496.9,
+    "end": 499.4,
     "en": "I think that is also actually a fundamental question.",
     "zh": "我認為這實際上也是一個基本問題。",
     "notes": [
@@ -698,8 +698,8 @@
   },
   {
     "id": "seg-71",
-    "start": 499.44,
-    "end": 504.41,
+    "start": 499.4,
+    "end": 503.9,
     "en": "But then if Europe is talking about the green transition, right, let's not kid ourselves.",
     "zh": "但如果歐洲正在談論綠色轉型，那我們就不要自欺欺人了。",
     "notes": [
@@ -714,8 +714,8 @@
   },
   {
     "id": "seg-72",
-    "start": 504.41,
-    "end": 513.77,
+    "start": 503.9,
+    "end": 513.0,
     "en": "How is Europe going to achieve that without being ex exposed and being receptive receptive to the latest, cheapest, best green technologies?",
     "zh": "歐洲如何在不暴露並接受最新、最便宜、最好的綠色技術的情況下實現這一目標？",
     "notes": [
@@ -737,7 +737,7 @@
   },
   {
     "id": "seg-73",
-    "start": 513.77,
+    "start": 513.0,
     "end": 517.24,
     "en": "And it happens to be coming from China.",
     "zh": "而且它恰好來自中國。"

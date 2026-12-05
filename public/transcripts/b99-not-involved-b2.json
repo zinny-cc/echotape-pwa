@@ -2,14 +2,14 @@
   {
     "id": "seg-1",
     "start": 0.06,
-    "end": 3.65,
+    "end": 2.4,
     "en": "Be more articulate when you speak to the children.",
     "zh": "與孩子交談時，要更清楚地表達自己的意思。"
   },
   {
     "id": "seg-2",
-    "start": 3.65,
-    "end": 6.02,
+    "start": 2.4,
+    "end": 4.62,
     "en": "Yes, sir, I will make better mouth.",
     "zh": "是的，先生，我的嘴巴會變得更好。",
     "notes": [
@@ -25,84 +25,84 @@
   {
     "id": "seg-3",
     "start": 6.78,
-    "end": 10.57,
+    "end": 10.56,
     "en": "Wait, so you heroically fought off three guys, and that puts you in a bad mood?",
     "zh": "等等，你英勇地擊退了三個傢伙，這讓你心情不好？"
   },
   {
     "id": "seg-4",
-    "start": 10.57,
-    "end": 14.05,
+    "start": 10.56,
+    "end": 13.14,
     "en": "If I did that, I would literally write a song about myself.",
     "zh": "如果我這樣做，我真的會寫一首關於我自己的歌。"
   },
   {
     "id": "seg-5",
-    "start": 14.05,
-    "end": 17.75,
+    "start": 13.14,
+    "end": 18.14,
     "en": "It would be like, Jake the hero, abs of steel.",
     "zh": "就像，英雄傑克，鋼鐵般的腹肌。"
   },
   {
     "id": "seg-6",
-    "start": 17.75,
-    "end": 22.32,
+    "start": 18.14,
+    "end": 21.66,
     "en": "Broken ribs and a million broken toes weren't enough for you?",
     "zh": "斷了的肋骨和一百萬個斷了的腳趾對你來說還不夠嗎？"
   },
   {
     "id": "seg-7",
-    "start": 22.32,
-    "end": 24.38,
+    "start": 21.66,
+    "end": 24.54,
     "en": "In retrospect, they were plenty. Yes.",
     "zh": "回想起來，它們已經足夠了。是的。"
   },
   {
     "id": "seg-8",
-    "start": 24.42,
-    "end": 26.4,
+    "start": 24.54,
+    "end": 26.22,
     "en": "The worst part is Olson got away.",
     "zh": "最糟糕的是奧爾森逃脫了。"
   },
   {
     "id": "seg-9",
-    "start": 26.4,
-    "end": 27.67,
+    "start": 26.22,
+    "end": 27.48,
     "en": "That's the worst part?",
     "zh": "這是最糟糕的部分？"
   },
   {
     "id": "seg-10",
-    "start": 27.67,
-    "end": 29.04,
+    "start": 27.48,
+    "end": 29.28,
     "en": "You could have died, man!",
     "zh": "你可能已經死了，老兄！"
   },
   {
     "id": "seg-11",
-    "start": 29.04,
-    "end": 30.46,
+    "start": 29.28,
+    "end": 31.02,
     "en": "I wasn't hurt that badly.",
     "zh": "我沒有受傷那麼嚴重。"
   },
   {
     "id": "seg-12",
-    "start": 30.46,
-    "end": 33.02,
+    "start": 31.02,
+    "end": 33.12,
     "en": "The doctor said all my bleeding was internal.",
     "zh": "醫生說我所有的出血都是內出血。"
   },
   {
     "id": "seg-13",
-    "start": 33.02,
-    "end": 35.21,
+    "start": 33.12,
+    "end": 34.74,
     "en": "That's where the blood's supposed to be.",
     "zh": "那才是血液該存在的地方。"
   },
   {
     "id": "seg-14",
-    "start": 35.21,
-    "end": 41.7,
+    "start": 34.74,
+    "end": 42.48,
     "en": "Now, this Turkmenistani dish is traditionally made from an animal that's been so overfed it can no longer stand.",
     "zh": "現在，這道土庫曼斯坦菜餚傳統上是由一種被過度餵食而無法忍受的動物製成的。",
     "notes": [
@@ -117,36 +117,36 @@
   },
   {
     "id": "seg-15",
-    "start": 41.7,
-    "end": 42.75,
+    "start": 42.48,
+    "end": 43.5,
     "en": "That's a dream.",
     "zh": "那是一個夢。"
   },
   {
     "id": "seg-16",
-    "start": 42.75,
-    "end": 44.43,
+    "start": 43.5,
+    "end": 45.0,
     "en": "Everything is authentic.",
     "zh": "一切都是真實的。"
   },
   {
     "id": "seg-17",
-    "start": 44.43,
-    "end": 47.81,
+    "start": 45.0,
+    "end": 47.94,
     "en": "I even ordered the pressure cooker from Turkmenistan.",
     "zh": "我甚至從土庫曼斯坦訂購了高壓鍋。"
   },
   {
     "id": "seg-18",
-    "start": 47.81,
-    "end": 49.63,
+    "start": 47.94,
+    "end": 49.26,
     "en": "So you're on a terrorist watch list now?",
     "zh": "所以你現在在恐怖分子觀察名單上？"
   },
   {
     "id": "seg-19",
-    "start": 49.63,
-    "end": 51.81,
+    "start": 49.26,
+    "end": 51.18,
     "en": "Oh yeah, Homeland Security's been in my house. Yep.",
     "zh": "哦，是的，國土安全部已經進過我家了。是的。",
     "notes": [
@@ -161,29 +161,29 @@
   },
   {
     "id": "seg-20",
-    "start": 51.85,
-    "end": 58.22,
+    "start": 51.18,
+    "end": 56.46,
     "en": "Now this just needs to cook for another 11 hours, 32 minutes, and 60.",
     "zh": "現在只需再煮 11 小時 32 分鐘 60 即可。"
   },
   {
     "id": "seg-21",
     "start": 58.64,
-    "end": 61.4,
+    "end": 62.16,
     "en": "What the hell, boy, you almost killed me!",
     "zh": "見鬼，小子，你差點殺了我！"
   },
   {
     "id": "seg-22",
-    "start": 61.4,
-    "end": 64.51,
+    "start": 62.16,
+    "end": 64.44,
     "en": "I'm not going out in a stew making accident!",
     "zh": "我不會出去做燉菜的事故！"
   },
   {
     "id": "seg-23",
-    "start": 64.51,
-    "end": 68.35,
+    "start": 64.44,
+    "end": 68.52,
     "en": "Terry's gonna die saving a president, or Terry's never gonna die!",
     "zh": "特里會為了拯救總統而死，否則特里永遠不會死！",
     "notes": [
@@ -198,7 +198,7 @@
   },
   {
     "id": "seg-24",
-    "start": 68.35,
+    "start": 68.52,
     "end": 72.3,
     "en": "Why would you keep this for me, and why would you lie about going to fencing?",
     "zh": "為什麼要為我保留這個，為什麼你要撒謊說要去擊劍？",
@@ -215,140 +215,140 @@
   {
     "id": "seg-25",
     "start": 72.3,
-    "end": 75.22,
+    "end": 75.48,
     "en": "Because he couldn't go, because he's injured.",
     "zh": "因為他不能去，因為他受傷了。"
   },
   {
     "id": "seg-26",
-    "start": 75.22,
-    "end": 77.94,
+    "start": 75.48,
+    "end": 77.76,
     "en": "I wasn't injured, I was lightly stabbed.",
     "zh": "我沒有受傷，只是被輕傷了。"
   },
   {
     "id": "seg-27",
-    "start": 77.94,
-    "end": 80.22,
+    "start": 77.76,
+    "end": 79.68,
     "en": "I'm sorry, you were stabbed?",
     "zh": "對不起，你被刺傷了嗎？"
   },
   {
     "id": "seg-28",
-    "start": 80.22,
-    "end": 82.15,
+    "start": 79.68,
+    "end": 80.94,
     "en": "Lightly stabbed.",
     "zh": "輕輕一刺。"
   },
   {
     "id": "seg-29",
-    "start": 82.15,
-    "end": 83.84,
+    "start": 80.94,
+    "end": 82.32,
     "en": "Hello, Raymond.",
     "zh": "你好，雷蒙德。"
   },
   {
     "id": "seg-30",
     "start": 87.96,
-    "end": 89.99,
+    "end": 89.76,
     "en": "Captain lunch, good to see you.",
     "zh": "船長午餐，很高興見到你。"
   },
   {
     "id": "seg-31",
-    "start": 89.99,
-    "end": 92.69,
+    "start": 89.76,
+    "end": 93.6,
     "en": "But if you're here, who's guarding Hades?",
     "zh": "但如果你在這裡，誰在守護哈迪斯？"
   },
   {
     "id": "seg-32",
-    "start": 92.69,
-    "end": 95.13,
+    "start": 93.6,
+    "end": 95.16,
     "en": "I need someone to fall out a lineup.",
     "zh": "我需要有人來整理陣容。"
   },
   {
     "id": "seg-33",
-    "start": 95.13,
-    "end": 97.02,
+    "start": 95.16,
+    "end": 96.48,
     "en": "Will you be Scary Terry?",
     "zh": "你會成為可怕的泰瑞嗎？"
   },
   {
     "id": "seg-34",
-    "start": 97.02,
-    "end": 99.54,
+    "start": 96.48,
+    "end": 98.94,
     "en": "Oh, I love being Scary Terry.",
     "zh": "哦，我喜歡成為可怕的特里。"
   },
   {
     "id": "seg-35",
-    "start": 99.54,
-    "end": 102.68,
+    "start": 98.94,
+    "end": 100.92,
     "en": "He says what regulatory's thinking.",
     "zh": "他說出了監管部門的想法。"
   },
   {
     "id": "seg-36",
-    "start": 102.68,
-    "end": 111.43,
+    "start": 100.92,
+    "end": 111.54,
     "en": "This is serious.",
     "zh": "這很嚴重。"
   },
   {
     "id": "seg-37",
-    "start": 111.43,
-    "end": 114.17,
+    "start": 111.54,
+    "end": 113.1,
     "en": "Look, I promise I won't tell anyone, all right?",
     "zh": "聽著，我保證不會告訴任何人，好嗎？"
   },
   {
     "id": "seg-38",
-    "start": 114.17,
-    "end": 115.6,
+    "start": 113.1,
+    "end": 115.14,
     "en": "My lips are sealed. Good.",
     "zh": "我的嘴唇被封住了。好的。"
   },
   {
     "id": "seg-39",
-    "start": 115.64,
-    "end": 117.59,
+    "start": 115.14,
+    "end": 116.88,
     "en": "Do I even weigh anything to you?",
     "zh": "我對你來說還有分量嗎？"
   },
   {
     "id": "seg-40",
-    "start": 117.59,
-    "end": 121.12,
+    "start": 116.88,
+    "end": 120.96,
     "en": "No, it's like holding a couple of grapes.",
     "zh": "不，這就像拿著幾顆葡萄。"
   },
   {
     "id": "seg-41",
-    "start": 121.12,
-    "end": 122.82,
+    "start": 120.96,
+    "end": 122.96,
     "en": "Bought some tunes.",
     "zh": "買了一些曲子。"
   },
   {
     "id": "seg-42",
-    "start": 122.82,
-    "end": 125.29,
+    "start": 122.96,
+    "end": 125.46,
     "en": "Cool, merry-go-round music.",
     "zh": "酷炫、旋轉木馬的音樂。"
   },
   {
     "id": "seg-43",
-    "start": 125.29,
-    "end": 128.84,
+    "start": 125.46,
+    "end": 128.88,
     "en": "Yeah, John Phillips Sousa, the Skrillex of his day.",
     "zh": "是的，約翰·菲利普斯·蘇薩 (John Phillips Sousa)，他那個時代的 Skrillex。"
   },
   {
     "id": "seg-44",
-    "start": 128.84,
-    "end": 132.3,
+    "start": 128.88,
+    "end": 132.14,
     "en": "Come on, people, hit the dance floor, have a good time.",
     "zh": "來吧，人們，跳上舞池，享受一段美好時光。",
     "notes": [
@@ -363,22 +363,22 @@
   },
   {
     "id": "seg-45",
-    "start": 132.3,
-    "end": 134.41,
+    "start": 132.14,
+    "end": 134.34,
     "en": "Why is no one having a good time?",
     "zh": "為什麼沒有人過得愉快？"
   },
   {
     "id": "seg-46",
-    "start": 134.41,
-    "end": 135.84,
+    "start": 134.34,
+    "end": 135.66,
     "en": "I specifically requested it.",
     "zh": "我特別要求的。"
   },
   {
     "id": "seg-47",
-    "start": 135.84,
-    "end": 139.19,
+    "start": 135.66,
+    "end": 139.2,
     "en": "I made promises to my superiors that I most certainly cannot keep.",
     "zh": "我向上級做出了我肯定無法兌現的承諾。",
     "notes": [
@@ -400,35 +400,35 @@
   },
   {
     "id": "seg-48",
-    "start": 139.19,
-    "end": 142.25,
+    "start": 139.2,
+    "end": 142.32,
     "en": "That's why I need you idiots to work twice as hard.",
     "zh": "這就是為什麼我需要你們這些白痴加倍努力。"
   },
   {
     "id": "seg-49",
-    "start": 142.25,
-    "end": 144.67,
+    "start": 142.32,
+    "end": 144.36,
     "en": "No, no, strike that, four times as hard.",
     "zh": "不，不，用四倍的力氣打擊它。"
   },
   {
     "id": "seg-50",
-    "start": 144.67,
-    "end": 151.66,
+    "start": 144.36,
+    "end": 152.28,
     "en": "No, no, strike that, I need you morons to work eight times harder than you've ever worked in your entire life!",
     "zh": "不，不，記住這一點，我需要你們這些白痴比你們一生中的努力工作八倍！"
   },
   {
     "id": "seg-51",
-    "start": 151.66,
-    "end": 153.37,
+    "start": 152.28,
+    "end": 153.84,
     "en": "I'm having a heart attack.",
     "zh": "我心臟病發作了。"
   },
   {
     "id": "seg-52",
-    "start": 153.37,
+    "start": 153.84,
     "end": 155.46,
     "en": "Yeah, I'm having an heart attack.",
     "zh": "是的，我心臟病發作了。"
@@ -436,13 +436,13 @@
   {
     "id": "seg-53",
     "start": 155.46,
-    "end": 157.21,
+    "end": 157.38,
     "en": "Get back to work.",
     "zh": "回去工作吧。"
   },
   {
     "id": "seg-54",
-    "start": 157.21,
+    "start": 157.38,
     "end": 163.38,
     "en": "Sure, you two have been in this evidence locker for. Hey, what?",
     "zh": "當然，你們兩個已經在這個證物櫃裡了。嘿，什麼？"
@@ -450,48 +450,48 @@
   {
     "id": "seg-55",
     "start": 163.38,
-    "end": 165.7,
+    "end": 166.02,
     "en": "Wait, you were just making out with Peralta!",
     "zh": "等等，你剛剛在跟佩拉爾塔親熱！"
   },
   {
     "id": "seg-56",
-    "start": 165.7,
-    "end": 168.33,
+    "start": 166.02,
+    "end": 167.76,
     "en": "There's that candy bar wrapper I was looking for.",
     "zh": "這就是我一直在尋找的糖果包裝紙。"
   },
   {
     "id": "seg-57",
-    "start": 168.33,
-    "end": 170.28,
+    "start": 167.76,
+    "end": 169.98,
     "en": "Oh, Santiago, what are you doing here?",
     "zh": "哦，聖地牙哥，你在這裡做什麼？"
   },
   {
     "id": "seg-58",
-    "start": 170.28,
-    "end": 173.23,
+    "start": 169.98,
+    "end": 173.64,
     "en": "So I guess it is hose before it shows with you, friend.",
     "zh": "所以我想在它向你展示之前它就已經是軟管了，朋友。"
   },
   {
     "id": "seg-59",
-    "start": 173.23,
-    "end": 176.34,
+    "start": 173.64,
+    "end": 176.16,
     "en": "Now I understand why nothing gets done in this precinct.",
     "zh": "現在我明白為什麼這個轄區什麼都沒做。"
   },
   {
     "id": "seg-60",
-    "start": 176.34,
-    "end": 179.64,
+    "start": 176.16,
+    "end": 178.5,
     "en": "The detectives are too busy friendship with each other.",
     "zh": "偵探們忙於彼此之間的友誼。"
   },
   {
     "id": "seg-61",
-    "start": 179.64,
+    "start": 178.5,
     "end": 182.28,
     "en": "You know what, your little honeymoon is over.",
     "zh": "你知道嗎，你的小蜜月結束了。"
@@ -499,56 +499,56 @@
   {
     "id": "seg-62",
     "start": 182.28,
-    "end": 190.21,
+    "end": 188.76,
     "en": "As long as I'm here, you two are done, and I'm gonna be here a long, long, long, long, long, long, long, long, long, long, long, long.",
     "zh": "只要我在這裡，你們兩個就完成了，我會在這裡待很長，很長，很長，很長，很長，很長，很長，很長，很長，很長，很長。"
   },
   {
     "id": "seg-63",
-    "start": 190.21,
-    "end": 191.85,
+    "start": 191.94,
+    "end": 193.08,
     "en": "Oh, this is a heart attack.",
     "zh": "哦，這是心臟病發作。"
   },
   {
     "id": "seg-64",
-    "start": 191.85,
-    "end": 194.31,
+    "start": 193.08,
+    "end": 194.4,
     "en": "This right here, this is a heart attack.",
     "zh": "就在這裡，這是心臟病發作。"
   },
   {
     "id": "seg-65",
-    "start": 194.31,
-    "end": 195.46,
+    "start": 194.4,
+    "end": 195.18,
     "en": "Oh, it's a big one.",
     "zh": "哦，這是一個大的。"
   },
   {
     "id": "seg-66",
-    "start": 195.46,
-    "end": 196.51,
+    "start": 195.18,
+    "end": 198.42,
     "en": "Oh, it's go time.",
     "zh": "噢，該出發了。"
   },
   {
     "id": "seg-67",
-    "start": 196.51,
-    "end": 199.26,
+    "start": 198.42,
+    "end": 200.04,
     "en": "Boyle, Holton, Terry, I've closed the blinds.",
     "zh": "博伊爾、霍爾頓、特里，我已經關上百葉窗了。"
   },
   {
     "id": "seg-68",
-    "start": 199.26,
-    "end": 200.57,
+    "start": 200.04,
+    "end": 200.76,
     "en": "Release the roaches.",
     "zh": "釋放蟑螂。"
   },
   {
     "id": "seg-69",
-    "start": 200.57,
-    "end": 207.07,
+    "start": 200.76,
+    "end": 205.5,
     "en": "Alternately, he could win an illegal street race in which my love is the prize.",
     "zh": "或者，他可以贏得一場非法的街頭比賽，獎品是我的愛。",
     "notes": [
@@ -563,28 +563,28 @@
   },
   {
     "id": "seg-70",
-    "start": 207.07,
-    "end": 209.84,
+    "start": 205.5,
+    "end": 208.02,
     "en": "Oh my God, Gina, look, roaches!",
     "zh": "天哪，吉娜，看，蟑螂！"
   },
   {
     "id": "seg-71",
     "start": 210.5,
-    "end": 213.05,
+    "end": 212.88,
     "en": "Kill them with whatever cologne you're wearing.",
     "zh": "用你噴的任何古龍水殺死他們。"
   },
   {
     "id": "seg-72",
-    "start": 213.05,
-    "end": 214.94,
+    "start": 212.88,
+    "end": 214.56,
     "en": "Oh, I can't, they're moving too fast.",
     "zh": "哦，我不能，他們進展得太快了。"
   },
   {
     "id": "seg-73",
-    "start": 214.94,
+    "start": 214.56,
     "end": 216.84,
     "en": "I can't kill them, it's pandemonium!",
     "zh": "我殺不了他們，這是一片混亂！"
@@ -592,14 +592,14 @@
   {
     "id": "seg-74",
     "start": 216.84,
-    "end": 219.91,
+    "end": 220.44,
     "en": "If I die, turned my tweets into a book.",
     "zh": "如果我死了，就把我的推文變成一本書。"
   },
   {
     "id": "seg-75",
-    "start": 219.91,
-    "end": 226.78,
+    "start": 220.44,
+    "end": 226.68,
     "en": "You better look cute in this picture, no one's gonna want you. Guys, relax.",
     "zh": "你最好在這張照片中看起來很可愛，沒有人會想要你。夥計們，放鬆點。",
     "notes": [
@@ -614,70 +614,70 @@
   },
   {
     "id": "seg-76",
-    "start": 226.78,
-    "end": 228.43,
+    "start": 229.8,
+    "end": 230.46,
     "en": "I should know.",
     "zh": "我應該知道。"
   },
   {
     "id": "seg-77",
-    "start": 228.43,
-    "end": 235.13,
+    "start": 230.46,
+    "end": 235.26,
     "en": "You probably won't believe this, but I was bullied in high school for being too handsome.",
     "zh": "你可能不會相信，但我在高中時因為太帥而被欺負。"
   },
   {
     "id": "seg-78",
-    "start": 235.13,
-    "end": 236.08,
+    "start": 235.26,
+    "end": 236.22,
     "en": "I don't believe you.",
     "zh": "我不相信你。"
   },
   {
     "id": "seg-79",
-    "start": 236.08,
-    "end": 239.58,
+    "start": 236.22,
+    "end": 239.04,
     "en": "You're right, it was for setting my crotch on fire in shop class.",
     "zh": "你說得對，是為了在工作坊課上點燃我的胯部。"
   },
   {
     "id": "seg-80",
-    "start": 239.58,
-    "end": 241.18,
+    "start": 239.04,
+    "end": 240.6,
     "en": "Hurt like the dickens.",
     "zh": "像狄更斯一樣受傷。"
   },
   {
     "id": "seg-81",
-    "start": 241.18,
-    "end": 243,
+    "start": 240.6,
+    "end": 242.16,
     "en": "Point is, haters gone hey.",
     "zh": "重點是，仇恨者消失了嘿。"
   },
   {
     "id": "seg-82",
-    "start": 243,
-    "end": 243.95,
+    "start": 242.16,
+    "end": 242.76,
     "en": "Shake it off.",
     "zh": "甩掉它。"
   },
   {
     "id": "seg-83",
-    "start": 243.95,
-    "end": 245.84,
+    "start": 242.76,
+    "end": 244.5,
     "en": "Taylor Swift, always right.",
     "zh": "泰勒絲，永遠是對的。"
   },
   {
     "id": "seg-84",
     "start": 249.48,
-    "end": 252.34,
+    "end": 252.66,
     "en": "Raymond. Madeline. You won.",
     "zh": "雷蒙.瑪德琳.你贏了。"
   },
   {
     "id": "seg-85",
-    "start": 252.34,
+    "start": 252.66,
     "end": 255.66,
     "en": "Go ahead and go out, you toad.",
     "zh": "出去吧，你這個蟾蜍。"
@@ -685,56 +685,56 @@
   {
     "id": "seg-86",
     "start": 255.66,
-    "end": 262.2,
+    "end": 259.5,
     "en": "Thank you for this honor, Deputy Chief.",
     "zh": "感謝副局長給我的這份榮譽。"
   },
   {
     "id": "seg-87",
-    "start": 262.2,
-    "end": 264.82,
+    "start": 259.5,
+    "end": 265.5,
     "en": "Oh, okay, you're welcome.",
     "zh": "噢，好的，不客氣。"
   },
   {
     "id": "seg-88",
-    "start": 264.82,
-    "end": 266.4,
+    "start": 265.5,
+    "end": 266.58,
     "en": "Lunch time is over.",
     "zh": "午餐時間結束了。"
   },
   {
     "id": "seg-89",
-    "start": 266.4,
-    "end": 269.72,
+    "start": 266.58,
+    "end": 270.54,
     "en": "Boom, did it, headed both ways, no regrets.",
     "zh": "繁榮，做到了，雙向前進，無怨無悔。"
   },
   {
     "id": "seg-90",
-    "start": 269.72,
-    "end": 272.18,
+    "start": 270.54,
+    "end": 271.92,
     "en": "Are you supposed to be babysitting?",
     "zh": "你該去當保母嗎？"
   },
   {
     "id": "seg-91",
-    "start": 272.18,
-    "end": 273.55,
+    "start": 271.92,
+    "end": 273.36,
     "en": "Gina doesn't need my help.",
     "zh": "吉娜不需要我的幫助。"
   },
   {
     "id": "seg-92",
-    "start": 273.55,
-    "end": 275.94,
+    "start": 273.36,
+    "end": 275.46,
     "en": "She's over there dazzling some psychologists.",
     "zh": "她在那裡讓一些心理學家眼花繚亂。"
   },
   {
     "id": "seg-93",
-    "start": 275.94,
-    "end": 282.56,
+    "start": 275.46,
+    "end": 281.28,
     "en": "My mother cried the day I was born because she knew she would never be better than me.",
     "zh": "我出生的那天，我母親哭了，因為她知道她永遠不會比我更好。",
     "notes": [
@@ -757,69 +757,69 @@
   {
     "id": "seg-94",
     "start": 285.38,
-    "end": 286.93,
+    "end": 287.76,
     "en": "Ah, chills, literal chills.",
     "zh": "啊，寒意，名副其實的寒意。"
   },
   {
     "id": "seg-95",
-    "start": 286.93,
-    "end": 288.1,
+    "start": 287.76,
+    "end": 288.78,
     "en": "It was number five.",
     "zh": "這是第五名。"
   },
   {
     "id": "seg-96",
-    "start": 288.1,
-    "end": 289.96,
+    "start": 288.78,
+    "end": 290.28,
     "en": "Number five killed my brother.",
     "zh": "五號殺了我的兄弟。"
   },
   {
     "id": "seg-97",
-    "start": 289.96,
-    "end": 292.12,
+    "start": 290.28,
+    "end": 291.84,
     "en": "Oh my God, I forgot about that part.",
     "zh": "天哪，我忘了那部分了。"
   },
   {
     "id": "seg-98",
-    "start": 292.12,
-    "end": 298.82,
+    "start": 291.84,
+    "end": 298.5,
     "en": "If someone broke into your apartment and you weren't cops, wouldn't you be scared? Yes.",
     "zh": "如果有人闖入你的公寓而你不是警察，你不會害怕嗎？是的。"
   },
   {
     "id": "seg-99",
-    "start": 298.86,
-    "end": 302.81,
+    "start": 298.5,
+    "end": 301.56,
     "en": "It depends, how many guns do I still have hidden? No.",
     "zh": "這取決於，我還藏著多少把槍？不。"
   },
   {
     "id": "seg-100",
-    "start": 302.85,
-    "end": 305.37,
+    "start": 301.56,
+    "end": 305.82,
     "en": "Do I steal my knife, nunchucks, ax?",
     "zh": "我會偷我的刀、雙節棍、斧頭嗎？"
   },
   {
     "id": "seg-101",
-    "start": 305.37,
-    "end": 307.52,
+    "start": 305.82,
+    "end": 308.16,
     "en": "It was a hypothetical question.",
     "zh": "這是一個假設性的問題。"
   },
   {
     "id": "seg-102",
-    "start": 307.52,
-    "end": 309.82,
+    "start": 308.16,
+    "end": 310.02,
     "en": "I know, but I want to play it out.",
     "zh": "我知道，但我想玩一下。"
   },
   {
     "id": "seg-103",
-    "start": 309.82,
+    "start": 310.02,
     "end": 312.18,
     "en": "Do I still have my throwing stars?",
     "zh": "我的飛鏢還在嗎？"
@@ -827,20 +827,20 @@
   {
     "id": "seg-104",
     "start": 312.18,
-    "end": 315.41,
+    "end": 314.4,
     "en": "I've taken a strange turn.",
     "zh": "我發生了奇怪的轉變。"
   },
   {
     "id": "seg-105",
-    "start": 315.41,
-    "end": 317.77,
+    "start": 314.4,
+    "end": 317.16,
     "en": "Fine, I'd be scared.",
     "zh": "好吧，我會害怕。"
   },
   {
     "id": "seg-106",
-    "start": 317.77,
+    "start": 317.16,
     "end": 319.26,
     "en": "We're on it.",
     "zh": "我們正在努力。"
@@ -848,21 +848,21 @@
   {
     "id": "seg-107",
     "start": 319.26,
-    "end": 320.75,
+    "end": 320.7,
     "en": "Kind of woman doesn't have an ax.",
     "zh": "那種女人沒有斧子。"
   },
   {
     "id": "seg-108",
-    "start": 320.75,
-    "end": 322,
+    "start": 320.7,
+    "end": 322.38,
     "en": "Why are you acting this way?",
     "zh": "為什麼要這樣？"
   },
   {
     "id": "seg-109",
-    "start": 322,
-    "end": 326.54,
+    "start": 322.38,
+    "end": 326.46,
     "en": "Cause I'm gonna promise to my son, who can't understand, cause you're not a father, you never will be.",
     "zh": "因為我要向我的兒子保證，他無法理解，因為你不是父親，你永遠不會理解。",
     "notes": [
@@ -877,49 +877,49 @@
   },
   {
     "id": "seg-110",
-    "start": 326.54,
-    "end": 327.43,
+    "start": 326.46,
+    "end": 328.02,
     "en": "Hey, yes, I will! When?",
     "zh": "嘿，是的，我會的！什麼時候？"
   },
   {
     "id": "seg-111",
-    "start": 327.47,
-    "end": 328.55,
+    "start": 328.02,
+    "end": 329.1,
     "en": "Jake, we're all waiting.",
     "zh": "傑克，我們都在等。"
   },
   {
     "id": "seg-112",
-    "start": 328.55,
-    "end": 330.29,
+    "start": 329.1,
+    "end": 330.24,
     "en": "What are we even arguing about now?",
     "zh": "我們現在還在爭論什麼？"
   },
   {
     "id": "seg-113",
-    "start": 330.29,
-    "end": 332.82,
+    "start": 330.24,
+    "end": 332.72,
     "en": "It's about me saving Christmas, duh!",
     "zh": "這是關於我拯救聖誕節的事，呃！"
   },
   {
     "id": "seg-114",
-    "start": 332.82,
-    "end": 334.34,
+    "start": 332.72,
+    "end": 334.62,
     "en": "My pants are snacked.",
     "zh": "我的褲子都破爛了"
   },
   {
     "id": "seg-115",
-    "start": 334.34,
-    "end": 336.66,
+    "start": 334.62,
+    "end": 336.42,
     "en": "Now you have to wait for backup.",
     "zh": "現在你必須等待備份。"
   },
   {
     "id": "seg-116",
-    "start": 336.66,
+    "start": 336.42,
     "end": 341.04,
     "en": "No, no, I don't, I'm gonna shimmy them off.",
     "zh": "不，不，我不，我要把它們甩掉。"
@@ -927,34 +927,34 @@
   {
     "id": "seg-117",
     "start": 341.04,
-    "end": 348.18,
+    "end": 344.52,
     "en": "Oh God, the eye contact is the worst part.",
     "zh": "天哪，眼神接觸是最糟糕的部分。"
   },
   {
     "id": "seg-118",
     "start": 348.18,
-    "end": 351.18,
+    "end": 351.24,
     "en": "I told you, Jake, I'll do anything to perk up my little man.",
     "zh": "我告訴過你，傑克，我會做任何事情來讓我的小男人振作起來。"
   },
   {
     "id": "seg-119",
-    "start": 351.18,
-    "end": 354.02,
+    "start": 351.24,
+    "end": 353.76,
     "en": "You gotta know how gross that sounds in your underwear.",
     "zh": "你得知道這在你的內褲裡聽起來有多噁心。"
   },
   {
     "id": "seg-120",
-    "start": 354.02,
-    "end": 358.17,
+    "start": 353.76,
+    "end": 356.52,
     "en": "I wanted to be back in the field because I wanted to be the old me.",
     "zh": "我想回到這個領域，因為我想成為以前的我。"
   },
   {
     "id": "seg-121",
-    "start": 358.17,
+    "start": 356.52,
     "end": 360.66,
     "en": "But the truth is, I'm not the old me yet.",
     "zh": "但事實是，我還不是原來的我。"
@@ -962,7 +962,7 @@
   {
     "id": "seg-122",
     "start": 360.66,
-    "end": 362.95,
+    "end": 363.96,
     "en": "Maybe I never will be.",
     "zh": "也許我永遠不會。",
     "notes": [
@@ -977,203 +977,203 @@
   },
   {
     "id": "seg-123",
-    "start": 362.95,
-    "end": 367.23,
+    "start": 363.96,
+    "end": 366.0,
     "en": "Anyways, I'm gonna go cry in the bathroom.",
     "zh": "無論如何，我要去廁所哭了。"
   },
   {
     "id": "seg-124",
-    "start": 367.23,
-    "end": 369,
+    "start": 366.0,
+    "end": 369.0,
     "en": "Peace out, homies.",
     "zh": "平平安安，兄弟們。"
   },
   {
     "id": "seg-125",
-    "start": 369,
-    "end": 370.7,
+    "start": 369.0,
+    "end": 370.32,
     "en": "Gina's the one who set him free.",
     "zh": "吉娜是讓他自由的人。"
   },
   {
     "id": "seg-126",
-    "start": 370.7,
-    "end": 371.39,
+    "start": 370.32,
+    "end": 371.52,
     "en": "How was that?",
     "zh": "怎麼樣？"
   },
   {
     "id": "seg-127",
-    "start": 371.39,
-    "end": 373.74,
+    "start": 371.52,
+    "end": 373.8,
     "en": "Was there consequences for my actions? Enough.",
     "zh": "我的行为有后果吗？足夠的。"
   },
   {
     "id": "seg-128",
-    "start": 373.78,
-    "end": 378.59,
+    "start": 373.8,
+    "end": 377.76,
     "en": "She's worried about her motorcycle sitting idle, so she wants us to take it out once a day.",
     "zh": "她担心她的摩托车闲置，所以她希望我们每天把它拿出来一次。"
   },
   {
     "id": "seg-129",
-    "start": 378.59,
-    "end": 380.3,
+    "start": 377.76,
+    "end": 380.34,
     "en": "Here, I think you should do this.",
     "zh": "在这里，我认为你应该这样做。"
   },
   {
     "id": "seg-130",
-    "start": 380.3,
-    "end": 381.75,
+    "start": 380.34,
+    "end": 381.72,
     "en": "You're more the biker type.",
     "zh": "你更像是骑自行车的人。"
   },
   {
     "id": "seg-131",
-    "start": 381.75,
-    "end": 383.92,
+    "start": 381.72,
+    "end": 383.66,
     "en": "I've seen you use a toothpick in public.",
     "zh": "我见过你在公共场合使用牙签。"
   },
   {
     "id": "seg-132",
-    "start": 383.92,
-    "end": 385.59,
+    "start": 383.66,
+    "end": 385.5,
     "en": "Motorcycles are death machines.",
     "zh": "摩托车是死亡机器。"
   },
   {
     "id": "seg-133",
-    "start": 385.59,
-    "end": 387.61,
+    "start": 385.5,
+    "end": 387.48,
     "en": "I have three kids, I'm not risking it.",
     "zh": "我有三个孩子，我不会冒险。"
   },
   {
     "id": "seg-134",
-    "start": 387.61,
-    "end": 393.92,
+    "start": 387.48,
+    "end": 393.84,
     "en": "Are you saying my life matters less because I don't conform to society's heteronormative, child-centric ideals?",
     "zh": "你是说我的生活不那么重要是因为我不符合社会的异性恋、以儿童为中心的理想吗？"
   },
   {
     "id": "seg-135",
-    "start": 393.92,
-    "end": 398.57,
+    "start": 393.84,
+    "end": 397.62,
     "en": "Are you really playing the gay card right now? God's Queen.",
     "zh": "你现在真的在打同性恋牌吗？神的女王。"
   },
   {
     "id": "seg-136",
-    "start": 398.57,
-    "end": 404.37,
+    "start": 399.24,
+    "end": 405.06,
     "en": "I try to write a kind speech about her last night, and this is what came out.",
     "zh": "昨晚我试图写一篇关于她的善意演讲，结果就是这样。"
   },
   {
     "id": "seg-137",
-    "start": 404.37,
-    "end": 405.38,
+    "start": 405.06,
+    "end": 406.08,
     "en": "20 pages long.",
     "zh": "20頁長。"
   },
   {
     "id": "seg-138",
-    "start": 405.38,
-    "end": 406.96,
+    "start": 406.08,
+    "end": 407.58,
     "en": "Why is it in all caps?",
     "zh": "為什麼全部大寫？"
   },
   {
     "id": "seg-139",
-    "start": 406.96,
-    "end": 408.77,
+    "start": 407.58,
+    "end": 408.84,
     "en": "So I remember to yell it.",
     "zh": "所以我记得喊出来。"
   },
   {
     "id": "seg-140",
-    "start": 408.77,
-    "end": 411.88,
+    "start": 408.84,
+    "end": 410.84,
     "en": "I know just the thing to cheer you up.",
     "zh": "我知道什麼能讓你高興起來。"
   },
   {
     "id": "seg-141",
-    "start": 411.88,
-    "end": 413.04,
+    "start": 410.84,
+    "end": 412.58,
     "en": "Once is dead!",
     "zh": "一旦死了！"
   },
   {
     "id": "seg-142",
-    "start": 413.04,
-    "end": 414.65,
+    "start": 412.58,
+    "end": 413.88,
     "en": "Bagel, bagel, bagel!",
     "zh": "百吉饼，百吉饼，百吉饼！"
   },
   {
     "id": "seg-143",
-    "start": 414.65,
-    "end": 422.24,
+    "start": 415.8,
+    "end": 421.98,
     "en": "I've been asked to deliver a toast here after the funeral, a message of hope.",
     "zh": "我被要求在葬礼结束后在这里祝酒，传递希望的信息。"
   },
   {
     "id": "seg-144",
-    "start": 422.24,
-    "end": 425.12,
+    "start": 421.98,
+    "end": 423.84,
     "en": "This is what I have so far.",
     "zh": "这是我到目前为止所拥有的。"
   },
   {
     "id": "seg-145",
     "start": 428.28,
-    "end": 429.83,
+    "end": 433.62,
     "en": "Pain. That's it.",
     "zh": "疼痛。就是這樣。"
   },
   {
     "id": "seg-146",
-    "start": 429.83,
-    "end": 438.14,
+    "start": 433.62,
+    "end": 437.96,
     "en": "God said when Once tried to sneak past the gates into heaven, it ain't happening, honey.",
     "zh": "上帝說，當曾經試圖偷偷溜過天堂之門時，這不會發生，親愛的。"
   },
   {
     "id": "seg-147",
-    "start": 438.14,
-    "end": 442.18,
+    "start": 437.96,
+    "end": 443.46,
     "en": "Hey everyone, someone just volunteered to be DJ Bday!",
     "zh": "大家好，有人剛剛自願成為 DJ Bday！"
   },
   {
     "id": "seg-148",
-    "start": 442.18,
-    "end": 445.47,
+    "start": 443.46,
+    "end": 446.22,
     "en": "Here at the Fun Zone, we live by one rule.",
     "zh": "在 Fun Zone，我們遵循一條規則。"
   },
   {
     "id": "seg-149",
-    "start": 445.47,
-    "end": 449.28,
+    "start": 446.22,
+    "end": 448.56,
     "en": "When it's your birthday, you are always cool.",
     "zh": "當你生日的時候，你總是很酷。"
   },
   {
     "id": "seg-150",
-    "start": 449.28,
-    "end": 452.6,
+    "start": 448.56,
+    "end": 450.78,
     "en": "Parents and kids are all the same.",
     "zh": "父母和孩子都是一樣的。"
   },
   {
     "id": "seg-151",
-    "start": 452.6,
+    "start": 450.78,
     "end": 466.61,
     "en": "Watch as I do a dance to your name. Derek! Hey, Rick! Again!",
     "zh": "看我以你的名義跳舞。德里克！嘿，瑞克！再一次！"

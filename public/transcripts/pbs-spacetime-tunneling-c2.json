@@ -1,7 +1,7 @@
 [
   {
     "id": "seg-1",
-    "start": 0,
+    "start": 0.0,
     "end": 13.67,
     "en": "What if our universe comes with a self-destruct button to eliminate itself so cleanly and efficiently, that every single physical thing would just stop existing and life would be impossible forever.",
     "zh": "如果我們的宇宙配備了一個自毀按鈕，可以如此乾淨有效地自我毀滅，以至於每一個物理事物都將停止存在，生命將永遠不可能存在，那會怎麼樣？"
@@ -328,7 +328,7 @@
   {
     "id": "seg-45",
     "start": 243.22,
-    "end": 245.22,
+    "end": 244.96,
     "en": "But it actually gets worse.",
     "zh": "但實際上情況變得更糟。",
     "notes": [
@@ -343,7 +343,7 @@
   },
   {
     "id": "seg-46",
-    "start": 245.22,
+    "start": 244.96,
     "end": 250.58,
     "en": "If the energy level of the Higgs Field changes, it changes all of physics.",
     "zh": "如果希格斯場的能階發生變化，就會改變所有物理學。"
@@ -395,13 +395,13 @@
   {
     "id": "seg-51",
     "start": 278.89,
-    "end": 280.17,
+    "end": 280.27,
     "en": "We don't know.",
     "zh": "我們不知道。"
   },
   {
     "id": "seg-52",
-    "start": 280.17,
+    "start": 280.27,
     "end": 284.69,
     "en": "If vacuum decay happens, the outlook is indeed grim.",
     "zh": "如果真空衰變發生，前景確實嚴峻。"
@@ -516,7 +516,7 @@
   {
     "id": "seg-67",
     "start": 358.18,
-    "end": 359.18,
+    "end": 359.66,
     "en": "Subtitles by the Amara.org community.",
     "zh": "由 Amara.org 社群提供的字幕。"
   }

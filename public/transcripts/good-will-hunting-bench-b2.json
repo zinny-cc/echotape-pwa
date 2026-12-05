@@ -2,13 +2,13 @@
   {
     "id": "seg-1",
     "start": 0.8,
-    "end": 5.97,
+    "end": 6.24,
     "en": "So what's this, taste this choice moment between guys?",
     "zh": "那麼這是什麼，嚐嚐男人之間的選擇時刻嗎？"
   },
   {
     "id": "seg-2",
-    "start": 5.97,
+    "start": 6.24,
     "end": 7.92,
     "en": "This is really nice.",
     "zh": "這真的很好。"
@@ -16,13 +16,13 @@
   {
     "id": "seg-3",
     "start": 7.92,
-    "end": 9.48,
+    "end": 9.04,
     "en": "You got a thing for swans?",
     "zh": "你有喜歡天鵝的東西嗎？"
   },
   {
     "id": "seg-4",
-    "start": 9.48,
+    "start": 9.04,
     "end": 14.4,
     "en": "Cause it's like a fetish, it's something like maybe we need to devote some time to.",
     "zh": "因為它就像是一種戀物癖，也許我們需要花一些時間去追求它。"
@@ -30,55 +30,55 @@
   {
     "id": "seg-5",
     "start": 14.4,
-    "end": 18.75,
+    "end": 18.72,
     "en": "Thought about what you said to me the other day about my painting.",
     "zh": "想想你那天對我說的關於我的畫的話。"
   },
   {
     "id": "seg-6",
-    "start": 18.75,
-    "end": 21.83,
+    "start": 18.72,
+    "end": 24.0,
     "en": "Ah, stood up half the night thinking about it.",
     "zh": "啊，站起來想了半夜。"
   },
   {
     "id": "seg-7",
-    "start": 21.83,
-    "end": 24.39,
+    "start": 24.0,
+    "end": 26.24,
     "en": "Something occurred to me.",
     "zh": "我突然想到一件事。"
   },
   {
     "id": "seg-8",
-    "start": 24.39,
-    "end": 31.45,
+    "start": 26.24,
+    "end": 30.8,
     "en": "I fell into a deep, peaceful sleep, and I haven't thought about you since.",
     "zh": "我陷入了沉沉的、平靜的睡眠中，從那時起我就沒有再想起你。"
   },
   {
     "id": "seg-9",
-    "start": 31.45,
-    "end": 34.13,
+    "start": 30.8,
+    "end": 32.56,
     "en": "You know what occurred to me?",
     "zh": "你知道我發生了什麼事嗎？"
   },
   {
     "id": "seg-10",
-    "start": 34.13,
-    "end": 40,
+    "start": 32.56,
+    "end": 38.32,
     "en": "Oh, you're just a kid, you don't have the faintest idea of what you're talking about.",
     "zh": "哦，你只是個孩子，你根本不知道自己在說什麼。"
   },
   {
     "id": "seg-11",
-    "start": 40,
-    "end": 40.89,
+    "start": 38.32,
+    "end": 39.36,
     "en": "Why, thank you.",
     "zh": "為什麼，謝謝。"
   },
   {
     "id": "seg-12",
-    "start": 40.89,
+    "start": 39.36,
     "end": 41.84,
     "en": "It's all right.",
     "zh": "沒關係。"
@@ -86,7 +86,7 @@
   {
     "id": "seg-13",
     "start": 41.84,
-    "end": 45.76,
+    "end": 48.08,
     "en": "You've never been out of Boston. Nope.",
     "zh": "你從未離開過波士頓。沒有。",
     "notes": [
@@ -101,14 +101,14 @@
   },
   {
     "id": "seg-14",
-    "start": 45.8,
-    "end": 55.57,
+    "start": 48.08,
+    "end": 55.6,
     "en": "So if I asked you about art, you'd probably give me the skinny on every art book ever written. Michelangelo.",
     "zh": "因此，如果我問你有關藝術的問題，你可能會告訴我所有曾經寫過的藝術書籍的內容。米開朗基羅。"
   },
   {
     "id": "seg-15",
-    "start": 55.57,
+    "start": 55.6,
     "end": 57.36,
     "en": "Know a lot about him.",
     "zh": "對他了解很多。"
@@ -116,21 +116,21 @@
   {
     "id": "seg-16",
     "start": 57.36,
-    "end": 64.72,
+    "end": 63.38,
     "en": "Life's work, political aspirations, him and the pope, sexual orientation, the whole works, right?",
     "zh": "一生的工作、政治抱負、他和教皇、性取向，所有的一切，對吧？"
   },
   {
     "id": "seg-17",
     "start": 65.44,
-    "end": 70.57,
+    "end": 69.06,
     "en": "I bet you can't tell me what it smells like in the Sistine Chapel.",
     "zh": "我敢打賭你不能告訴我西斯汀教堂裡的味道是什麼。"
   },
   {
     "id": "seg-18",
-    "start": 70.57,
-    "end": 79.71,
+    "start": 72.0,
+    "end": 81.52,
     "en": "Never actually stood there and looked up at that beautiful ceiling, seen that.",
     "zh": "從來沒有真正站在那裡抬頭仰望那美麗的天花板，看到過它。",
     "notes": [
@@ -152,7 +152,7 @@
   },
   {
     "id": "seg-19",
-    "start": 79.71,
+    "start": 81.52,
     "end": 87.12,
     "en": "If I ask you about women, probably give me a syllabus are your personal favorites.",
     "zh": "如果我問你關於女性的問題，可能會給我一個你個人最喜歡的課程大綱。"
@@ -160,14 +160,14 @@
   {
     "id": "seg-20",
     "start": 87.12,
-    "end": 90.88,
+    "end": 89.46,
     "en": "You may have even been laid a few times.",
     "zh": "你甚至可能已經被上床過幾次了。"
   },
   {
     "id": "seg-21",
     "start": 95.36,
-    "end": 101.84,
+    "end": 100.42,
     "en": "But you can't tell me what it feels like to wake up next to a woman and feel truly happy.",
     "zh": "但你無法告訴我在一個女人身邊醒來並感到真正快樂是什麼感覺。",
     "notes": [
@@ -183,27 +183,27 @@
   {
     "id": "seg-22",
     "start": 104.24,
-    "end": 105.81,
+    "end": 105.7,
     "en": "You're a tough kid.",
     "zh": "你是個堅強的孩子。"
   },
   {
     "id": "seg-23",
-    "start": 105.81,
-    "end": 111.42,
+    "start": 107.84,
+    "end": 111.68,
     "en": "I ask you about why, you'd probably, uh, throw Shakespeare at me, right?",
     "zh": "我問你為什麼，你可能會，呃，把莎士比亞丟給我，對嗎？"
   },
   {
     "id": "seg-24",
-    "start": 111.42,
-    "end": 115.84,
+    "start": 111.68,
+    "end": 114.1,
     "en": "Once more into the breach, dear friends.",
     "zh": "親愛的朋友們，再次進入突破口。"
   },
   {
     "id": "seg-25",
-    "start": 115.84,
+    "start": 116.48,
     "end": 119.68,
     "en": "But you've never been near one.",
     "zh": "但你從來沒有靠近過一個。",
@@ -220,7 +220,7 @@
   {
     "id": "seg-26",
     "start": 119.68,
-    "end": 128.12,
+    "end": 126.02,
     "en": "You've never held your best friend's head in your lap and watch him gasp his last breath looking to you for help.",
     "zh": "你從來沒有把你最好朋友的頭抱在腿上，看著他喘著最後一口氣向你尋求幫助。",
     "notes": [
@@ -243,13 +243,13 @@
   {
     "id": "seg-27",
     "start": 128.88,
-    "end": 132.41,
+    "end": 132.26,
     "en": "I ask you about love, probably quote me a sonnet.",
     "zh": "我問你關於愛情，可能引用一首十四行詩給我。"
   },
   {
     "id": "seg-28",
-    "start": 132.41,
+    "start": 133.92,
     "end": 150.16,
     "en": "But you've never looked at a woman and been totally vulnerable, known someone that could level you with her eyes, feeling like God put an angel on earth just for you, I could rescue you from the depths of hell.",
     "zh": "但你從來沒有在看著一個女人時感到完全脆弱，認識一個可以用她的眼睛把你拉平的人，感覺就像上帝專門為你在地球上派了一個天使，我可以把你從地獄深處拯救出來。",
@@ -266,14 +266,14 @@
   {
     "id": "seg-29",
     "start": 150.16,
-    "end": 159.55,
+    "end": 161.36,
     "en": "And you wouldn't know what it's like to be her angel, to have that love for her, be there forever, through anything, through cancer.",
     "zh": "你不會知道成為她的天使是什麼感覺，對她有愛，永遠在她身邊，無論經歷什麼，經歷癌症。"
   },
   {
     "id": "seg-30",
-    "start": 159.55,
-    "end": 171.84,
+    "start": 161.36,
+    "end": 170.42,
     "en": "And you would know about sleeping sitting up in a hospital room for two months, holding her hand, because the doctors could see in your eyes that the terms visiting hours don't apply to you.",
     "zh": "你會知道在病房裡坐兩個月，握著她的手睡覺，因為醫生可以從你的眼睛看出探視時間的條款不適用於你。"
   },
@@ -287,98 +287,98 @@
   {
     "id": "seg-32",
     "start": 179.76,
-    "end": 186,
+    "end": 182.66,
     "en": "I doubt you've ever dared to love anybody that much.",
     "zh": "我懷疑你從來沒有敢這麼愛一個人。"
   },
   {
     "id": "seg-33",
-    "start": 186,
-    "end": 191.84,
+    "start": 186.16,
+    "end": 190.5,
     "en": "I look at you, I don't see an intelligent, confident man.",
     "zh": "我看著你，我沒有看到一個聰明、自信的人。"
   },
   {
     "id": "seg-34",
     "start": 193.28,
-    "end": 196.71,
+    "end": 196.66,
     "en": "I see a cocky, scared shitless kid.",
     "zh": "我看到了一個自大、害怕、沒屁眼的孩子。"
   },
   {
     "id": "seg-35",
-    "start": 196.71,
-    "end": 198.72,
+    "start": 198.4,
+    "end": 199.36,
     "en": "But you're a genius.",
     "zh": "但你是個天才。"
   },
   {
     "id": "seg-36",
-    "start": 198.72,
-    "end": 200.98,
+    "start": 199.36,
+    "end": 201.92,
     "en": "Well, no one denies that.",
     "zh": "好吧，沒有人否認這一點。"
   },
   {
     "id": "seg-37",
-    "start": 200.98,
-    "end": 204.43,
+    "start": 201.92,
+    "end": 205.6,
     "en": "No one could possibly understand the depths of you.",
     "zh": "沒有人能夠理解你的內心深處。"
   },
   {
     "id": "seg-38",
-    "start": 204.43,
-    "end": 210.44,
+    "start": 205.6,
+    "end": 208.8,
     "en": "But you presume to know everything about me because you saw a painting of mine.",
     "zh": "但你因為看到了我的一幅畫就自以為了解我的一切。"
   },
   {
     "id": "seg-39",
-    "start": 210.44,
-    "end": 213.16,
+    "start": 208.8,
+    "end": 211.06,
     "en": "You ripped my [ __ ] life apart.",
     "zh": "你撕裂了我的[__]生活。"
   },
   {
     "id": "seg-40",
     "start": 215.36,
-    "end": 218.32,
+    "end": 216.98,
     "en": "You're an orphan, right?",
     "zh": "你是個孤兒，對吧？"
   },
   {
     "id": "seg-41",
     "start": 221.84,
-    "end": 231.69,
+    "end": 231.6,
     "en": "Do you think I'd know the first thing about how hard your life has been, how you feel, who you are, because I read Oliver Twist?",
     "zh": "你認為我會因為讀了《霧都孤兒》而先了解你的生活有多艱難、你的感受如何、你是誰嗎？"
   },
   {
     "id": "seg-42",
-    "start": 231.69,
-    "end": 234.96,
+    "start": 231.6,
+    "end": 233.7,
     "en": "Does that encapsulate you?",
     "zh": "這封裝了你嗎？"
   },
   {
     "id": "seg-43",
     "start": 236.24,
-    "end": 239.88,
+    "end": 239.92,
     "en": "Personally, I don't give a [ __ ] about all that, because you know what?",
     "zh": "就我個人而言，我不會對所有這些給予 [__]，因為你知道嗎？"
   },
   {
     "id": "seg-44",
-    "start": 239.88,
-    "end": 244.3,
+    "start": 239.92,
+    "end": 243.94,
     "en": "I can't learn anything from you I can't read in some [ __ ] book.",
     "zh": "我無法從你那裡學到任何東西，我無法在某些 [ __ ] 書中閱讀。"
   },
   {
     "id": "seg-45",
-    "start": 244.3,
-    "end": 250.64,
+    "start": 245.68,
+    "end": 249.3,
     "en": "Unless you want to talk about you, who you are.",
     "zh": "除非你想談論你自己，你是誰。",
     "notes": [
@@ -394,21 +394,21 @@
   {
     "id": "seg-46",
     "start": 251.36,
-    "end": 254.3,
+    "end": 255.14,
     "en": "And I'm fascinated, I'm in.",
     "zh": "我很著迷，我參與其中。"
   },
   {
     "id": "seg-47",
-    "start": 254.3,
-    "end": 260.8,
+    "start": 257.28,
+    "end": 259.38,
     "en": "But you don't want to do that, do you, support?",
     "zh": "但你不想這樣做，對嗎？"
   },
   {
     "id": "seg-48",
     "start": 263.04,
-    "end": 267.32,
+    "end": 265.22,
     "en": "You're terrified of what you might say.",
     "zh": "你對自己可能說的話感到害怕。"
   },

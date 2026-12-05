@@ -2,27 +2,27 @@
   {
     "id": "seg-1",
     "start": 0.08,
-    "end": 2.95,
+    "end": 3.52,
     "en": "We've had the biggest rise in tariffs since the 1930s.",
     "zh": "我們經歷了自 20 世紀 30 年代以來最大的關稅漲幅。"
   },
   {
     "id": "seg-2",
-    "start": 2.95,
-    "end": 6.41,
+    "start": 3.52,
+    "end": 6.4,
     "en": "Lots of predictions including from us of serious trouble ahead.",
     "zh": "許多預測包括我們對未來嚴重麻煩的預測。"
   },
   {
     "id": "seg-3",
-    "start": 6.41,
-    "end": 17.06,
+    "start": 6.4,
+    "end": 17.44,
     "en": "In fact, you Henry really worried about I want to uh embarrass you and remind you of your uh Tik Tok Instagram uh success which I think reached 7 million people.",
     "zh": "事實上，你亨利真的很擔心我想讓你難堪並提醒你你的Tik Tok Instagram 呃成功，我認為它已經達到了700萬人。"
   },
   {
     "id": "seg-4",
-    "start": 17.06,
+    "start": 17.44,
     "end": 22.88,
     "en": "But let's have a look at you here complaining after liberation day about President Trump's tariffs.",
     "zh": "但讓我們看看您在解放日後抱怨川普總統的關稅。"
@@ -37,13 +37,13 @@
   {
     "id": "seg-6",
     "start": 29.92,
-    "end": 35.91,
+    "end": 35.92,
     "en": ">> So, you were pretty unequivocal, but um you know, here we are 7 months on nearly uh the US economy hasn't crashed.",
     "zh": ">> 所以，你說得很明確，但是，嗯，你知道，現在已經有 7 個月了，美國經濟還沒有崩潰。"
   },
   {
     "id": "seg-7",
-    "start": 35.91,
+    "start": 35.92,
     "end": 37.2,
     "en": "Were you wrong?",
     "zh": "你錯了嗎？",
@@ -60,21 +60,21 @@
   {
     "id": "seg-8",
     "start": 37.2,
-    "end": 38.62,
+    "end": 38.56,
     "en": ">> So, I I don't think so.",
     "zh": ">> 所以，我不這麼認為。"
   },
   {
     "id": "seg-9",
-    "start": 38.62,
-    "end": 44.09,
+    "start": 38.56,
+    "end": 44.16,
     "en": "And I would I would stand by what we said uh in that what I said in that video uh for for a few reasons.",
     "zh": "我會堅持我們在影片中所說的話，出於幾個原因。"
   },
   {
     "id": "seg-10",
-    "start": 44.09,
-    "end": 52.48,
+    "start": 44.16,
+    "end": 52.32,
     "en": "One is that the tariffs we have in place are very significant, the highest in 90 years, but they're not actually anything like what was promised on Liberation Day.",
     "zh": "一是我們徵收的關稅非常高，是 90 年來最高的，但實際上與解放日所承諾的完全不同。",
     "notes": [
@@ -89,35 +89,35 @@
   },
   {
     "id": "seg-11",
-    "start": 52.48,
-    "end": 54.56,
+    "start": 52.32,
+    "end": 54.64,
     "en": "And I think we've got a chart on this.",
     "zh": "我想我們已經有一個關於這個的圖表。"
   },
   {
     "id": "seg-12",
-    "start": 54.56,
-    "end": 65.43,
+    "start": 54.64,
+    "end": 65.6,
     "en": "So if you uh look at the top line there, that's what economists are saying is going to happen to the US economy after the announcements by President Trump and you can see that in April it absolutely spikes up.",
     "zh": "因此，如果你看一下上面的數據，這就是經濟學家所說的川普總統宣布後美國經濟將發生的情況，你可以看到 4 月它絕對會飆升。"
   },
   {
     "id": "seg-13",
-    "start": 65.43,
-    "end": 67.54,
+    "start": 65.6,
+    "end": 67.6,
     "en": "But of course markets reacted badly.",
     "zh": "但市場當然反應不佳。"
   },
   {
     "id": "seg-14",
-    "start": 67.54,
-    "end": 69.08,
+    "start": 67.6,
+    "end": 69.04,
     "en": "The administration pulled back somewhat.",
     "zh": "政府有所撤退。"
   },
   {
     "id": "seg-15",
-    "start": 69.08,
+    "start": 69.04,
     "end": 70.16,
     "en": "There have been trade deals.",
     "zh": "已經有貿易協定了。"
@@ -125,63 +125,63 @@
   {
     "id": "seg-16",
     "start": 70.16,
-    "end": 73.27,
+    "end": 73.12,
     "en": "There are big exemptions in place for different countries.",
     "zh": "不同國家有很大的豁免。"
   },
   {
     "id": "seg-17",
-    "start": 73.27,
-    "end": 75.9,
+    "start": 73.12,
+    "end": 76.08,
     "en": "So the tariffs only apply after a certain amount.",
     "zh": "因此，關稅僅在達到一定金額後才適用。"
   },
   {
     "id": "seg-18",
-    "start": 75.9,
-    "end": 76.75,
+    "start": 76.08,
+    "end": 76.96,
     "en": "There's evasion.",
     "zh": "有逃避。"
   },
   {
     "id": "seg-19",
-    "start": 76.75,
-    "end": 78.13,
+    "start": 76.96,
+    "end": 78.4,
     "en": "Supply chains have adjusted.",
     "zh": "供應鏈已經調整。"
   },
   {
     "id": "seg-20",
-    "start": 78.13,
-    "end": 89.56,
+    "start": 78.4,
+    "end": 89.52,
     "en": "So if you look at the the red line at the bottom there, which is the actual rate that's being imposed uh calculated from the revenue raised at the border, yes, it's a big shock, but it's significantly lower than after liberation day.",
     "zh": "因此，如果你看一下底部的紅線，這是根據邊境籌集的收入計算出來的實際稅率，是的，這是一個很大的衝擊，但它明顯低於解放日之後。"
   },
   {
     "id": "seg-21",
-    "start": 89.56,
-    "end": 90.92,
+    "start": 89.52,
+    "end": 91.52,
     "en": "Uh >> that's so striking.",
     "zh": "呃>>這太引人注目了。"
   },
   {
     "id": "seg-22",
-    "start": 90.92,
-    "end": 102.05,
+    "start": 91.52,
+    "end": 102.4,
     "en": "Just just before you go on, that's really striking because you know the the overall one is lower than was promised we thought would be in March, but then the actual amount paid is is much lower than that.",
     "zh": "就在您繼續之前，這確實令人震驚，因為您知道總體金額低於我們預計的三月承諾金額，但實際支付的金額卻遠低於此。"
   },
   {
     "id": "seg-23",
-    "start": 102.05,
-    "end": 105.1,
+    "start": 102.4,
+    "end": 105.28,
     "en": "I mean, is that because people are just, you know, evading tariffs?",
     "zh": "我的意思是，這是因為人們只是在逃避關稅嗎？"
   },
   {
     "id": "seg-24",
-    "start": 105.1,
-    "end": 106.78,
+    "start": 105.28,
+    "end": 106.72,
     "en": "I mean, how come it's so much lower?",
     "zh": "我的意思是，怎麼會低這麼多？",
     "notes": [
@@ -196,84 +196,84 @@
   },
   {
     "id": "seg-25",
-    "start": 106.78,
-    "end": 109.5,
+    "start": 106.72,
+    "end": 109.2,
     "en": "I think I think there's a little bit of evasion going on.",
     "zh": "我想我認為有一點逃避的情況發生。"
   },
   {
     "id": "seg-26",
-    "start": 109.5,
-    "end": 122.76,
+    "start": 109.2,
+    "end": 121.68,
     "en": "Uh there's also the avoidance effect which is just supply chains uh reorganizing but it's also because there are a lot of these exemptions that have been granted by the administration whereby the tariff only applies after a certain amount.",
     "zh": "呃，還有迴避效應，這只是供應鏈呃重組，但這也是因為政府授予了很多此類豁免，因此關稅僅在達到一定金額後才適用。"
   },
   {
     "id": "seg-27",
-    "start": 122.76,
-    "end": 132.53,
+    "start": 121.68,
+    "end": 132.24,
     "en": "And uh those have been negotiated gradually over time and so you do end up with this gulf certainly between what was promised on liberation day and had that gone into effect I.",
     "zh": "呃，隨著時間的推移，這些都是逐漸談判出來的，所以你最終確實會在解放日所承諾的事情和已經生效的事情之間出現這種鴻溝。"
   },
   {
     "id": "seg-28",
-    "start": 132.53,
-    "end": 140.13,
+    "start": 132.24,
+    "end": 139.92,
     "en": "I think we would be looking >> so one reason is the actual tariffs are lower than anticipated but also they haven't been passed on Right.",
     "zh": "我認為我們會關注>>所以原因之一是實際關稅低於預期，但它們還沒有被正確傳遞。"
   },
   {
     "id": "seg-29",
-    "start": 140.13,
-    "end": 141.04,
+    "start": 139.92,
+    "end": 140.96,
     "en": "Ye. >> Yes.",
     "zh": "耶。 >> 是的。"
   },
   {
     "id": "seg-30",
-    "start": 141.04,
-    "end": 142.99,
+    "start": 140.96,
+    "end": 142.48,
     "en": "Not to the same degree yet.",
     "zh": "還沒有達到同樣的程度。"
   },
   {
     "id": "seg-31",
-    "start": 142.99,
-    "end": 147.11,
+    "start": 142.48,
+    "end": 147.2,
     "en": "The pass through through to consumer prices has been slow.",
     "zh": "傳導至消費者價格的速度緩慢。"
   },
   {
     "id": "seg-32",
-    "start": 147.11,
-    "end": 151.23,
+    "start": 147.2,
+    "end": 151.68,
     "en": "And that's not because foreigners are paying an enormous amount.",
     "zh": "這並不是因為外國人支付了巨額費用。"
   },
   {
     "id": "seg-33",
-    "start": 151.23,
-    "end": 156.2,
+    "start": 151.68,
+    "end": 156.48,
     "en": "Uh it's because US businesses have been willing to absorb tariffs in their margin.",
     "zh": "呃，因為美國企業一直願意在利潤中吸收關稅。"
   },
   {
     "id": "seg-34",
-    "start": 156.2,
-    "end": 163.1,
+    "start": 156.48,
+    "end": 162.96,
     "en": "And this uh next chart we've got is the estimate this week from Goldman Sachs economists which shows this breakdown.",
     "zh": "我們得到的這張呃下一張圖表是高盛經濟學家本週的估計，它顯示了這種細分。"
   },
   {
     "id": "seg-35",
-    "start": 163.1,
-    "end": 166.72,
+    "start": 162.96,
+    "end": 167.44,
     "en": "51% of the tariffs so far absorbed by businesses in their margins.",
     "zh": "迄今為止，51%的關稅被企業的利潤所吸收。"
   },
   {
     "id": "seg-36",
-    "start": 166.72,
+    "start": 167.44,
     "end": 176.24,
     "en": "And I think part of the reason for that is that the tariff policy has been been so chaotic and unclear that businesses haven't have have been trying to wait it out to a certain degree.",
     "zh": "我認為造成這種情況的部分原因是關稅政策如此混亂和不明確，以至於企業在某種程度上還沒有嘗試等待它結束。"
@@ -281,27 +281,27 @@
   {
     "id": "seg-37",
     "start": 176.24,
-    "end": 181.59,
+    "end": 181.68,
     "en": ">> So so far, you know, it hasn't, I guess, been the tax on consumers at least as much as uh people had feared.",
     "zh": ">> 到目前為止，我猜，對消費者徵稅的程度至少沒有人們擔心的那麼多。"
   },
   {
     "id": "seg-38",
-    "start": 181.59,
-    "end": 182.7,
+    "start": 181.68,
+    "end": 182.72,
     "en": "But is that sustainable?",
     "zh": "但這是可持續的嗎？"
   },
   {
     "id": "seg-39",
-    "start": 182.7,
-    "end": 185.55,
+    "start": 182.72,
+    "end": 185.84,
     "en": "Can can can businesses carry on swallowing this in their margins?",
     "zh": "企業能否繼續吞噬這項利潤？"
   },
   {
     "id": "seg-40",
-    "start": 185.55,
+    "start": 185.84,
     "end": 188.24,
     "en": "And if so, shouldn't that be hitting their stock prices?",
     "zh": "如果是這樣，這不應該影響他們的股價嗎？"
@@ -309,41 +309,41 @@
   {
     "id": "seg-41",
     "start": 188.24,
-    "end": 189.44,
+    "end": 189.2,
     "en": ">> Well, that's a good point.",
     "zh": ">> 嗯，這是一個很好的觀點。"
   },
   {
     "id": "seg-42",
-    "start": 189.44,
-    "end": 195.09,
+    "start": 189.2,
+    "end": 195.2,
     "en": "Of course, the stock prices are driven more by the tech firms than by the importers who would be directly affected by the by the tariffs.",
     "zh": "當然，股價更像是由科技公司推動的，而不是直接受到關稅影響的進口商。"
   },
   {
     "id": "seg-43",
-    "start": 195.09,
-    "end": 202.64,
+    "start": 195.2,
+    "end": 202.48,
     "en": "In general, the amount that's being passed on to consumers is ticking up over time, and I think eventually in Trump one, it reached something in the region of 80%.",
     "zh": "總的來說，隨著時間的推移，轉嫁到消費者身上的金額正在增加，我認為最終在川普身上，轉嫁給消費者的金額達到了 80% 左右。"
   },
   {
     "id": "seg-44",
-    "start": 202.64,
-    "end": 208.23,
+    "start": 202.48,
+    "end": 208.24,
     "en": "I I think it might not get that that high this time for a variety of reasons, but I still think it's going to go higher than this.",
     "zh": "我認為由於各種原因，這次可能不會那麼高，但我仍然認為它會比這更高。"
   },
   {
     "id": "seg-45",
-    "start": 208.23,
-    "end": 211.25,
+    "start": 208.24,
+    "end": 211.2,
     "en": "And but even at this level, I think consumers are noticing it.",
     "zh": "但即使在這個層面上，我認為消費者也注意到了這一點。"
   },
   {
     "id": "seg-46",
-    "start": 211.25,
+    "start": 211.2,
     "end": 213.52,
     "en": "There has been an impact on inflation as well.",
     "zh": "對通貨膨脹也產生了影響。"
@@ -351,27 +351,27 @@
   {
     "id": "seg-47",
     "start": 213.52,
-    "end": 216.03,
+    "end": 216.24,
     "en": ">> Okay, we've had our economic orthodoxy. Thank you.",
     "zh": ">> 好吧，我們已經有了我們的經濟正統觀念。謝謝。"
   },
   {
     "id": "seg-48",
-    "start": 216.03,
-    "end": 218.71,
+    "start": 216.24,
+    "end": 218.88,
     "en": "John, tell us tell us about the politics of this.",
     "zh": "約翰，請告訴我們這件事的政治意義。"
   },
   {
     "id": "seg-49",
-    "start": 218.71,
-    "end": 226.16,
+    "start": 218.88,
+    "end": 226.08,
     "en": "I mean, we had a really interesting conversation this week with Governor Andy Basher, who came in to see us, the uh Democrat governor of Kentucky.",
     "zh": "我的意思是，本週我們與州長安迪·巴舍爾進行了一次非常有趣的對話，他來看我們，呃，肯塔基州民主黨州長。"
   },
   {
     "id": "seg-50",
-    "start": 226.16,
+    "start": 226.08,
     "end": 229.2,
     "en": "He was pretty unequivocal about how bad tariffs were.",
     "zh": "他對於關稅的嚴重程度非常明確。"
@@ -379,13 +379,13 @@
   {
     "id": "seg-51",
     "start": 229.2,
-    "end": 233.77,
+    "end": 234.08,
     "en": ">> He was he said to us that it was the worst economic policy he's seen in his lifetime.",
     "zh": ">> 他對我們說，這是他一生中見過的最糟糕的經濟政策。"
   },
   {
     "id": "seg-52",
-    "start": 233.77,
+    "start": 234.08,
     "end": 242.8,
     "en": "And he cited the fact that the two Republican senators for the state of Kentucky, sorry, the Commonwealth of Kentucky, um Mitch McConnell and Ran Paul, are both very opposed to tariffs.",
     "zh": "他還提到了肯塔基州的兩位共和黨參議員，對不起，肯塔基州聯邦，米奇·麥康奈爾和蘭·保羅，都非常反對關稅。"
@@ -393,21 +393,21 @@
   {
     "id": "seg-53",
     "start": 242.8,
-    "end": 252.91,
+    "end": 253.92,
     "en": "I mean, the story he told, which I found pretty persuasive, was less about the consumer and more about what it was doing to businesses, that Kentucky is a big car manufacturing state.",
     "zh": "我的意思是，他講的故事，我覺得很有說服力，不是關於消費者，而是更多關於它對企業的影響，肯塔基州是一個汽車製造大國。"
   },
   {
     "id": "seg-54",
-    "start": 252.91,
-    "end": 256.28,
+    "start": 253.92,
+    "end": 256.4,
     "en": "People don't think of it as such, but but but it is.",
     "zh": "人們並不這麼認為，但事實確實如此。"
   },
   {
     "id": "seg-55",
-    "start": 256.28,
-    "end": 261.39,
+    "start": 256.4,
+    "end": 261.44,
     "en": "And of course, the Trump tariffs have made supply chains really complicated in the auto industry.",
     "zh": "當然，川普的關稅使汽車產業的供應鏈變得非常複雜。",
     "notes": [
@@ -422,21 +422,21 @@
   },
   {
     "id": "seg-56",
-    "start": 261.39,
-    "end": 271.74,
+    "start": 261.44,
+    "end": 271.2,
     "en": "And also he was explaining that for a lot of, you know, medium or small businesses, just the uncertainty around the cost of their inputs is making life very hard for them.",
     "zh": "他還解釋說，對於許多中小型企業來說，投入成本的不確定性讓他們的生活變得非常艱難。"
   },
   {
     "id": "seg-57",
-    "start": 271.74,
-    "end": 280.87,
+    "start": 271.2,
+    "end": 281.36,
     "en": "I mean he described a construction project that was maybe going to go ahead in the state or maybe not where the people behind it were not sure whether it would cost a billion dollars or a billion three.",
     "zh": "我的意思是，他描述了一個建設項目，該項目可能會在該州進行，也可能不會，但背後的人不確定它是否會花費十億美元或十億三美元。"
   },
   {
     "id": "seg-58",
-    "start": 280.87,
+    "start": 281.36,
     "end": 286.56,
     "en": "And the uncertainty and the uncertainty there was around the cost of the inputs and they just couldn't go ahead on that basis.",
     "zh": "投入成本存在不確定性，他們無法在此基礎上繼續前進。"
@@ -474,34 +474,34 @@
   {
     "id": "seg-62",
     "start": 293.36,
-    "end": 300.77,
+    "end": 299.92,
     "en": "There's no upside to them as far as they can see of you know standing up and saying this is a disaster for us cuz they're worried they'll just get flacked.",
     "zh": "據他們所知，站起來說這對我們來說是一場災難，因為他們擔心自己會受到打擊，這對他們來說沒有任何好處。"
   },
   {
     "id": "seg-63",
-    "start": 300.77,
-    "end": 303.29,
+    "start": 299.92,
+    "end": 302.4,
     "en": "So, let's bring in resident Uber optimist here.",
     "zh": "所以，讓我們在這裡引入 Uber 的樂觀主義者。"
   },
   {
     "id": "seg-64",
-    "start": 303.29,
-    "end": 304.96,
+    "start": 302.4,
+    "end": 305.52,
     "en": "Are you as upbeat about tariffs?",
     "zh": "您對關稅同樣樂觀嗎？"
   },
   {
     "id": "seg-65",
-    "start": 304.96,
-    "end": 308.06,
+    "start": 305.52,
+    "end": 308.48,
     "en": "Do you think that they will continue not to have such an impact?",
     "zh": "您認為他們不會繼續產生這樣的影響嗎？"
   },
   {
     "id": "seg-66",
-    "start": 308.06,
+    "start": 308.48,
     "end": 311.44,
     "en": "Or do you think this is more problematic for the US in the medium term?",
     "zh": "或者您認為從中期來看這對美國來說問題更大？"
@@ -509,20 +509,20 @@
   {
     "id": "seg-67",
     "start": 311.44,
-    "end": 314.23,
+    "end": 313.44,
     "en": ">> Well, I'm much more worried about tariffs.",
     "zh": ">> 嗯，我比較擔心關稅。"
   },
   {
     "id": "seg-68",
-    "start": 314.23,
-    "end": 315.81,
+    "start": 313.44,
+    "end": 315.44,
     "en": "I'm gloomy about tariffs.",
     "zh": "我對關稅感到悲觀。"
   },
   {
     "id": "seg-69",
-    "start": 315.81,
+    "start": 315.44,
     "end": 318.24,
     "en": "Um, and there are two reasons for that.",
     "zh": "嗯，這有兩個原因。"
@@ -530,62 +530,62 @@
   {
     "id": "seg-70",
     "start": 318.24,
-    "end": 322.04,
+    "end": 321.52,
     "en": "One is that I just don't see how you get rid of these things.",
     "zh": "一是我只是不明白你如何擺脫這些東西。"
   },
   {
     "id": "seg-71",
-    "start": 322.04,
-    "end": 329.13,
+    "start": 321.52,
+    "end": 329.52,
     "en": "um partly because when companies adjust to the tariff protection then they don't want to give it up because it is represents a cost to them.",
     "zh": "部分原因是，當公司適應關稅保護時，他們不想放棄它，因為這對他們來說意味著成本。"
   },
   {
     "id": "seg-72",
-    "start": 329.13,
-    "end": 340.83,
+    "start": 329.52,
+    "end": 342.16,
     "en": "The other is that if you look at the history of negoti negotiating away tariffs it requires you to build a domestic consensus where you give some groups of interest groups uh tariff relief.",
     "zh": "另一個問題是，如果你回顧一下關稅談判的歷史，你會發現你需要建立國內共識，給予某些利益團體呃關稅減免。"
   },
   {
     "id": "seg-73",
-    "start": 340.83,
-    "end": 348.81,
+    "start": 342.16,
+    "end": 348.96,
     "en": "And and you protect and you give others gains in foreign markets and you try and match these things up to build domestic support.",
     "zh": "你保護國外市場，讓別人獲益，你試著將這些東西結合起來以建立國內支持。"
   },
   {
     "id": "seg-74",
-    "start": 348.81,
-    "end": 354.58,
+    "start": 348.96,
+    "end": 354.56,
     "en": "Well, that one of the reasons tariffs haven't been so damaging is that there hasn't been much retaliation.",
     "zh": "關稅沒有造成如此大的破壞性的原因之一是沒有太多的報復。"
   },
   {
     "id": "seg-75",
-    "start": 354.58,
-    "end": 356.92,
+    "start": 354.56,
+    "end": 357.2,
     "en": "So tariffs abroad remain very very low.",
     "zh": "因此，國外的關稅仍然非常非常低。"
   },
   {
     "id": "seg-76",
-    "start": 356.92,
-    "end": 358.74,
+    "start": 357.2,
+    "end": 359.52,
     "en": "What is there to negotiate with?",
     "zh": "有什麼好談判的？"
   },
   {
     "id": "seg-77",
-    "start": 358.74,
-    "end": 368.55,
+    "start": 359.52,
+    "end": 368.56,
     "en": "The other thing that Trump has done is not just put up tariffs, he's also basically got rid of most favored nation status, which means there is no anchor to US tariff policy at all.",
     "zh": "川普做的另一件事不僅僅是加徵關稅，他還基本上取消了最惠國待遇，這意味著美國的關稅政策根本沒有錨定。"
   },
   {
     "id": "seg-78",
-    "start": 368.55,
+    "start": 368.56,
     "end": 370.08,
     "en": "It's completely arbitrary.",
     "zh": "這完全是任意的。"
@@ -593,13 +593,13 @@
   {
     "id": "seg-79",
     "start": 370.08,
-    "end": 373.98,
+    "end": 373.36,
     "en": "Sometimes you see him imposing a tariff on Brazil, sometimes on India.",
     "zh": "有時你會看到他對巴西徵收關稅，有時對印度徵收關稅。"
   },
   {
     "id": "seg-80",
-    "start": 373.98,
+    "start": 373.36,
     "end": 376.72,
     "en": "This week he's threatening huge tariffs on China.",
     "zh": "本週他威脅要對中國徵收巨額關稅。"
@@ -614,55 +614,55 @@
   {
     "id": "seg-82",
     "start": 391.52,
-    "end": 392.02,
+    "end": 391.92,
     "en": ">> Go ahead.",
     "zh": ">> 繼續。"
   },
   {
     "id": "seg-83",
-    "start": 392.06,
-    "end": 398.31,
+    "start": 391.92,
+    "end": 398.08,
     "en": "C >> can I I make one more point as well which is I think we have to be a bit careful saying you know it doesn't seem to have had much impact.",
     "zh": "C >> 我還可以再強調一點嗎？我認為我們必須小心一點，說你知道這似乎沒有產生太大影響。"
   },
   {
     "id": "seg-84",
-    "start": 398.31,
-    "end": 408.25,
+    "start": 398.08,
+    "end": 408.24,
     "en": "In the first half of the year the US economy grew at an annual rate 1.1%. If you ignore the 2020 pandemic, you have to go all the way back to 2012 to find a half that's as weak as that.",
     "zh": "上半年美國經濟年增率為1.1%。如果你忽略 2020 年的大流行，你必須一路回到 2012 年才能發現有一半的情況有那麼弱。"
   },
   {
     "id": "seg-85",
-    "start": 408.25,
-    "end": 418.93,
+    "start": 408.24,
+    "end": 418.72,
     "en": "So you do have a growth hit from some combination of these policies, you do have an inflation bump and it's roughly in line with what you might have predicted in April if you'd said the actual tariffs are going to be half as big.",
     "zh": "因此，這些政策的某些組合確實對經濟成長造成了打擊，通貨膨脹確實有所上升，如果您說實際關稅將減少一半，那麼這與您在 4 月的預測大致一致。"
   },
   {
     "id": "seg-86",
-    "start": 418.93,
-    "end": 424.01,
+    "start": 418.72,
+    "end": 424.0,
     "en": "So you you combine that short-term hit which I do think is visible with your point said and I don't think that's a happy picture.",
     "zh": "所以你把我認為明顯的短期打擊與你所說的觀點結合起來，我認為這不是一個令人愉快的畫面。"
   },
   {
     "id": "seg-87",
-    "start": 424.01,
-    "end": 433,
+    "start": 424.0,
+    "end": 433.12,
     "en": "And and the and the other thing is that you know the the real measure of how much harm this has will be the counterfactual of what growth would have been sustained over many many years.",
     "zh": "另一件事是，你知道，衡量這種損害有多大的真正衡量標準將是多年來持續成長的反事實。"
   },
   {
     "id": "seg-88",
-    "start": 433,
-    "end": 440.35,
+    "start": 433.12,
+    "end": 440.24,
     "en": "It might you know you don't have to have a recession uh you know this year in order to in order to think that this is a bad policy.",
     "zh": "你可能知道，你不必經歷經濟衰退，呃，你知道今年，你才會認為這是一項糟糕的政策。"
   },
   {
     "id": "seg-89",
-    "start": 440.35,
+    "start": 440.24,
     "end": 443.68,
     "en": "It's it's the lost opportunity that I think will be immense.",
     "zh": "我認為失去的機會將是巨大的。"
@@ -670,14 +670,14 @@
   {
     "id": "seg-90",
     "start": 443.68,
-    "end": 452.41,
+    "end": 452.64,
     "en": ">> You are you are you're preaching to I started as trade correspondent you know 25 years ago in the economy it stays with you.",
     "zh": ">> 你是你是你在向我說教我25年前開始擔任貿易記者，你知道在經濟中它與你同在。"
   },
   {
     "id": "seg-91",
-    "start": 452.41,
-    "end": 464.47,
+    "start": 452.64,
+    "end": 462.48,
     "en": "No I I I absolutely but I do think it's important to spell out because there are a lot of people who say well people like you the economist were saying that tariffs are going to be catastrophic and they haven't proved it but.",
     "zh": "不，我我我絕對，但我確實認為闡明這一點很重要，因為有很多人都說得很好，像你這樣的經濟學家都說關稅將是災難性的，但他們還沒有證明這一點。",
     "notes": [
@@ -699,8 +699,8 @@
   },
   {
     "id": "seg-92",
-    "start": 464.47,
-    "end": 476.11,
+    "start": 462.48,
+    "end": 474.72,
     "en": "I think your point one that actually if you look carefully you can see some damage two firms have swallowed a lot of the tariff but that if they're here to stay they will eventually get passed on to consumers but but.",
     "zh": "我認為你的第一點是，實際上，如果你仔細觀察，你會發現兩家公司已經承擔了很多關稅，但如果他們留下來，他們最終會轉嫁給消費者，但是，但是。",
     "notes": [
@@ -722,8 +722,8 @@
   },
   {
     "id": "seg-93",
-    "start": 476.11,
-    "end": 484.37,
+    "start": 474.72,
+    "end": 483.76,
     "en": "I think sort of two important points that you make that really are lost in a lot of the discussion is one because the rest of the world hasn't retaliated.",
     "zh": "我認為你提出的兩點重要觀點在許多討論中都被忽略了，其中之一是因為世界其他國家沒有報復。",
     "notes": [
@@ -745,8 +745,8 @@
   },
   {
     "id": "seg-94",
-    "start": 484.37,
-    "end": 490.21,
+    "start": 483.76,
+    "end": 490.48,
     "en": "Then actually the best way to think about it is this is the US essentially building a fortress around itself.",
     "zh": "那麼其實最好的思考方式是，美國本質上是在自己周圍建造一座堡壘。",
     "notes": [
@@ -768,35 +768,35 @@
   },
   {
     "id": "seg-95",
-    "start": 490.21,
-    "end": 496.4,
+    "start": 490.48,
+    "end": 496.08,
     "en": "The rest of the world will continue to integrate and have a much more competitive market without tariffs.",
     "zh": "世界其他地區將繼續一體化，並在沒有關稅的情況下擁有更具競爭力的市場。"
   },
   {
     "id": "seg-96",
-    "start": 496.4,
-    "end": 504.29,
+    "start": 496.08,
+    "end": 503.68,
     "en": "So over time that damage to the US will will rise and secondly the political economy and and John this is for you then.",
     "zh": "因此，隨著時間的推移，對美國的損害將會上升，其次是政治經濟，約翰，這就是給你的。"
   },
   {
     "id": "seg-97",
-    "start": 504.29,
-    "end": 513.82,
+    "start": 503.68,
+    "end": 513.84,
     "en": "Ed is arguing that because tariffs have have risen now, it's going to be very very hard for any subsequent administration to bring them down.",
     "zh": "艾德認為，由於關稅現在已經上升，任何後續政府都很難降低關稅。"
   },
   {
     "id": "seg-98",
-    "start": 513.82,
-    "end": 517.85,
+    "start": 513.84,
+    "end": 516.72,
     "en": "The Democrats traditionally more protectionists than the Republicans.",
     "zh": "民主黨傳統上比共和黨更保護主義。"
   },
   {
     "id": "seg-99",
-    "start": 517.85,
+    "start": 516.72,
     "end": 521.04,
     "en": "Can you see a major push for bringing the tariffs down?",
     "zh": "您認為降低關稅有重大推動力嗎？"
@@ -804,13 +804,13 @@
   {
     "id": "seg-100",
     "start": 521.04,
-    "end": 523.76,
+    "end": 523.6,
     "en": ">> What tends to happen is you get a thermostatic response.",
     "zh": ">> 通常會發生的情況是您會得到恆溫響應。"
   },
   {
     "id": "seg-101",
-    "start": 523.76,
+    "start": 523.6,
     "end": 527.84,
     "en": "So whatever Donald Trump was in favor of if Democrats win next time, they try and do the opposite.",
     "zh": "因此，無論唐納德·川普支持什麼，如果民主黨下次獲勝，他們都會嘗試做相反的事情。"
@@ -818,27 +818,27 @@
   {
     "id": "seg-102",
     "start": 527.84,
-    "end": 528.45,
+    "end": 528.16,
     "en": ">> Oh, really?",
     "zh": ">> 哦，真的嗎？"
   },
   {
     "id": "seg-103",
-    "start": 528.45,
-    "end": 530.73,
+    "start": 528.16,
+    "end": 530.64,
     "en": "You think they'll be in favor of >> But but big caveat.",
     "zh": "你認為他們會贊成>>但但是有一個很大的警告。"
   },
   {
     "id": "seg-104",
-    "start": 530.73,
-    "end": 532.52,
+    "start": 530.64,
+    "end": 532.64,
     "en": "I mean, we're all scarred by our past jobs.",
     "zh": "我的意思是，我們都因過去的工作而傷痕累累。"
   },
   {
     "id": "seg-105",
-    "start": 532.52,
+    "start": 532.64,
     "end": 547.52,
     "en": "So the economist one of mine was his Brazil correspondent and there I just spent a lot of time talking to pretty protectionist economy by the way I spent a lot of time talking to companies who are lobbying uh very energetically to keep tariffs in place because they didn't want the competition coming back.",
     "zh": "所以我的一位經濟學家是他駐巴西的記者，在那裡我花了很多時間與相當保護主義的經濟體交談，就像我花了很多時間與那些正在非常積極地遊說保持關稅不變的公司交談一樣，因為他們不希望競爭捲土重來。",
@@ -855,7 +855,7 @@
   {
     "id": "seg-106",
     "start": 547.52,
-    "end": 559.53,
+    "end": 559.6,
     "en": "So I think once you've created these tariffs you you you you have some very sort of concentrated interests who want to keep them in in place and that that's a big thing and the other thing is you create a government revenue stream which you know Henry is Mr.",
     "zh": "所以我認為，一旦你制定了這些關稅，你你你你就有一些非常集中的利益，他們希望將它們保持在適當的位置，這是一件大事，另一件事是你創建了一個政府收入流，你知道亨利是特朗普先生。",
     "notes": [
@@ -870,8 +870,8 @@
   },
   {
     "id": "seg-107",
-    "start": 559.53,
-    "end": 560.51,
+    "start": 559.6,
+    "end": 560.48,
     "en": "fiscal at the moment.",
     "zh": "目前的財政狀況。",
     "notes": [
@@ -886,42 +886,42 @@
   },
   {
     "id": "seg-108",
-    "start": 560.51,
-    "end": 562.55,
+    "start": 560.48,
+    "end": 562.48,
     "en": "but then suddenly you have to replace that.",
     "zh": "但突然間你必須更換它。"
   },
   {
     "id": "seg-109",
-    "start": 562.55,
-    "end": 568.09,
+    "start": 562.48,
+    "end": 567.84,
     "en": "So say if you settle around a 10% tariff or something like that, you get some pretty meaningful government revenue.",
     "zh": "所以說，如果你解決 10% 的關稅或類似的問題，你就會得到一些相當有意義的政府收入。"
   },
   {
     "id": "seg-110",
-    "start": 568.09,
-    "end": 570.17,
+    "start": 567.84,
+    "end": 570.16,
     "en": "So I do think the politics have switched.",
     "zh": "所以我確實認為政治已經發生了轉變。"
   },
   {
     "id": "seg-111",
-    "start": 570.17,
-    "end": 576.07,
+    "start": 570.16,
+    "end": 575.44,
     "en": "You know, the Democratic Party now seems to be the more pre prot trade party and that and that's a change.",
     "zh": "你知道，民主黨現在似乎是更注重利潤的貿易政黨，這就是一個改變。"
   },
   {
     "id": "seg-112",
-    "start": 576.07,
-    "end": 579.42,
+    "start": 575.44,
+    "end": 577.28,
     "en": "But I I kind of agree with the consensus.",
     "zh": "但我有點同意這個共識。"
   },
   {
     "id": "seg-113",
-    "start": 579.42,
+    "start": 577.28,
     "end": 582.92,
     "en": "It's hard to go back to the previous world.",
     "zh": "想要回到以前的世界已經很難了。"

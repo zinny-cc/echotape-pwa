@@ -1,29 +1,29 @@
 [
   {
     "id": "seg-1",
-    "start": 0.16,
-    "end": 4.62,
+    "start": 0.0,
+    "end": 4.4,
     "en": "Keith started playing more with open tunings, the open G and things like that.",
     "zh": "Keith 開始更多地使用開放調音、開放 G 音等進行演奏。"
   },
   {
     "id": "seg-2",
-    "start": 4.62,
-    "end": 10.24,
+    "start": 4.4,
+    "end": 10.1,
     "en": "How much did that change kind of the vibe of things because it was a new sound for you guys?",
     "zh": "因為這對你們來說是一種新的聲音，所以這對事情的氛圍有多大的改變？"
   },
   {
     "id": "seg-3",
-    "start": 10.24,
-    "end": 15.22,
+    "start": 10.1,
+    "end": 15.0,
     "en": ">> When Keith started playing uptempo things, it was a different a whole different ball game. >> Yes.",
     "zh": ">> 當基斯開始打快節奏的球時，這是一場完全不同的球賽。 >> 是的。"
   },
   {
     "id": "seg-4",
-    "start": 15.22,
-    "end": 19.7,
+    "start": 15.0,
+    "end": 19.9,
     "en": ">> So, we're talking about playing bar chords with this open G tuning.",
     "zh": ">> 所以，我們討論的是用這種開放式 G 調弦來彈奏小節和弦。",
     "notes": [
@@ -38,8 +38,8 @@
   },
   {
     "id": "seg-5",
-    "start": 19.7,
-    "end": 22.25,
+    "start": 19.9,
+    "end": 22.2,
     "en": "Keith made a whole style of that. >> Yes.",
     "zh": "基斯創造了一種完整的風格。 >> 是的。",
     "notes": [
@@ -54,8 +54,8 @@
   },
   {
     "id": "seg-6",
-    "start": 22.25,
-    "end": 33.11,
+    "start": 22.2,
+    "end": 32.9,
     "en": "And if you write rock songs without tuning and you get a slightly different style of rock, I guess >> it I mean it really ch like jumping jack flash songs like that were a really different style to me.",
     "zh": "如果你寫搖滾歌曲時沒有調音，你會得到一種稍微不同的搖滾風格，我想>>我的意思是它真的像跳躍傑克閃光歌曲那樣對我來說是一種非常不同的風格。",
     "notes": [
@@ -70,35 +70,35 @@
   },
   {
     "id": "seg-7",
-    "start": 33.11,
-    "end": 36.48,
+    "start": 32.9,
+    "end": 36.4,
     "en": "Starts to sound almost like the quintessential stone sound.",
     "zh": "開始聽起來幾乎像典型的石頭聲音。"
   },
   {
     "id": "seg-8",
-    "start": 36.48,
-    "end": 37.5,
+    "start": 36.4,
+    "end": 37.3,
     "en": ">> You're right.",
     "zh": ">> 你是對的。"
   },
   {
     "id": "seg-9",
-    "start": 37.5,
-    "end": 39.12,
+    "start": 37.3,
+    "end": 39.0,
     "en": "It's an whole other thing.",
     "zh": "這完全是另一回事。"
   },
   {
     "id": "seg-10",
-    "start": 39.12,
-    "end": 44.32,
+    "start": 39.0,
+    "end": 44.4,
     "en": "You slightly get different feel of melodies because of the open ring you go on.",
     "zh": "由於你繼續進行開環，你對旋律的感覺會略有不同。"
   },
   {
     "id": "seg-11",
-    "start": 44.32,
+    "start": 44.4,
     "end": 48.32,
     "en": "becomes sort of motor in a way.",
     "zh": "在某種程度上成為一種馬達。"

@@ -1,78 +1,78 @@
 [
   {
     "id": "seg-1",
-    "start": 0,
-    "end": 4.86,
+    "start": 0.08,
+    "end": 5.04,
     "en": "Offensive, there is this.",
     "zh": "進攻性的，還有這個。"
   },
   {
     "id": "seg-2",
-    "start": 4.86,
-    "end": 8.22,
+    "start": 5.04,
+    "end": 8.56,
     "en": "Yeah, this is a Victoria crowd.",
     "zh": "是的，這是維多利亞的人群。"
   },
   {
     "id": "seg-3",
-    "start": 8.22,
-    "end": 10.5,
+    "start": 8.56,
+    "end": 9.92,
     "en": "You should do something like this.",
     "zh": "你應該做這樣的事情。"
   },
   {
     "id": "seg-4",
-    "start": 10.5,
-    "end": 12.24,
+    "start": 9.92,
+    "end": 11.84,
     "en": "It's nice to have a hobby.",
     "zh": "有個嗜好真是太好了。"
   },
   {
     "id": "seg-5",
-    "start": 12.24,
-    "end": 13.18,
+    "start": 11.84,
+    "end": 12.88,
     "en": "I got a hobby.",
     "zh": "我有一個嗜好。"
   },
   {
     "id": "seg-6",
-    "start": 13.18,
-    "end": 15.64,
+    "start": 12.88,
+    "end": 16.32,
     "en": "Hey, killing hobos isn't a hobby.",
     "zh": "嘿，殺死流浪漢可不是嗜好。"
   },
   {
     "id": "seg-7",
-    "start": 15.64,
-    "end": 22.94,
+    "start": 16.32,
+    "end": 24.56,
     "en": "And this is a World War One 16th Infantry Canadian medal. Wow.",
     "zh": "這是一枚第一次世界大戰加拿大第 16 步兵團的獎章。哇。"
   },
   {
     "id": "seg-8",
-    "start": 22.98,
-    "end": 31.02,
+    "start": 24.56,
+    "end": 32.32,
     "en": "Of course, the Assyrians wore metals before the Romans, but this is Roman.",
     "zh": "當然，亞述人比羅馬人更早戴金屬，但這是羅馬人。"
   },
   {
     "id": "seg-9",
-    "start": 31.02,
-    "end": 34.96,
+    "start": 32.32,
+    "end": 35.2,
     "en": "And excuse my ignorance, but did you win any of these?",
     "zh": "請原諒我的無知，但是你贏得了這些嗎？"
   },
   {
     "id": "seg-10",
-    "start": 34.96,
-    "end": 36.54,
+    "start": 35.2,
+    "end": 36.24,
     "en": "Of course not.",
     "zh": "當然不是。"
   },
   {
     "id": "seg-11",
-    "start": 36.54,
-    "end": 38.46,
+    "start": 36.24,
+    "end": 39.04,
     "en": "You never served.",
     "zh": "你從來沒有服役過。",
     "notes": [
@@ -87,85 +87,85 @@
   },
   {
     "id": "seg-12",
-    "start": 38.46,
-    "end": 39.7,
+    "start": 39.04,
+    "end": 41.04,
     "en": "Is it okay?",
     "zh": "可以嗎？"
   },
   {
     "id": "seg-13",
-    "start": 39.7,
-    "end": 42.6,
+    "start": 41.04,
+    "end": 42.8,
     "en": "Maybe don't touch it. Okay.",
     "zh": "也許不要碰它。好的。"
   },
   {
     "id": "seg-14",
-    "start": 42.64,
-    "end": 45.46,
+    "start": 42.8,
+    "end": 45.44,
     "en": "This one did cost rather a lot.",
     "zh": "這個確實花了不少錢。"
   },
   {
     "id": "seg-15",
-    "start": 45.46,
-    "end": 49.28,
+    "start": 45.44,
+    "end": 49.76,
     "en": "Not as much as it cost the man who won it.",
     "zh": "沒有贏得勝利的人付出的代價那麼多。"
   },
   {
     "id": "seg-16",
-    "start": 49.68,
-    "end": 53.17,
+    "start": 49.76,
+    "end": 53.52,
     "en": "I collect them out of respect.",
     "zh": "我出於尊重而收集它們。"
   },
   {
     "id": "seg-17",
-    "start": 53.17,
-    "end": 54.56,
+    "start": 53.52,
+    "end": 54.32,
     "en": "Sure you do.",
     "zh": "當然可以。"
   },
   {
     "id": "seg-18",
-    "start": 54.56,
-    "end": 64.48,
+    "start": 54.32,
+    "end": 64.64,
     "en": "You know, 50 years ago he volunteered for a war just to impress the town [ __ ], and now no one, no one ever hears the end of it.",
     "zh": "你知道，50 年前，他自願參加一場戰爭只是為了給小鎮留下深刻印象 [__]，而現在沒有人、沒有人知道戰爭的結局。"
   },
   {
     "id": "seg-19",
-    "start": 64.48,
-    "end": 67.88,
+    "start": 64.64,
+    "end": 68.56,
     "en": "I thought Canadians only fought on the ice.",
     "zh": "我以為加拿大人只在冰上戰鬥。"
   },
   {
     "id": "seg-20",
-    "start": 67.88,
-    "end": 72.91,
+    "start": 68.56,
+    "end": 73.76,
     "en": "Thirty thousand Canadians fought communism in Vietnam. Oh yeah.",
     "zh": "Thirty thousand Canadians fought communism in Vietnam.哦，是的。"
   },
   {
     "id": "seg-21",
-    "start": 72.91,
-    "end": 75.71,
+    "start": 73.76,
+    "end": 75.6,
     "en": "Thank you, thank you, thank you.",
     "zh": "謝謝，謝謝，謝謝。"
   },
   {
     "id": "seg-22",
-    "start": 75.71,
-    "end": 77.68,
+    "start": 75.6,
+    "end": 77.36,
     "en": "What do you want, huh?",
     "zh": "你想要什麼，嗯？"
   },
   {
     "id": "seg-23",
-    "start": 77.68,
-    "end": 79.92,
+    "start": 77.36,
+    "end": 80.08,
     "en": "A medal to keep us free?",
     "zh": "一枚讓我們自由的獎章？",
     "notes": [
@@ -180,8 +180,8 @@
   },
   {
     "id": "seg-24",
-    "start": 79.92,
-    "end": 84.02,
+    "start": 80.08,
+    "end": 84.0,
     "en": "What, Vietcong come up here, drain pipe in Ottawa, did that?",
     "zh": "What, Vietcong come up here, drain pipe in Ottawa, did that?",
     "notes": [
@@ -196,29 +196,29 @@
   },
   {
     "id": "seg-25",
-    "start": 84.02,
-    "end": 89.57,
+    "start": 84.0,
+    "end": 89.68,
     "en": "Free to spew your poison, carnival barker for all the wars we really didn't need.",
     "zh": "Free to spew your poison, carnival barker for all the wars we really didn't need."
   },
   {
     "id": "seg-26",
-    "start": 89.57,
-    "end": 91.05,
+    "start": 89.68,
+    "end": 91.76,
     "en": "Did you even fire a gun?",
     "zh": "你甚至開過槍嗎？"
   },
   {
     "id": "seg-27",
-    "start": 91.05,
-    "end": 93.03,
+    "start": 91.76,
+    "end": 93.6,
     "en": "Didn't you end up doing KP duty?",
     "zh": "你最後沒有履行KP職責嗎？"
   },
   {
     "id": "seg-28",
-    "start": 93.03,
-    "end": 94.14,
+    "start": 93.6,
+    "end": 94.8,
     "en": "Oh please, come on.",
     "zh": "哦，拜託，來吧。",
     "notes": [
@@ -233,15 +233,15 @@
   },
   {
     "id": "seg-29",
-    "start": 94.14,
-    "end": 97.84,
+    "start": 94.8,
+    "end": 98.4,
     "en": "They should send you the bear any burden, steer any gumball.",
     "zh": "They should send you the bear any burden, steer any gumball."
   },
   {
     "id": "seg-30",
-    "start": 97.84,
-    "end": 100.76,
+    "start": 98.4,
+    "end": 100.64,
     "en": "I don't have any of your channels at my house.",
     "zh": "我家沒有你們的頻道。",
     "notes": [
@@ -256,22 +256,22 @@
   },
   {
     "id": "seg-31",
-    "start": 100.76,
-    "end": 103.97,
+    "start": 100.64,
+    "end": 104.88,
     "en": "Oh, I see them at the place I go for noodles.",
     "zh": "哦，我在吃麵條的地方看到了他們。"
   },
   {
     "id": "seg-32",
-    "start": 103.97,
-    "end": 108.4,
+    "start": 104.88,
+    "end": 108.1,
     "en": "They have them on and I'm embarrassed.",
     "zh": "他們穿上了它們，我很尷尬。"
   },
   {
     "id": "seg-33",
-    "start": 109.05,
-    "end": 112.97,
+    "start": 110.8,
+    "end": 113.04,
     "en": "[ __ ], you don't have them because you're better.",
     "zh": "[ __ ], you don't have them because you're better.",
     "notes": [
@@ -286,105 +286,105 @@
   },
   {
     "id": "seg-34",
-    "start": 112.97,
-    "end": 118.14,
+    "start": 113.04,
+    "end": 117.68,
     "en": "Global warming, climate change, the blood of millions on your hands.",
     "zh": "Global warming, climate change, the blood of millions on your hands."
   },
   {
     "id": "seg-35",
-    "start": 118.14,
-    "end": 120.92,
+    "start": 117.68,
+    "end": 121.28,
     "en": "You get your [ __ ] knot, Captain Cautious.",
     "zh": "你得到了你的[__]結，謹慎船長。"
   },
   {
     "id": "seg-36",
-    "start": 120.92,
-    "end": 123.24,
+    "start": 121.28,
+    "end": 123.12,
     "en": "Everything isn't about money, Logan.",
     "zh": "一切都與金錢無關，洛根。"
   },
   {
     "id": "seg-37",
-    "start": 123.24,
-    "end": 125.87,
+    "start": 123.12,
+    "end": 125.76,
     "en": "Oh, have you ever heard of ethics? Uh-huh.",
     "zh": "哦，你聽過道德嗎？嗯嗯。"
   },
   {
     "id": "seg-38",
-    "start": 125.91,
-    "end": 128.24,
+    "start": 125.76,
+    "end": 128.4,
     "en": "You ever heard of a begging letter?",
     "zh": "你聽過乞討信嗎？"
   },
   {
     "id": "seg-39",
-    "start": 128.24,
-    "end": 130.19,
+    "start": 128.4,
+    "end": 131.2,
     "en": "One miserable letter.",
     "zh": "一封悲慘的信。"
   },
   {
     "id": "seg-40",
-    "start": 130.19,
-    "end": 135.1,
+    "start": 131.2,
+    "end": 135.6,
     "en": "I got a thousand acres, you got the rest of the world.",
     "zh": "我有一千英畝，你有全世界。"
   },
   {
     "id": "seg-41",
-    "start": 135.1,
-    "end": 143.36,
+    "start": 135.6,
+    "end": 143.76,
     "en": "Oh yeah, yeah, yeah, yeah, big man, big brother wasn't in a [ __ ] blueberry until I'd been weighed and written in the ledger.",
     "zh": "哦，是的，是的，是的，是的，大佬，大哥在我被稱重並寫進賬本之前，並沒有吃過[__]藍莓。"
   },
   {
     "id": "seg-42",
-    "start": 143.36,
-    "end": 149.17,
+    "start": 143.76,
+    "end": 149.6,
     "en": "Little Miss Prim, you don't know who I am, and you are not the arbiter of the truth.",
     "zh": "波麗姆小小姐，你不知道我是誰，你也不是真相的仲裁者。"
   },
   {
     "id": "seg-43",
-    "start": 149.17,
-    "end": 152.25,
+    "start": 149.6,
+    "end": 151.86,
     "en": "Oh yeah, yeah, I heard it all before.",
     "zh": "噢，是的，是的，我以前都聽說過。"
   },
   {
     "id": "seg-44",
-    "start": 152.25,
-    "end": 158.88,
+    "start": 153.84,
+    "end": 157.7,
     "en": "I was told that you were ready to apologize, but what?",
     "zh": "有人告訴我你準備道歉，但是什麼呢？"
   },
   {
     "id": "seg-45",
-    "start": 164.8,
-    "end": 174.32,
+    "start": 164.96,
+    "end": 173.14,
     "en": "You're all liars, you lied to me, and you humiliated me.",
     "zh": "你們都是騙子，你們欺騙了我，你們羞辱了我。"
   },
   {
     "id": "seg-46",
-    "start": 178.32,
-    "end": 181.42,
+    "start": 178.48,
+    "end": 180.64,
     "en": "But other than that, you had a nice time?",
     "zh": "但除此之外，你還過得愉快嗎？"
   },
   {
     "id": "seg-47",
-    "start": 181.42,
-    "end": 183.24,
+    "start": 180.64,
+    "end": 184.8,
     "en": "Go [ __ ] yourself. Whoa.",
     "zh": "自己去[__]。哇哦。"
   },
   {
     "id": "seg-48",
-    "start": 183.28,
+    "start": 184.8,
     "end": 194.16,
     "en": "I don't understand why we don't invite him every year. Your idea.",
     "zh": "我不明白為什麼我們不每年都邀請他。你的想法。"

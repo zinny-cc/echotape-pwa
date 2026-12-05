@@ -2,7 +2,7 @@
   {
     "id": "seg-1",
     "start": 0.12,
-    "end": 8.43,
+    "end": 6.64,
     "en": "maybe you're a world traveler and you think nothing across in a half a dozen time zones in a couple hours or maybe you work at night and it's finals week.",
     "zh": "也許你是一名環遊世界的旅行者，你在幾個小時內穿越了六個時區，或者你在晚上工作，而今天是期末考週。",
     "notes": [
@@ -45,8 +45,8 @@
   },
   {
     "id": "seg-2",
-    "start": 8.43,
-    "end": 15.94,
+    "start": 6.64,
+    "end": 13.2,
     "en": "And sleep is less important than passing calculus or maybe you just co-hosted a 48 hour live stream with your brother hey it's your choice.",
     "zh": "睡眠並不比透過微積分重要，或者也許您只是與您的兄弟共同主持了 48 小時的直播，嘿，這是您的選擇。",
     "notes": [
@@ -89,8 +89,8 @@
   },
   {
     "id": "seg-3",
-    "start": 15.94,
-    "end": 22.85,
+    "start": 13.2,
+    "end": 19.8,
     "en": "But if take it to the extreme living the night life can mess you up leaving you exhausted and confused and probably sick that's.",
     "zh": "但如果極端地生活，夜生活會讓你變得一團糟，讓你精疲力竭、困惑，甚至可能生病。",
     "notes": [
@@ -133,8 +133,8 @@
   },
   {
     "id": "seg-4",
-    "start": 22.85,
-    "end": 32.3,
+    "start": 19.8,
+    "end": 28.96,
     "en": "Because you like most other inhabitants of the Earth have a special biological system that keeps your body in sync with the cycles of day and night it's your circadian rhythm.",
     "zh": "因為您和地球上的大多數其他居民一樣，都有一個特殊的生物系統，可以使您的身體與晝夜週期保持同步，這就是您的晝夜節律。",
     "notes": [
@@ -177,8 +177,8 @@
   },
   {
     "id": "seg-5",
-    "start": 32.3,
-    "end": 39.8,
+    "start": 28.96,
+    "end": 40.68,
     "en": "And unlike your alarm clock it doesn't have a snooze button our internal timekeeping device is logically enough synchronized to the rising.",
     "zh": "與您的鬧鐘不同的是，它沒有小睡按鈕，我們的內部計時設備在邏輯上與起床時間足夠同步。",
     "notes": [
@@ -221,8 +221,8 @@
   },
   {
     "id": "seg-6",
-    "start": 39.8,
-    "end": 46.44,
+    "start": 40.68,
+    "end": 47.0,
     "en": "And setting of the sun many of your body's systems are calibrated to the appearance and disappearance of natural light and.",
     "zh": "當太陽落山時，您身體的許多系統都會根據自然光的出現和消失進行校準。",
     "notes": [
@@ -265,8 +265,8 @@
   },
   {
     "id": "seg-7",
-    "start": 46.44,
-    "end": 56,
+    "start": 47.0,
+    "end": 56.8,
     "en": "When we mess with that things can get out of whack in a hurry circadian comes from the Latin circadium or approximately a day and pretty much all living organisms down to algae.",
     "zh": "當我們搞亂這一點時，事情很快就會變得不正常。晝夜節律來自拉丁文的晝夜節律或大約一天，幾乎所有生物體都包括藻類。",
     "notes": [
@@ -309,8 +309,8 @@
   },
   {
     "id": "seg-8",
-    "start": 56,
-    "end": 63.72,
+    "start": 56.8,
+    "end": 63.88,
     "en": "And bacteria have their own circadian rhythms whether you're an insect or aamal those rhythms affect the three big Necessities eating sleeping.",
     "zh": "細菌有自己的晝夜節律，無論你是昆蟲還是阿瑪，這些節律都會影響飲食、睡眠等三大必需品。",
     "notes": [
@@ -353,8 +353,8 @@
   },
   {
     "id": "seg-9",
-    "start": 63.72,
-    "end": 98.76,
+    "start": 63.88,
+    "end": 97.72,
     "en": "And mating everything from testosterone secretion to bowel movement suppression is controlled by this daily cycle in humans scientists are slowly beginning to understand how these natural oscillations take place every day what we're pretty sure about is that the main regulator of circadian rhythm can be found in the hypothalamus a small area at the base of your brain that's responsible for connecting the nervous system to your endocrine system our biological clock is dictated by a group of nerve cells within the hypothalamus called the supermatic nucleus or scn this is connected to our optic nerves allowing the scn cells to respond to light.",
     "zh": "從睪固酮分泌到排便抑制的一切交配都是由人類的日常週期控制的，科學家們正在慢慢開始了解這些自然振盪是如何每天發生的，我們非常確定的是，晝夜節律的主要調節器可以在下丘腦中找到，下丘腦是大腦底部的一個小區域，負責將神經系統與內分泌系統連接起來。我們的視神經允許視神經細胞對光做出反應。",
     "notes": [
@@ -397,8 +397,8 @@
   },
   {
     "id": "seg-10",
-    "start": 98.76,
-    "end": 105.94,
+    "start": 97.72,
+    "end": 103.8,
     "en": "And dark so in the morning when our optic nerve sense light the scn sends signals to raise our temperature heart rate blood pressure.",
     "zh": "在黑暗中，早上當我們的視神經感知光線時，視神經會發送訊號來提高我們的體溫、心率、血壓。",
     "notes": [
@@ -441,8 +441,8 @@
   },
   {
     "id": "seg-11",
-    "start": 105.94,
-    "end": 115.83,
+    "start": 103.8,
+    "end": 111.92,
     "en": "And delay the release of hormones like melatonin that helps us with the sleeping researchers have found that as our body temperatures rise throughout the morning our memory alertness.",
     "zh": "研究人員發現，隨著我們整個早上體溫的升高，我們的記憶力也會提高。",
     "notes": [
@@ -485,8 +485,8 @@
   },
   {
     "id": "seg-12",
-    "start": 115.83,
-    "end": 126.68,
+    "start": 111.92,
+    "end": 122.68,
     "en": "And concentration also sharpen so we tend to be at our cognitive best in the late morning and that is generally followed by an afternoon lull in fact while our desire to sleep is strongest from 2:00 a.",
     "zh": "而且注意力也會增強，因此我們的認知能力往往會在上午晚些時候達到最佳狀態，事實上，隨後通常會出現下午的平靜，而我們的睡眠慾望從凌晨 2:00 開始最為強烈。",
     "notes": [
@@ -529,8 +529,8 @@
   },
   {
     "id": "seg-13",
-    "start": 126.68,
-    "end": 127.18,
+    "start": 122.68,
+    "end": 122.96,
     "en": "m.",
     "zh": "米。",
     "notes": [
@@ -573,8 +573,8 @@
   },
   {
     "id": "seg-14",
-    "start": 126.79,
-    "end": 127.29,
+    "start": 122.96,
+    "end": 123.36,
     "en": "to 4:00 a.",
     "zh": "至凌晨 4:00",
     "notes": [
@@ -617,8 +617,8 @@
   },
   {
     "id": "seg-15",
-    "start": 127.33,
-    "end": 127.83,
+    "start": 123.36,
+    "end": 123.68,
     "en": "m.",
     "zh": "米。",
     "notes": [
@@ -661,8 +661,8 @@
   },
   {
     "id": "seg-16",
-    "start": 127.44,
-    "end": 129.22,
+    "start": 123.68,
+    "end": 125.6,
     "en": "a close second is between 2:00 p.",
     "zh": "緊隨其後的是下午 2:00 之間。",
     "notes": [
@@ -705,8 +705,8 @@
   },
   {
     "id": "seg-17",
-    "start": 129.22,
-    "end": 129.72,
+    "start": 125.6,
+    "end": 126.12,
     "en": "m.",
     "zh": "米。",
     "notes": [
@@ -749,8 +749,8 @@
   },
   {
     "id": "seg-18",
-    "start": 129.33,
-    "end": 129.83,
+    "start": 126.12,
+    "end": 126.56,
     "en": "and 300 p.",
     "zh": "和 300 頁。",
     "notes": [
@@ -793,8 +793,8 @@
   },
   {
     "id": "seg-19",
-    "start": 129.87,
-    "end": 130.37,
+    "start": 126.56,
+    "end": 127.08,
     "en": "m.",
     "zh": "米。",
     "notes": [
@@ -837,8 +837,8 @@
   },
   {
     "id": "seg-20",
-    "start": 129.98,
-    "end": 133.92,
+    "start": 127.08,
+    "end": 130.76,
     "en": "that may sound counterintuitive unless you have ever had a class at 2: p.",
     "zh": "這聽起來可能有悖常理，除非您曾經在下午 2 點上過課。",
     "notes": [
@@ -881,8 +881,8 @@
   },
   {
     "id": "seg-21",
-    "start": 133.92,
-    "end": 134.42,
+    "start": 130.76,
+    "end": 131.12,
     "en": "m.",
     "zh": "米。",
     "notes": [
@@ -925,8 +925,8 @@
   },
   {
     "id": "seg-22",
-    "start": 134.03,
-    "end": 141.16,
+    "start": 131.12,
+    "end": 140.52,
     "en": "in a nice warm room and suddenly that wooden desk starts to feel a lot like a featherbed this suggests that napping is an important.",
     "zh": "在一個溫暖的房間裡，突然那張木桌子開始感覺很像羽毛床，這表示小睡很重要。",
     "notes": [
@@ -969,8 +969,8 @@
   },
   {
     "id": "seg-23",
-    "start": 141.16,
-    "end": 150.23,
+    "start": 140.52,
+    "end": 149.28,
     "en": "And natural part of our daily rhythms so don't feel bad about it no other species exhibits the same once a day sleep pattern that most humans have become accustomed to.",
     "zh": "这是我们日常节律的自然组成部分，所以不要为此感到难过，没有其他物种表现出大多数人类已经习惯的每天一次的睡眠模式。",
     "notes": [
@@ -1013,8 +1013,8 @@
   },
   {
     "id": "seg-24",
-    "start": 150.23,
-    "end": 158.55,
+    "start": 149.28,
+    "end": 156.8,
     "en": "And there's grow evidence that mid-afternoon napping might be in all of our best interests that afternoon lull is followed by another period of alertness.",
     "zh": "越來越多的證據表明，午後小睡可能符合我們所有人的最佳利益，因為下午的平靜之後是另一個警覺期。",
     "notes": [
@@ -1057,8 +1057,8 @@
   },
   {
     "id": "seg-25",
-    "start": 158.55,
-    "end": 167.51,
+    "start": 156.8,
+    "end": 166.56,
     "en": "But in the evening as the sun disappears The scn again picks up those signals of changing light from our eyes organs shift into low gear our body's temperature cools.",
     "zh": "但到了晚上，当太阳消失时，我们的眼睛会再次接收到光线变化的信号，器官会转入低档，我们的身体温度会降低。",
     "notes": [
@@ -1101,8 +1101,8 @@
   },
   {
     "id": "seg-26",
-    "start": 167.51,
-    "end": 175.93,
+    "start": 166.56,
+    "end": 175.24,
     "en": "And sleep induced hormones are activated problem is that our daily schedules do not correlate with sunrise and sunset anymore but with working and studying.",
     "zh": "睡眠誘發的荷爾蒙被激活，問題是我們的日程安排不再與日出和日落相關，而是與工作和學習相關。",
     "notes": [
@@ -1145,8 +1145,8 @@
   },
   {
     "id": "seg-27",
-    "start": 175.93,
-    "end": 187.92,
+    "start": 175.24,
+    "end": 186.16,
     "en": "And late night riting we're constantly fighting that Master Clock that's been trying to keep us in sync since we were babies scientists have linked disruptions to our natural rhythms to health issues ranging from diabetes.",
     "zh": "深夜的仪式，我们不断地与主时钟作斗争，主时钟从我们还是婴儿时就一直试图让我们保持同步，科学家们已经将我们自然节律的破坏与糖尿病等健康问题联系起来。",
     "notes": [
@@ -1189,8 +1189,8 @@
   },
   {
     "id": "seg-28",
-    "start": 187.92,
-    "end": 194.51,
+    "start": 186.16,
+    "end": 193.92,
     "en": "And obesity to depression and dementia it's believed that up to 15% of our genes may be regulated by circadian rhythms so.",
     "zh": "從肥胖到憂鬱症和失智症，人們相信多達 15% 的基因可能受到晝夜節律的調節。",
     "notes": [
@@ -1233,8 +1233,8 @@
   },
   {
     "id": "seg-29",
-    "start": 194.51,
-    "end": 206.38,
+    "start": 193.92,
+    "end": 204.64,
     "en": "When you get off that next transatlantic flight or finish pulling that all night or do yourself a favor listen to your body and take some more naps I'm going to go down for one right now cuz if we're approaching the 2 p.",
     "zh": "当你下了下一次跨大西洋航班，或者完成整夜的拉动，或者帮自己一个忙，听听你的身体，再小睡一会儿，我现在就去睡一会儿，因为如果我们快到下午 2 点了。",
     "notes": [
@@ -1277,8 +1277,8 @@
   },
   {
     "id": "seg-30",
-    "start": 206.38,
-    "end": 206.88,
+    "start": 204.64,
+    "end": 205.64,
     "en": "m.",
     "zh": "米。",
     "notes": [
@@ -1321,8 +1321,8 @@
   },
   {
     "id": "seg-31",
-    "start": 206.49,
-    "end": 214.59,
+    "start": 205.64,
+    "end": 212.92,
     "en": "thing so I'm not sure how this is going to look with the great screen you guys but but I don't care I'm sleepy thank you for watching this SI show do.",
     "zh": "所以我不確定你們的大螢幕會是什麼樣子，但我不在乎，我很困，謝謝你們觀看這個 SI 節目。",
     "notes": [
@@ -1365,8 +1365,8 @@
   },
   {
     "id": "seg-32",
-    "start": 214.59,
-    "end": 223.82,
+    "start": 212.92,
+    "end": 222.92,
     "en": "And an extra special reverent thank you to president of space kurgazat you could check out his YouTube channel to find out how you can be decreed president of space by me.",
     "zh": "还要特别向太空总统库尔加扎特致以崇高的敬意，你可以查看他的 YouTube 频道，了解我如何任命你为太空总统。",
     "notes": [
@@ -1409,8 +1409,8 @@
   },
   {
     "id": "seg-33",
-    "start": 223.82,
-    "end": 228.84,
+    "start": 222.92,
+    "end": 227.88,
     "en": "And a whole slew of other ways you can help keep us going here at sow you can go to subbable.",
     "zh": "還有很多其他方法可以幫助我們繼續前進，你可以去 subbable。",
     "notes": [
@@ -1453,8 +1453,8 @@
   },
   {
     "id": "seg-34",
-    "start": 228.84,
-    "end": 239.58,
+    "start": 227.88,
+    "end": 236.48,
     "en": "com if you have any questions or comments or ideas for us we're on Facebook and Twitter and of course down in the comments below and if you want to keep getting smarter with us you can go to youtube.",
     "zh": "如果您对我们有任何问题、意见或想法，我们会在 Facebook 和 Twitter 上提供，当然也可以在下面的评论中提供，如果您想与我们一起变得更聪明，您可以访问 youtube。",
     "notes": [
@@ -1497,7 +1497,7 @@
   },
   {
     "id": "seg-35",
-    "start": 239.58,
+    "start": 236.48,
     "end": 240.88,
     "en": "com/ show And subscribe.",
     "zh": "com/ show 並訂閱。",

@@ -2,20 +2,20 @@
   {
     "id": "seg-1",
     "start": 2.32,
-    "end": 6.12,
+    "end": 4.62,
     "en": "Miyazaki. Huh?",
     "zh": "宮崎駿。嗯？是的"
   },
   {
     "id": "seg-2",
     "start": 19.12,
-    "end": 22.14,
+    "end": 22.4,
     "en": "Yeah, I know that really hurt. That's enough.",
     "zh": "是的，我知道這真的很痛苦。這就夠了。"
   },
   {
     "id": "seg-3",
-    "start": 22.14,
+    "start": 22.4,
     "end": 28.8,
     "en": "You don't feel like doing anything just because your genius deduction was wrong and I'm not Kira.",
     "zh": "你不會因為你的天才推論是錯的而我又不是基拉而不想做任何事。",
@@ -32,7 +32,7 @@
   {
     "id": "seg-4",
     "start": 28.8,
-    "end": 30.95,
+    "end": 31.12,
     "en": "Fine, perhaps I phrased it the wrong way.",
     "zh": "好吧，也許我用錯了方式。",
     "notes": [
@@ -47,7 +47,7 @@
   },
   {
     "id": "seg-5",
-    "start": 30.95,
+    "start": 31.12,
     "end": 35.16,
     "en": "I meant it would be pointless for us to make a move, so we shouldn't even bother.",
     "zh": "我的意思是我們採取行動是沒有意義的，所以我們根本不應該打擾。"
@@ -55,7 +55,7 @@
   {
     "id": "seg-6",
     "start": 35.16,
-    "end": 36.6,
+    "end": 36.8,
     "en": "chase Kira, he'll never be caught.",
     "zh": "追基拉，他永遠不會被抓住。",
     "notes": [
@@ -70,29 +70,29 @@
   },
   {
     "id": "seg-7",
-    "start": 36.6,
-    "end": 37.54,
+    "start": 36.8,
+    "end": 38.04,
     "en": "Is that what you want?",
     "zh": "這就是你想要的嗎？"
   },
   {
     "id": "seg-8",
-    "start": 37.54,
-    "end": 41.62,
+    "start": 38.04,
+    "end": 41.76,
     "en": "If you were just going to give up, then why did you involve ALL THOSE INNOCENT PEOPLE?",
     "zh": "如果你只是打算放棄，那你為什麼要讓所有這些無辜的人參與其中？"
   },
   {
     "id": "seg-9",
-    "start": 41.62,
-    "end": 47.8,
+    "start": 41.76,
+    "end": 48.12,
     "en": "MORE IMPORTANTLY, WHAT WAS THE POINT OF PUTTING MISA AND ME BEHIND BARS? I UNDERSTAND.",
     "zh": "更重要的是，將米薩和我關進監獄有什麼意義？我明白。"
   },
   {
     "id": "seg-10",
-    "start": 47.8,
-    "end": 58.48,
+    "start": 48.12,
+    "end": 56.74,
     "en": "But still, whatever the reason, an eye for an eye, my friend.",
     "zh": "但無論如何，我的朋友，還是以眼還眼。"
   },
@@ -115,7 +115,7 @@
   {
     "id": "seg-12",
     "start": 73.32,
-    "end": 83.86,
+    "end": 83.88,
     "en": "The fact is, I can say that Light Yagami is Kira and Misa Amane is the second Kira, but it won't be enough to solve the case, and that's why I'm a little depressed.",
     "zh": "事實上，我可以說夜神月是基拉，天音美沙是第二個基拉，但這還不足以破案，這就是為什麼我有點沮喪。",
     "notes": [
@@ -130,28 +130,28 @@
   },
   {
     "id": "seg-13",
-    "start": 83.86,
-    "end": 85.79,
+    "start": 83.88,
+    "end": 86.36,
     "en": "Is that so unreasonable? Yes.",
     "zh": "有這麼不合理嗎？是的。"
   },
   {
     "id": "seg-14",
-    "start": 85.79,
-    "end": 86.53,
+    "start": 86.36,
+    "end": 86.96,
     "en": "Yes, it is.",
     "zh": "是的。"
   },
   {
     "id": "seg-15",
-    "start": 86.53,
-    "end": 88.7,
+    "start": 86.96,
+    "end": 88.56,
     "en": "Besides, you should hear yourself.",
     "zh": "此外，你應該聽到自己的聲音。"
   },
   {
     "id": "seg-16",
-    "start": 88.7,
+    "start": 88.56,
     "end": 91.92,
     "en": "It's as if you won't be satisfied unless I am Kira.",
     "zh": "就好像如果我不是基拉你就不會滿意一樣。",
@@ -198,7 +198,7 @@
   {
     "id": "seg-20",
     "start": 102.6,
-    "end": 106.32,
+    "end": 104.7,
     "en": "I think I wanted you to be Kira.",
     "zh": "對。我想讓你扮演基拉。"
   },
@@ -212,27 +212,27 @@
   {
     "id": "seg-22",
     "start": 111.72,
-    "end": 116.64,
+    "end": 115.1,
     "en": "And I'm a lot stronger than I look, you know.",
     "zh": "正如我之前所說，以眼還眼。你知道，我的體格比看起來強壯得多。"
   },
   {
     "id": "seg-23",
     "start": 117.72,
-    "end": 122.48,
+    "end": 123.32,
     "en": "We've got to call the room and STOP THEM. NO. HUH? YES?",
     "zh": "我們必須打電話給房間並阻止他們。不。嗯？是的？"
   },
   {
     "id": "seg-24",
-    "start": 122.48,
-    "end": 124.67,
+    "start": 123.32,
+    "end": 125.2,
     "en": "RYUZAKI, I've got good news.",
     "zh": "龍崎，我有好消息。"
   },
   {
     "id": "seg-25",
-    "start": 124.67,
+    "start": 125.2,
     "end": 129.52,
     "en": "Misa Misa is number one in 18 magazines reader popularity poll.",
     "zh": "Misa Misa 在 18 種雜誌的讀者人氣調查中名列第一。"
@@ -254,13 +254,13 @@
   {
     "id": "seg-28",
     "start": 136.24,
-    "end": 137.64,
+    "end": 137.68,
     "en": "What was that?",
     "zh": "那是什麼？"
   },
   {
     "id": "seg-29",
-    "start": 137.64,
+    "start": 137.68,
     "end": 140.52,
     "en": "Matsuda's acting stupid again.",
     "zh": "松田又犯傻了。"

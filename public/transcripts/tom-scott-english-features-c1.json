@@ -1,49 +1,49 @@
 [
   {
     "id": "seg-1",
-    "start": 0.12,
-    "end": 9.44,
+    "start": 0.04,
+    "end": 8.52,
     "en": "Most monolingual speakers think that other languages are basically just their language with different words in a slightly different order and maybe a different way of writing.",
     "zh": "大多數單語使用者認為其他語言基本上只是他們的語言，只是不同的單詞，順序略有不同，也許還有不同的書寫方式。"
   },
   {
     "id": "seg-2",
-    "start": 9.44,
-    "end": 14.71,
+    "start": 8.52,
+    "end": 14.5,
     "en": "Turns out, though, that there are lots of interesting features in other languages, some of which English would really benefit from having.",
     "zh": "但事實證明，其他語言也有很多有趣的功能，其中一些功能對英語來說確實會受益匪淺。"
   },
   {
     "id": "seg-3",
-    "start": 14.71,
-    "end": 16.63,
+    "start": 14.5,
+    "end": 16.24,
     "en": "I'm going to talk about four of them.",
     "zh": "我要談談其中的四個。"
   },
   {
     "id": "seg-4",
-    "start": 16.63,
-    "end": 18.52,
+    "start": 16.24,
+    "end": 19.16,
     "en": "Number one: Time independence.",
     "zh": "第一：時間獨立性。"
   },
   {
     "id": "seg-5",
-    "start": 18.52,
-    "end": 23.37,
+    "start": 19.16,
+    "end": 23.72,
     "en": "If you want to describe an activity in English you have to say when it happened, or when it will happen.",
     "zh": "如果你想用英語描述一項活動，你必須說它何時發生或何時會發生。"
   },
   {
     "id": "seg-6",
-    "start": 23.37,
-    "end": 23.87,
+    "start": 23.72,
+    "end": 24.52,
     "en": "You have to.",
     "zh": "你必須這樣做。"
   },
   {
     "id": "seg-7",
-    "start": 23.79,
+    "start": 24.52,
     "end": 24.72,
     "en": "That's how verbs conjugate.",
     "zh": "這就是動詞共軛的方式。"
@@ -51,7 +51,7 @@
   {
     "id": "seg-8",
     "start": 24.72,
-    "end": 25.27,
+    "end": 25.31,
     "en": "I danced -- past.",
     "zh": "我跳舞——過去。"
   },
@@ -65,189 +65,189 @@
   {
     "id": "seg-10",
     "start": 26.41,
-    "end": 27.18,
+    "end": 26.81,
     "en": "I will dance -- future.",
     "zh": "我會跳舞——未來。"
   },
   {
     "id": "seg-11",
-    "start": 27.18,
-    "end": 33.28,
+    "start": 26.41,
+    "end": 33.48,
     "en": "There is no way in English to describe the concept of a person and dancing, but not to mention anything about time.",
     "zh": "英語無法描述人和舞蹈的概念，更不用說時間了。"
   },
   {
     "id": "seg-12",
-    "start": 33.28,
-    "end": 35.1,
+    "start": 33.48,
+    "end": 34.76,
     "en": "Chinese, on the other hand?",
     "zh": "另一方面，中國人呢？"
   },
   {
     "id": "seg-13",
-    "start": 35.1,
-    "end": 36.65,
+    "start": 34.76,
+    "end": 36.44,
     "en": "Verbs do not conjugate.",
     "zh": "動詞不共軛。"
   },
   {
     "id": "seg-14",
-    "start": 36.65,
-    "end": 38.71,
+    "start": 36.44,
+    "end": 38.56,
     "en": "In most cases, the meaning is obvious from context.",
     "zh": "在大多數情況下，從上下文來看，含義是顯而易見的。"
   },
   {
     "id": "seg-15",
-    "start": 38.71,
-    "end": 44.7,
+    "start": 38.56,
+    "end": 42.96,
     "en": "I don't mean to imply that Chinese doesn't have a tense system, just that it's not a requirement.",
     "zh": "我並不是說中文沒有時態系統，只是這不是一個要求。"
   },
   {
     "id": "seg-16",
-    "start": 44.7,
-    "end": 47.84,
+    "start": 42.96,
+    "end": 47.64,
     "en": "It's not baked into every single sentence.",
     "zh": "它並沒有融入每一個句子。"
   },
   {
     "id": "seg-17",
-    "start": 47.84,
-    "end": 52.89,
+    "start": 47.64,
+    "end": 53.04,
     "en": "Side note: tenses aren't as simple as past, present and future, and there's some lovely subtle tenses in other languages.",
     "zh": "附註：時態並不像過去、現在和將來那麼簡單，其他語言中也有一些可愛的微妙時態。"
   },
   {
     "id": "seg-18",
-    "start": 52.89,
-    "end": 54.04,
+    "start": 53.04,
+    "end": 54.52,
     "en": "More on that in a later video.",
     "zh": "稍後的影片將詳細介紹這一點。"
   },
   {
     "id": "seg-19",
-    "start": 54.04,
-    "end": 60.64,
+    "start": 54.52,
+    "end": 60.68,
     "en": "Anyway, if you want to write poetry with a more vague sense of time: Chinese is one of the languages to choose.",
     "zh": "總之，如果你想用比較模糊的時間觀寫詩，中文是你的選項之一。"
   },
   {
     "id": "seg-20",
-    "start": 60.64,
-    "end": 63.28,
+    "start": 60.68,
+    "end": 63.2,
     "en": "Number two: Clusivity.",
     "zh": "第二：包含式。"
   },
   {
     "id": "seg-21",
-    "start": 63.28,
-    "end": 65.39,
+    "start": 63.2,
+    "end": 65.9,
     "en": "The word \"we\" is confusing.",
     "zh": "「我們」這個詞令人困惑。"
   },
   {
     "id": "seg-22",
-    "start": 65.39,
-    "end": 70.6,
+    "start": 65.9,
+    "end": 70.28,
     "en": "Imagine going up to someone and saying \"we've just won the lottery!\"",
     "zh": "想像走到某人面前說“我們剛剛中了彩票！”"
   },
   {
     "id": "seg-23",
-    "start": 70.6,
-    "end": 72.69,
+    "start": 70.28,
+    "end": 72.0,
     "en": "There are two possible meanings there.",
     "zh": "這裡有兩種可能的意思。"
   },
   {
     "id": "seg-24",
-    "start": 72.69,
-    "end": 75.64,
+    "start": 72.0,
+    "end": 75.54,
     "en": "Number 1: \"we\" refers to the speaker and the listener.",
     "zh": "第一：「我們」指的是說話者和聽者。"
   },
   {
     "id": "seg-25",
-    "start": 75.64,
-    "end": 77.85,
+    "start": 75.54,
+    "end": 77.94,
     "en": "We've just won the lottery! Brilliant!",
     "zh": "我們剛剛中了樂透！傑出的！"
   },
   {
     "id": "seg-26",
-    "start": 77.85,
-    "end": 81.88,
+    "start": 77.94,
+    "end": 82.22,
     "en": "Number 2: \"we\" refers to the speaker and the speaker's friends...",
     "zh": "第二：「我們」指的是說話者和說話者的朋友…"
   },
   {
     "id": "seg-27",
-    "start": 81.88,
-    "end": 83.73,
+    "start": 82.22,
+    "end": 83.3,
     "en": "but not the listener.",
     "zh": "但不是聽者。"
   },
   {
     "id": "seg-28",
-    "start": 83.73,
-    "end": 86.08,
+    "start": 83.3,
+    "end": 84.82,
     "en": "We've just won the lottery!",
     "zh": "我們剛剛中了樂透！"
   },
   {
     "id": "seg-29",
-    "start": 86.08,
-    "end": 87.51,
+    "start": 84.82,
+    "end": 87.42,
     "en": "But you haven't.",
     "zh": "但你還沒有。"
   },
   {
     "id": "seg-30",
-    "start": 87.51,
-    "end": 92.79,
+    "start": 87.42,
+    "end": 93.3,
     "en": "In languages with clusivity, there are different words for \"we\", depending on whether you're including the listener or not.",
     "zh": "在具有獨特性的語言中，「我們」有不同的字詞，這取決於您是否包括聽眾。"
   },
   {
     "id": "seg-31",
-    "start": 92.79,
-    "end": 96.72,
+    "start": 93.3,
+    "end": 97.06,
     "en": "It shows up in languages in South Asia, Australasia, and all over the world...",
     "zh": "它出現在南亞、澳洲和世界各地的語言中..."
   },
   {
     "id": "seg-32",
-    "start": 96.72,
-    "end": 97.65,
+    "start": 97.06,
+    "end": 97.5,
     "en": "apart from Europe.",
     "zh": "除了歐洲。"
   },
   {
     "id": "seg-33",
-    "start": 97.65,
-    "end": 107.81,
+    "start": 97.5,
+    "end": 107.38,
     "en": "And I really wish English had clusivity, because once you describe it, it's a blindingly obvious missing thing that we -- er, we all -- could really use.",
     "zh": "我真的希望英語具有獨特性，因為一旦你描述了它，它就是一個令人眼花繚亂的明顯缺失的東西，我們——呃，我們所有人——都可以真正使用它。"
   },
   {
     "id": "seg-34",
-    "start": 107.81,
-    "end": 111.22,
+    "start": 107.38,
+    "end": 111.1,
     "en": "Number three: Absolute directions.",
     "zh": "第三：絕對方位。"
   },
   {
     "id": "seg-35",
-    "start": 111.22,
-    "end": 113.27,
+    "start": 111.1,
+    "end": 113.42,
     "en": "This isn't all that useful, but it is cool.",
     "zh": "這不是很有用，但很酷。"
   },
   {
     "id": "seg-36",
-    "start": 113.27,
-    "end": 123.19,
+    "start": 113.42,
+    "end": 123.25,
     "en": "In a few languages, notably a couple of Australian ones like Guugu Yimithirr -- that's the one that's been extensively studied -- there are no words for left, right, forward or backward.",
     "zh": "在某些語言中，特別是一些澳洲語言，如 Guugu Yimithirr——這是一種被廣泛研究的語言——沒有表示左、右、前進或後退的詞。",
     "notes": [
@@ -262,78 +262,78 @@
   },
   {
     "id": "seg-37",
-    "start": 123.19,
-    "end": 129.89,
+    "start": 123.25,
+    "end": 129.49,
     "en": "Instead, you always use cardinal directions: the equivalent words for north, south, east and west.",
     "zh": "相反，你總是使用基本方向：北、南、東、西的對應詞。"
   },
   {
     "id": "seg-38",
-    "start": 129.89,
-    "end": 135.53,
+    "start": 129.49,
+    "end": 135.33,
     "en": "In this studio, north is that way, so right now, I have a north foot and a south foot.",
     "zh": "在這個工作室裡，北是那個方向，所以現在我有一個北腳和一個南腳。"
   },
   {
     "id": "seg-39",
-    "start": 135.53,
-    "end": 139.63,
+    "start": 135.33,
+    "end": 141.33,
     "en": "If I turn, I now have a west foot and an east foot. I think.",
     "zh": "如果我轉身，我現在有一隻西腳和一隻東腳。我認為。"
   },
   {
     "id": "seg-40",
-    "start": 139.63,
-    "end": 148.69,
+    "start": 141.33,
+    "end": 149.01,
     "en": "I'm having trouble tracking something simple like that: but if you're a native speaker of a language with absolute direction, your brain just handles it.",
     "zh": "我在追蹤這樣簡單的事情時遇到了麻煩：但如果你的母語是一種具有絕對方向的語言，你的大腦就會處理它。"
   },
   {
     "id": "seg-41",
-    "start": 148.69,
-    "end": 152.47,
+    "start": 149.01,
+    "end": 153.69,
     "en": "You always know which way you're pointing -- and if you don't, you have trouble speaking.",
     "zh": "你總是知道自己指向哪個方向──如果你不知道，你就很難說話。"
   },
   {
     "id": "seg-42",
-    "start": 152.47,
-    "end": 163.25,
+    "start": 153.69,
+    "end": 163.65,
     "en": "As a language feature, I'd say relative directions are a lot more useful, particularly for those of us that go on the London Underground often -- but it'd be great to always know which way was north.",
     "zh": "作為語言功能，我想說相對方向更有用，特別是對於我們這些經常乘坐倫敦地鐵的人來說 - 但如果總是知道哪條路是北的話那就太好了。"
   },
   {
     "id": "seg-43",
-    "start": 163.25,
-    "end": 166.72,
+    "start": 163.65,
+    "end": 166.53,
     "en": "Number four: evidentiality.",
     "zh": "最後第四：示證式。"
   },
   {
     "id": "seg-44",
-    "start": 166.72,
-    "end": 172.7,
+    "start": 166.53,
+    "end": 172.77,
     "en": "In the same way that time is baked into English sentences, there are languages all over the world where evidence is baked in.",
     "zh": "就像時間融入英語句子一樣，世界各地都有多種語言融入了證據。"
   },
   {
     "id": "seg-45",
-    "start": 172.7,
-    "end": 178.78,
+    "start": 172.77,
+    "end": 179.39,
     "en": "If you're reporting something that happened, you have to include whether you personally witnessed it or not.",
     "zh": "如果您要報告發生的事情，則必須說明您是否親眼目睹了該事件。"
   },
   {
     "id": "seg-46",
-    "start": 178.78,
-    "end": 184.6,
+    "start": 179.39,
+    "end": 184.73,
     "en": "You can do this in English, of course: \"I saw that\", \"I heard that\", but it's not required.",
     "zh": "當然，你可以用英語這樣做：“我看到了”，“我聽到了”，但這不是必需的。"
   },
   {
     "id": "seg-47",
-    "start": 184.6,
-    "end": 190.71,
+    "start": 184.73,
+    "end": 191.13,
     "en": "Some have five or more different categories of evidence, based on whether you saw it with your own eyes, experienced it firsthand.",
     "zh": "有些有五種或更多不同類別的證據，取決於您是否親眼所見、親身經歷。",
     "notes": [
@@ -348,8 +348,8 @@
   },
   {
     "id": "seg-48",
-    "start": 190.71,
-    "end": 197.15,
+    "start": 191.13,
+    "end": 197.19,
     "en": "But it didn't involve seeing anything, whether you've inferred it from something else, whether you're reporting what someone else said...",
     "zh": "但這並不涉及看到任何東西，無論你是否從其他事物中推斷出它，無論你是否在報告別人所說的話...",
     "notes": [
@@ -364,50 +364,50 @@
   },
   {
     "id": "seg-49",
-    "start": 197.15,
-    "end": 205.22,
+    "start": 197.19,
+    "end": 205.01,
     "en": "all these concepts, which are complicated to explain in English, are expressed just by how you change the ending of a word.",
     "zh": "所有這些概念在英語中解釋起來都很複雜，只是透過改變單字的結尾來表達。"
   },
   {
     "id": "seg-50",
-    "start": 205.22,
-    "end": 210.5,
+    "start": 205.01,
+    "end": 210.33,
     "en": "These fantastic features are one of the reasons why keeping minor languages alive is important.",
     "zh": "這些美妙特性就是為何保留弱勢語言非常重要的原因。"
   },
   {
     "id": "seg-51",
-    "start": 210.5,
-    "end": 221.52,
+    "start": 210.33,
+    "end": 221.61,
     "en": "If English had dominated the world and stamped out every other tongue, then we'd lose not only these rich languages, but we'd lose the insights that we gain of what the human mind's capable of.",
     "zh": "如果英語統治了世界並消滅了所有其他語言，那麼我們不僅會失去這些豐富的語言，而且還會失去對人類思考能力的洞察力。"
   },
   {
     "id": "seg-52",
-    "start": 221.52,
-    "end": 225.18,
+    "start": 221.61,
+    "end": 225.37,
     "en": "So here's my question to you: can you think of a brand new language feature.",
     "zh": "所以這是我問你的問題：你能想到一個全新的語言功能嗎？"
   },
   {
     "id": "seg-53",
-    "start": 225.18,
-    "end": 229.38,
+    "start": 225.37,
+    "end": 229.33,
     "en": "Something that every language should have, but doesn't.",
     "zh": "每種語言都應該有但沒有的東西。"
   },
   {
     "id": "seg-54",
-    "start": 229.38,
-    "end": 232.27,
+    "start": 229.33,
+    "end": 231.65,
     "en": "Next time: why things aren't always black and white.",
     "zh": "下次：為什麼事情並不總是黑白分明的。"
   },
   {
     "id": "seg-55",
-    "start": 232.27,
-    "end": 233.31,
+    "start": 231.65,
+    "end": 233.82,
     "en": "Or blue and green.",
     "zh": "或藍色和綠色。",
     "notes": [
@@ -430,7 +430,7 @@
   {
     "id": "seg-57",
     "start": 234.57,
-    "end": 235.82,
+    "end": 236.62,
     "en": "Add your name here if you'd like credit!]",
     "zh": "如果您想要信用，請在此處添加您的名字！ ]"
   }

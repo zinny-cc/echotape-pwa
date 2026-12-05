@@ -1,49 +1,49 @@
 [
   {
     "id": "seg-1",
-    "start": 0,
-    "end": 3,
+    "start": 0.0,
+    "end": 3.72,
     "en": "We have learned a lot about the nature of time.",
     "zh": "我們已經了解了很多關於時間本質的知識。"
   },
   {
     "id": "seg-2",
-    "start": 3,
-    "end": 9.51,
+    "start": 3.72,
+    "end": 9.48,
     "en": "We've learned about how time elapses at different rates if you're moving or in a different gravitational field.",
     "zh": "我們已經了解到，如果您在移動或處於不同的引力場中，時間會以不同的速率流逝。"
   },
   {
     "id": "seg-3",
-    "start": 9.51,
-    "end": 14.55,
+    "start": 9.48,
+    "end": 14.72,
     "en": "We've gained insight into trying to understand why the future is different from the past.",
     "zh": "我們已經深入了解為什麼未來與過去不同。"
   },
   {
     "id": "seg-4",
-    "start": 14.55,
-    "end": 21.54,
+    "start": 14.72,
+    "end": 21.7,
     "en": "But the deep questions that continue to puzzle me and many of my colleagues is what is time?",
     "zh": "但持續困擾我和我的許多同事的深層問題是時間是什麼？"
   },
   {
     "id": "seg-5",
-    "start": 21.54,
-    "end": 30.91,
+    "start": 24.8,
+    "end": 31.6,
     "en": ">> >> Isaac Newton was one of the first people to try to come to grips with the nature of time.",
     "zh": ">> >> 艾薩克·牛頓是最早嘗試了解時間本質的人之一。"
   },
   {
     "id": "seg-6",
-    "start": 30.91,
-    "end": 33.78,
+    "start": 31.6,
+    "end": 33.84,
     "en": "And he kind of took the easy way out.",
     "zh": "他採取了一種簡單的方法。"
   },
   {
     "id": "seg-7",
-    "start": 33.78,
+    "start": 33.84,
     "end": 38.76,
     "en": "He basically hypothesized that there is this thing called time.",
     "zh": "他基本上假設有一種叫做時間的東西。"
@@ -51,90 +51,90 @@
   {
     "id": "seg-8",
     "start": 38.76,
-    "end": 45.93,
+    "end": 46.04,
     "en": "And he says that it flows equably in equal intervals regardless of where you are or what you're doing.",
     "zh": "他說，無論你在哪裡或在做什麼，它都會以相等的間隔均勻地流動。"
   },
   {
     "id": "seg-9",
-    "start": 45.93,
-    "end": 65.62,
+    "start": 46.04,
+    "end": 65.68,
     "en": "He basically introduced the idea of a grand cosmic clock that relentlessly ticks forward moment after moment after moment, kind of dragging us all forward in time at exactly the same rate, squaring his ideas of time with the everyday experience of time.",
     "zh": "他基本上介紹了一個宏大的宇宙時鐘的想法，它一刻又一刻地無情地向前走，有點拖著我們所有人以完全相同的速度向前推進，把他的時間觀念與日常時間經驗相結合。"
   },
   {
     "id": "seg-10",
-    "start": 65.62,
-    "end": 72.63,
+    "start": 65.68,
+    "end": 72.44,
     "en": "Before Isaac Newton, people basically understood time from their own experience.",
     "zh": "在艾薩克·牛頓之前，人們基本上是根據自己的經驗來理解時間的。"
   },
   {
     "id": "seg-11",
-    "start": 72.63,
-    "end": 79.91,
+    "start": 72.44,
+    "end": 80.72,
     "en": "We all have agreement on what it means to meet at a certain location at a certain moment in time.",
     "zh": "我們都同意在特定時間、特定地點見面意味著什麼。"
   },
   {
     "id": "seg-12",
-    "start": 79.91,
-    "end": 91.9,
+    "start": 80.72,
+    "end": 92.76,
     "en": "And so people just took it for granted that there is this quality of the world called time, and it is what allows us to impose an order on our experiences.",
     "zh": "因此，人們理所當然地認為世界上存在著一種叫做時間的品質，它使我們能夠對我們的經驗施加秩序。"
   },
   {
     "id": "seg-13",
-    "start": 91.9,
-    "end": 97.58,
+    "start": 92.76,
+    "end": 97.64,
     "en": "Right? Time is what allows us to talk about past and present and future.",
     "zh": "正確的？時間讓我們能夠談論過去、現在和未來。"
   },
   {
     "id": "seg-14",
-    "start": 97.58,
-    "end": 104.08,
+    "start": 97.64,
+    "end": 103.6,
     "en": "And those are useful concepts when we try to make sense of our common experience.",
     "zh": "當我們試圖理解我們的共同經驗時，這些都是有用的概念。"
   },
   {
     "id": "seg-15",
-    "start": 104.08,
-    "end": 109.11,
+    "start": 103.6,
+    "end": 108.76,
     "en": "We find it very useful to divide time into certain intervals. Right?",
     "zh": "我們發現將時間分成一定的間隔非常有用。正確的？"
   },
   {
     "id": "seg-16",
-    "start": 109.11,
-    "end": 114.36,
+    "start": 108.76,
+    "end": 114.4,
     "en": "I mean, the Earth, it spins around one rotation in a day.",
     "zh": "我的意思是，地球一天自轉一圈。"
   },
   {
     "id": "seg-17",
-    "start": 114.36,
-    "end": 120.47,
+    "start": 114.4,
+    "end": 120.33,
     "en": "So, that's where the notion of breaking time into days comes from. The moon.",
     "zh": "因此，這就是將時間分解為幾天的概念的由來。月亮。"
   },
   {
     "id": "seg-18",
-    "start": 120.47,
-    "end": 130.87,
+    "start": 120.33,
+    "end": 130.89,
     "en": "It has certain phases as it goes in orbit around the Earth, and that's what gives rise to the notion of the the lunar calendar, the month.",
     "zh": "當它繞著地球軌道運行時，它有一定的階段，這就是農曆月份的概念的產生。"
   },
   {
     "id": "seg-19",
-    "start": 130.87,
-    "end": 140.56,
+    "start": 130.89,
+    "end": 140.61,
     "en": "And then, of course, the Earth itself goes around the Sun once per year, and that gives us our natural definition of what we mean by a year.",
     "zh": "當然，地球本身每年都會繞太陽一周，這給了我們對一年的自然定義。"
   },
   {
     "id": "seg-20",
-    "start": 140.56,
+    "start": 140.61,
     "end": 148.37,
     "en": "And so, we use these natural rhythms in our everyday experience to break time down into natural intervals.",
     "zh": "因此，我們在日常經驗中使用這些自然節奏將時間分解為自然的間隔。"
@@ -142,55 +142,55 @@
   {
     "id": "seg-21",
     "start": 148.37,
-    "end": 164.28,
+    "end": 164.77,
     "en": "When Isaac Newton was trying to figure out the basic workings of the universe, he recognized that a key idea is that motion is simply an object occupying different locations over different moments in time.",
     "zh": "當艾薩克·牛頓試圖弄清楚宇宙的基本運作原理時，他認識到一個關鍵思想是運動只是一個在不同時刻佔據不同位置的物體。"
   },
   {
     "id": "seg-22",
-    "start": 164.28,
-    "end": 174.52,
+    "start": 164.77,
+    "end": 174.69,
     "en": "And so, his laws of motion that he ultimately developed tried to write down a correlation between where something is and when it is at that location.",
     "zh": "因此，他最終制定的運動定律試圖寫下某物所在位置和時間之間的相關性。"
   },
   {
     "id": "seg-23",
-    "start": 174.52,
-    "end": 185.69,
+    "start": 174.69,
+    "end": 186.09,
     "en": "So, the great achievement of Isaac Newton was he was able to write down equations that allowed him to predict where the planets should be at any given moment.",
     "zh": "因此，艾薩克·牛頓的偉大成就是他能夠寫下方程式，使他能夠預測行星在任何給定時刻的位置。"
   },
   {
     "id": "seg-24",
-    "start": 185.69,
-    "end": 190.81,
+    "start": 186.09,
+    "end": 190.65,
     "en": "And the wonderful thing is, Newton made those predictions using mathematics.",
     "zh": "奇妙的是，牛頓用數學做出了這些預測。"
   },
   {
     "id": "seg-25",
-    "start": 190.81,
-    "end": 198.81,
+    "start": 190.65,
+    "end": 198.69,
     "en": "And then, when people looked up into the night sky, the planets, the moon, just at the locations where Newton predicted.",
     "zh": "然後，當人們仰望夜空時，行星、月亮就在牛頓預言的位置。"
   },
   {
     "id": "seg-26",
-    "start": 198.81,
-    "end": 207.25,
+    "start": 198.69,
+    "end": 205.57,
     "en": "That is the triumph of Newton's ability to understand how things move through space over the course of time.",
     "zh": "這是牛頓理解事物如何隨時間在空間中移動的能力的勝利。"
   },
   {
     "id": "seg-27",
-    "start": 207.25,
-    "end": 213.65,
+    "start": 205.57,
+    "end": 213.41,
     "en": "time is absolute, he simply meant that it elapses at the same rate for everyone everywhere.",
     "zh": "時間是絕對的，他只是意味著時間對任何地方的每個人都以相同的速度流逝。"
   },
   {
     "id": "seg-28",
-    "start": 213.65,
+    "start": 213.41,
     "end": 220.45,
     "en": "According to Einstein, the answer to that question is no. It depends on the motion of the object.",
     "zh": "根據愛因斯坦的說法，這個問題的答案是否定的。這取決於物體的運動。"
@@ -198,62 +198,62 @@
   {
     "id": "seg-29",
     "start": 220.45,
-    "end": 230.89,
+    "end": 230.93,
     "en": "That's only true, or approximately true, if you're not moving really quickly, or if you are not in the vicinity of a powerful source of gravitational pull.",
     "zh": "只有當你移動得不是很快，或者你不在強大的引力源附近時，這才是正確的，或者近似正確的。"
   },
   {
     "id": "seg-30",
-    "start": 230.89,
-    "end": 236.22,
+    "start": 230.93,
+    "end": 234.69,
     "en": "But, if you are, according to Einstein, time is not absolute.",
     "zh": "但是，如果你是的話，根據愛因斯坦的說法，時間並不是絕對的。"
   },
   {
     "id": "seg-31",
-    "start": 236.22,
-    "end": 237.77,
+    "start": 234.69,
+    "end": 235.99,
     "en": "Time is relative.",
     "zh": "時間是相對的。"
   },
   {
     "id": "seg-32",
     "start": 239.01,
-    "end": 245.77,
+    "end": 245.93,
     "en": "When Albert Einstein was about 16 years old, he wondered, \"What would it be like to travel at the speed of light?\"",
     "zh": "當阿爾伯特愛因斯坦大約 16 歲時，他想知道：“以光速旅行會是什麼樣子？”"
   },
   {
     "id": "seg-33",
-    "start": 245.77,
-    "end": 251.91,
+    "start": 245.93,
+    "end": 252.33,
     "en": "You know, imagine he gets on his bicycle and he zips along at the same speed as light itself.",
     "zh": "你知道，想像他騎上自行車，以與光速相同的速度疾馳。"
   },
   {
     "id": "seg-34",
-    "start": 251.91,
-    "end": 259.06,
+    "start": 252.33,
+    "end": 259.05,
     "en": "Well, he realized that if he could go at light speed, when he looked over at that beam of light, it would hover right next to him.",
     "zh": "嗯，他意識到，如果他能以光速前進，當他看向那道光柱時，它就會懸浮在他的旁邊。"
   },
   {
     "id": "seg-35",
-    "start": 259.06,
-    "end": 261.68,
+    "start": 259.05,
+    "end": 261.73,
     "en": "The light itself would appear stationary.",
     "zh": "光本身看起來是靜止的。"
   },
   {
     "id": "seg-36",
-    "start": 261.68,
-    "end": 270.77,
+    "start": 261.73,
+    "end": 270.73,
     "en": "Now, the problem is, when he looked at the mathematics that describes the motion of light, the math does not allow light to be stationary.",
     "zh": "現在的問題是，當他研究描述光運動的數學時，數學不允許光靜止。"
   },
   {
     "id": "seg-37",
-    "start": 270.77,
+    "start": 270.73,
     "end": 272.33,
     "en": "Light can't hold still.",
     "zh": "光無法靜止。"
@@ -261,90 +261,90 @@
   {
     "id": "seg-38",
     "start": 272.33,
-    "end": 284.95,
+    "end": 284.81,
     "en": "And so, Einstein faced this puzzle of trying to square his expectation of how light would look with what the mathematics described in terms of how light itself actually would appear.",
     "zh": "因此，愛因斯坦面臨著這樣一個難題：他試圖將他對光的外觀的期望與數學描述的光本身的實際外觀相一致。"
   },
   {
     "id": "seg-39",
-    "start": 284.95,
-    "end": 292.18,
+    "start": 284.81,
+    "end": 292.49,
     "en": "He came up with a simple-sounding idea that is one of the most profound insights in the history of our species.",
     "zh": "他提出了一個聽起來簡單的想法，但卻是我們人類歷史上最深刻的見解之一。"
   },
   {
     "id": "seg-40",
-    "start": 292.18,
-    "end": 299.37,
+    "start": 292.49,
+    "end": 299.77,
     "en": "He put forward the notion that the speed of light is constant, a fixed, absolute, unchanging number.",
     "zh": "他提出了光速恆定的概念，是一個固定的、絕對的、不變的數字。"
   },
   {
     "id": "seg-41",
-    "start": 299.37,
-    "end": 304.6,
+    "start": 299.77,
+    "end": 304.41,
     "en": "This is so different from any other speed of any object in the world, right?",
     "zh": "這與世界上任何物體的其他速度都非常不同，對嗎？"
   },
   {
     "id": "seg-42",
-    "start": 304.6,
-    "end": 307.77,
+    "start": 304.41,
+    "end": 307.85,
     "en": "I mean, if I throw a baseball toward you, right?",
     "zh": "我的意思是，如果我向你扔一個棒球，對嗎？"
   },
   {
     "id": "seg-43",
-    "start": 307.77,
-    "end": 315.67,
+    "start": 307.85,
+    "end": 315.93,
     "en": "The speed at which you will think the ball's approaching you will depend on whether you're standing still or if you're moving away or if you're moving toward the ball.",
     "zh": "您認為球接近您的速度取決於您是靜止不動、正在遠離球還是正在向球移動。"
   },
   {
     "id": "seg-44",
-    "start": 315.67,
-    "end": 317.76,
+    "start": 315.93,
+    "end": 317.73,
     "en": "You move toward it, the speed will be faster.",
     "zh": "你向它靠近，速度會更快。"
   },
   {
     "id": "seg-45",
-    "start": 317.76,
-    "end": 320.23,
+    "start": 317.73,
+    "end": 320.33,
     "en": "You move away, the speed will be diminished.",
     "zh": "你走開，速度就會減慢。"
   },
   {
     "id": "seg-46",
-    "start": 320.23,
-    "end": 332.66,
+    "start": 320.33,
+    "end": 330.29,
     "en": "But Einstein said, \"If I replace the baseball with a laser and I fire the laser toward you, regardless of whether you move toward the laser or away, the speed at.",
     "zh": "但愛因斯坦說：「如果我用激光代替棒球，並向你發射激光，無論你是靠近激光還是遠離激光，速度都是一樣的。"
   },
   {
     "id": "seg-47",
-    "start": 332.66,
-    "end": 344.86,
+    "start": 330.29,
+    "end": 345.05,
     "en": "Which it will approach you is one fixed and unchanging number, 299,792,458 m/s, a fixed, absolute, unchanging speed that is the same regardless of your motion.",
     "zh": "它將接近你的是一個固定不變的數字，299,792,458 m/s，一個固定的、絕對的、不變的速度，無論你的運動如何，它都是相同的。"
   },
   {
     "id": "seg-48",
-    "start": 344.86,
-    "end": 348.98,
+    "start": 345.05,
+    "end": 348.85,
     "en": "Speed of light, absolute, constant, unchanging.",
     "zh": "光速，絕對的，恆定的，不變的。"
   },
   {
     "id": "seg-49",
-    "start": 348.98,
-    "end": 365.42,
+    "start": 348.85,
+    "end": 365.53,
     "en": "The idea that the speed of light is constant is so profound because speed is a measure of how far something goes divided by how long it takes it to get there and therefore is a measure of distance, space, divided by duration, time.",
     "zh": "光速恆定的想法是如此深刻，因為速度是衡量物體走多遠除以到達那裡需要多長時間的衡量標準，因此是距離、空間除以持續時間、時間的衡量標準。"
   },
   {
     "id": "seg-50",
-    "start": 365.42,
+    "start": 365.53,
     "end": 375.69,
     "en": "And so, if the speed of light is behaving weirdly, that must mean that space and time behave weirdly at very high speeds.",
     "zh": "因此，如果光速表現得很奇怪，那一定意味著空間和時間在非常高的速度下表現得很奇怪。"
@@ -352,104 +352,104 @@
   {
     "id": "seg-51",
     "start": 375.69,
-    "end": 378.14,
+    "end": 378.33,
     "en": "And this is what intrigued Einstein.",
     "zh": "這正是愛因斯坦感興趣的地方。"
   },
   {
     "id": "seg-52",
-    "start": 378.14,
-    "end": 386.85,
+    "start": 378.33,
+    "end": 386.73,
     "en": "And this is what drove him to determine the weird unexpected qualities of space and time that only emerge at very high speeds.",
     "zh": "這就是促使他確定只有在非常高的速度下才會出現的奇怪的、意想不到的空間和時間特性的原因。"
   },
   {
     "id": "seg-53",
-    "start": 386.85,
-    "end": 393.85,
+    "start": 386.73,
+    "end": 394.06,
     "en": "Einstein did his experiments not in the laboratory with equipment, but rather in his brain.",
     "zh": "愛因斯坦不是在實驗室裡用設備進行實驗，而是在他的大腦中進行。"
   },
   {
     "id": "seg-54",
-    "start": 393.85,
-    "end": 404.54,
+    "start": 394.06,
+    "end": 404.5,
     "en": "He was able to simply think through scenario after scenario, allowing him to extract deep insights into the nature of the world.",
     "zh": "他能夠簡單地思考一個又一個的場景，使他能夠對世界的本質產生深刻的洞察。"
   },
   {
     "id": "seg-55",
-    "start": 404.54,
-    "end": 420.15,
+    "start": 404.5,
+    "end": 420.25,
     "en": "And then, he was able to put mathematics to describe these thought experiments in quantitative detail, allowing him to write down formulae, mathematical equations, that describe the new strange properties of space and time.",
     "zh": "然後，他能夠用數學來定量詳細地描述這些思想實驗，使他能夠寫下描述空間和時間的新奇怪特性的公式、數學方程式。"
   },
   {
     "id": "seg-56",
-    "start": 420.15,
-    "end": 433.17,
+    "start": 420.25,
+    "end": 433.69,
     "en": "He found that space and time themselves cannot be constant, but rather they must change in exactly the right way so that their ratio, which is what speed is, is itself constant.",
     "zh": "他發現空間和時間本身不可能是恆定的，而是必須以完全正確的方式變化，以便它們的比率（即速度）本身保持恆定。"
   },
   {
     "id": "seg-57",
-    "start": 433.17,
-    "end": 443.24,
+    "start": 433.69,
+    "end": 443.81,
     "en": "And so, if you're talking about space and time in the Einsteinian framework, they become radically unlike what Newton had in mind.",
     "zh": "因此，如果你在愛因斯坦框架中談論空間和時間，它們就變得完全不同於牛頓的想法。"
   },
   {
     "id": "seg-58",
-    "start": 443.24,
-    "end": 446.09,
+    "start": 443.81,
+    "end": 446.42,
     "en": "For Newton, space and time are absolute.",
     "zh": "對牛頓來說，空間和時間是絕對的。"
   },
   {
     "id": "seg-59",
-    "start": 446.09,
-    "end": 450.13,
+    "start": 446.42,
+    "end": 450.14,
     "en": "For Albert Einstein, space and time are relative.",
     "zh": "對阿爾伯特愛因斯坦來說，空間和時間是相對的。"
   },
   {
     "id": "seg-60",
-    "start": 450.13,
-    "end": 457.22,
+    "start": 450.14,
+    "end": 456.94,
     "en": "According to Albert Einstein, if you and I have two wristwatches, and they're completely synchronized.",
     "zh": "根據阿爾伯特愛因斯坦的說法，如果你和我有兩塊手錶，而且它們是完全同步的。"
   },
   {
     "id": "seg-61",
-    "start": 457.22,
-    "end": 467.06,
+    "start": 456.94,
+    "end": 467.1,
     "en": "I go off into space in this direction, and you and I continue to compare the rate at which time elapses on our wristwatches, we will find that they no longer agree.",
     "zh": "我朝這個方向飛向太空，你和我繼續比較我們手錶上的時間流逝速度，我們會發現它們不再一致。"
   },
   {
     "id": "seg-62",
-    "start": 467.06,
-    "end": 468.73,
+    "start": 467.1,
+    "end": 468.9,
     "en": "Scientists actually do this.",
     "zh": "科學家確實這麼做了。"
   },
   {
     "id": "seg-63",
-    "start": 468.73,
-    "end": 471.44,
+    "start": 468.9,
+    "end": 472.18,
     "en": "They need to use highly precise atomic clocks.",
     "zh": "他們需要使用高精度原子鐘。"
   },
   {
     "id": "seg-64",
-    "start": 471.44,
-    "end": 473.46,
+    "start": 472.18,
+    "end": 473.53,
     "en": "And this is done back in the '70s.",
     "zh": "這是 70 年代完成的。"
   },
   {
     "id": "seg-65",
-    "start": 473.46,
+    "start": 473.53,
     "end": 475.89,
     "en": "Two scientists, they took two atomic clocks.",
     "zh": "兩個科學家，他們拿了兩個原子鐘。"
@@ -457,34 +457,34 @@
   {
     "id": "seg-66",
     "start": 475.89,
-    "end": 485.81,
+    "end": 485.9,
     "en": "They left one on the tarmac, they put the other in a jet, and they flew that jet around the world, took the clock off the plane, and compared it to the clock that they left on the tarmac.",
     "zh": "他們把一個留在停機坪上，把另一個放在一架噴射機上，然後駕駛這架噴射機環遊世界，從飛機上取下時鐘，並將其與留在停機坪上的時鐘進行比較。"
   },
   {
     "id": "seg-67",
-    "start": 485.81,
-    "end": 494.87,
+    "start": 485.9,
+    "end": 494.58,
     "en": "And they showed different amounts of elapsed time, and the differences were exactly what the equations of Albert Einstein predicted.",
     "zh": "它們顯示了不同的經過時間，而這些差異正是阿爾伯特愛因斯坦方程式所預測的。"
   },
   {
     "id": "seg-68",
-    "start": 494.87,
-    "end": 504.21,
+    "start": 494.58,
+    "end": 504.02,
     "en": "So, there is no longer a universal notion of now once Albert Einstein gets through with his reworking of the nature of time.",
     "zh": "因此，一旦阿爾伯特·愛因斯坦完成了對時間本質的改造，現在就不再存在一個普遍的概念。"
   },
   {
     "id": "seg-69",
-    "start": 504.21,
-    "end": 514.01,
+    "start": 504.02,
+    "end": 514.18,
     "en": "In Einstein's general relativity, this is his discovery in 1915, he realized that there's another influence that can affect the passage of time.",
     "zh": "在愛因斯坦的廣義相對論中，這是他在1915年的發現，他意識到還有另一種影響力可以影響時間的流逝。"
   },
   {
     "id": "seg-70",
-    "start": 514.01,
+    "start": 514.18,
     "end": 521.62,
     "en": "He basically found that gravity can be thought of as pulling on time, slowing its passage.",
     "zh": "他基本上發現重力可以被認為是在拉動時間，減慢時間的流逝。"
@@ -492,111 +492,111 @@
   {
     "id": "seg-71",
     "start": 521.62,
-    "end": 528.61,
+    "end": 529.54,
     "en": "And so, the stronger the gravitational pull you experience, the slower time itself will elapse.",
     "zh": "因此，你感受到的引力越強，時間本身流逝的速度就越慢。"
   },
   {
     "id": "seg-72",
-    "start": 528.61,
-    "end": 540.14,
+    "start": 529.54,
+    "end": 540.3,
     "en": "In fact, if you're near the edge of a black hole, the gravitational pull there can be so powerful that a clock seems to freeze at a fixed moment in time.",
     "zh": "事實上，如果你靠近黑洞的邊緣，那裡的引力可能會非常強大，以至於時鐘似乎會凍結在某個固定的時刻。"
   },
   {
     "id": "seg-73",
-    "start": 540.14,
-    "end": 553.79,
+    "start": 540.3,
+    "end": 554.34,
     "en": "Now, these are deep and profound insights, but they do not answer the question that has to do with another quality, a common quality of our experience of time, which is that time seems to move toward the future.",
     "zh": "現在，這些都是深刻而深刻的見解，但它們並沒有回答與另一個品質有關的問題，而這個品質是我們時間體驗的一個共同品質，即時間似乎正在走向未來。"
   },
   {
     "id": "seg-74",
-    "start": 553.79,
-    "end": 558.19,
+    "start": 554.34,
+    "end": 557.42,
     "en": "It seems to have an arrow from the past toward the future.",
     "zh": "它似乎有一支從過去通往未來的箭頭。"
   },
   {
     "id": "seg-75",
-    "start": 558.19,
-    "end": 562.7,
+    "start": 557.42,
+    "end": 561.16,
     "en": "Where does that arrow of time come from?",
     "zh": "那把時間之箭從哪裡來？"
   },
   {
     "id": "seg-76",
     "start": 564.38,
-    "end": 572.28,
+    "end": 572.26,
     "en": "Entropy is a concept in physics that describes the amount of disorder in a physical system.",
     "zh": "熵是物理學中的一個概念，描述物理系統中的無序程度。"
   },
   {
     "id": "seg-77",
-    "start": 572.28,
-    "end": 574.36,
+    "start": 572.26,
+    "end": 574.06,
     "en": "Now, what in the world does that mean?",
     "zh": "現在，這到底意味著什麼？"
   },
   {
     "id": "seg-78",
-    "start": 574.36,
-    "end": 576.12,
+    "start": 574.06,
+    "end": 575.5,
     "en": "Let me just give you an example.",
     "zh": "讓我舉個例子。"
   },
   {
     "id": "seg-79",
-    "start": 576.12,
-    "end": 589.05,
+    "start": 575.5,
+    "end": 588.66,
     "en": "Imagine a child's bedroom that's completely ordered in the morning, but then in the evening, that bedroom is a total mess because the child has made use of the toys and books, and they're all scattered across the room.",
     "zh": "想像一下，孩子的臥室早上完全整齊，但到了晚上，臥室就變得一團糟，因為孩子已經使用了玩具和書籍，而且它們都散落在房間各處。"
   },
   {
     "id": "seg-80",
-    "start": 589.05,
-    "end": 592.55,
+    "start": 588.66,
+    "end": 592.82,
     "en": "Now, why is it useful to talk about order and disorder?",
     "zh": "現在，為什麼談論有序和無序有用呢？"
   },
   {
     "id": "seg-81",
-    "start": 592.55,
-    "end": 602.28,
+    "start": 592.82,
+    "end": 602.62,
     "en": "Well, that example makes clear it takes much more concerted effort to create an ordered arrangement, and it's very easy to create a disordered arrangement.",
     "zh": "嗯，這個例子清楚地表明，創建有序的排列需要更加一致的努力，並且很容易創建無序的排列。"
   },
   {
     "id": "seg-82",
-    "start": 602.28,
-    "end": 608.27,
+    "start": 602.62,
+    "end": 608.42,
     "en": "And because of that, left to their own devices, the room tends to go from order toward disorder.",
     "zh": "正因為如此，如果聽任他們自己的安排，房間往往會從有序走向無序。"
   },
   {
     "id": "seg-83",
-    "start": 608.27,
-    "end": 611.98,
+    "start": 608.42,
+    "end": 611.94,
     "en": "And we call that going from low entropy to high entropy.",
     "zh": "我們稱之為從低熵到高熵。"
   },
   {
     "id": "seg-84",
-    "start": 611.98,
-    "end": 616.18,
+    "start": 611.94,
+    "end": 616.9,
     "en": "Everything in the universe tends to go from order toward disorder.",
     "zh": "宇宙中的一切事物都有從有序走向無序的趨勢。"
   },
   {
     "id": "seg-85",
-    "start": 616.18,
-    "end": 618.38,
+    "start": 616.9,
+    "end": 618.34,
     "en": "I mean, we can even do an example.",
     "zh": "我的意思是，我們甚至可以舉一個例子。"
   },
   {
     "id": "seg-86",
-    "start": 618.38,
+    "start": 618.34,
     "end": 634.22,
     "en": "If we were to take these two liquids, if we have an orderly collection of coffee molecules and orderly collection of milk molecules, and if we pour the milk into the coffee, we get a mixture.",
     "zh": "如果我們採用這兩種液體，如果我們有有序集合的咖啡分子和有序集合的牛奶分子，如果我們將牛奶倒入咖啡中，我們就會得到混合物。"
@@ -604,20 +604,20 @@
   {
     "id": "seg-87",
     "start": 634.22,
-    "end": 640.72,
+    "end": 640.66,
     "en": "A disorderly mixture in which the milk and coffee molecules intermix among each other.",
     "zh": "牛奶和咖啡分子相互混合的無序混合物。"
   },
   {
     "id": "seg-88",
-    "start": 640.72,
-    "end": 643.77,
+    "start": 640.66,
+    "end": 643.82,
     "en": "That's going from lower entropy to higher entropy.",
     "zh": "這是從較低的熵到較高的熵。"
   },
   {
     "id": "seg-89",
-    "start": 643.77,
+    "start": 643.82,
     "end": 652.82,
     "en": "And that move from order toward disorder, low entropy to high entropy, is something that we recognize throughout the cosmos.",
     "zh": "從有序到無序、從低熵到高熵的轉變是我們在整個宇宙中都認知到的。"
@@ -625,20 +625,20 @@
   {
     "id": "seg-90",
     "start": 652.82,
-    "end": 678.03,
+    "end": 678.38,
     "en": "So, a deep puzzle in physics is that when we look at the fundamental equations that we use to describe the universe, those equations, regardless of whether you're looking at the ones from Newton or from Einstein or from Maxwell's describing the motion of light, all of those equations share the property that they don't distinguish between forward in time and backward in time.",
     "zh": "因此，物理學中的一個深層的謎題是，當我們研究用來描述宇宙的基本方程時，這些方程，無論你是看牛頓、愛因斯坦還是麥克斯韋描述光運動的方程，所有這些方程都有一個共同的特性，即它們不區分時間的向前和向後。"
   },
   {
     "id": "seg-91",
-    "start": 678.03,
-    "end": 683.88,
+    "start": 678.38,
+    "end": 683.26,
     "en": "And yet, our experiences are anything but agnostic when it comes to the direction of time.",
     "zh": "然而，當談到時間的方向時，我們的經驗絕非不可知論。"
   },
   {
     "id": "seg-92",
-    "start": 683.88,
+    "start": 683.26,
     "end": 688.34,
     "en": "Everything we experience seems to point from past toward future.",
     "zh": "我們經歷的一切似乎都從過去指向未來。"
@@ -646,55 +646,55 @@
   {
     "id": "seg-93",
     "start": 688.34,
-    "end": 689.91,
+    "end": 689.38,
     "en": "How do we explain that?",
     "zh": "我們該如何解釋呢？"
   },
   {
     "id": "seg-94",
-    "start": 689.91,
-    "end": 693.11,
+    "start": 689.38,
+    "end": 693.34,
     "en": "Well, one idea is to use this notion of entropy.",
     "zh": "嗯，一個想法是使用熵的概念。"
   },
   {
     "id": "seg-95",
-    "start": 693.11,
-    "end": 695.78,
+    "start": 693.34,
+    "end": 695.86,
     "en": "What does it mean to go into the future?",
     "zh": "進入未來意味著什麼？"
   },
   {
     "id": "seg-96",
-    "start": 695.78,
-    "end": 698.05,
+    "start": 695.86,
+    "end": 698.18,
     "en": "It means for entropy to increase.",
     "zh": "這意味著熵增加。"
   },
   {
     "id": "seg-97",
-    "start": 698.05,
-    "end": 703.38,
+    "start": 698.18,
+    "end": 703.62,
     "en": "And so, there was a time when physicists thought that that might be the answer.",
     "zh": "因此，曾經有一段時間，物理學家認為這可能是答案。"
   },
   {
     "id": "seg-98",
-    "start": 703.38,
-    "end": 705.97,
+    "start": 703.62,
+    "end": 705.74,
     "en": "Where does the arrow of time come from?",
     "zh": "時間之箭從何而來？"
   },
   {
     "id": "seg-99",
-    "start": 705.97,
-    "end": 709.25,
+    "start": 705.74,
+    "end": 709.38,
     "en": "It comes from the relentless increase in disorder.",
     "zh": "它來自無序的不斷增加。"
   },
   {
     "id": "seg-100",
-    "start": 709.25,
+    "start": 709.38,
     "end": 713.54,
     "en": "Perhaps that's what distinguishes the future from the past.",
     "zh": "也許這就是未來與過去的差別。"
@@ -702,20 +702,20 @@
   {
     "id": "seg-101",
     "start": 713.54,
-    "end": 719.2,
+    "end": 719.06,
     "en": "So many things in the world appear to be irreversible, happening in one temporal orientation. Right?",
     "zh": "世界上的許多事情似乎都是不可逆轉的，都是在一個時間方向上發生的。正確的？"
   },
   {
     "id": "seg-102",
-    "start": 719.2,
-    "end": 726.46,
+    "start": 719.06,
+    "end": 726.58,
     "en": "I mean, if I were to take an egg and I smash it on the ground, right? It splattered.",
     "zh": "我的意思是，如果我拿一個雞蛋，然後把它砸在地上，對吧？它濺了。"
   },
   {
     "id": "seg-103",
-    "start": 726.46,
+    "start": 726.58,
     "end": 730.38,
     "en": "None of us have ever seen an egg unsplattered.",
     "zh": "我們沒有人看過不濺出來的雞蛋。"
@@ -723,55 +723,55 @@
   {
     "id": "seg-104",
     "start": 730.38,
-    "end": 731.22,
+    "end": 731.7,
     "en": "Why is that?",
     "zh": "這是為什麼？"
   },
   {
     "id": "seg-105",
-    "start": 731.22,
-    "end": 732.77,
+    "start": 731.7,
+    "end": 733.14,
     "en": "Well, here's the thing.",
     "zh": "嗯，事情是這樣的。"
   },
   {
     "id": "seg-106",
-    "start": 732.77,
-    "end": 736.71,
+    "start": 733.14,
+    "end": 737.06,
     "en": "It is the case that entropy increased as the egg splattered.",
     "zh": "事實是，隨著雞蛋飛濺，熵增加了。"
   },
   {
     "id": "seg-107",
-    "start": 736.71,
-    "end": 741.42,
+    "start": 737.06,
+    "end": 741.26,
     "en": "It went from an ordered oval shape to a disordered mess all over the floor.",
     "zh": "它從有序的橢圓形變成了地板上雜亂無章的形狀。"
   },
   {
     "id": "seg-108",
-    "start": 741.42,
-    "end": 744.79,
+    "start": 741.26,
+    "end": 744.42,
     "en": "That's the natural progression from order to disorder.",
     "zh": "這是從有序到無序的自然過程。"
   },
   {
     "id": "seg-109",
-    "start": 744.79,
-    "end": 754.9,
+    "start": 744.42,
+    "end": 755.5,
     "en": "But, from the standpoint of fundamental physics, if I was to get into the molecules making up the shells and the yolk and the albumen and everything that splattered.",
     "zh": "但是，從基礎物理學的角度來看，如果我要深入研究構成蛋殼、蛋黃、蛋白以及所有濺出的東西的分子。"
   },
   {
     "id": "seg-110",
-    "start": 754.9,
-    "end": 767.04,
+    "start": 755.5,
+    "end": 767.62,
     "en": "When the egg splattered on the floor, if I was to reverse all of those motions, then all of those particulate ingredients, they would move toward each other and they would reassemble the egg itself.",
     "zh": "當雞蛋濺到地板上時，如果我反轉所有這些運動，那麼所有這些顆粒成分都會相互移動，並重新組裝雞蛋本身。"
   },
   {
     "id": "seg-111",
-    "start": 767.04,
+    "start": 767.62,
     "end": 776.66,
     "en": "And so, even though it appears to be an irreversible motion from egg to splatter, in principle, that splatter can be undone.",
     "zh": "因此，儘管從雞蛋到飛濺的過程看起來是不可逆的運動，但原則上，這種飛濺是可以撤銷的。"
@@ -779,13 +779,13 @@
   {
     "id": "seg-112",
     "start": 776.66,
-    "end": 780.23,
+    "end": 780.22,
     "en": "It is, according to the laws of physics, reversible.",
     "zh": "根據物理定律，它是可逆的。"
   },
   {
     "id": "seg-113",
-    "start": 780.23,
+    "start": 780.22,
     "end": 786.78,
     "en": "So, the arrow of time seems like it might be explained by entropy, but that does not quite work.",
     "zh": "所以，時間之箭似乎可以用熵來解釋，但這並不完全有效。"
@@ -793,41 +793,41 @@
   {
     "id": "seg-114",
     "start": 786.78,
-    "end": 801.54,
+    "end": 801.82,
     "en": "Because once you recognize that the laws of physics, the fundamental laws that describe how things change, if the laws don't distinguish between forward in time and backward in time, entropy, which relies upon those laws, can't explain it either.",
     "zh": "因為一旦你認識到物理定律，即描述事物如何變化的基本定律，如果這些定律不能區分時間的向前和向後，那麼依賴這些定律的熵也無法解釋它。"
   },
   {
     "id": "seg-115",
-    "start": 801.54,
-    "end": 803.66,
+    "start": 801.82,
+    "end": 803.82,
     "en": "So, where does the argument break down?",
     "zh": "那麼，這個爭論在哪裡成立呢？"
   },
   {
     "id": "seg-116",
-    "start": 803.66,
-    "end": 814.65,
+    "start": 803.82,
+    "end": 815.14,
     "en": "If you start from any moment in time, the second law of thermodynamics says that disorder, entropy, should increase toward the future, but it should also increase toward the past.",
     "zh": "如果從時間上的任何時刻開始，熱力學第二定律表明，無序度、熵應該會向未來增加，但也應該向過去增加。"
   },
   {
     "id": "seg-117",
-    "start": 814.65,
-    "end": 819.77,
+    "start": 815.14,
+    "end": 820.7,
     "en": "And that symmetry between past and future is what the laws of physics demand.",
     "zh": "過去和未來之間的對稱性正是物理定律所要求的。"
   },
   {
     "id": "seg-118",
-    "start": 819.77,
-    "end": 821.42,
+    "start": 820.7,
+    "end": 821.7,
     "en": "Now, what would that mean?",
     "zh": "現在，這意味著什麼？"
   },
   {
     "id": "seg-119",
-    "start": 821.42,
+    "start": 821.7,
     "end": 823.5,
     "en": "Well, let me give you an example.",
     "zh": "好吧，讓我舉個例子。"
@@ -835,13 +835,13 @@
   {
     "id": "seg-120",
     "start": 823.5,
-    "end": 828.63,
+    "end": 828.98,
     "en": "Imagine you have a partially melted ice cube sitting on a plate.",
     "zh": "想像一下，盤子上有一塊部分融化的冰塊。"
   },
   {
     "id": "seg-121",
-    "start": 828.63,
+    "start": 828.98,
     "end": 840.34,
     "en": "Well, you all know that as you go toward the future, entropy increases, which manifests as the cube becoming ever more melted, ultimately turning into a little puddle.",
     "zh": "好吧，你們都知道，當你走向未來時，熵會增加，這表現為立方體變得越來越融化，最終變成一個小水坑。"
@@ -849,112 +849,112 @@
   {
     "id": "seg-122",
     "start": 840.34,
-    "end": 856.33,
+    "end": 856.62,
     "en": "According to the laws of physics, that same progression should hold when going toward the past, which would mean that the partially melted ice cube did not emerge from a yet more solid ice cube, as our intuition and experience suggests.",
     "zh": "根據物理定律，當走向過去時，同樣的過程應該成立，這意味著部分融化的冰塊不會像我們的直覺和經驗所暗示的那樣從更堅固的冰塊中出現。"
   },
   {
     "id": "seg-123",
-    "start": 856.33,
-    "end": 866.6,
+    "start": 856.62,
+    "end": 867.46,
     "en": "but rather that partially melted ice cube should have begun as a small puddle of water that then coalesced into that partially melted ice cube.",
     "zh": "相反，部分融化的冰塊應該是一開始是一小灘水，然後凝結成部分融化的冰塊。"
   },
   {
     "id": "seg-124",
-    "start": 866.6,
-    "end": 874.2,
+    "start": 867.46,
+    "end": 873.98,
     "en": "And so future and past, according to entropy and the fundamental laws of physics, are on completely equal footing.",
     "zh": "因此，根據熵和物理基本定律，未來和過去是完全平等的。"
   },
   {
     "id": "seg-125",
-    "start": 874.2,
-    "end": 878.46,
+    "start": 873.98,
+    "end": 878.58,
     "en": "Entropy alone therefore does not give us the arrow of time.",
     "zh": "因此，僅熵並不能為我們提供時間之箭。"
   },
   {
     "id": "seg-126",
-    "start": 878.46,
-    "end": 891.49,
+    "start": 878.58,
+    "end": 892.02,
     "en": "The best way that we have found to get out of this impasse is to hypothesize that the very early universe, the beginning of the universe, must have been a highly ordered configuration.",
     "zh": "我們發現擺脫這種僵局的最佳方法是假設極早期的宇宙，也就是宇宙的開始，一定是高度有序的結構。"
   },
   {
     "id": "seg-127",
-    "start": 891.49,
-    "end": 898.29,
+    "start": 892.02,
+    "end": 898.1,
     "en": "And we have been living through the degradation of that order ever since.",
     "zh": "從那時起，我們就一直活在這種秩序的退化之中。"
   },
   {
     "id": "seg-128",
-    "start": 898.29,
-    "end": 911.39,
+    "start": 898.1,
+    "end": 911.34,
     "en": "And so we hypothesize that the beginning of the universe is what anchors the arrow of time by anchoring entropy at a very low value, by anchoring the universe in a highly ordered configuration.",
     "zh": "因此，我們假設宇宙的開始是透過將熵錨定在一個非常低的值，透過將宇宙錨定在高度有序的配置中來錨定時間之箭的。"
   },
   {
     "id": "seg-129",
-    "start": 911.39,
-    "end": 924.28,
+    "start": 911.34,
+    "end": 924.34,
     "en": "What that would mean is when I drop an egg and it splatters on the floor, the fact that the ordered egg exists at all is a reflection of conditions at the Big Bang itself.",
     "zh": "這意味著當我扔下一個雞蛋並且它濺到地板上時，有序雞蛋的存在這一事實反映了大爆炸本身的條件。"
   },
   {
     "id": "seg-130",
-    "start": 924.28,
-    "end": 930.6,
+    "start": 924.34,
+    "end": 930.26,
     "en": "If the Big Bang wasn't highly ordered, we would never have ordered objects in the world around us.",
     "zh": "如果大爆炸不是高度有序的，我們永遠不會對周圍世界的物體進行排序。"
   },
   {
     "id": "seg-131",
-    "start": 930.6,
-    "end": 934.01,
+    "start": 930.26,
+    "end": 933.42,
     "en": "We would never have ordered eggs that could splatter.",
     "zh": "我們永遠不會點會飛濺的雞蛋。"
   },
   {
     "id": "seg-132",
-    "start": 934.01,
-    "end": 936.46,
+    "start": 933.42,
+    "end": 936.26,
     "en": "And so the arrow of time is anchored.",
     "zh": "就這樣，時間之箭被錨定了。"
   },
   {
     "id": "seg-133",
-    "start": 936.46,
-    "end": 940.24,
+    "start": 936.26,
+    "end": 940.38,
     "en": "It finds its beginning in the beginning of time itself.",
     "zh": "它在時間本身的開始處找到了它的開始。"
   },
   {
     "id": "seg-134",
-    "start": 940.24,
-    "end": 944.43,
+    "start": 940.38,
+    "end": 944.46,
     "en": "So that raises the question, why was the Big Bang so ordered?",
     "zh": "那麼這就提出了一個問題，為什麼大爆炸會如此有序？"
   },
   {
     "id": "seg-135",
-    "start": 944.43,
-    "end": 946.04,
+    "start": 944.46,
+    "end": 946.18,
     "en": "Answer, I have no idea.",
     "zh": "回答，我不知道。"
   },
   {
     "id": "seg-136",
-    "start": 946.04,
-    "end": 949,
+    "start": 946.18,
+    "end": 949.66,
     "en": "Nobody on planet Earth has any idea either.",
     "zh": "地球上也沒有人有任何想法。"
   },
   {
     "id": "seg-137",
-    "start": 949,
-    "end": 962.22,
+    "start": 949.66,
+    "end": 960.36,
     "en": "We have ideas that we have thrown around, but there is no consensus on what may have imposed this high degree of order on the Big Bang itself.",
     "zh": "我們有各種想法，但對於是什麼為大爆炸本身帶來瞭如此高度的秩序，還沒有共識。"
   },
@@ -968,55 +968,55 @@
   {
     "id": "seg-139",
     "start": 972.82,
-    "end": 981.72,
+    "end": 981.54,
     "en": "But if you were to ask me what actually is time, I still don't really know how to fully answer.",
     "zh": "但如果你問我時間到底是什麼，我還是不知道如何完整回答。"
   },
   {
     "id": "seg-140",
-    "start": 981.72,
-    "end": 986.31,
+    "start": 981.54,
+    "end": 986.34,
     "en": "Time is a a quality of the universe that allows for change.",
     "zh": "時間是宇宙的一種品質，允許變化。"
   },
   {
     "id": "seg-141",
-    "start": 986.31,
-    "end": 991.28,
+    "start": 986.34,
+    "end": 991.18,
     "en": "And we notice that time has elapsed by noticing that things have changed.",
     "zh": "我們注意到事情已經發生了變化，從而注意到時間已經過去。"
   },
   {
     "id": "seg-142",
-    "start": 991.28,
-    "end": 1005.41,
+    "start": 991.18,
+    "end": 1005.94,
     "en": "But is that quality of time a fundamental feature of the universe, or is it something that we humans impose on the external world in order to organize our perceptions of reality?",
     "zh": "但時間的質量是宇宙的基本特徵，還是我們人類為了組織我們對現實的感知而強加在外在世界的東西？"
   },
   {
     "id": "seg-143",
-    "start": 1005.41,
-    "end": 1015.77,
+    "start": 1005.94,
+    "end": 1015.74,
     "en": "These are questions that are deeply controversial, and even today we are not convinced that time itself is a fundamental quality of reality.",
     "zh": "這些問題極具爭議性，即使在今天，我們也不相信時間本身是現實的基本品質。"
   },
   {
     "id": "seg-144",
-    "start": 1015.77,
-    "end": 1025.49,
+    "start": 1015.74,
+    "end": 1025.54,
     "en": "Most theories of physics that we take seriously simply assume the existence of space and the existence of time.",
     "zh": "我們認真對待的大多數物理學理論都簡單地假設空間的存在和時間的存在。"
   },
   {
     "id": "seg-145",
-    "start": 1025.49,
-    "end": 1032.71,
+    "start": 1025.54,
+    "end": 1032.7,
     "en": "But recently, as we have been examining equations of certain ideas coming out of unified theories.",
     "zh": "但最近，我們一直在研究來自統一理論的某些想法的方程式。"
   },
   {
     "id": "seg-146",
-    "start": 1032.71,
+    "start": 1032.7,
     "end": 1049.42,
     "en": "And string theory, we're beginning to see the the glimpse of a realm of reality where time itself has yet to appear, a kind of timeless realm that may be a more fundamental starting point for understanding how the world exists.",
     "zh": "在弦理論中，我們開始看到時間本身尚未出現的現實領域的一瞥，一種永恆的領域，可能是理解世界如何存在的更基本的起點。"
@@ -1024,27 +1024,27 @@
   {
     "id": "seg-147",
     "start": 1049.42,
-    "end": 1061.94,
+    "end": 1061.82,
     "en": "There was a a period in physics where we simply took for granted that time was a fundamental ingredient in any description of reality.",
     "zh": "在物理學中有一個時期，我們理所當然地認為時間是任何現實描述的基本要素。"
   },
   {
     "id": "seg-148",
-    "start": 1061.94,
-    "end": 1074.52,
+    "start": 1061.82,
+    "end": 1074.18,
     "en": "My intuition about where our understanding will go is I think in the future we're going to have a new formulation of fundamental physics in which time itself does not appear.",
     "zh": "我對我們的理解將走向何方的直覺是，我認為未來我們將有一個新的基礎物理學表述，其中時間本身不會出現。"
   },
   {
     "id": "seg-149",
-    "start": 1074.52,
-    "end": 1084.45,
+    "start": 1074.18,
+    "end": 1084.98,
     "en": "and instead we will find that time only emerges in certain environments, certain contexts in which time itself becomes relevant.",
     "zh": "相反，我們會發現時間只出現在特定的環境、特定的背景中，在這些環境中，時間本身變得相關。"
   },
   {
     "id": "seg-150",
-    "start": 1084.45,
+    "start": 1084.98,
     "end": 1100.41,
     "en": "So rather than time being something we impose from the outside into our equations, my suspicion is that in the future time will emerge from a more basic starting point that time itself will be an emerging quality of reality.",
     "zh": "因此，我懷疑時間不是我們從外部強加到方程式中的東西，而是未來時間將從一個更基本的起點出現，時間本身將成為現實的新興品質。"

@@ -2,20 +2,20 @@
   {
     "id": "seg-1",
     "start": 0.31,
-    "end": 4,
+    "end": 4.0,
     "en": "- What happens when you travel faster than the speed of light?",
     "zh": "- 當你的旅行速度超過光速時會發生什麼事？"
   },
   {
     "id": "seg-2",
-    "start": 4,
-    "end": 5.61,
+    "start": 4.0,
+    "end": 5.98,
     "en": "You can't, you can't.",
     "zh": "你不能，你不能。"
   },
   {
     "id": "seg-3",
-    "start": 5.61,
+    "start": 5.98,
     "end": 6.86,
     "en": "I'm Paul Sutter.",
     "zh": "我是保羅·薩特。"
@@ -149,13 +149,13 @@
   {
     "id": "seg-22",
     "start": 98.78,
-    "end": 100.12,
+    "end": 101.24,
     "en": "@Darrell16519C.",
     "zh": "@Darrell16519C。"
   },
   {
     "id": "seg-23",
-    "start": 100.12,
+    "start": 101.24,
     "end": 102.64,
     "en": "Question for astrophysicists.",
     "zh": "天文物理學家的問題。"
@@ -163,20 +163,20 @@
   {
     "id": "seg-24",
     "start": 102.64,
-    "end": 108.52,
+    "end": 108.01,
     "en": "Do galaxies spin clockwise or counterclockwise? Yes. @Rat69721961.",
     "zh": "星係是順時針旋轉還是逆時針旋轉？是的。 @Rat69721961。"
   },
   {
     "id": "seg-25",
-    "start": 108.52,
-    "end": 112.84,
+    "start": 110.75,
+    "end": 113.18,
     "en": "I just have one question. Thank you.",
     "zh": "我只有一個問題。謝謝。"
   },
   {
     "id": "seg-26",
-    "start": 112.84,
+    "start": 113.18,
     "end": 117.82,
     "en": "Why does a person in space age at a different rate than to someone on the earth?",
     "zh": "為什麼太空中的人的衰老速度與地球上的人不同？"
@@ -212,13 +212,13 @@
   {
     "id": "seg-31",
     "start": 147.62,
-    "end": 150,
+    "end": 150.0,
     "en": "Wonder what it's like inside a black hole.",
     "zh": "想知道黑洞裡面是什麼樣子。"
   },
   {
     "id": "seg-32",
-    "start": 150,
+    "start": 150.0,
     "end": 153.63,
     "en": "The inside of a black hole is probably the weirdest place in the universe.",
     "zh": "黑洞內部可能是宇宙中最奇怪的地方。"
@@ -261,20 +261,20 @@
   {
     "id": "seg-38",
     "start": 177.76,
-    "end": 182.46,
+    "end": 180.2,
     "en": "So have fun in there. @Jesusp1738.",
     "zh": "所以在那裡玩得開心。 @Jesusp1738。"
   },
   {
     "id": "seg-39",
     "start": 182.46,
-    "end": 184.12,
+    "end": 184.48,
     "en": "Serious question.",
     "zh": "嚴肅的問題。"
   },
   {
     "id": "seg-40",
-    "start": 184.12,
+    "start": 184.48,
     "end": 186.79,
     "en": "What is a parallel universe?",
     "zh": "什麼是平行宇宙？"
@@ -303,13 +303,13 @@
   {
     "id": "seg-44",
     "start": 214.07,
-    "end": 217.91,
+    "end": 218.13,
     "en": "We don't know if either of them exists, by the way. @Whomanbot.",
     "zh": "順便說一句，我們不知道它們是否存在。 @Whomanbot。"
   },
   {
     "id": "seg-45",
-    "start": 217.91,
+    "start": 218.13,
     "end": 219.42,
     "en": "How old is the universe?",
     "zh": "宇宙有多少年了？"
@@ -443,7 +443,7 @@
   {
     "id": "seg-64",
     "start": 310.78,
-    "end": 312.38,
+    "end": 312.08,
     "en": "@Swaggyshreksimp.",
     "zh": "@Swaggyshreksimp。"
   },
@@ -464,13 +464,13 @@
   {
     "id": "seg-67",
     "start": 320.8,
-    "end": 322.24,
+    "end": 322.88,
     "en": "And it's awesome.",
     "zh": "這太棒了。"
   },
   {
     "id": "seg-68",
-    "start": 322.24,
+    "start": 322.88,
     "end": 327.02,
     "en": "@Cryptoglitter asks, I wish I knew more about astrophysics.",
     "zh": "@Cryptoglitter 問，我希望我能了解更多關於天文物理學的知識。"
@@ -555,20 +555,20 @@
   {
     "id": "seg-80",
     "start": 367.61,
-    "end": 375.94,
+    "end": 377.59,
     "en": "And so if Jupiter were 20 times bigger than it is, it too would have been a star and life on earth would have been impossible.",
     "zh": "因此，如果木星比實際上大 20 倍，它也會是一顆恆星，而地球上的生命就不可能存在。"
   },
   {
     "id": "seg-81",
     "start": 377.59,
-    "end": 380.01,
+    "end": 378.89,
     "en": "@Sadie67655974.",
     "zh": "@Sadie67655974。"
   },
   {
     "id": "seg-82",
-    "start": 380.01,
+    "start": 382.24,
     "end": 384.24,
     "en": "When will the universe end?",
     "zh": "宇宙何時終結？"
@@ -597,7 +597,7 @@
   {
     "id": "seg-86",
     "start": 392.87,
-    "end": 405.01,
+    "end": 405.4,
     "en": "Eventually every galaxy will be ripped away from every other galaxy and all temperature differences will diminish until we're left with a cold empty void.",
     "zh": "最終，每個星係都會與其他星系分離，所有溫差都會減少，直到我們留下一個寒冷的空虛空間。"
   },
@@ -660,7 +660,7 @@
   {
     "id": "seg-95",
     "start": 452.9,
-    "end": 454.31,
+    "end": 455.22,
     "en": "@Gmlmusic.",
     "zh": "@Gmlmusic。"
   },
@@ -674,7 +674,7 @@
   {
     "id": "seg-97",
     "start": 460.36,
-    "end": 461.91,
+    "end": 462.86,
     "en": "How many dimensions are there?",
     "zh": "有多少個維度？"
   },
@@ -702,21 +702,21 @@
   {
     "id": "seg-101",
     "start": 476.61,
-    "end": 477.65,
+    "end": 478.88,
     "en": "@Michelfloyd.",
     "zh": "@米歇爾弗洛伊德。"
   },
   {
     "id": "seg-102",
-    "start": 477.65,
-    "end": 484.69,
+    "start": 478.88,
+    "end": 484.55,
     "en": "Today's astrophysics question: Does the spin of a galaxy influence the spin of other nearby galaxies?",
     "zh": "今天的天文物理學問題：星系的自轉是否會影響附近其他星系的自轉？"
   },
   {
     "id": "seg-103",
-    "start": 484.69,
-    "end": 485.98,
+    "start": 484.55,
+    "end": 486.02,
     "en": "It must. It must not. It doesn't.",
     "zh": "必須的。一定不能。事實並非如此。"
   },
@@ -786,13 +786,13 @@
   {
     "id": "seg-113",
     "start": 526.55,
-    "end": 530.08,
+    "end": 530.09,
     "en": "You can't travel faster than the speed of light. I'm sorry.",
     "zh": "你的旅行速度不能超過光速。對不起。"
   },
   {
     "id": "seg-114",
-    "start": 530.08,
+    "start": 530.09,
     "end": 531.37,
     "en": "You just, can't.",
     "zh": "你只是，不能。"
@@ -821,13 +821,13 @@
   {
     "id": "seg-118",
     "start": 550.1,
-    "end": 556.88,
+    "end": 556.37,
     "en": "And when I watch a movie, you know, they're in this spaceship and they press the button or press the lever and they go faster than the speed of light.",
     "zh": "當我看電影時，你知道，他們在這艘太空船裡，按下按鈕或按下操縱桿，他們的速度就超過光速。"
   },
   {
     "id": "seg-119",
-    "start": 556.88,
+    "start": 556.37,
     "end": 557.69,
     "en": "I don't care.",
     "zh": "我不在乎。"
@@ -842,20 +842,20 @@
   {
     "id": "seg-121",
     "start": 561.73,
-    "end": 564.56,
+    "end": 565.73,
     "en": "I just wanna sit back and relax and enjoy the show.",
     "zh": "我只是想坐下來放鬆並欣賞演出。"
   },
   {
     "id": "seg-122",
     "start": 565.73,
-    "end": 566.78,
+    "end": 566.64,
     "en": "@Xavier_html.",
     "zh": "@Xavier_html。"
   },
   {
     "id": "seg-123",
-    "start": 566.78,
+    "start": 566.64,
     "end": 577.88,
     "en": "If the universe is made up of mostly space and it's expanding, what's at the edge, more space, the source wall, something beyond human comprehension?",
     "zh": "如果宇宙主要由空間組成並且它正在膨脹，那麼邊緣是什麼，更多的空間，源牆，超越人類理解的東西？"
@@ -898,13 +898,13 @@
   {
     "id": "seg-129",
     "start": 601.62,
-    "end": 602.89,
+    "end": 602.82,
     "en": "It has no center.",
     "zh": "它沒有中心。"
   },
   {
     "id": "seg-130",
-    "start": 602.89,
+    "start": 602.82,
     "end": 604.02,
     "en": "It has no edge.",
     "zh": "它沒有邊緣。"
@@ -912,13 +912,13 @@
   {
     "id": "seg-131",
     "start": 604.02,
-    "end": 610.53,
+    "end": 610.56,
     "en": "I know it doesn't make any sense, but, you know, since when has science ever made any sense. @Powellds.",
     "zh": "我知道這沒有任何意義，但是，你知道，科學什麼時候變得有意義了。 @鮑威爾茲。"
   },
   {
     "id": "seg-132",
-    "start": 610.53,
+    "start": 610.56,
     "end": 612.57,
     "en": "Astrophysics question.",
     "zh": "天文物理學問題。"
@@ -926,20 +926,20 @@
   {
     "id": "seg-133",
     "start": 612.57,
-    "end": 618.98,
+    "end": 619.0,
     "en": "If you time traveled exactly 30 years into the future, you would not be where you started, but in space.",
     "zh": "如果你的時間旅行到了整整 30 年後，你就不會回到起點，而是身處太空。"
   },
   {
     "id": "seg-134",
-    "start": 618.98,
-    "end": 621.5,
+    "start": 619.0,
+    "end": 621.92,
     "en": "Yes? Yes. @Equalopposite.",
     "zh": "是的？是的。 @等於相反。"
   },
   {
     "id": "seg-135",
-    "start": 621.5,
+    "start": 621.92,
     "end": 623.93,
     "en": "Astrophysics question.",
     "zh": "天文物理學問題。"
@@ -954,20 +954,20 @@
   {
     "id": "seg-137",
     "start": 631.4,
-    "end": 631.9,
+    "end": 631.68,
     "en": "Yeah.",
     "zh": "是的。"
   },
   {
     "id": "seg-138",
-    "start": 631.78,
-    "end": 639,
+    "start": 631.68,
+    "end": 639.0,
     "en": "The amount of stuff in the universe, normal matter, dark matter, boring matter, whatever it is, has been the same.",
     "zh": "宇宙中物質的數量，正常物質，暗物質，無聊物質，無論是什麼，都是一樣的。"
   },
   {
     "id": "seg-139",
-    "start": 639,
+    "start": 639.0,
     "end": 644.56,
     "en": "The density is dropping though, because we live in an expanding universe.",
     "zh": "但密度正在下降，因為我們生活在一個不斷膨脹的宇宙中。"
@@ -982,7 +982,7 @@
   {
     "id": "seg-141",
     "start": 646.54,
-    "end": 650.07,
+    "end": 650.93,
     "en": "And so it's diluting out all that same amount of matter.",
     "zh": "所以它稀釋了所有相同數量的物質。"
   },
@@ -1038,13 +1038,13 @@
   {
     "id": "seg-149",
     "start": 698.54,
-    "end": 699.15,
+    "end": 699.18,
     "en": "@thin_linz.",
     "zh": "@thin_linz。"
   },
   {
     "id": "seg-150",
-    "start": 699.15,
+    "start": 699.18,
     "end": 704.7,
     "en": "If you have a car that travels faster than the speed of light, what happens when you turn on the headlights?",
     "zh": "如果你有一輛行駛速度超過光速的汽車，當你打開車頭燈時會發生什麼事？"
@@ -1087,13 +1087,13 @@
   {
     "id": "seg-156",
     "start": 730.64,
-    "end": 731.93,
+    "end": 732.15,
     "en": "Hmm, not quite.",
     "zh": "嗯，不完全是。"
   },
   {
     "id": "seg-157",
-    "start": 731.93,
+    "start": 732.15,
     "end": 737.41,
     "en": "At the very largest scales, we see something called the cosmic web.",
     "zh": "在最大的尺度上，我們看到了一種叫做宇宙網的東西。"
@@ -1129,7 +1129,7 @@
   {
     "id": "seg-162",
     "start": 762.55,
-    "end": 765.83,
+    "end": 765.87,
     "en": "@Pwbrewer. Question for astrophysicists. That's me.",
     "zh": "@Pwbrewer。天文物理學家的問題。這就是我。"
   },
@@ -1150,13 +1150,13 @@
   {
     "id": "seg-165",
     "start": 773.5,
-    "end": 777.89,
+    "end": 777.5,
     "en": "We'd probably spot it on the other side of the solar system, but that's it. @Roughschrade.",
     "zh": "我們可能會在太陽系的另一邊發現它，但僅此而已。 @Roughschrade。"
   },
   {
     "id": "seg-166",
-    "start": 777.89,
+    "start": 777.5,
     "end": 782.03,
     "en": "Whenever I read about science, I find I'm woefully out of depth.",
     "zh": "每當我閱讀有關科學的內容時，我都會發現自己的深度不夠深入。"
@@ -1192,7 +1192,7 @@
   {
     "id": "seg-171",
     "start": 799.15,
-    "end": 804.15,
+    "end": 804.64,
     "en": "We detect quasars with radio telescopes and radio antenna.",
     "zh": "我們用射電望遠鏡和電波天線探測類星體。"
   },
@@ -1206,13 +1206,13 @@
   {
     "id": "seg-173",
     "start": 807.16,
-    "end": 810.01,
+    "end": 810.13,
     "en": "You need a quasar FM. @Arten-zin.",
     "zh": "你需要一個類星體調頻。 @Arten-zin。"
   },
   {
     "id": "seg-174",
-    "start": 810.01,
+    "start": 810.13,
     "end": 816.23,
     "en": "Astrophysics question into to the void: Should it be possible to blow up a black hole from the inside?",
     "zh": "天文物理學對虛空的質疑：是否有可能從內部炸毀黑洞？"
@@ -1234,13 +1234,13 @@
   {
     "id": "seg-177",
     "start": 821.41,
-    "end": 826.22,
+    "end": 825.74,
     "en": "And that's not 10 to a hundred, that's 10 to the hundredth power years.",
     "zh": "這不是十到一百，而是十的一百次方年。"
   },
   {
     "id": "seg-178",
-    "start": 826.22,
+    "start": 825.74,
     "end": 827.22,
     "en": "So be patient.",
     "zh": "所以要有耐心。"
@@ -1269,7 +1269,7 @@
   {
     "id": "seg-182",
     "start": 836.81,
-    "end": 839.98,
+    "end": 840.78,
     "en": "[outro music playing].",
     "zh": "[片尾音樂播放]。"
   }

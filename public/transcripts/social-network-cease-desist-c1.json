@@ -2,133 +2,133 @@
   {
     "id": "seg-1",
     "start": 0.56,
-    "end": 2.27,
+    "end": 3.68,
     "en": "Mark, what is this? What, this?",
     "zh": "馬克，這是什麼？什麼，這個？"
   },
   {
     "id": "seg-2",
-    "start": 2.27,
-    "end": 4.6,
+    "start": 3.68,
+    "end": 5.24,
     "en": "It's called a cease and assist letter.",
     "zh": "這稱為停止和協助信。"
   },
   {
     "id": "seg-3",
-    "start": 4.6,
-    "end": 6.8,
+    "start": 5.24,
+    "end": 7.12,
     "en": "What were their names? Who? The girls.",
     "zh": "他們叫什麼名字？ WHO？女孩們。"
   },
   {
     "id": "seg-4",
-    "start": 6.8,
-    "end": 8,
+    "start": 7.12,
+    "end": 8.12,
     "en": "When did you get this?",
     "zh": "你什麼時候得到這個？"
   },
   {
     "id": "seg-5",
-    "start": 8,
-    "end": 10.78,
+    "start": 8.12,
+    "end": 11.44,
     "en": "About 10 days ago, right after we launched the site. Jesus Christ.",
     "zh": "大約 10 天前，就在我們推出網站之後。耶穌基督。"
   },
   {
     "id": "seg-6",
-    "start": 10.82,
-    "end": 12.41,
+    "start": 11.44,
+    "end": 12.64,
     "en": "Hey, the girls, what were their names?",
     "zh": "嘿，女孩們，她們叫什麼名字？"
   },
   {
     "id": "seg-7",
-    "start": 12.41,
-    "end": 15.48,
+    "start": 12.64,
+    "end": 15.84,
     "en": "They're saying, the Winlos twins are saying that you stole their idea.",
     "zh": "他們說，溫洛斯雙胞胎說你偷了他們的主意。"
   },
   {
     "id": "seg-8",
-    "start": 15.48,
-    "end": 17.84,
+    "start": 15.84,
+    "end": 17.96,
     "en": "I find that to be a little more than mildly annoying.",
     "zh": "我發現這有點煩人。"
   },
   {
     "id": "seg-9",
-    "start": 17.84,
-    "end": 20.9,
+    "start": 17.96,
+    "end": 21.64,
     "en": "Oh well, they find it to be intellectual property theft.",
     "zh": "哦，好吧，他們發現這是智慧財產權盜竊。"
   },
   {
     "id": "seg-10",
-    "start": 20.9,
-    "end": 22.97,
+    "start": 21.64,
+    "end": 23.0,
     "en": "Look, why didn't you show this to me?",
     "zh": "聽著，你為什麼不給我看這個？"
   },
   {
     "id": "seg-11",
-    "start": 22.97,
-    "end": 24.3,
+    "start": 23.0,
+    "end": 24.6,
     "en": "It was addressed to me.",
     "zh": "這是寫給我的。"
   },
   {
     "id": "seg-12",
-    "start": 24.3,
-    "end": 28.19,
+    "start": 24.6,
+    "end": 27.68,
     "en": "They're saying that we stole the Facebook from Divian Arra in the Winkle V.",
     "zh": "他們說我們從 Winkle V 中的 Divian Arra 那裡偷了 Facebook。"
   },
   {
     "id": "seg-13",
-    "start": 28.19,
-    "end": 29.51,
+    "start": 27.68,
+    "end": 29.72,
     "en": "I know what it says. Did we?",
     "zh": "我知道它說什麼。我們有嗎？"
   },
   {
     "id": "seg-14",
-    "start": 29.55,
-    "end": 30.16,
+    "start": 29.72,
+    "end": 30.44,
     "en": "Did we what?",
     "zh": "我們做了什麼？"
   },
   {
     "id": "seg-15",
-    "start": 30.16,
-    "end": 32.31,
+    "start": 30.44,
+    "end": 33.0,
     "en": "Don't screw around with me now, look at me.",
     "zh": "現在別跟我玩了，看著我。"
   },
   {
     "id": "seg-16",
-    "start": 32.31,
-    "end": 34.54,
+    "start": 33.0,
+    "end": 34.92,
     "en": "The letter says we could face legal action.",
     "zh": "信中說我們可能面臨法律訴訟。"
   },
   {
     "id": "seg-17",
-    "start": 34.54,
-    "end": 36.46,
+    "start": 34.92,
+    "end": 36.76,
     "en": "No, it says I could face legal action.",
     "zh": "不，它說我可能會面臨法律訴訟。"
   },
   {
     "id": "seg-18",
-    "start": 36.46,
-    "end": 39.33,
+    "start": 36.76,
+    "end": 39.04,
     "en": "This is from a lawyer, Mark, they must feel they have some grounds.",
     "zh": "這是律師馬克說的，他們一定覺得自己有一定的根據。"
   },
   {
     "id": "seg-19",
-    "start": 39.33,
-    "end": 41.14,
+    "start": 39.04,
+    "end": 41.32,
     "en": "The lawyer is their father's house counsel.",
     "zh": "律師是他們父親的家庭法律顧問。",
     "notes": [
@@ -143,36 +143,36 @@
   },
   {
     "id": "seg-20",
-    "start": 41.14,
-    "end": 42.03,
+    "start": 41.32,
+    "end": 41.96,
     "en": "Do they have grounds?",
     "zh": "他們有根據嗎？"
   },
   {
     "id": "seg-21",
-    "start": 42.03,
-    "end": 45.43,
+    "start": 41.96,
+    "end": 45.16,
     "en": "The grounds are our thing is cool and popular, and Harvard Connection is lame.",
     "zh": "理由是我們的東西很酷而且很受歡迎，而哈佛連結很蹩腳。"
   },
   {
     "id": "seg-22",
-    "start": 45.43,
-    "end": 48.33,
+    "start": 45.16,
+    "end": 48.56,
     "en": "Wardo, I didn't use any of their code, I promise I didn't use anything.",
     "zh": "Wardo，我沒有使用他們的任何程式碼，我保證我沒有使用任何東西。"
   },
   {
     "id": "seg-23",
-    "start": 48.33,
-    "end": 52.14,
+    "start": 48.56,
+    "end": 52.28,
     "en": "Look, a guy who built a nice chair doesn't owe money to everyone who ever has built a chair, okay?",
     "zh": "聽著，一個造了一張好椅子的人並不欠每個造過椅子的人錢，好嗎？"
   },
   {
     "id": "seg-24",
-    "start": 52.14,
-    "end": 53.92,
+    "start": 52.28,
+    "end": 54.28,
     "en": "They came to me with an idea, I had a better one.",
     "zh": "他們向我提出了一個想法，我有一個更好的想法。",
     "notes": [
@@ -187,22 +187,22 @@
   },
   {
     "id": "seg-25",
-    "start": 53.92,
-    "end": 55.23,
+    "start": 54.28,
+    "end": 55.32,
     "en": "Why didn't you show me this letter?",
     "zh": "為什麼不給我看這封信？"
   },
   {
     "id": "seg-26",
-    "start": 55.23,
-    "end": 59.06,
+    "start": 55.32,
+    "end": 61.36,
     "en": "I didn't think it was a big deal, okay?",
     "zh": "我並不認為這有什麼大不了的，好嗎？"
   },
   {
     "id": "seg-27",
-    "start": 59.06,
-    "end": 66.52,
+    "start": 61.36,
+    "end": 67.56,
     "en": "So if there's something wrong, if there's ever anything wrong, you can tell me.",
     "zh": "所以如果有什麼問題，如果有什麼問題，你可以告訴我。",
     "notes": [
@@ -217,85 +217,85 @@
   },
   {
     "id": "seg-28",
-    "start": 66.52,
-    "end": 68.68,
+    "start": 67.56,
+    "end": 68.92,
     "en": "I'm the guy that wants to help.",
     "zh": "我是那個想要幫忙的人。"
   },
   {
     "id": "seg-29",
-    "start": 68.68,
-    "end": 70.8,
+    "start": 68.92,
+    "end": 70.76,
     "en": "This is our thing now.",
     "zh": "這是我們現在的事情。"
   },
   {
     "id": "seg-30",
-    "start": 70.8,
-    "end": 76.32,
+    "start": 70.76,
+    "end": 74.22,
     "en": "Is there anything that you need to tell me?",
     "zh": "有什麼需要告訴我的嗎？"
   },
   {
     "id": "seg-31",
     "start": 77.6,
-    "end": 79.31,
+    "end": 80.12,
     "en": "No. What are we doing about this?",
     "zh": "不，我們對此做什麼？"
   },
   {
     "id": "seg-32",
-    "start": 79.31,
-    "end": 83.31,
+    "start": 80.12,
+    "end": 83.56,
     "en": "I went to a 3L at Student Legal Services and he told me to write them back.",
     "zh": "我去了學生法律服務處的 3L，他要我回信。"
   },
   {
     "id": "seg-33",
-    "start": 83.31,
-    "end": 84.41,
+    "start": 83.56,
+    "end": 84.72,
     "en": "And what did you say?",
     "zh": "你說什麼？"
   },
   {
     "id": "seg-34",
-    "start": 84.41,
-    "end": 87.4,
+    "start": 84.72,
+    "end": 87.88,
     "en": "When we met in January, I expressed my doubts about the site.",
     "zh": "當我們一月份見面時，我表達了對該網站的懷疑。"
   },
   {
     "id": "seg-35",
-    "start": 87.4,
-    "end": 97.89,
+    "start": 87.88,
+    "end": 97.52,
     "en": "Where it stood with graphics, how much programming was left that I had not anticipated, the lack of hardware we had to deal with, site use, the lack of promotion that would go on to successfully launch the website.",
     "zh": "圖形方面，還剩下多少我沒有預料到的編程，缺乏我們必須處理的硬件，網站使用，缺乏成功啟動網站的促銷活動。"
   },
   {
     "id": "seg-36",
-    "start": 97.89,
-    "end": 101.32,
+    "start": 97.52,
+    "end": 101.28,
     "en": "This was the first time you raised any of those concerns, right?",
     "zh": "這是您第一次提出這些擔憂，對嗎？"
   },
   {
     "id": "seg-37",
-    "start": 101.32,
-    "end": 102.97,
+    "start": 101.28,
+    "end": 103.72,
     "en": "I'd raised concerns before.",
     "zh": "我之前曾提出過擔憂。"
   },
   {
     "id": "seg-38",
-    "start": 102.97,
-    "end": 109.21,
+    "start": 103.72,
+    "end": 108.8,
     "en": "Not to us, gentlemen, I'm talking about it, the meeting in January to which this letter is referring.",
     "zh": "先生們，我說的不是我們，而是這封信所指的一月的會議。"
   },
   {
     "id": "seg-39",
-    "start": 109.21,
-    "end": 111,
+    "start": 108.8,
+    "end": 111.72,
     "en": "Yeah. Let me rephrase this.",
     "zh": "是的。讓我重新表達一下。",
     "notes": [
@@ -310,126 +310,126 @@
   },
   {
     "id": "seg-40",
-    "start": 111,
-    "end": 112.99,
+    "start": 111.72,
+    "end": 113.52,
     "en": "You sent my client 16 emails.",
     "zh": "您向我的客戶發送了 16 封電子郵件。"
   },
   {
     "id": "seg-41",
-    "start": 112.99,
-    "end": 115.95,
+    "start": 113.52,
+    "end": 116.48,
     "en": "In the first 15, you didn't raise any concerns.",
     "zh": "在前 15 場比賽中，您沒有提出任何擔憂。"
   },
   {
     "id": "seg-42",
-    "start": 115.95,
-    "end": 117.06,
+    "start": 116.48,
+    "end": 117.52,
     "en": "Is that a question?",
     "zh": "這是一個問題嗎？"
   },
   {
     "id": "seg-43",
-    "start": 117.06,
-    "end": 121.04,
+    "start": 117.52,
+    "end": 121.36,
     "en": "In the 16th email, you raised concerns about the site's functionality.",
     "zh": "在第 16 封電子郵件中，您對該網站的功能提出了擔憂。"
   },
   {
     "id": "seg-44",
-    "start": 121.04,
-    "end": 123.48,
+    "start": 121.36,
+    "end": 124.0,
     "en": "Were you leading them on for 6 weeks? No.",
     "zh": "你帶領他們六個星期了嗎？不。"
   },
   {
     "id": "seg-45",
-    "start": 123.52,
-    "end": 128.53,
+    "start": 124.0,
+    "end": 129.0,
     "en": "Then why didn't you raise any of these concerns before? It's raining. I'm sorry?",
     "zh": "那你為什麼之前沒有提出這些擔憂呢？下雨了。對不起？"
   },
   {
     "id": "seg-46",
-    "start": 128.53,
-    "end": 130.47,
+    "start": 129.0,
+    "end": 130.44,
     "en": "It just started raining.",
     "zh": "天剛開始下雨。"
   },
   {
     "id": "seg-47",
-    "start": 130.47,
-    "end": 135.68,
+    "start": 130.44,
+    "end": 136.48,
     "en": "Mr. Zuckerberg, do I have your full attention? No.",
     "zh": "祖克柏先生，您能全神貫注地聽我講話嗎？不。"
   },
   {
     "id": "seg-48",
-    "start": 135.72,
-    "end": 138.12,
+    "start": 136.48,
+    "end": 139.28,
     "en": "Do you think I deserve it? What?",
     "zh": "你覺得我值得嗎？什麼？"
   },
   {
     "id": "seg-49",
-    "start": 138.16,
-    "end": 141.55,
+    "start": 139.28,
+    "end": 142.76,
     "en": "Do you think I deserve your full attention?",
     "zh": "你認為我值得你全神貫注嗎？"
   },
   {
     "id": "seg-50",
-    "start": 141.55,
-    "end": 149.55,
+    "start": 142.76,
+    "end": 148.68,
     "en": "I had to swear an oath before we began this deposition, and I don't want to purge myself, so I have a legal obligation to say no.",
     "zh": "在開始作證之前我必須宣誓，而且我不想淨化自己，所以我有法律義務說不。"
   },
   {
     "id": "seg-51",
-    "start": 149.55,
-    "end": 151.88,
+    "start": 148.68,
+    "end": 152.08,
     "en": "Okay, no, you don't think I deserve your attention.",
     "zh": "好吧，不，你認為我不值得你的關注。"
   },
   {
     "id": "seg-52",
-    "start": 151.88,
-    "end": 156.67,
+    "start": 152.08,
+    "end": 156.44,
     "en": "I think if your clients want to sit on my shoulders and call themselves tall, they have a right to give it a trib.",
     "zh": "我認為如果你的客戶想坐在我的肩膀上並稱自己很高，他們就有權利給予它一點尊重。"
   },
   {
     "id": "seg-53",
-    "start": 156.67,
-    "end": 159.99,
+    "start": 156.44,
+    "end": 160.76,
     "en": "There's no requirement that I enjoy sitting here listening to people lie.",
     "zh": "並不要求我喜歡坐在這裡聽人們撒謊。"
   },
   {
     "id": "seg-54",
-    "start": 159.99,
-    "end": 161.69,
+    "start": 160.76,
+    "end": 161.96,
     "en": "You have part of my attention.",
     "zh": "你得到了我的部分關注。"
   },
   {
     "id": "seg-55",
-    "start": 161.69,
-    "end": 163.27,
+    "start": 161.96,
+    "end": 164.04,
     "en": "You have the minimum amount.",
     "zh": "您有最低金額。"
   },
   {
     "id": "seg-56",
-    "start": 163.27,
-    "end": 174.82,
+    "start": 164.04,
+    "end": 174.72,
     "en": "The rest of my attention is back at the offices of Facebook, where my colleagues and I are doing things that no one in this room, including and especially your clients, are intellectually or creatively capable of doing.",
     "zh": "我其餘的注意力都回到了 Facebook 的辦公室，我和我的同事們正在做的事情在這個房間裡沒有人，包括特別是你的客戶，在智力或創造性上有能力做到。"
   },
   {
     "id": "seg-57",
-    "start": 174.82,
+    "start": 174.72,
     "end": 207.13,
     "en": "Did I adequately answer your condescending question?",
     "zh": "我是否充分回答了你居高臨下的問題？"

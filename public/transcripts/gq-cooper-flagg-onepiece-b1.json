@@ -2,41 +2,41 @@
   {
     "id": "seg-1",
     "start": 2.96,
-    "end": 4.09,
+    "end": 3.92,
     "en": "What's up, GQ?",
     "zh": "怎麼了，GQ？"
   },
   {
     "id": "seg-2",
-    "start": 4.09,
-    "end": 7.86,
+    "start": 3.92,
+    "end": 6.42,
     "en": "I'm Cooper Flagg, and these are my 10 essentials.",
     "zh": "我是庫柏·弗拉格，這是我的 10 件必需品。"
   },
   {
     "id": "seg-3",
     "start": 16.96,
-    "end": 18.26,
+    "end": 18.28,
     "en": ">> All right.",
     "zh": ">> 好吧。"
   },
   {
     "id": "seg-4",
-    "start": 18.26,
-    "end": 24.99,
+    "start": 18.28,
+    "end": 25.2,
     "en": "So, essential number one, I would say is this Poga Portable Gaming Systems.",
     "zh": "所以，我想說，最重要的是 Poga 便攜式遊戲系統。"
   },
   {
     "id": "seg-5",
-    "start": 24.99,
-    "end": 27.6,
+    "start": 25.2,
+    "end": 27.68,
     "en": "New Balance actually gifted me my first Poga.",
     "zh": "New Balance 實際上送給了我我的第一個 Poga。"
   },
   {
     "id": "seg-6",
-    "start": 27.6,
+    "start": 27.68,
     "end": 30.04,
     "en": "It's a PlayStation in here with a monitor.",
     "zh": "這是一個帶有顯示器的 PlayStation。"
@@ -44,139 +44,139 @@
   {
     "id": "seg-7",
     "start": 30.04,
-    "end": 32.24,
+    "end": 31.34,
     "en": "Open it up.",
     "zh": "打開它。"
   },
   {
     "id": "seg-8",
-    "start": 32.24,
-    "end": 36.82,
+    "start": 33.88,
+    "end": 35.6,
     "en": "So, you can kind of see.",
     "zh": "所以，你可以看到。"
   },
   {
     "id": "seg-9",
-    "start": 36.82,
-    "end": 39.77,
+    "start": 35.6,
+    "end": 39.2,
     "en": "Got the monitor in there.",
     "zh": "裡面有顯示器。"
   },
   {
     "id": "seg-10",
-    "start": 39.77,
-    "end": 43.78,
+    "start": 39.2,
+    "end": 43.92,
     "en": "There's a PlayStation. Controller. But, yeah.",
     "zh": "有一個 PlayStation。控制器。但是，是的。"
   },
   {
     "id": "seg-11",
-    "start": 43.78,
-    "end": 46.13,
+    "start": 43.92,
+    "end": 46.08,
     "en": "It's perfect for going on the road. Really useful.",
     "zh": "非常適合在路上行駛。真的很有用。"
   },
   {
     "id": "seg-12",
-    "start": 46.13,
-    "end": 47.32,
+    "start": 46.08,
+    "end": 47.56,
     "en": "Last year, I was at Duke.",
     "zh": "去年，我在杜克大學。"
   },
   {
     "id": "seg-13",
-    "start": 47.32,
-    "end": 48.01,
+    "start": 47.56,
+    "end": 48.08,
     "en": "Used it a ton.",
     "zh": "用了很多。"
   },
   {
     "id": "seg-14",
-    "start": 48.01,
-    "end": 49.17,
+    "start": 48.08,
+    "end": 49.2,
     "en": "We would go on bus rides.",
     "zh": "我們會搭乘公共汽車。"
   },
   {
     "id": "seg-15",
-    "start": 49.17,
-    "end": 50.19,
+    "start": 49.2,
+    "end": 50.84,
     "en": "We drove to Wake Forest.",
     "zh": "我們驅車前往維克森林。"
   },
   {
     "id": "seg-16",
-    "start": 50.19,
-    "end": 56.83,
+    "start": 50.84,
+    "end": 57.0,
     "en": "We won the game, and then we were driving back that night, and you know, we set it up on the bus, and me and the guys were playing 2K in the back of the bus.",
     "zh": "我們贏了比賽，然後那天晚上我們開車回來，你知道，我們把它放在公共汽車上，我和其他人在公共汽車後面玩 2K。"
   },
   {
     "id": "seg-17",
-    "start": 56.83,
-    "end": 59.47,
+    "start": 57.0,
+    "end": 59.36,
     "en": "It's perfect for being on the road and and playing the game.",
     "zh": "它非常適合在路上玩遊戲。"
   },
   {
     "id": "seg-18",
-    "start": 59.47,
-    "end": 60.99,
+    "start": 59.36,
+    "end": 60.68,
     "en": "There's a lot of guys on the team.",
     "zh": "團隊裡有很多人。"
   },
   {
     "id": "seg-19",
-    "start": 60.99,
-    "end": 62.08,
+    "start": 60.68,
+    "end": 61.88,
     "en": "PJ plays the game a lot.",
     "zh": "PJ 常玩這個遊戲。"
   },
   {
     "id": "seg-20",
-    "start": 62.08,
-    "end": 63.31,
+    "start": 61.88,
+    "end": 63.0,
     "en": "I know he has one of these.",
     "zh": "我知道他有其中之一。"
   },
   {
     "id": "seg-21",
-    "start": 63.31,
-    "end": 65.03,
+    "start": 63.0,
+    "end": 64.68,
     "en": "Daniel Gafford plays it all the time.",
     "zh": "丹尼爾·加福德（Daniel Gafford）一直在演奏這首曲子。"
   },
   {
     "id": "seg-22",
-    "start": 65.03,
-    "end": 66.44,
+    "start": 64.68,
+    "end": 65.88,
     "en": "Brings it on every road trip.",
     "zh": "每次公路旅行時都會攜帶它。"
   },
   {
     "id": "seg-23",
-    "start": 66.44,
-    "end": 69.15,
+    "start": 65.88,
+    "end": 69.2,
     "en": "What's the grail game that you haven't gotten yet? GTA 6.",
     "zh": "你還沒玩過的聖杯遊戲是什麼？俠盜獵車手6。"
   },
   {
     "id": "seg-24",
-    "start": 69.15,
-    "end": 73.45,
+    "start": 69.2,
+    "end": 72.32,
     "en": "I feel like I was kind of too young when GTA 5 really came out.",
     "zh": "當《GTA 5》真正推出時，我覺得自己還太年輕。"
   },
   {
     "id": "seg-25",
-    "start": 73.45,
-    "end": 77.6,
+    "start": 72.32,
+    "end": 75.94,
     "en": "So, it'd be cool to kind of experience, you know, a new GTA.",
     "zh": "所以，體驗一款新的 GTA 會很酷。"
   },
   {
     "id": "seg-26",
-    "start": 77.94,
+    "start": 79.24,
     "end": 81.28,
     "en": ">> >> 2K has to do it. Okay.",
     "zh": ">> >> 2K 必須做到。好的。"
@@ -184,13 +184,13 @@
   {
     "id": "seg-27",
     "start": 81.28,
-    "end": 82.61,
+    "end": 83.08,
     "en": "So, next essential, 2K.",
     "zh": "所以，下一個重要的是 2K。"
   },
   {
     "id": "seg-28",
-    "start": 82.61,
+    "start": 83.08,
     "end": 85.32,
     "en": "Probably my favorite game of all time, you know.",
     "zh": "你知道，這可能是我一直以來最喜歡的遊戲。"
@@ -198,111 +198,111 @@
   {
     "id": "seg-29",
     "start": 85.32,
-    "end": 87.47,
+    "end": 87.2,
     "en": "Anticipate the release every single year.",
     "zh": "預計每年都會發布。"
   },
   {
     "id": "seg-30",
-    "start": 87.47,
-    "end": 88.39,
+    "start": 87.2,
+    "end": 88.16,
     "en": "Spend some money.",
     "zh": "花點錢。"
   },
   {
     "id": "seg-31",
-    "start": 88.39,
-    "end": 89.36,
+    "start": 88.16,
+    "end": 89.52,
     "en": "Upgrade my player.",
     "zh": "升級我的播放器。"
   },
   {
     "id": "seg-32",
-    "start": 89.36,
-    "end": 90.49,
+    "start": 89.52,
+    "end": 90.72,
     "en": "Play with my friends.",
     "zh": "和我的朋友們一起玩。"
   },
   {
     "id": "seg-33",
-    "start": 90.49,
-    "end": 93.58,
+    "start": 90.72,
+    "end": 93.88,
     "en": "I've been playing every year for six or seven years now.",
     "zh": "我每年都打球，已經六、七年了。"
   },
   {
     "id": "seg-34",
-    "start": 93.58,
-    "end": 95.55,
+    "start": 93.88,
+    "end": 95.88,
     "en": "So, it's a it's a really good time.",
     "zh": "所以，這是一個非常好的時機。"
   },
   {
     "id": "seg-35",
-    "start": 95.55,
-    "end": 108.08,
+    "start": 95.88,
+    "end": 107.46,
     "en": "My All-Star starting five of any era, I would say uh Magic Johnson at the one, Michael Jordan at the two, Kobe at the three, um Larry Bird at the four, and Kareem at the five.",
     "zh": "我的全明星首發五人在任何時代，我會說魔術師約翰遜在一號位，邁克爾喬丹在二號位，科比在三號位，嗯拉里伯德在四號位，卡里姆在五號位。"
   },
   {
     "id": "seg-36",
-    "start": 108.08,
-    "end": 110.88,
+    "start": 111.76,
+    "end": 113.08,
     "en": ">> >> Some Topps Chrome packs.",
     "zh": ">> >> 一些 Topps Chrome 包。"
   },
   {
     "id": "seg-37",
-    "start": 110.88,
-    "end": 113.96,
+    "start": 113.08,
+    "end": 115.04,
     "en": "You know, I'm a Fanatics partner.",
     "zh": "你知道，我是 Fanatics 的合作夥伴。"
   },
   {
     "id": "seg-38",
-    "start": 113.96,
-    "end": 120.58,
+    "start": 115.04,
+    "end": 120.6,
     "en": "I've become pretty addicted to opening cards, and you know, having the thrill of, you know, trying to pull myself.",
     "zh": "我對開牌非常上癮，你知道，我有一種嘗試拉自己的快感。"
   },
   {
     "id": "seg-39",
-    "start": 120.58,
-    "end": 124.62,
+    "start": 120.6,
+    "end": 123.48,
     "en": "I've actually got a couple of really good autographs from some of my teammates.",
     "zh": "事實上，我從一些隊友那裡得到了一些非常好的簽名。"
   },
   {
     "id": "seg-40",
-    "start": 124.62,
-    "end": 128.14,
+    "start": 123.48,
+    "end": 127.88,
     "en": "I've got a Zion, a couple Tyreses, a Liam McNeeley, Derrick Queen.",
     "zh": "我有一個錫安，幾個輪胎，一個利亞姆·麥克尼利，一個德里克·奎恩。"
   },
   {
     "id": "seg-41",
-    "start": 128.14,
-    "end": 131.89,
+    "start": 127.88,
+    "end": 130.36,
     "en": "I've got pretty much all my teammates at this point.",
     "zh": "此時我幾乎已經擁有所有隊友了。"
   },
   {
     "id": "seg-42",
-    "start": 131.89,
-    "end": 134.45,
+    "start": 130.36,
+    "end": 133.88,
     "en": "I'll open some up. All right.",
     "zh": "我會打開一些。好的。"
   },
   {
     "id": "seg-43",
-    "start": 134.45,
-    "end": 138.72,
+    "start": 133.88,
+    "end": 137.86,
     "en": "Thomas Sorber, new teammate. Tyus Jones.",
     "zh": "托馬斯·索伯，新隊友。泰厄斯瓊斯。"
   },
   {
     "id": "seg-44",
-    "start": 138.72,
+    "start": 139.92,
     "end": 141.6,
     "en": "Cade Cunningham.",
     "zh": "凱德·坎寧安。"
@@ -310,27 +310,27 @@
   {
     "id": "seg-45",
     "start": 141.6,
-    "end": 142.77,
+    "end": 142.76,
     "en": "Another Montverde.",
     "zh": "另一個蒙特沃德。"
   },
   {
     "id": "seg-46",
-    "start": 142.77,
-    "end": 145.12,
+    "start": 142.76,
+    "end": 144.72,
     "en": "And then Kevin Huerter. It's numbered.",
     "zh": "然後是凱文·赫爾特。已編號。"
   },
   {
     "id": "seg-47",
-    "start": 145.12,
-    "end": 147.22,
+    "start": 144.72,
+    "end": 146.0,
     "en": "That's actually a pretty good card.",
     "zh": "這其實是一張相當不錯的卡。"
   },
   {
     "id": "seg-48",
-    "start": 147.22,
+    "start": 146.0,
     "end": 148.8,
     "en": "Let's see if I get myself.",
     "zh": "讓我看看我自己是否明白。"
@@ -338,13 +338,13 @@
   {
     "id": "seg-49",
     "start": 148.8,
-    "end": 152.13,
+    "end": 152.0,
     "en": "Watkins, Joel Embiid, Kelly Oubre.",
     "zh": "沃特金斯、喬爾恩比德、凱利烏布雷。"
   },
   {
     "id": "seg-50",
-    "start": 152.13,
+    "start": 152.0,
     "end": 153.36,
     "en": "There we go.",
     "zh": "我們開始吧。"
@@ -352,203 +352,203 @@
   {
     "id": "seg-51",
     "start": 153.36,
-    "end": 154.52,
+    "end": 154.66,
     "en": "I got myself.",
     "zh": "我得到了我自己。"
   },
   {
     "id": "seg-52",
-    "start": 154.52,
-    "end": 157.57,
+    "start": 157.64,
+    "end": 159.76,
     "en": ">> >> Next one, you know, my iPhone.",
     "zh": ">> >> 下一款，你知道，我的 iPhone。"
   },
   {
     "id": "seg-53",
-    "start": 157.57,
-    "end": 161.96,
+    "start": 159.76,
+    "end": 162.12,
     "en": "Probably the thing that I use the most every single day.",
     "zh": "可能是我每天使用最多的東西。"
   },
   {
     "id": "seg-54",
-    "start": 161.96,
-    "end": 167.32,
+    "start": 162.12,
+    "end": 167.52,
     "en": "Writing on TikTok to looking things up or making phone calls, business texts, whatever it is.",
     "zh": "在 TikTok 上寫作、查資料、打電話、發商務簡訊等等。"
   },
   {
     "id": "seg-55",
-    "start": 167.32,
-    "end": 170.69,
+    "start": 167.52,
+    "end": 171.32,
     "en": "Thanks to AT&T, keeps me really connected to all my people back home.",
     "zh": "感謝 AT&T，讓我與家鄉的所有人保持真正的聯繫。"
   },
   {
     "id": "seg-56",
-    "start": 170.69,
-    "end": 172.15,
+    "start": 171.32,
+    "end": 172.6,
     "en": "I'm more of a texter for sure.",
     "zh": "我肯定更喜歡發短信。"
   },
   {
     "id": "seg-57",
-    "start": 172.15,
-    "end": 173.75,
+    "start": 172.6,
+    "end": 174.04,
     "en": "You know, I don't love FaceTime.",
     "zh": "你知道，我不喜歡 FaceTime。"
   },
   {
     "id": "seg-58",
-    "start": 173.75,
-    "end": 176.13,
+    "start": 174.04,
+    "end": 175.72,
     "en": "You know, I only FaceTime with certain people.",
     "zh": "你知道，我只與某些人進行 FaceTime。"
   },
   {
     "id": "seg-59",
-    "start": 176.13,
-    "end": 179.43,
+    "start": 175.72,
+    "end": 179.68,
     "en": "My last FaceTime was actually to my former teammate Cam Whitmore.",
     "zh": "我最後一次 FaceTime 通話實際上是和我的前隊友卡姆惠特莫爾 (Cam Whitmore) 進行的。"
   },
   {
     "id": "seg-60",
-    "start": 179.43,
-    "end": 182.05,
+    "start": 179.68,
+    "end": 182.76,
     "en": "You know, he's here with me at uh the All-Star weekend.",
     "zh": "你知道，他和我一起參加全明星週末。"
   },
   {
     "id": "seg-61",
-    "start": 182.05,
-    "end": 184.79,
+    "start": 182.76,
+    "end": 185.2,
     "en": "And so, I was checking in on him seeing how he was doing.",
     "zh": "所以，我正在檢查他，看看他的表現如何。"
   },
   {
     "id": "seg-62",
-    "start": 184.79,
-    "end": 186.8,
+    "start": 185.2,
+    "end": 186.72,
     "en": "What app do you think you use the most?",
     "zh": "您認為您最常使用哪個應用程式？"
   },
   {
     "id": "seg-63",
-    "start": 186.8,
-    "end": 189.06,
+    "start": 186.72,
+    "end": 189.0,
     "en": "Well, I definitely use Crunchyroll the most.",
     "zh": "嗯，我肯定用得最多的是 Crunchyroll。"
   },
   {
     "id": "seg-64",
-    "start": 189.06,
-    "end": 195.59,
+    "start": 189.0,
+    "end": 195.72,
     "en": "It's the best for having, you know, everything from, you know, English dub to to sub anime and and Japanese and stuff.",
     "zh": "這是最好的，你知道，從英語配音到子動畫和日語之類的東西。"
   },
   {
     "id": "seg-65",
-    "start": 195.59,
-    "end": 197.89,
+    "start": 195.72,
+    "end": 197.88,
     "en": "I've kind of got a cool phone case on here.",
     "zh": "我這裡有一個很酷的手機殼。"
   },
   {
     "id": "seg-66",
-    "start": 197.89,
-    "end": 198.59,
+    "start": 197.88,
+    "end": 199.36,
     "en": "It's One Piece.",
     "zh": "這是海賊王。"
   },
   {
     "id": "seg-67",
-    "start": 198.59,
-    "end": 200.13,
+    "start": 199.36,
+    "end": 200.52,
     "en": "I watch a lot of different animes.",
     "zh": "我看了很多不同的動漫。"
   },
   {
     "id": "seg-68",
-    "start": 200.13,
-    "end": 202.05,
+    "start": 200.52,
+    "end": 202.24,
     "en": "You know, One Piece is one of my favorites.",
     "zh": "你知道，海賊王是我的最愛之一。"
   },
   {
     "id": "seg-69",
-    "start": 202.05,
-    "end": 204.64,
+    "start": 202.24,
+    "end": 205.04,
     "en": "What I love about anime, um for me it's just the story.",
     "zh": "我喜歡動漫的地方，對我來說就是故事。"
   },
   {
     "id": "seg-70",
-    "start": 204.64,
-    "end": 206.64,
+    "start": 205.04,
+    "end": 206.72,
     "en": "One Piece, for example, is a longer anime.",
     "zh": "例如，《海賊王》是一部較長的動漫。"
   },
   {
     "id": "seg-71",
-    "start": 206.64,
-    "end": 213.25,
+    "start": 206.72,
+    "end": 211.72,
     "en": "I like just following along with, >> >> you know, different characters and seeing how they develop over time and get stronger.",
     "zh": "我喜歡跟隨，>>>>你知道，不同的角色，看看他們如何隨著時間的推移而發展並變得更強。"
   },
   {
     "id": "seg-72",
-    "start": 213.25,
-    "end": 214.56,
+    "start": 211.72,
+    "end": 213.26,
     "en": "It's pretty cool to me.",
     "zh": "這對我來說很酷。"
   },
   {
     "id": "seg-73",
     "start": 216.76,
-    "end": 220.29,
+    "end": 219.96,
     "en": "All right. Another essential, you know, for me it's actually two in one.",
     "zh": "好的。你知道，另一個重要的東西對我來說其實是二合一的。"
   },
   {
     "id": "seg-74",
-    "start": 220.29,
-    "end": 221.79,
+    "start": 219.96,
+    "end": 221.56,
     "en": "I've got the duffel bag first.",
     "zh": "我先拿到行李袋了。"
   },
   {
     "id": "seg-75",
-    "start": 221.79,
-    "end": 226.05,
+    "start": 221.56,
+    "end": 226.4,
     "en": "This actually, you know, one of New Balance's new duffel bags just got released in a new collection.",
     "zh": "實際上，你知道，New Balance 的一款新行李袋剛剛在新系列中發布。"
   },
   {
     "id": "seg-76",
-    "start": 226.05,
-    "end": 227.84,
+    "start": 226.4,
+    "end": 228.24,
     "en": "The duffel bag is obviously essential.",
     "zh": "行李袋顯然是必備的。"
   },
   {
     "id": "seg-77",
-    "start": 227.84,
-    "end": 232.43,
+    "start": 228.24,
+    "end": 232.56,
     "en": "You know, I put all my on and off court, you know, things in here that I need.",
     "zh": "你知道，我把場內場外所有我需要的東西都放在這裡。"
   },
   {
     "id": "seg-78",
-    "start": 232.43,
-    "end": 238.7,
+    "start": 232.56,
+    "end": 237.76,
     "en": "Really well-rounded and, you know, versatile and essential for me um when I'm traveling all the time.",
     "zh": "真的很全面，而且，你知道，當我一直在旅行時，它是多才多藝且必不可少的。"
   },
   {
     "id": "seg-79",
-    "start": 238.7,
-    "end": 240.39,
+    "start": 237.76,
+    "end": 239.46,
     "en": "Lead us to the next thing.",
     "zh": "帶領我們進行下一步。"
   },
@@ -562,27 +562,27 @@
   {
     "id": "seg-81",
     "start": 248.44,
-    "end": 249.95,
+    "end": 250.32,
     "en": "Off-court lifestyle shoes here.",
     "zh": "場外生活方式鞋在這裡。"
   },
   {
     "id": "seg-82",
-    "start": 249.95,
-    "end": 252.3,
+    "start": 250.32,
+    "end": 252.72,
     "en": "This campaign in general is really special to me.",
     "zh": "總的來說，這次活動對我來說真的很特別。"
   },
   {
     "id": "seg-83",
-    "start": 252.3,
-    "end": 256.64,
+    "start": 252.72,
+    "end": 257.0,
     "en": "I take a lot of pride in, you know, where I'm from, you know, growing up, being born and raised in Maine.",
     "zh": "我對我來自哪裡、在緬因州長大、出生長大感到非常自豪。"
   },
   {
     "id": "seg-84",
-    "start": 256.64,
+    "start": 257.0,
     "end": 263.36,
     "en": "And New Balance obviously having that connection, you know, to my home state and you know, having stores and locations in Maine.",
     "zh": "New Balance 顯然與我的家鄉有這種聯繫，並且在緬因州擁有商店和地點。"
@@ -590,13 +590,13 @@
   {
     "id": "seg-85",
     "start": 263.36,
-    "end": 272.03,
+    "end": 271.92,
     "en": "Uh Scott Hogan, you know, I've told this story a couple times, but you know, my mom used to go and do her back-to-school shopping at a a pop-up tent sale that New Balance would do in Maine.",
     "zh": "呃，史考特霍根，你知道，這個故事我已經講過幾次了，但你知道，我媽媽過去常去新百倫在緬因州舉辦的快閃帳篷促銷活動中進行返校購物。"
   },
   {
     "id": "seg-86",
-    "start": 272.03,
+    "start": 271.92,
     "end": 277.4,
     "en": "So, it's it's really cool, you know, the made in USA and and just having that pride and representing the country.",
     "zh": "所以，它真的很酷，你知道，美國製造，並且擁有那種自豪感並代表國家。"
@@ -611,27 +611,27 @@
   {
     "id": "seg-88",
     "start": 281.68,
-    "end": 283.66,
+    "end": 284.08,
     "en": "Got the Hesi Low, you know, V2s.",
     "zh": "得到了Hesi Low，你知道的，V2。"
   },
   {
     "id": "seg-89",
-    "start": 283.66,
-    "end": 285.4,
+    "start": 284.08,
+    "end": 285.72,
     "en": "You know, my shoe of choice.",
     "zh": "你知道，我選擇的鞋子。"
   },
   {
     "id": "seg-90",
-    "start": 285.4,
-    "end": 287.68,
+    "start": 285.72,
+    "end": 287.76,
     "en": "What I've started my NBA career with.",
     "zh": "我的 NBA 職業生涯是從什麼開始的。"
   },
   {
     "id": "seg-91",
-    "start": 287.68,
+    "start": 287.76,
     "end": 290.48,
     "en": "Um worn these shoes in every single game so far.",
     "zh": "到目前為止，我在每場比賽中都穿著這雙鞋。"
@@ -639,13 +639,13 @@
   {
     "id": "seg-92",
     "start": 290.48,
-    "end": 291.43,
+    "end": 291.72,
     "en": "In different colorways.",
     "zh": "不同的配色。"
   },
   {
     "id": "seg-93",
-    "start": 291.43,
+    "start": 291.72,
     "end": 293.56,
     "en": "Um you know, I'm rocking with the green pretty heavy.",
     "zh": "嗯，你知道，我的果嶺很重。"
@@ -653,48 +653,48 @@
   {
     "id": "seg-94",
     "start": 293.56,
-    "end": 294.99,
+    "end": 295.12,
     "en": "I've won these in a bunch of games.",
     "zh": "我在很多場比賽中都贏過這些。"
   },
   {
     "id": "seg-95",
-    "start": 294.99,
-    "end": 295.9,
+    "start": 295.12,
+    "end": 296.0,
     "en": "I really well in them.",
     "zh": "我真的很擅長他們。"
   },
   {
     "id": "seg-96",
-    "start": 295.9,
-    "end": 297.72,
+    "start": 296.0,
+    "end": 297.88,
     "en": "Had some pretty big games in the green shoes.",
     "zh": "穿著綠鞋參加了一些相當重要的比賽。"
   },
   {
     "id": "seg-97",
-    "start": 297.72,
-    "end": 303.19,
+    "start": 297.88,
+    "end": 303.8,
     "en": "I think it's just a vibrant, loud color that, you know, kind of speaks volumes and sticks out on the court.",
     "zh": "我認為這是一種充滿活力、響亮的顏色，你知道，它在球場上很有說服力並引人注目。"
   },
   {
     "id": "seg-98",
-    "start": 303.19,
-    "end": 307.12,
+    "start": 303.8,
+    "end": 305.74,
     "en": "These are definitely an essential for sure.",
     "zh": "這些絕對是必不可少的。"
   },
   {
     "id": "seg-99",
     "start": 308.56,
-    "end": 313.43,
+    "end": 313.08,
     "en": "Next, the Meta Band Meta sunglasses. So, yeah.",
     "zh": "接下來是 Meta Band Meta 太陽眼鏡。所以，是的。"
   },
   {
     "id": "seg-100",
-    "start": 313.43,
+    "start": 313.08,
     "end": 316.96,
     "en": "This is the Oakley Metas. Pretty cool.",
     "zh": "這是奧克利 Metas。很酷。"
@@ -702,223 +702,223 @@
   {
     "id": "seg-101",
     "start": 316.96,
-    "end": 318.74,
+    "end": 318.52,
     "en": "Obviously, I'm from, you know, Maine.",
     "zh": "顯然，我來自緬因州。"
   },
   {
     "id": "seg-102",
-    "start": 318.74,
-    "end": 320.25,
+    "start": 318.52,
+    "end": 320.16,
     "en": "I like to be in outdoors a lot.",
     "zh": "我非常喜歡在戶外活動。"
   },
   {
     "id": "seg-103",
-    "start": 320.25,
-    "end": 324.84,
+    "start": 320.16,
+    "end": 324.32,
     "en": "In the summer, I'm on the lake all the time, you know, out on the boat with, you know, my family.",
     "zh": "夏天，我總是在湖上，你知道，和我的家人一起在船上。"
   },
   {
     "id": "seg-104",
-    "start": 324.84,
-    "end": 327.14,
+    "start": 324.32,
+    "end": 327.28,
     "en": "So, staying cozy and comfy out there in the sun.",
     "zh": "所以，在陽光下保持舒適和舒適。"
   },
   {
     "id": "seg-105",
-    "start": 327.14,
-    "end": 330.3,
+    "start": 327.28,
+    "end": 331.0,
     "en": "Is there some like activity you want to do with these? Maybe golfing.",
     "zh": "您想用這些進行類似的活動嗎？也許打高爾夫球。"
   },
   {
     "id": "seg-106",
-    "start": 330.3,
-    "end": 331.52,
+    "start": 331.0,
+    "end": 331.92,
     "en": "I think that would be fun.",
     "zh": "我想那會很有趣。"
   },
   {
     "id": "seg-107",
-    "start": 331.52,
-    "end": 337.98,
+    "start": 331.92,
+    "end": 338.08,
     "en": "You know, next time I go golfing, bring them out and kind of record my swing and kind of see what it looks like from that POV.",
     "zh": "你知道，下次我去打高爾夫球時，把它們拿出來記錄我的揮桿動作，然後從 POV 中看看它是什麼樣子。"
   },
   {
     "id": "seg-108",
-    "start": 337.98,
-    "end": 341.52,
+    "start": 338.08,
+    "end": 341.84,
     "en": ">> >> And I try and mess with my teammates, record them without them knowing, stuff like that.",
     "zh": ">> >> 我嘗試擾亂我的隊友，在他們不知情的情況下記錄他們，諸如此類。"
   },
   {
     "id": "seg-109",
-    "start": 341.52,
-    "end": 344.23,
+    "start": 341.84,
+    "end": 343.72,
     "en": "I say it's probably some of the more fun things that I've done.",
     "zh": "我說這可能是我做過的一些更有趣的事情。"
   },
   {
     "id": "seg-110",
-    "start": 344.23,
-    "end": 356.43,
+    "start": 343.72,
+    "end": 355.24,
     "en": "We had a team group chat, you know, last year specifically at Duke, where, you know, we would send a lot of crazy videos of one of my teammates come on, Mark Williams hiding in the dark and then scaring people throughout the entire year.",
     "zh": "我們進行了一次團隊群聊，你知道，去年特別是在杜克大學，在那裡，你知道，我們會發送很多瘋狂的視頻，其中我的一個隊友上場，馬克·威廉姆斯躲在黑暗中，然後一整年都在嚇唬人們。"
   },
   {
     "id": "seg-111",
-    "start": 356.43,
-    "end": 358.96,
+    "start": 355.24,
+    "end": 357.3,
     "en": "I think he even got Coach at one point.",
     "zh": "我認為他甚至一度成為了教練。"
   },
   {
     "id": "seg-112",
     "start": 359.08,
-    "end": 361.06,
+    "end": 362.24,
     "en": "Next essential, I got my chain.",
     "zh": "接下來重要的是，我得到了我的鏈條。"
   },
   {
     "id": "seg-113",
-    "start": 361.06,
-    "end": 364.08,
+    "start": 362.24,
+    "end": 364.76,
     "en": ">> >> 32 chance the first chain that I ever got.",
     "zh": ">> >> 32 有機會得到我得到的第一條鍊子。"
   },
   {
     "id": "seg-114",
-    "start": 364.08,
-    "end": 365.81,
+    "start": 364.76,
+    "end": 366.04,
     "en": "You know, that's my number.",
     "zh": "你知道，那是我的號碼。"
   },
   {
     "id": "seg-115",
-    "start": 365.81,
-    "end": 367.18,
+    "start": 366.04,
+    "end": 367.68,
     "en": "It's the number my mom wore.",
     "zh": "這是我媽媽穿的號碼。"
   },
   {
     "id": "seg-116",
-    "start": 367.18,
-    "end": 369.11,
+    "start": 367.68,
+    "end": 369.56,
     "en": "And that's really the reason why I wear it.",
     "zh": "這就是我戴它的真正原因。"
   },
   {
     "id": "seg-117",
-    "start": 369.11,
-    "end": 370.47,
+    "start": 369.56,
+    "end": 370.84,
     "en": "So, it's pretty special to me.",
     "zh": "所以，這對我來說很特別。"
   },
   {
     "id": "seg-118",
-    "start": 370.47,
-    "end": 373.29,
+    "start": 370.84,
+    "end": 373.56,
     "en": "You know, I got it last year during the season at Duke.",
     "zh": "你知道，我去年在杜克大學的賽季中得到了它。"
   },
   {
     "id": "seg-119",
-    "start": 373.29,
-    "end": 374.59,
+    "start": 373.56,
+    "end": 374.88,
     "en": ">> >> And it was a gift.",
     "zh": ">> >> 這是一份禮物。"
   },
   {
     "id": "seg-120",
-    "start": 374.59,
-    "end": 376.77,
+    "start": 374.88,
+    "end": 377.04,
     "en": "How do you feel about jewelry in general?",
     "zh": "您對珠寶整體感覺如何？"
   },
   {
     "id": "seg-121",
-    "start": 376.77,
-    "end": 380,
+    "start": 377.04,
+    "end": 380.0,
     "en": "I don't think I'll get into it as much as a lot of people.",
     "zh": "我不認為我會像很多人那樣深入其中。"
   },
   {
     "id": "seg-122",
-    "start": 380,
-    "end": 383.59,
+    "start": 380.0,
+    "end": 383.8,
     "en": "Obviously, it's another way that, you know, guys can express themselves and all that sort of stuff.",
     "zh": "顯然，這是人們表達自己和諸如此類的事情的另一種方式。"
   },
   {
     "id": "seg-123",
-    "start": 383.59,
-    "end": 387.11,
+    "start": 383.8,
+    "end": 387.32,
     "en": "So, I think it's pretty cool, but, you know, I I don't think I'll get too huge into it.",
     "zh": "所以，我認為這很酷，但是，你知道，我認為我不會太投入。"
   },
   {
     "id": "seg-124",
-    "start": 387.11,
-    "end": 388.14,
+    "start": 387.32,
+    "end": 388.4,
     "en": "Maybe a couple new ones.",
     "zh": "也許有幾個新的。"
   },
   {
     "id": "seg-125",
-    "start": 388.14,
-    "end": 389.57,
+    "start": 388.4,
+    "end": 389.64,
     "en": "Maybe a new one at some point.",
     "zh": "也許在某個時候會出現新的。"
   },
   {
     "id": "seg-126",
-    "start": 389.57,
-    "end": 393.92,
+    "start": 389.64,
+    "end": 392.38,
     "en": "A nice silver chain, I think, you know, is definitely an essential.",
     "zh": "我想，一條漂亮的銀鍊絕對是不可或缺的。"
   },
   {
     "id": "seg-127",
     "start": 397.08,
-    "end": 398.65,
+    "end": 399.2,
     "en": "Next, a Gatorade bottle.",
     "zh": "接下來是一瓶佳得樂。"
   },
   {
     "id": "seg-128",
-    "start": 398.65,
-    "end": 402.67,
+    "start": 399.2,
+    "end": 402.76,
     "en": "This is my custom one that, you know, I made around draft time.",
     "zh": "這是我客製化的，你知道，是我在選秀時製作的。"
   },
   {
     "id": "seg-129",
-    "start": 402.67,
-    "end": 404.13,
+    "start": 402.76,
+    "end": 403.8,
     "en": "So, it's pretty cool.",
     "zh": "所以，這很酷。"
   },
   {
     "id": "seg-130",
-    "start": 404.13,
-    "end": 406.68,
+    "start": 403.8,
+    "end": 405.92,
     "en": "Got a bunch of family things on here.",
     "zh": "這裡有一堆家庭用品。"
   },
   {
     "id": "seg-131",
-    "start": 406.68,
-    "end": 413.1,
+    "start": 405.92,
+    "end": 415.36,
     "en": "Family's initials, state of Maine, whatever it takes to win, and my autograph. Dallas.",
     "zh": "家人姓名縮寫、緬因州、獲勝所需的一切，以及我的親筆簽名。達拉斯。"
   },
   {
     "id": "seg-132",
-    "start": 413.1,
+    "start": 415.36,
     "end": 417.6,
     "en": ">> >> Gatorade in general is essential to me.",
     "zh": ">> >> 佳得樂總的來說對我來說是必備的。"
@@ -933,76 +933,76 @@
   {
     "id": "seg-134",
     "start": 422.92,
-    "end": 426.67,
+    "end": 426.24,
     "en": "Playing basketball, not playing basketball, eating dinner.",
     "zh": "打籃球，不打籃球，吃晚餐。"
   },
   {
     "id": "seg-135",
-    "start": 426.67,
-    "end": 431.03,
+    "start": 426.24,
+    "end": 431.24,
     "en": "My favorite flavor is green apple, and then I like Riptide Rush a lot, too.",
     "zh": "我最喜歡的口味是青蘋果，然後我也很喜歡Riptide Rush。"
   },
   {
     "id": "seg-136",
-    "start": 431.03,
-    "end": 433.92,
+    "start": 431.24,
+    "end": 434.2,
     "en": "So, those are the two that, you know, are most hydrating for me.",
     "zh": "所以，你知道，這兩個對我來說是最補水的。"
   },
   {
     "id": "seg-137",
-    "start": 433.92,
-    "end": 437.49,
+    "start": 434.2,
+    "end": 435.94,
     "en": "Yeah, Gatorade is definitely an essential.",
     "zh": "是的，佳得樂絕對是必備品。"
   },
   {
     "id": "seg-138",
-    "start": 437.49,
-    "end": 439.38,
+    "start": 440.36,
+    "end": 441.04,
     "en": ">> >> All right.",
     "zh": ">> >> 好的。"
   },
   {
     "id": "seg-139",
-    "start": 439.38,
-    "end": 445.42,
+    "start": 441.04,
+    "end": 445.48,
     "en": "Another essential, toiletry kit, toiletry bag, whatever you want to call it, dopp kit, whatever.",
     "zh": "另一個必需品，盥洗用品套裝，盥洗包，無論你怎麼稱呼它，dopp kit，等等。"
   },
   {
     "id": "seg-140",
-    "start": 445.42,
-    "end": 446.49,
+    "start": 445.48,
+    "end": 446.8,
     "en": "Definitely an essential.",
     "zh": "絕對是必備品。"
   },
   {
     "id": "seg-141",
-    "start": 446.49,
-    "end": 448.57,
+    "start": 446.8,
+    "end": 448.76,
     "en": "Obviously, in the league, we travel a ton.",
     "zh": "顯然，在聯盟中，我們經常出差。"
   },
   {
     "id": "seg-142",
-    "start": 448.57,
-    "end": 451.37,
+    "start": 448.76,
+    "end": 451.28,
     "en": "Have your stuff to stay fresh and uh stay clean.",
     "zh": "讓你的東西保持新鮮並保持清潔。"
   },
   {
     "id": "seg-143",
-    "start": 451.37,
-    "end": 458.49,
+    "start": 451.28,
+    "end": 457.56,
     "en": "I would have, you know, my toothbrush, soaps, travel shampoos, shaving, you know, uh what do you call it?",
     "zh": "我會有，你知道，我的牙刷、肥皂、旅行洗髮精、刮鬍刀，你知道，呃你怎麼稱呼它？"
   },
   {
     "id": "seg-144",
-    "start": 458.49,
+    "start": 457.56,
     "end": 461.04,
     "en": "Shaving tools, shaving utensils.",
     "zh": "刮鬍工具，刮鬍用具。"
@@ -1010,20 +1010,20 @@
   {
     "id": "seg-145",
     "start": 461.04,
-    "end": 467.07,
+    "end": 467.92,
     "en": "Also got some deodorants and this is some body wash or something inside. Old Spice.",
     "zh": "還有一些除臭劑，這是一些沐浴露或裡面的東西。老香料。"
   },
   {
     "id": "seg-146",
-    "start": 467.07,
-    "end": 470.1,
+    "start": 467.92,
+    "end": 469.92,
     "en": "I've been rocking with Old Spice for the longest time.",
     "zh": "我和 Old Spice 一起搖滾已經很久了。"
   },
   {
     "id": "seg-147",
-    "start": 470.1,
+    "start": 469.92,
     "end": 473.52,
     "en": "I would say Fiji from Old Spice is probably my favorite scent from them.",
     "zh": "我想說的是 Old Spice 的 Fiji 香味可能是我最喜歡的香味。"
@@ -1031,20 +1031,20 @@
   {
     "id": "seg-148",
     "start": 473.52,
-    "end": 476.72,
+    "end": 476.6,
     "en": "It's kind of tropical, um you know, warm.",
     "zh": "這是一種熱帶風情，嗯，你知道，溫暖。"
   },
   {
     "id": "seg-149",
-    "start": 476.72,
-    "end": 478.7,
+    "start": 476.6,
+    "end": 477.6,
     "en": "Reminds me of the summer.",
     "zh": "讓我想起了夏天。"
   },
   {
     "id": "seg-150",
-    "start": 478.7,
+    "start": 477.6,
     "end": 480.68,
     "en": "So, that's why I like it.",
     "zh": "所以，這就是我喜歡它的原因。"

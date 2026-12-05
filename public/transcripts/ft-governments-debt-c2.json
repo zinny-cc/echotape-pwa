@@ -1,22 +1,22 @@
 [
   {
     "id": "seg-1",
-    "start": 0.72,
-    "end": 5.84,
+    "start": 0.64,
+    "end": 5.76,
     "en": "When central banks raise interest rates, it’s big news The bank is judging...",
     "zh": "當央行提高利率時，這可是件大事。央行認為……"
   },
   {
     "id": "seg-2",
-    "start": 5.84,
-    "end": 8.92,
+    "start": 5.76,
+    "end": 8.96,
     "en": "...that the only way they can try to pull down inflation...",
     "zh": "他們唯一能做的……"
   },
   {
     "id": "seg-3",
-    "start": 8.92,
-    "end": 22.48,
+    "start": 8.96,
+    "end": 22.32,
     "en": "...is to carry on raising interest rates We’re going to see rising rates Rising interest rates that will make the cost of borrowing go up It can send ripples across the whole economy It can sink consumer confidence...",
     "zh": "……就是繼續升息我們將看到利率上升利率上升將導致借貸成本上升它可能會在整個經濟中產生連鎖反應它可能會削弱消費者信心...",
     "notes": [
@@ -31,35 +31,35 @@
   },
   {
     "id": "seg-4",
-    "start": 22.48,
-    "end": 37.04,
+    "start": 22.32,
+    "end": 36.08,
     "en": "...result in fewer jobs and lower wages, and cause stock prices to fall If they go too far too fast, it can tip economies into recession So why do central banks raise interest rates?",
     "zh": "……導致就業機會減少和薪資下降，並導致股價下跌如果跌幅太大太快，可能會使經濟陷入衰退那麼為什麼央行要升息呢？"
   },
   {
     "id": "seg-5",
-    "start": 46.2,
-    "end": 51.64,
+    "start": 36.08,
+    "end": 51.52,
     "en": "Let’s start with the basics If you borrow money, you’ll have to pay back a little extra...",
     "zh": "讓我們從基礎知識開始。如果你借錢，就得額外償還一些…"
   },
   {
     "id": "seg-6",
-    "start": 51.64,
-    "end": 56.48,
+    "start": 51.52,
+    "end": 56.8,
     "en": "...to make it worthwhile for the lender Well, I think we can make you this loan, you have a good reputation...",
     "zh": "才能讓貸款方覺得划算。嗯，我想我們可以給你這筆貸款，你信譽良好……"
   },
   {
     "id": "seg-7",
-    "start": 56.88,
-    "end": 64.52,
+    "start": 56.8,
+    "end": 64.4,
     "en": "...we know you’re reliable I’m glad you think so This is the interest rate So if you are taking out a loan...",
     "zh": "我們知道你很可靠。很高興你也這麼認為。這就是利率。所以，如果你要貸款……你肯定希望利率"
   },
   {
     "id": "seg-8",
-    "start": 64.52,
+    "start": 64.4,
     "end": 66.88,
     "en": "...you want the interest rate to be as low as possible...",
     "zh": "越低越好……"
@@ -67,56 +67,56 @@
   {
     "id": "seg-9",
     "start": 66.88,
-    "end": 72.32,
+    "end": 72.16,
     "en": "...so you don’t have to pay that much back On the flip side, if you want to save money...",
     "zh": "這樣你就不用還那麼多錢。另一方面，如果你想存錢…"
   },
   {
     "id": "seg-10",
-    "start": 72.32,
-    "end": 79.76,
+    "start": 72.16,
+    "end": 79.2,
     "en": "...then a high interest rate means you can earn more on your savings See it as a reward for leaving money in your account.",
     "zh": "……那麼高利率意味著您可以從儲蓄中賺取更多收益，將其視為將錢留在帳戶中的獎勵。"
   },
   {
     "id": "seg-11",
-    "start": 79.76,
-    "end": 94.88,
+    "start": 79.2,
+    "end": 95.06,
     "en": "But the size of your reward depends on the circumstances There’s no single interest rate in the economy You’ve got thousands of banks setting their own commercial rates That’s all influenced, though, by the interest rate that the central bank sets.",
     "zh": "但回報的大小取決於具體情況。經濟體中沒有單一的利率。數千家銀行設定自己的商業利率，但這一切都受到央行設定的利率的影響。"
   },
   {
     "id": "seg-12",
-    "start": 97.32,
-    "end": 102.84,
+    "start": 97.04,
+    "end": 102.8,
     "en": "A central bank is like a bank for banks Just like you and your savings account...",
     "zh": "中央銀行就像銀行的銀行。就像你和你的儲蓄帳戶一樣"
   },
   {
     "id": "seg-13",
-    "start": 102.84,
-    "end": 118.32,
+    "start": 102.8,
+    "end": 118.16,
     "en": "...banks also earn interest when they leave money with the central bank Commercial banks have these things called reserves So that’s a bit like their cash on hand Commercial banks lend those excess reserves to each other at an interest rate...",
     "zh": "……銀行將錢存入中央銀行時也會賺取利息商業銀行有這些稱為準備金的東西這有點像他們手頭的現金商業銀行以利率相互借出這些超額準備金..."
   },
   {
     "id": "seg-14",
-    "start": 118.32,
-    "end": 130.08,
+    "start": 118.16,
+    "end": 129.76,
     "en": "...and they also can deposit their excess reserves at the central bank And when they do that, they can earn an interest rate Ordinary people can’t access the interest rate on the excess reserves...",
     "zh": "……他們還可以將超額準備金存入央行當他們這樣做時，他們可以獲得利率普通人無法獲得超額準備金的利率..."
   },
   {
     "id": "seg-15",
-    "start": 130.08,
-    "end": 137.16,
+    "start": 129.76,
+    "end": 136.56,
     "en": "...but it still affects them And that’s the idea When central banks raise interest rates...",
     "zh": "但這仍然會影響到他們。這就是中央銀行提高利率的原理……"
   },
   {
     "id": "seg-16",
-    "start": 137.16,
-    "end": 151.4,
+    "start": 136.56,
+    "end": 151.36,
     "en": "...they’re trying to control inflation—how fast prices rise for everyone They were £1.29, now they’re £1.39, and that’s in the space of four weeks Central banks like the Fed or the Bank of England or the European Central Bank...",
     "zh": "....他們正試圖控制通貨膨脹 - 每個人的物價上漲速度有多快以前是 1.29 英鎊，現在是 1.39 英鎊，而這只是在四個星期的時間內美聯儲、英格蘭銀行或歐洲央行等中央銀行......",
     "notes": [
@@ -131,85 +131,85 @@
   },
   {
     "id": "seg-17",
-    "start": 151.4,
-    "end": 163.21,
+    "start": 151.36,
+    "end": 164.0,
     "en": "...are all trying to hit an inflation target of 2% Interest rates are a really powerful tool that they have to do that If inflation is seen as too high, that’s.",
     "zh": "……都在努力實現 2% 的通膨目標利率是一個非常強大的工具，他們必須這樣做如果通膨被認為太高，那就是。"
   },
   {
     "id": "seg-18",
-    "start": 163.21,
-    "end": 176.12,
+    "start": 164.0,
+    "end": 176.0,
     "en": "When banks raise interest rates The change spreads through the financial system and slows down the rate of inflation Here’s how A rise in interest rates from a central bank...",
     "zh": "當銀行提高利率時這種變化會在整個金融體系中傳播並減緩通貨膨脹率以下是中央銀行提高利率的方式..."
   },
   {
     "id": "seg-19",
-    "start": 176.12,
-    "end": 189.24,
+    "start": 176.0,
+    "end": 189.12,
     "en": "...means that a commercial bank will earn more on their reserves They might make more from keeping their money in a central bank than lending it out So if they do lend it out, they’ll raise their interest rates...",
     "zh": "....意味著商業銀行將從其準備金中獲得更多收益他們將錢存放在中央銀行可能會比貸出更多因此，如果他們確實貸出資金，他們會提高利率..."
   },
   {
     "id": "seg-20",
-    "start": 189.24,
-    "end": 200.52,
+    "start": 189.12,
+    "end": 200.48,
     "en": "...to make it worth their while How that affects consumers depends on the economy Take mortgages In places like Finland or Australia...",
     "zh": "....讓其物有所值這對消費者的影響取決於經濟在芬蘭或澳洲等地採取抵押貸款..."
   },
   {
     "id": "seg-21",
-    "start": 200.52,
-    "end": 209.4,
+    "start": 200.48,
+    "end": 209.36,
     "en": "...lots of people have mortgages with variable interest rates If you’ve got a variable-rate mortgage, where the interest rate that you pay...",
     "zh": "....很多人都有可變利率抵押貸款如果您有可變利率抵押貸款，您支付的利率..."
   },
   {
     "id": "seg-22",
-    "start": 209.4,
-    "end": 212.24,
+    "start": 209.36,
+    "end": 212.08,
     "en": "...is linked to the central bank’s interest rate...",
     "zh": "與央行利率掛鉤"
   },
   {
     "id": "seg-23",
-    "start": 212.24,
-    "end": 216.48,
+    "start": 212.08,
+    "end": 216.24,
     "en": "...then higher interest rates mean that, essentially, immediately...",
     "zh": "…那麼更高的利率意味著，基本上，"
   },
   {
     "id": "seg-24",
-    "start": 216.48,
-    "end": 224.96,
+    "start": 216.24,
+    "end": 224.56,
     "en": "...the higher rate will translate into less cash to spend on other things Less spare cash means households will spend less.",
     "zh": "……更高的利率將意味著更少的現金花在其他事情上更少的閒置現金意味著家庭將減少支出。"
   },
   {
     "id": "seg-25",
-    "start": 224.96,
-    "end": 234.68,
+    "start": 224.56,
+    "end": 234.56,
     "en": "And less spending means businesses will be warier of raising prices This should lower inflation In other countries, like America or Canada...",
     "zh": "支出減少意味著企業將更加謹慎地提高價格，這應該會降低美國或加拿大等其他國家的通貨膨脹..."
   },
   {
     "id": "seg-26",
-    "start": 234.68,
-    "end": 240.64,
+    "start": 234.56,
+    "end": 240.56,
     "en": "...a bigger share of mortgages are set at fixed rates People with fixed rates are protected...",
     "zh": "…更大比例的抵押貸款採用固定利率。擁有固定利率的人可以"
   },
   {
     "id": "seg-27",
-    "start": 240.64,
-    "end": 243.56,
+    "start": 240.56,
+    "end": 244.4,
     "en": "...against the direct effects of an interest rate rise...",
     "zh": "免受利率上升的直接影響……"
   },
   {
     "id": "seg-28",
-    "start": 244.56,
-    "end": 263.36,
+    "start": 244.4,
+    "end": 263.2,
     "en": "...but will still feel an indirect impact Higher interest rates mean that mortgages will become more expensive If that is affecting all new buyers, then house prices will begin to fall And that will make everyone who owns a home feel poorer...",
     "zh": "……但仍會受到間接影響較高的利率意味著抵押貸款將變得更加昂貴如果這影響到所有新買家，那麼房價將開始下跌這將使每個擁有房屋的人感到更窮...",
     "notes": [
@@ -224,57 +224,57 @@
   },
   {
     "id": "seg-29",
-    "start": 263.36,
-    "end": 275.36,
+    "start": 263.2,
+    "end": 275.28,
     "en": "...and therefore they might spend less Lower spending will translate into lower inflation And it’s not just consumers who will tighten the purse strings When interest rates rise...",
     "zh": "……因此他們可能會減少支出較低的支出將轉化為較低的通貨膨脹當利率上升時，不僅僅是消費者會收緊錢包......"
   },
   {
     "id": "seg-30",
-    "start": 275.36,
-    "end": 293.48,
+    "start": 275.28,
+    "end": 293.28,
     "en": "...then businesses will find it more expensive to borrow and invest That generally means less economic activity It might mean fewer jobs are created Fewer jobs and lower wages could mean less money for households...",
     "zh": "……那麼企業會發現借貸和投資成本更高這通常意味著經濟活動減少這可能意味著創造的就業機會減少就業機會減少和工資降低可能意味著家庭收入減少..."
   },
   {
     "id": "seg-31",
-    "start": 293.48,
-    "end": 302.04,
+    "start": 293.28,
+    "end": 301.84,
     "en": "...and consumer confidence might suffer Which also means less spending People are grappling with a decline in real wages...",
     "zh": "……消費者信心可能會受到影響這也意味著支出減少人們正在努力應對實際工資的下降..."
   },
   {
     "id": "seg-32",
-    "start": 302.04,
-    "end": 308.12,
+    "start": 301.84,
+    "end": 308.0,
     "en": "...meaning their money buys less When interest rates rise, that will tend to slow down spending, investment...",
     "zh": "意味著他們的錢購買力下降。利率上升往往會減緩支出和投資"
   },
   {
     "id": "seg-33",
-    "start": 308.12,
-    "end": 317.16,
+    "start": 308.0,
+    "end": 317.04,
     "en": "...and generally depress economic activity Overall that will make businesses more reluctant to raise their prices...",
     "zh": "...並且普遍抑制經濟活動總體而言，這將使企業更不願意提高價格..."
   },
   {
     "id": "seg-34",
-    "start": 317.16,
-    "end": 321.72,
+    "start": 317.04,
+    "end": 322.0,
     "en": "...and that will tend to pull back inflation It sounds straightforward, right?",
     "zh": "抑制通貨膨脹。聽起來很簡單，對吧？"
   },
   {
     "id": "seg-35",
-    "start": 322.08,
-    "end": 330.36,
+    "start": 322.0,
+    "end": 330.32,
     "en": "But the trick is judging how far to go In 1981, the Federal Reserve, America’s central bank...",
     "zh": "但關鍵在於判斷升息的力度。 1981年，美國中央銀行聯準會"
   },
   {
     "id": "seg-36",
-    "start": 330.36,
-    "end": 350.36,
+    "start": 330.32,
+    "end": 350.32,
     "en": "...allowed interest rates to rise to a whopping 19% The move curbed inflation, but it led to widespread economic pain I regret to say that we’re in the worst economic mess since the Great Depression It is very difficult to get inflation under control...",
     "zh": "……允許利率高達19% 此舉抑制了通貨膨脹，但它導致了廣泛的經濟痛苦我遺憾地說，我們正處於大蕭條以來最嚴重的經濟混亂之中控制通貨膨脹非常困難...",
     "notes": [
@@ -289,36 +289,36 @@
   },
   {
     "id": "seg-37",
-    "start": 350.36,
-    "end": 360.44,
+    "start": 350.32,
+    "end": 360.24,
     "en": "...without severely denting economic activity In America, it’s been over 70 years since they’ve managed to get inflation down...",
     "zh": "……沒有嚴重削弱經濟活動在美國，70多年來他們一直未能成功降低通貨膨脹..."
   },
   {
     "id": "seg-38",
-    "start": 360.44,
-    "end": 378.28,
+    "start": 360.24,
+    "end": 378.08,
     "en": "...from over 5% without causing a recession A little inflation is OK It keeps the economy moving at a sensible speed But inflation staying high for too long is a problem Higher prices means employees will need higher wages...",
     "zh": "....超過 5%，不會導致經濟衰退一點通貨膨脹是可以的它可以使經濟以合理的速度發展，但通貨膨脹長期保持在高位是一個問題物價上漲意味著員工需要更高的工資..."
   },
   {
     "id": "seg-39",
-    "start": 378.28,
-    "end": 382.64,
+    "start": 378.08,
+    "end": 382.48,
     "en": "...pushing up costs for businesses That could drive up prices further...",
     "zh": "推高企業成本。這"
   },
   {
     "id": "seg-40",
-    "start": 382.64,
-    "end": 393.52,
+    "start": 382.48,
+    "end": 393.36,
     "en": "...potentially leading to an upward spiral of wages and prices Retail inflation in India has surged to 7.8% The combination of tepid economic activity and high inflation...",
     "zh": "……可能導致工資和物價螺旋式上升印度零售通膨率已飆升至 7.8% 經濟活動不溫不火與高通膨相結合..."
   },
   {
     "id": "seg-41",
-    "start": 393.52,
-    "end": 404.76,
+    "start": 393.36,
+    "end": 404.64,
     "en": "...poses serious challenges for the Indian economy going forward Central bankers are really concerned about setting expectations of inflation The idea is that, if it can show that it is credible...",
     "zh": "……對印度經濟的未來構成嚴峻挑戰央行行長們真正關心的是通膨預期的設定這個想法是，如果它能夠證明它是可信的...",
     "notes": [
@@ -333,35 +333,35 @@
   },
   {
     "id": "seg-42",
-    "start": 404.76,
-    "end": 409,
+    "start": 404.64,
+    "end": 408.96,
     "en": "...that it will always act to get inflation back down to 2%...",
     "zh": "通膨預期。他們的想法是，如果通膨能夠持續走低，那麼…它可信…"
   },
   {
     "id": "seg-43",
-    "start": 409,
-    "end": 413.36,
+    "start": 408.96,
+    "end": 413.2,
     "en": "...then maybe it won’t have to raise interest rates...",
     "zh": "它會一直努力將通膨率降回"
   },
   {
     "id": "seg-44",
-    "start": 413.36,
-    "end": 426.32,
+    "start": 413.2,
+    "end": 426.16,
     "en": "...and then lower them in this kind of seesaw fashion Raising interest rates can slow an economy right down The trouble is, the brake pedal has a delay It can take as long as two years...",
     "zh": "....然後以這種蹺蹺板的方式降低它們提高利率可以使經濟放緩問題是，煞車踏板有延遲它可能需要長達兩年的時間..."
   },
   {
     "id": "seg-45",
-    "start": 426.32,
-    "end": 433.56,
+    "start": 426.16,
+    "end": 432.88,
     "en": "...to see the full results from interest rate changes Central banks know this So when they set interest rates...",
     "zh": "利率…然後又像蹺蹺板一樣上下浮動利率。提高利率會嚴重拖慢經濟成長。"
   },
   {
     "id": "seg-46",
-    "start": 433.56,
+    "start": 432.88,
     "end": 444.08,
     "en": "...they’re actually trying to read the road ahead But predicting the future isn’t easy The problem is it’s difficult for the central bank to work out...",
     "zh": "……他們實際上是在嘗試了解前方的道路，但預測未來並不容易，問題是央行很難弄清楚...",
@@ -378,34 +378,34 @@
   {
     "id": "seg-47",
     "start": 444.08,
-    "end": 449.8,
+    "end": 450.16,
     "en": "...whether the inflation will fall back on its own And even when central banks do get it right...",
     "zh": "當他們設定利率時…實際上是在試圖預測未來的走勢。但預測未來並非易事。問題在於，央行很難判斷…通膨是否會自行回落。即使央行預測正確"
   },
   {
     "id": "seg-48",
-    "start": 450.32,
-    "end": 457.36,
+    "start": 450.16,
+    "end": 457.28,
     "en": "...they might still cause a crash It may be a blunt instrument, but raising interest rates...",
     "zh": "…他們仍然可能導致經濟崩潰。"
   },
   {
     "id": "seg-49",
-    "start": 457.36,
-    "end": 473.08,
+    "start": 457.28,
+    "end": 473.04,
     "en": "...is still central banks’ main tool for taming inflation Central bankers would say that, yes, raising interest rates can be painful Slowing down the economy is not fun But it’s worth it It’s worth it to get low and steady inflation...",
     "zh": "……仍然是央行抑制通膨的主要工具央行行長會說，是的，加息可能會很痛苦經濟放緩並不好玩，但這是值得的為了實現低而穩定的通脹，這是值得的..."
   },
   {
     "id": "seg-50",
-    "start": 473.08,
-    "end": 475.76,
+    "start": 473.04,
+    "end": 476.18,
     "en": "...so that in the long run, you don’t have to think about it.",
     "zh": "……這樣從長遠來看，你就不必考慮這個問題了。"
   },
   {
     "id": "seg-51",
-    "start": 478.48,
+    "start": 478.16,
     "end": 484.6,
     "en": "Thank you for watching To read more of our coverage on interest rates, click the link And don’t forget to subscribe.",
     "zh": "感謝您收看要閱讀我們有關利率的更多報道，請單擊鏈接，並且不要忘記訂閱。"

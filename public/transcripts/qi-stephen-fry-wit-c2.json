@@ -2,49 +2,49 @@
   {
     "id": "seg-1",
     "start": 0.32,
-    "end": 4.58,
+    "end": 5.88,
     "en": "They say of the AC Acropolis where, where the P is.",
     "zh": "他們說AC衛城在哪裡，P在哪裡。"
   },
   {
     "id": "seg-2",
-    "start": 4.58,
-    "end": 8.03,
+    "start": 5.88,
+    "end": 8.36,
     "en": "They say of the Acropolis where the is.",
     "zh": "他們說的是雅典衛城。"
   },
   {
     "id": "seg-3",
-    "start": 8.03,
-    "end": 13.02,
+    "start": 8.36,
+    "end": 11.32,
     "en": "They say the Acropolis where the P is.",
     "zh": "他們說P所在的地方是雅典衛城。"
   },
   {
     "id": "seg-4",
-    "start": 13.02,
-    "end": 18.86,
+    "start": 11.32,
+    "end": 19.44,
     "en": "That they all be too.",
     "zh": "他們都是如此。"
   },
   {
     "id": "seg-5",
-    "start": 18.86,
-    "end": 23.49,
+    "start": 19.44,
+    "end": 24.0,
     "en": "It turns out they didn't say anything at all.",
     "zh": "事實證明他們根本什麼也沒說。"
   },
   {
     "id": "seg-6",
-    "start": 23.49,
-    "end": 31.7,
+    "start": 24.0,
+    "end": 30.14,
     "en": "Sa, the Acropolis is where the Pathon is. Everybody!",
     "zh": "Sa，衛城就是Pathon所在的地方。大家！"
   },
   {
     "id": "seg-7",
     "start": 45.2,
-    "end": 57.42,
+    "end": 57.8,
     "en": "Everyone, Sten, this better be good.",
     "zh": "每個人，Sten，這最好是好的。",
     "notes": [
@@ -59,78 +59,78 @@
   },
   {
     "id": "seg-8",
-    "start": 57.42,
-    "end": 63.67,
+    "start": 57.8,
+    "end": 63.04,
     "en": "Moving on, Jo, the trigli is a remnant of the stone.",
     "zh": "喬，繼續前進，trigli 是石頭的殘餘物。"
   },
   {
     "id": "seg-9",
-    "start": 63.67,
-    "end": 67.12,
+    "start": 63.04,
+    "end": 66.04,
     "en": "Uh, sorry, I just got a question.",
     "zh": "呃，抱歉，我只是有一個問題。"
   },
   {
     "id": "seg-10",
-    "start": 67.12,
-    "end": 71.33,
+    "start": 66.04,
+    "end": 71.96,
     "en": "What do they say, theol, we, the path on?",
     "zh": "他們怎麼說，理論，我們，前進的道路？"
   },
   {
     "id": "seg-11",
-    "start": 71.33,
-    "end": 73.54,
+    "start": 71.96,
+    "end": 75.24,
     "en": "They say, they say.",
     "zh": "他們說，他們說。"
   },
   {
     "id": "seg-12",
-    "start": 73.54,
-    "end": 75.64,
+    "start": 75.24,
+    "end": 75.92,
     "en": "What do they say?",
     "zh": "他們怎麼說？"
   },
   {
     "id": "seg-13",
-    "start": 75.64,
-    "end": 77.66,
+    "start": 75.92,
+    "end": 78.36,
     "en": "What are they say?",
     "zh": "他們說什麼？"
   },
   {
     "id": "seg-14",
-    "start": 77.66,
-    "end": 84.51,
+    "start": 78.36,
+    "end": 82.54,
     "en": "He's going to say, he's going to say, he's going to, he's going to, he's to, he's going to.",
     "zh": "他會說，他會說，他會，他會，他會，他會。"
   },
   {
     "id": "seg-15",
-    "start": 84.51,
-    "end": 100.92,
+    "start": 84.8,
+    "end": 100.96,
     "en": "What do they share about their down?",
     "zh": "他們分享了哪些有關羽絨外套的資訊？"
   },
   {
     "id": "seg-16",
-    "start": 100.92,
-    "end": 106.51,
+    "start": 100.96,
+    "end": 106.92,
     "en": "It say, you got to tell us now.",
     "zh": "它說，你現在必須告訴我們。"
   },
   {
     "id": "seg-17",
-    "start": 106.51,
-    "end": 120.5,
+    "start": 106.92,
+    "end": 120.6,
     "en": "They say the Acropolis for, but there are no straight lines.",
     "zh": "他們說雅典衛城，但沒有直線。"
   },
   {
     "id": "seg-18",
-    "start": 120.5,
-    "end": 130.8,
+    "start": 120.6,
+    "end": 128.7,
     "en": "Damn, that hurt. Do they? Yeah.",
     "zh": "該死的，太痛了。他們有嗎？是的。"
   },

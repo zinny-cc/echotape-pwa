@@ -1,36 +1,36 @@
 [
   {
     "id": "seg-1",
-    "start": 0,
-    "end": 6.16,
+    "start": 0.0,
+    "end": 6.48,
     "en": "I've been trying to create the ultimate basics of music theory video that's around 10 minutes long.",
     "zh": "我一直在嘗試製作長度約為 10 分鐘的終極樂理基礎影片。"
   },
   {
     "id": "seg-2",
-    "start": 6.16,
-    "end": 8,
+    "start": 6.48,
+    "end": 8.24,
     "en": "I think I've done it with this.",
     "zh": "我想我已經做到了。"
   },
   {
     "id": "seg-3",
-    "start": 8,
-    "end": 11.39,
+    "start": 8.24,
+    "end": 11.68,
     "en": "It may take a few viewings for you to really understand this.",
     "zh": "您可能需要多次觀看才能真正理解這一點。"
   },
   {
     "id": "seg-4",
-    "start": 11.39,
-    "end": 14.49,
+    "start": 11.68,
+    "end": 14.8,
     "en": "Intervals are the building blocks of polyphonic music.",
     "zh": "音程是複音音樂的基石。"
   },
   {
     "id": "seg-5",
-    "start": 14.49,
-    "end": 24.21,
+    "start": 14.8,
+    "end": 25.44,
     "en": "Each of the 12 intervals used in Western music have vastly different sound characteristics and must be committed both orally and visually to memory.",
     "zh": "西方音樂中使用的 12 個音程中的每一個都有截然不同的聲音特徵，必須透過口頭和視覺來記憶。",
     "notes": [
@@ -45,64 +45,64 @@
   },
   {
     "id": "seg-6",
-    "start": 24.21,
-    "end": 26.61,
+    "start": 25.44,
+    "end": 27.04,
     "en": "There are two types of intervals.",
     "zh": "有兩種類型的間隔。"
   },
   {
     "id": "seg-7",
-    "start": 26.61,
-    "end": 34.34,
+    "start": 27.04,
+    "end": 34.72,
     "en": "The first is the melodic interval, so that means one note played after the other as in a melody.",
     "zh": "第一個是旋律音程，這意味著一個音符在另一個音符之後演奏，就像在旋律中一樣。"
   },
   {
     "id": "seg-8",
-    "start": 34.34,
-    "end": 38.17,
+    "start": 34.72,
+    "end": 38.56,
     "en": "So that would be a major third or the note C to E.",
     "zh": "所以這將是大三度或音符 C 到 E。"
   },
   {
     "id": "seg-9",
-    "start": 38.17,
-    "end": 40.34,
+    "start": 38.56,
+    "end": 39.84,
     "en": "That's a major third interval.",
     "zh": "這是一個主要的第三個間隔。"
   },
   {
     "id": "seg-10",
-    "start": 40.34,
-    "end": 44.84,
+    "start": 39.84,
+    "end": 44.48,
     "en": "If I play the note simultaneously, that's called a harmonic interval.",
     "zh": "如果我同時演奏該音符，則稱為和聲音程。"
   },
   {
     "id": "seg-11",
-    "start": 44.84,
-    "end": 48.38,
+    "start": 44.48,
+    "end": 48.56,
     "en": "Think of it as a harmony, so both sounding at the same time.",
     "zh": "將其視為和聲，因此兩者同時發聲。"
   },
   {
     "id": "seg-12",
-    "start": 48.38,
-    "end": 53.05,
+    "start": 48.56,
+    "end": 53.04,
     "en": "There are 12 intervals within the span of an octave, but many more interval names.",
     "zh": "一個八度音階內有 12 個音程，但音程名稱還有更多。"
   },
   {
     "id": "seg-13",
-    "start": 53.05,
-    "end": 54.07,
+    "start": 53.04,
+    "end": 54.16,
     "en": "I'll show you why.",
     "zh": "我會告訴你原因。"
   },
   {
     "id": "seg-14",
-    "start": 54.07,
-    "end": 69.11,
+    "start": 54.16,
+    "end": 69.28,
     "en": "In Western music, intervals are described by two properties, the first being the quality, perfect, major, minor, augmented, or diminished, and the second is the number, unison, second, third, fourth, fifth, sixth, seventh, eighth, and so on.",
     "zh": "在西方音樂中，音程由兩個屬性來描述，第一個是質量，完美，大調，小調，增強或減弱，第二個是數量，齊聲，第二，第三，第四，第五，第六，第七，第八，等等。",
     "notes": [
@@ -117,7 +117,7 @@
   },
   {
     "id": "seg-15",
-    "start": 69.11,
+    "start": 69.28,
     "end": 76.8,
     "en": "These names describe not only the difference in semitones between the upper and lower notes, but also how the interval is spelled.",
     "zh": "這些名稱不僅描述了高音和低音之間的半音差異，還描述了音程的拼寫方式。"
@@ -132,83 +132,83 @@
   {
     "id": "seg-17",
     "start": 84.96,
-    "end": 91.12,
+    "end": 89.7,
     "en": "The half step is the building block on which all larger intervals are built.",
     "zh": "半音是建構所有較大音程的基石。"
   },
   {
     "id": "seg-18",
     "start": 93.92,
-    "end": 98.34,
+    "end": 98.16,
     "en": "There are two qualities of intervals, perfect and imperfect.",
     "zh": "音程有兩種性質：完美的和不完美的。"
   },
   {
     "id": "seg-19",
-    "start": 98.34,
-    "end": 103.95,
+    "start": 98.16,
+    "end": 104.88,
     "en": "Perfect intervals include the unison, fourth, fifth, and active.",
     "zh": "完美音程包括齊聲、四度、五度和主動音程。"
   },
   {
     "id": "seg-20",
-    "start": 103.95,
-    "end": 109.72,
+    "start": 104.88,
+    "end": 111.68,
     "en": "Imperfect includes the seconds, thirds, sixth, and sevenths.",
     "zh": "不完美包括二度、三度、六度和七度。"
   },
   {
     "id": "seg-21",
-    "start": 109.72,
-    "end": 118.36,
+    "start": 111.68,
+    "end": 118.56,
     "en": "Perfect intervals become augmented when enlarged by a half step and become diminished when reduced by a half step.",
     "zh": "放大半音時，完美音程會增大；當減小半音時，完美音程會減少。"
   },
   {
     "id": "seg-22",
-    "start": 118.36,
-    "end": 125.02,
+    "start": 118.56,
+    "end": 125.2,
     "en": "Imperfect intervals become augmented when enlarged by half step and become minor when reduced by half step.",
     "zh": "當擴大半步時，不完美的音程會變大，而當減少半步時，不完美的音程會變小。"
   },
   {
     "id": "seg-23",
-    "start": 125.02,
-    "end": 131.16,
+    "start": 125.2,
+    "end": 131.44,
     "en": "Minor intervals become major when enlarged by a half step and become diminished when reduced by a half step.",
     "zh": "放大半音時，小音程會變成大音程；縮小半音時，小音程會變小。"
   },
   {
     "id": "seg-24",
-    "start": 131.16,
-    "end": 137.68,
+    "start": 131.44,
+    "end": 137.84,
     "en": "In order to accurately name the interval, you have to first figure out the number of letter names spanned.",
     "zh": "為了準確地命名間隔，您必須先計算出跨越的字母名稱的數量。"
   },
   {
     "id": "seg-25",
-    "start": 137.68,
-    "end": 147.14,
+    "start": 137.84,
+    "end": 146.16,
     "en": "So if I have the note C to F, that would be C, D, E, F, or some type of a fourth, for letter name span.",
     "zh": "因此，如果我有 C 到 F 的註釋，那麼這將是 C、D、E、F 或某種第四種類型，用於字母名稱跨度。"
   },
   {
     "id": "seg-26",
-    "start": 147.14,
-    "end": 152.27,
+    "start": 146.16,
+    "end": 153.76,
     "en": "If I have C to A, that's C, D, E, F, G, A, or six letter name spanned.",
     "zh": "如果我有 C 到 A，那就是 C、D、E、F、G、A 或六個字母的名字。"
   },
   {
     "id": "seg-27",
-    "start": 152.27,
-    "end": 158.14,
+    "start": 153.76,
+    "end": 158.4,
     "en": "Now we need to figure out whether the interval is major, minor, diminished, or augmented.",
     "zh": "現在我們要弄清楚音程是大音程、小音程、減音程還是增音程。"
   },
   {
     "id": "seg-28",
-    "start": 158.14,
+    "start": 158.4,
     "end": 163.04,
     "en": "This is done by figuring out the distance between the notes, meaning the number of half steps.",
     "zh": "這是透過計算音符之間的距離（即半音的數量）來完成的。",
@@ -225,7 +225,7 @@
   {
     "id": "seg-29",
     "start": 163.04,
-    "end": 171.68,
+    "end": 171.6,
     "en": "As I stated earlier, if we have C to F, there are five half steps, which makes this a perfect fourth interval.",
     "zh": "正如我之前所說，如果我們有 C 到 F，則有五個半音，這使得這是一個完美的第四個音程。",
     "notes": [
@@ -240,8 +240,8 @@
   },
   {
     "id": "seg-30",
-    "start": 171.68,
-    "end": 185.7,
+    "start": 171.6,
+    "end": 186.0,
     "en": "In the case of C to A, there are six letter names spanned, and there are also one, two, three, four, five, six, seven, eight, nine half steps spanned, and nine half steps is a major sixth interval.",
     "zh": "以C到A為例，有六個字母名稱跨越，還有一、二、三、四、五、六、七、八、九個半音跨越，九個半音是大六度音程。",
     "notes": [
@@ -256,29 +256,29 @@
   },
   {
     "id": "seg-31",
-    "start": 185.7,
-    "end": 189.88,
+    "start": 186.0,
+    "end": 190.16,
     "en": "All of this is explained in the first chapter of my Biato book.",
     "zh": "所有這些都在我的比亞托書的第一章中進行了解釋。"
   },
   {
     "id": "seg-32",
-    "start": 189.88,
-    "end": 195.64,
+    "start": 190.16,
+    "end": 194.0,
     "en": "The next thing you have to understand is what enharmonic intervals are.",
     "zh": "接下來您必須了解什麼是等音程。"
   },
   {
     "id": "seg-33",
-    "start": 195.64,
-    "end": 199.98,
+    "start": 194.0,
+    "end": 200.8,
     "en": "To the ear, this interval is a minor seventh or the note B flat to A flat.",
     "zh": "對耳朵來說，這個音程是小七度或降 B 到降 A 音。"
   },
   {
     "id": "seg-34",
-    "start": 199.98,
-    "end": 205.12,
+    "start": 200.8,
+    "end": 205.28,
     "en": "But if I were to tell you, well, this is actually an augmented sixth, you say, what?",
     "zh": "但如果我告訴你，這實際上是增六度，你會說，什麼？",
     "notes": [
@@ -293,8 +293,8 @@
   },
   {
     "id": "seg-35",
-    "start": 205.12,
-    "end": 210.09,
+    "start": 205.28,
+    "end": 210.16,
     "en": "Well, that's because this could actually be B flat to G sharp.",
     "zh": "嗯，那是因為這實際上可能是降 B 到升 G。",
     "notes": [
@@ -309,43 +309,43 @@
   },
   {
     "id": "seg-36",
-    "start": 210.09,
-    "end": 221.95,
+    "start": 210.16,
+    "end": 222.0,
     "en": "So if you think about it, B flat, C, D, E, F, G, that's six letter names spanned instead of seven, so that would be an augmented sixth instead of a minor seventh.",
     "zh": "所以如果你想一想，降B、C、D、E、F、G，這是六個字母的名字，而不是七個，所以這將是增六度而不是小七度。"
   },
   {
     "id": "seg-37",
-    "start": 221.95,
-    "end": 225.23,
+    "start": 222.0,
+    "end": 225.36,
     "en": "They sound the same, but they're named differently.",
     "zh": "它們聽起來相同，但名稱不同。"
   },
   {
     "id": "seg-38",
-    "start": 225.23,
-    "end": 230.1,
+    "start": 225.36,
+    "end": 230.24,
     "en": "Another example would be, let's say you have this note G flat and the note C.",
     "zh": "另一個例子是，假設您有降 G 音符和 C 音符。"
   },
   {
     "id": "seg-39",
-    "start": 230.1,
-    "end": 234,
+    "start": 230.24,
+    "end": 235.76,
     "en": "Well, there are five letter names spanned, G, F, E, D, C.",
     "zh": "嗯，有五個字母的名字，G、F、E、D、C。"
   },
   {
     "id": "seg-40",
-    "start": 234,
-    "end": 236.72,
+    "start": 235.76,
+    "end": 237.28,
     "en": "Okay, so it's some type of a fifth.",
     "zh": "好吧，這是第五種類型。"
   },
   {
     "id": "seg-41",
-    "start": 236.72,
-    "end": 240.44,
+    "start": 237.28,
+    "end": 240.72,
     "en": "Well, that fifth is actually a diminished fifth.",
     "zh": "嗯，五度其實是減五度。",
     "notes": [
@@ -360,7 +360,7 @@
   },
   {
     "id": "seg-42",
-    "start": 240.44,
+    "start": 240.72,
     "end": 246.24,
     "en": "A regular fifth would be from C to G, but C to G flat is a diminished fifth.",
     "zh": "常規五度是從 C 到 G，但降 C 到 G 是減五度。"
@@ -368,7 +368,7 @@
   {
     "id": "seg-43",
     "start": 246.24,
-    "end": 256.86,
+    "end": 256.4,
     "en": "If I were to tell you that it's from F sharp to C, okay, F sharp and G flat are the same note to the ear, but they actually are different theoretically.",
     "zh": "如果我告訴你是從升F到降C，好吧，升F和降G聽起來是同一個音符，但理論上它們實際上是不同的。",
     "notes": [
@@ -383,8 +383,8 @@
   },
   {
     "id": "seg-44",
-    "start": 256.86,
-    "end": 262.99,
+    "start": 256.4,
+    "end": 263.12,
     "en": "So there are four note name spans, C, D, E, F, so it's actually an augmented fourth.",
     "zh": "所以有四個音符名稱跨度：C、D、E、F，所以它實際上是增四度。",
     "notes": [
@@ -399,15 +399,15 @@
   },
   {
     "id": "seg-45",
-    "start": 262.99,
-    "end": 267.86,
+    "start": 263.12,
+    "end": 268.08,
     "en": "Whether you have G flat to C or C up to F sharp doesn't matter.",
     "zh": "無論您是降 G 到 C 還是 C 到升 F 都沒關係。"
   },
   {
     "id": "seg-46",
-    "start": 267.86,
-    "end": 273.06,
+    "start": 268.08,
+    "end": 273.2,
     "en": "There are six half steps between them, so you know it's either an augmented fourth or a diminished fifth.",
     "zh": "它們之間有六個半音，因此您知道它是增四度或減五度。",
     "notes": [
@@ -422,29 +422,29 @@
   },
   {
     "id": "seg-47",
-    "start": 273.06,
-    "end": 274.45,
+    "start": 273.2,
+    "end": 274.48,
     "en": "All the rest is just theory.",
     "zh": "其餘的都只是理論。"
   },
   {
     "id": "seg-48",
-    "start": 274.45,
-    "end": 275.79,
+    "start": 274.48,
+    "end": 275.92,
     "en": "To the ear, it's the same.",
     "zh": "聽在耳朵裡，是一樣的。"
   },
   {
     "id": "seg-49",
-    "start": 275.79,
-    "end": 281.29,
+    "start": 275.92,
+    "end": 281.44,
     "en": "These formulas just need to be memorized, and like I said, it's in the first chapter of my Biato book.",
     "zh": "這些公式只需要記住，就像我說的，它在我的比亞托書的第一章。"
   },
   {
     "id": "seg-50",
-    "start": 281.29,
-    "end": 283.56,
+    "start": 281.44,
+    "end": 283.04,
     "en": "Let's move on to chord construction.",
     "zh": "讓我們繼續進行和弦構造。",
     "notes": [
@@ -459,8 +459,8 @@
   },
   {
     "id": "seg-51",
-    "start": 283.56,
-    "end": 285.08,
+    "start": 283.04,
+    "end": 285.52,
     "en": "Next, chord construction.",
     "zh": "接下來，和弦構造。",
     "notes": [
@@ -475,50 +475,50 @@
   },
   {
     "id": "seg-52",
-    "start": 285.08,
-    "end": 288.78,
+    "start": 285.52,
+    "end": 288.72,
     "en": "The stacking of two third intervals produces triads.",
     "zh": "三分之二音程的疊加產生了三和弦。"
   },
   {
     "id": "seg-53",
-    "start": 288.78,
-    "end": 295.02,
+    "start": 288.72,
+    "end": 295.92,
     "en": "A major triad has a major third on the bottom and a minor third on the top.",
     "zh": "大三和弦在底部有一個大三度，在頂部有一個小三度。"
   },
   {
     "id": "seg-54",
-    "start": 295.02,
-    "end": 299.34,
+    "start": 295.92,
+    "end": 299.46,
     "en": "Between the two outer voices is a perfect fifth interval.",
     "zh": "在兩個外部聲音之間是一個完美的五度音程。"
   },
   {
     "id": "seg-55",
-    "start": 299.34,
-    "end": 302.1,
+    "start": 301.44,
+    "end": 303.28,
     "en": "A minor triad is just a reverse.",
     "zh": "小三和弦只是相反。"
   },
   {
     "id": "seg-56",
-    "start": 302.1,
-    "end": 307.42,
+    "start": 303.28,
+    "end": 307.38,
     "en": "It has a minor third on the bottom, a major third on top.",
     "zh": "它的底部有一個小三度，頂部有一個大三度。"
   },
   {
     "id": "seg-57",
-    "start": 307.42,
-    "end": 319.76,
+    "start": 311.12,
+    "end": 318.18,
     "en": "The augmented triad is two major thirds stacked, and the diminished triad is two minor thirds stacked.",
     "zh": "增三和弦是兩個大三度疊起來，減三和弦是兩個小三度疊起來。"
   },
   {
     "id": "seg-58",
     "start": 320.08,
-    "end": 325.31,
+    "end": 325.52,
     "en": "There are also a set of triads where the middle note of the chord is altered in some way.",
     "zh": "還有一組三和弦，其中和弦的中音以某種方式改變。",
     "notes": [
@@ -533,14 +533,14 @@
   },
   {
     "id": "seg-59",
-    "start": 325.31,
-    "end": 328.24,
+    "start": 325.52,
+    "end": 328.8,
     "en": "The first of these is a suspended four triad.",
     "zh": "第一個是懸掛的四人三合會。"
   },
   {
     "id": "seg-60",
-    "start": 328.24,
+    "start": 328.8,
     "end": 335.76,
     "en": "That is a perfect fourth interval with a major second interval on top.",
     "zh": "這是一個完美的第四音程，上面有一個主要的第二音程。",
@@ -573,7 +573,7 @@
   {
     "id": "seg-62",
     "start": 342.88,
-    "end": 351.22,
+    "end": 351.92,
     "en": "We also have the suspended two triad, which is a major second interval on the bottom and a perfect fourth interval on top.",
     "zh": "我們還有懸掛的兩個三和弦，這是底部的主要第二音程和頂部的完美第四音程。",
     "notes": [
@@ -588,8 +588,8 @@
   },
   {
     "id": "seg-63",
-    "start": 351.22,
-    "end": 361.69,
+    "start": 351.92,
+    "end": 361.3,
     "en": "And lastly, we have the Phrygian triad, which is a minor second on the bottom and an augmented fourth on the top.",
     "zh": "最後，我們有弗里吉亞三和弦，它是底部的小二度和頂部的增四度。",
     "notes": [
@@ -604,127 +604,127 @@
   },
   {
     "id": "seg-64",
-    "start": 361.69,
-    "end": 364.89,
+    "start": 363.04,
+    "end": 365.12,
     "en": "Next, we have the circle of fifths.",
     "zh": "接下來，我們有五度圈。"
   },
   {
     "id": "seg-65",
-    "start": 364.89,
-    "end": 371,
+    "start": 365.12,
+    "end": 370.96,
     "en": "This chart will help you figure out which notes are sharped or flatted in any given major or minor key.",
     "zh": "此圖表將幫助您找出在任何給定的大調或小調中哪些音符是升調或降調。"
   },
   {
     "id": "seg-66",
-    "start": 371,
-    "end": 378.62,
+    "start": 370.96,
+    "end": 378.72,
     "en": "Every major key has a corresponding relative minor key whose tonic is located a minor third below the root of the major key.",
     "zh": "每個大調都有一個對應的相對小調，其主音位於大調根音下方的小三度處。"
   },
   {
     "id": "seg-67",
-    "start": 378.62,
-    "end": 380.62,
+    "start": 378.72,
+    "end": 381.04,
     "en": "This is also true in reverse.",
     "zh": "反過來也是如此。"
   },
   {
     "id": "seg-68",
-    "start": 380.62,
-    "end": 386.03,
+    "start": 381.04,
+    "end": 386.08,
     "en": "Every minor key has a relative major key that's located a minor third above.",
     "zh": "每個小調都有一個相對的大調，位於上方小三度。"
   },
   {
     "id": "seg-69",
-    "start": 386.03,
-    "end": 390.21,
+    "start": 386.08,
+    "end": 390.0,
     "en": "In each case, they both share the same key signature.",
     "zh": "在每種情況下，它們都共享相同的調號。"
   },
   {
     "id": "seg-70",
-    "start": 390.21,
-    "end": 404.55,
+    "start": 390.0,
+    "end": 404.56,
     "en": "For example, the key of G in the key of E minor both have one sharp, which is F sharp, or the key of E flat major and C minor both share the same key signature, which has three flats, B flat, E flat, and A flat.",
     "zh": "例如，E小調中的G調都有一個升號，就是升F，或是降E大調和C小調都有相同的調號，有降B、降E、降A三個降號。"
   },
   {
     "id": "seg-71",
-    "start": 404.55,
-    "end": 411.98,
+    "start": 404.56,
+    "end": 412.16,
     "en": "Sharps appear in key signatures in a specific order, F sharp, C sharp, G sharp, D sharp, A sharp, E sharp, and B sharp.",
     "zh": "升號以特定順序出現在調號：升F、升C、升G、升D、升A、升E 和升B。"
   },
   {
     "id": "seg-72",
-    "start": 411.98,
-    "end": 415.88,
+    "start": 412.16,
+    "end": 415.92,
     "en": "Just like sharps, flats appear in a specific order as well.",
     "zh": "就像升號一樣，降號也以特定的順序出現。"
   },
   {
     "id": "seg-73",
-    "start": 415.88,
-    "end": 424,
+    "start": 415.92,
+    "end": 424.0,
     "en": "It happens to be the reverse order of the sharps, B flat, E flat, A flat, D flat, G flat, C flat, and F flat.",
     "zh": "恰好是升號的相反順序，降B、降E、降A、降D、降G、降C、降F。"
   },
   {
     "id": "seg-74",
-    "start": 424,
-    "end": 425.59,
+    "start": 424.0,
+    "end": 425.44,
     "en": "Next, we have ear training.",
     "zh": "接下来，我们进行听力训练。"
   },
   {
     "id": "seg-75",
-    "start": 425.59,
-    "end": 430.12,
+    "start": 425.44,
+    "end": 429.84,
     "en": "Ear training is one of the most important skills to develop as a musician.",
     "zh": "耳朵訓練是作為音樂家發展的最重要的技能之一。"
   },
   {
     "id": "seg-76",
-    "start": 430.12,
-    "end": 440.18,
+    "start": 429.84,
+    "end": 439.2,
     "en": "Relative pitch, which is identifying an interval based on a reference tone, can be developed to such a high level that it is indistinguishable from perfect pitch.",
     "zh": "相對音高是根據參考音來辨識音程，可以發展到與完美音高無法區分的高水準。"
   },
   {
     "id": "seg-77",
-    "start": 440.18,
-    "end": 443.73,
+    "start": 439.2,
+    "end": 442.24,
     "en": "I'm going to start with a reference tone C.",
     "zh": "我将从参考音 C 开始。"
   },
   {
     "id": "seg-78",
-    "start": 443.73,
-    "end": 444.63,
+    "start": 442.24,
+    "end": 443.76,
     "en": "Here we go.",
     "zh": "我們開始吧。"
   },
   {
     "id": "seg-79",
-    "start": 444.63,
-    "end": 476.31,
+    "start": 443.76,
+    "end": 479.28,
     "en": "D, B flat, C, G, A flat, D, B flat, B, F, A flat, C, G, B, F sharp, E, D, C, G, E, A, F, D, E flat, B flat, F, A flat, E, C, E flat.",
     "zh": "D、B 降、C、G、A 降、D、B 降、B、F、A 降、C、G、B、F 升、E、D、C、G、E、A、F、D、E 降、B 降、F、A 降、E、C、E 降。"
   },
   {
     "id": "seg-80",
-    "start": 476.31,
-    "end": 482.55,
+    "start": 479.28,
+    "end": 483.04,
     "en": "What I'm demonstrating there is just one interval to the next.",
     "zh": "我所展示的只是一個間隔到下一個間隔。"
   },
   {
     "id": "seg-81",
-    "start": 482.55,
-    "end": 496.47,
+    "start": 483.04,
+    "end": 496.8,
     "en": "So when you see me do my Spotify top 10 countdowns, doesn't matter what the genre of music is, I hear a chord progression or a melody and I just recognize if it's, let's say, C, A minor, F, G.",
     "zh": "所以，當你看到我做 Spotify 前 10 名倒數計時時，無論音樂是什麼類型，我都會聽到和弦進行或旋律，我只會認出它是 C、A 小調、F、G。",
     "notes": [
@@ -739,8 +739,8 @@
   },
   {
     "id": "seg-82",
-    "start": 496.47,
-    "end": 505.35,
+    "start": 496.8,
+    "end": 505.44,
     "en": "I hear the bass note moving from C down to A, which is a minor third down, then I hear a major third down to F, then a, or major second up to G.",
     "zh": "我聽到低音音符從 C 向下移動到 A（向下小三度），然後我聽到大三度向下移動到 F，然後 a，或大二度向上移動到 G。",
     "notes": [
@@ -755,15 +755,15 @@
   },
   {
     "id": "seg-83",
-    "start": 505.35,
-    "end": 508.22,
+    "start": 505.44,
+    "end": 508.48,
     "en": "It doesn't matter what key it is, I just recognize those intervals.",
     "zh": "不管是什麼鍵，我只需要辨識這些間隔。"
   },
   {
     "id": "seg-84",
-    "start": 508.22,
-    "end": 511.29,
+    "start": 508.48,
+    "end": 511.04,
     "en": "Then I think to myself, well, the first chord, well, that's a major chord.",
     "zh": "然後我心裡想，嗯，第一個和弦，嗯，這是一個大和弦。",
     "notes": [
@@ -778,8 +778,8 @@
   },
   {
     "id": "seg-85",
-    "start": 511.29,
-    "end": 512.87,
+    "start": 511.04,
+    "end": 512.48,
     "en": "The second chord is a minor chord.",
     "zh": "第二和弦是小和弦。",
     "notes": [
@@ -801,8 +801,8 @@
   },
   {
     "id": "seg-86",
-    "start": 512.87,
-    "end": 521.61,
+    "start": 512.48,
+    "end": 521.92,
     "en": "Third and fourth chord are major chords, but they can also be sus 4 chords, or minor 7 flat 5 chords, or dominant 7 flat 9 chords, or augmented chords.",
     "zh": "第三和第四和弦是大和弦，但它們也可以是 4 和弦，或小 7 降 5 和弦，或屬 7 降 9 和弦，或增和弦。",
     "notes": [
@@ -817,22 +817,22 @@
   },
   {
     "id": "seg-87",
-    "start": 521.61,
-    "end": 527.49,
+    "start": 521.92,
+    "end": 527.84,
     "en": "It doesn't matter because I've also developed a vocabulary of recognized sounds.",
     "zh": "這並不重要，因為我還開發了可辨識聲音的詞彙表。"
   },
   {
     "id": "seg-88",
-    "start": 527.49,
-    "end": 533.49,
+    "start": 527.84,
+    "end": 532.96,
     "en": "Or let's say I have a melody, something simple like that.",
     "zh": "或者假設我有一段旋律，類似這樣簡單的東西。"
   },
   {
     "id": "seg-89",
-    "start": 533.49,
-    "end": 543.29,
+    "start": 532.96,
+    "end": 545.2,
     "en": "I hear da, da, perfect fifth, then up a step, major second, duh, then down a major third, duh, so C, G, A, F.",
     "zh": "我聽到da，da，純五度，然後升一個音階，大二度，呃，然後降一個大三度，呃，所以C，G，A，F。",
     "notes": [
@@ -847,8 +847,8 @@
   },
   {
     "id": "seg-90",
-    "start": 543.29,
-    "end": 548.36,
+    "start": 545.2,
+    "end": 548.96,
     "en": "It's all the same, melodies, chords, chord progressions.",
     "zh": "都是一樣的，旋律，和弦，和弦進行。",
     "notes": [
@@ -863,50 +863,50 @@
   },
   {
     "id": "seg-91",
-    "start": 548.36,
-    "end": 552.37,
+    "start": 548.96,
+    "end": 552.72,
     "en": "You can do this yourself by practicing every day.",
     "zh": "你可以透過每天練習自己來做到這一點。"
   },
   {
     "id": "seg-92",
-    "start": 552.37,
-    "end": 554.97,
+    "start": 552.72,
+    "end": 555.36,
     "en": "I begin each day by practicing intervals.",
     "zh": "我每天都從練習間歇開始。"
   },
   {
     "id": "seg-93",
-    "start": 554.97,
-    "end": 556.04,
+    "start": 555.36,
+    "end": 556.48,
     "en": "I work on triads.",
     "zh": "我從事三合會工作。"
   },
   {
     "id": "seg-94",
-    "start": 556.04,
-    "end": 557.63,
+    "start": 556.48,
+    "end": 557.76,
     "en": "I work on seventh chords.",
     "zh": "我練習七和弦。"
   },
   {
     "id": "seg-95",
-    "start": 557.63,
-    "end": 559.38,
+    "start": 557.76,
+    "end": 559.28,
     "en": "I work on added note chords.",
     "zh": "我致力於添加音符和弦。"
   },
   {
     "id": "seg-96",
-    "start": 559.38,
-    "end": 563.02,
+    "start": 559.28,
+    "end": 563.68,
     "en": "All of these are included in the Biato ear training method.",
     "zh": "所有這些都包含在比亞托聽力訓練方法中。"
   },
   {
     "id": "seg-97",
-    "start": 563.02,
-    "end": 568.48,
+    "start": 563.68,
+    "end": 566.58,
     "en": "You can check it out through my website at www.rickbiauto.com.",
     "zh": "您可以透過我的網站 www.rickbiauto.com 查看。"
   },

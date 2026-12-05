@@ -1,21 +1,21 @@
 [
   {
     "id": "seg-1",
-    "start": 0,
-    "end": 1.69,
+    "start": 0.0,
+    "end": 3.12,
     "en": "Is the world becoming more equal?",
     "zh": "世界變得更平等了嗎？"
   },
   {
     "id": "seg-2",
     "start": 3.12,
-    "end": 6.75,
+    "end": 6.69,
     "en": "At first glance, the global economy looks more uneven than ever.",
     "zh": "乍一看，全球經濟看起來比以往任何時候都更加不平衡。"
   },
   {
     "id": "seg-3",
-    "start": 6.75,
+    "start": 6.69,
     "end": 9.35,
     "en": "Billionaires’ fortunes keep breaking records.",
     "zh": "億萬富翁的財富不斷打破紀錄。",
@@ -32,7 +32,7 @@
   {
     "id": "seg-4",
     "start": 9.35,
-    "end": 13.39,
+    "end": 13.92,
     "en": "The world's tech billionaires made a combined $845bn.",
     "zh": "全球科技億萬富翁的總收入達 8,450 億美元。",
     "notes": [
@@ -47,15 +47,15 @@
   },
   {
     "id": "seg-5",
-    "start": 13.39,
-    "end": 17.35,
+    "start": 13.92,
+    "end": 17.89,
     "en": "Elon Musk has become the world’s first trillionaire.",
     "zh": "伊隆馬斯克成為世界上第一位萬億富翁。"
   },
   {
     "id": "seg-6",
     "start": 17.89,
-    "end": 25.23,
+    "end": 25.89,
     "en": "Asset prices have soared, and voters across rich countries insist that life is getting harder and more expensive.",
     "zh": "資產價格飆升，富裕國家的選民堅持生活變得越來越艱難、越來越昂貴。",
     "notes": [
@@ -71,7 +71,7 @@
   {
     "id": "seg-7",
     "start": 25.89,
-    "end": 30.11,
+    "end": 30.63,
     "en": "Yet in the 21st century, the world economy has actually been getting more equal.",
     "zh": "然而進入21世紀，世界經濟實際上變得更加平等。",
     "notes": [
@@ -87,27 +87,27 @@
   {
     "id": "seg-8",
     "start": 34.46,
-    "end": 40.79,
+    "end": 40.27,
     "en": "Back in 2000, the world's richest 10% spent about 40 times more than the poorest 50%.",
     "zh": "早在 2000 年，世界上最富有的 10% 人的支出是最貧窮的 50% 人的約 40 倍。"
   },
   {
     "id": "seg-9",
-    "start": 40.79,
-    "end": 43.38,
+    "start": 40.27,
+    "end": 44.08,
     "en": "But by 2025, that figure was closer to 18.",
     "zh": "但到 2025 年，這個數字接近 18。"
   },
   {
     "id": "seg-10",
-    "start": 43.38,
-    "end": 49.52,
+    "start": 44.08,
+    "end": 49.04,
     "en": "The ratio between spending by the rich and the poor has more than halved since the turn of the millennium.",
     "zh": "自世紀之交以來，富人和窮人的支出比例減少了一半以上。"
   },
   {
     "id": "seg-11",
-    "start": 49.52,
+    "start": 49.04,
     "end": 54.65,
     "en": "And over the same period, the richest 1% have also seen their share of consumption shrink.",
     "zh": "同一時期，最富有的 1% 族群的消費份額也出現萎縮。"
@@ -115,69 +115,69 @@
   {
     "id": "seg-12",
     "start": 54.65,
-    "end": 60.65,
+    "end": 61.5,
     "en": "This shift is mostly driven by gains in low- and middle-income economies, rather than changes in rich countries.",
     "zh": "這種轉變主要是由低收入和中等收入經濟體的成長所推動的，而不是富裕國家的變化。"
   },
   {
     "id": "seg-13",
     "start": 61.5,
-    "end": 63.27,
+    "end": 63.73,
     "en": "Take India and America.",
     "zh": "以印度和美國為例。"
   },
   {
     "id": "seg-14",
     "start": 66.31,
-    "end": 73.42,
+    "end": 73.15,
     "en": "25 years ago, Americans spent 16 times more than the average Indian did, but this has since dropped to under eight.",
     "zh": "25 年前，美國人的支出是印度人平均支出的 16 倍，但此後這一數字已降至不到 8 倍。"
   },
   {
     "id": "seg-15",
-    "start": 73.42,
-    "end": 81.15,
+    "start": 73.15,
+    "end": 81.73,
     "en": "In this time, India's GDP per person has grown by nearly 5% a year, compared with roughly 1.4% in America.",
     "zh": "在此期間，印度的人均GDP每年增長近5%，而美國的人均GDP約為1.4%。"
   },
   {
     "id": "seg-16",
-    "start": 81.15,
-    "end": 86.23,
+    "start": 81.73,
+    "end": 88.15,
     "en": "This is in part because of India's IT and services boom and an increase in foreign investment.",
     "zh": "部分原因是印度 IT 和服務業的繁榮以及外國投資的增加。"
   },
   {
     "id": "seg-17",
     "start": 88.15,
-    "end": 89.88,
+    "end": 90.73,
     "en": "It's not all good news.",
     "zh": "這並不全然是好消息。"
   },
   {
     "id": "seg-18",
-    "start": 89.88,
-    "end": 93.79,
+    "start": 90.73,
+    "end": 94.23,
     "en": "Spending inequality within some countries has risen.",
     "zh": "一些國家內部的支出不平等加劇。"
   },
   {
     "id": "seg-19",
-    "start": 93.79,
-    "end": 99.78,
+    "start": 94.23,
+    "end": 100.11,
     "en": "This chart shows the spending ratio between the richest 10% and the poorest 50%.",
     "zh": "這張圖表顯示了最富有的 10% 和最貧窮的 50% 之間的支出比率。"
   },
   {
     "id": "seg-20",
-    "start": 99.78,
-    "end": 110.19,
+    "start": 100.11,
+    "end": 110.89,
     "en": "In countries in grey above the line, like Japan, Denmark, Iceland and Sweden, the richest 10% have pulled away from the poorest 50%.",
     "zh": "在日本、丹麥、冰島和瑞典等灰色線國家，最富有的 10% 人口已經遠離了最貧窮的 50% 人口。"
   },
   {
     "id": "seg-21",
-    "start": 110.19,
+    "start": 110.89,
     "end": 117.73,
     "en": "However, consumption gaps have more recently narrowed in many countries, suggesting that lower-income households are catching up.",
     "zh": "然而，許多國家的消費差距最近有所縮小，顯示低收入家庭正在迎頭趕上。"
@@ -185,35 +185,35 @@
   {
     "id": "seg-22",
     "start": 117.73,
-    "end": 123.81,
+    "end": 124.0,
     "en": "The spending ratio got smaller in the countries in red below the line, like Spain, Britain and France.",
     "zh": "紅線以下國家的支出比例下降，例如西班牙、英國和法國。"
   },
   {
     "id": "seg-23",
-    "start": 123.81,
-    "end": 130.36,
+    "start": 124.0,
+    "end": 131.31,
     "en": "As well as most noticeably in Greece, where the spending inequality ratio fell from 6.5 to 5.2.",
     "zh": "希臘的情況最為明顯，其支出不平等比率從 6.5 降至 5.2。"
   },
   {
     "id": "seg-24",
-    "start": 130.36,
-    "end": 135.95,
+    "start": 131.31,
+    "end": 136.73,
     "en": "This means that the rich now outspend the poor by about 20% less than a decade ago.",
     "zh": "這意味著現在富人的支出比十年前減少了約 20%。"
   },
   {
     "id": "seg-25",
-    "start": 135.95,
-    "end": 140.73,
+    "start": 136.73,
+    "end": 142.0,
     "en": "It's even fallen in America, despite discussions about an affordability crisis.",
     "zh": "儘管存在有關負擔能力危機的討論，但美國的房價甚至出現了下降。"
   },
   {
     "id": "seg-26",
-    "start": 142,
-    "end": 146,
+    "start": 142.0,
+    "end": 146.04,
     "en": "In actual fact, life has never been so affordable for so many Americans.",
     "zh": "事實上，對於如此多的美國人來說，生活從來沒有像現在這樣負擔得起。",
     "notes": [
@@ -228,8 +228,8 @@
   },
   {
     "id": "seg-27",
-    "start": 146,
-    "end": 153.85,
+    "start": 146.04,
+    "end": 154.12,
     "en": "Real wages, which is how much a paycheque buys after accounting for inflation, have actually marched steadily upward for the past decade.",
     "zh": "實際工資，即考慮到通貨膨脹後的工資，在過去十年中實際上一直在穩步上升。",
     "notes": [
@@ -244,15 +244,15 @@
   },
   {
     "id": "seg-28",
-    "start": 153.85,
-    "end": 156.5,
+    "start": 154.12,
+    "end": 156.81,
     "en": "Low-earning Americans have done especially well.",
     "zh": "低收入美國人的表現尤其出色。"
   },
   {
     "id": "seg-29",
-    "start": 156.5,
-    "end": 165.84,
+    "start": 156.81,
+    "end": 165.35,
     "en": "Even after adjusting for differences in spending patterns between poorer and richer households, real wages are close to record highs across the income spectrum.",
     "zh": "即使在調整了貧困家庭和富裕家庭支出模式的差異之後，各收入階層的實際工資仍接近歷史新高。",
     "notes": [
@@ -267,7 +267,7 @@
   },
   {
     "id": "seg-30",
-    "start": 165.84,
+    "start": 165.35,
     "end": 169.31,
     "en": "And those gains have been strongest for the poorest.",
     "zh": "對於最貧困人口來說，這些成果最為顯著。"
@@ -275,34 +275,34 @@
   {
     "id": "seg-31",
     "start": 169.31,
-    "end": 173.12,
+    "end": 173.19,
     "en": "But many still feel the rich should be taxed more.",
     "zh": "但許多人仍然認為富人應該被徵收更多的稅。"
   },
   {
     "id": "seg-32",
-    "start": 173.12,
-    "end": 174.11,
+    "start": 173.19,
+    "end": 174.62,
     "en": "Tax the rich.",
     "zh": "對富人徵稅。"
   },
   {
     "id": "seg-33",
-    "start": 174.11,
-    "end": 175.4,
+    "start": 174.62,
+    "end": 176.04,
     "en": "Enough is enough.",
     "zh": "夠了夠了。"
   },
   {
     "id": "seg-34",
-    "start": 175.4,
-    "end": 183.03,
+    "start": 176.04,
+    "end": 183.81,
     "en": "France saw a popular campaign in 2025 for a 2% annual levy on wealth above €100m.",
     "zh": "法國在 2025 年發起了一場受歡迎的運動，要求對 1 億歐元以上的財富每年徵收 2% 的稅。"
   },
   {
     "id": "seg-35",
-    "start": 183.03,
+    "start": 183.81,
     "end": 185.85,
     "en": "Tax the motherf*cking rich.",
     "zh": "對他媽的富人徵稅。"
@@ -310,42 +310,42 @@
   {
     "id": "seg-36",
     "start": 185.85,
-    "end": 191.19,
+    "end": 191.38,
     "en": "And Zohran Mamdani, New York's mayor, wants a new 2% city levy on incomes above $1m.",
     "zh": "紐約市長 Zohran Mamdani 希望對收入超過 100 萬美元的人徵收 2% 的新城市稅。"
   },
   {
     "id": "seg-37",
-    "start": 191.19,
-    "end": 193.42,
+    "start": 191.38,
+    "end": 193.23,
     "en": "I said I was going to tax the rich.",
     "zh": "我說我要向富人徵稅。"
   },
   {
     "id": "seg-38",
-    "start": 193.42,
-    "end": 195.85,
+    "start": 193.23,
+    "end": 196.65,
     "en": "Well, today we’re taxing the rich.",
     "zh": "好吧，今天我們對富人徵稅。"
   },
   {
     "id": "seg-39",
-    "start": 195.85,
-    "end": 204.89,
+    "start": 196.65,
+    "end": 204.81,
     "en": "Yet the richest 1% of Americans already pay around 26% of federal taxes, more than their share of income, which is roughly 20%.",
     "zh": "然而，最富有的 1% 的美國人已經繳納了約 26% 的聯邦稅，超過了他們約 20% 的收入份額。"
   },
   {
     "id": "seg-40",
-    "start": 204.89,
-    "end": 207.38,
+    "start": 204.81,
+    "end": 209.19,
     "en": "Taxing the rich more has obvious appeal.",
     "zh": "對富人增加徵稅有明顯的吸引力。"
   },
   {
     "id": "seg-41",
     "start": 209.19,
-    "end": 212.22,
+    "end": 212.31,
     "en": "Governments across the developed world are strapped for cash.",
     "zh": "已開發國家政府都面臨現金短缺的問題。",
     "notes": [
@@ -360,14 +360,14 @@
   },
   {
     "id": "seg-42",
-    "start": 212.22,
-    "end": 218.11,
+    "start": 212.31,
+    "end": 218.58,
     "en": "But raising the idea of broad-based taxes, at a time when voters are worried about affordability, wouldn't be popular.",
     "zh": "但在選民擔心負擔能力之際，提出廣泛基礎的稅收的想法不會受歡迎。"
   },
   {
     "id": "seg-43",
-    "start": 218.11,
+    "start": 218.58,
     "end": 221.38,
     "en": "And it always sounds good to say someone else will foot the bill.",
     "zh": "說別人來買單聽起來總是不錯。",
@@ -384,28 +384,28 @@
   {
     "id": "seg-44",
     "start": 221.38,
-    "end": 222.91,
+    "end": 223.5,
     "en": "Tax billionaire wealth.",
     "zh": "對億萬富翁的財富徵稅。"
   },
   {
     "id": "seg-45",
-    "start": 222.91,
-    "end": 224.05,
+    "start": 223.5,
+    "end": 225.04,
     "en": "It's that simple.",
     "zh": "就是這麼簡單。"
   },
   {
     "id": "seg-46",
-    "start": 224.05,
-    "end": 229.97,
+    "start": 225.04,
+    "end": 230.92,
     "en": "However, filling these gaps in the budget by simply increasing taxes on the rich is flawed.",
     "zh": "然而，僅僅透過增加對富人的稅收來填補預算缺口是有缺陷的。"
   },
   {
     "id": "seg-47",
-    "start": 229.97,
-    "end": 235.24,
+    "start": 230.92,
+    "end": 235.35,
     "en": "Arguments that high earners don't pay their fair share across the board are mostly empty.",
     "zh": "關於高收入者沒有全面支付其公平份額的論點大多是空洞的。",
     "notes": [
@@ -420,99 +420,99 @@
   },
   {
     "id": "seg-48",
-    "start": 235.24,
-    "end": 240.5,
+    "start": 235.35,
+    "end": 242.31,
     "en": "And squeezing the rich further will only raise small sums of money while causing real economic damage.",
     "zh": "進一步壓榨富人只會籌集少量資金，同時造成實際經濟損失。"
   },
   {
     "id": "seg-49",
     "start": 242.31,
-    "end": 247.35,
+    "end": 247.31,
     "en": "One issue is that there simply aren't enough fat cats to fund welfare states by themselves.",
     "zh": "問題之一是，根本沒有足夠的肥貓來為福利國家提供資金。"
   },
   {
     "id": "seg-50",
-    "start": 247.35,
-    "end": 253.64,
+    "start": 247.31,
+    "end": 254.15,
     "en": "California recently held a vote on the introduction of a “one-time” 5% levy on billionaires’ wealth.",
     "zh": "加州最近舉行了投票，決定對億萬富翁的財富徵收「一次性」5%的稅。"
   },
   {
     "id": "seg-51",
-    "start": 253.64,
-    "end": 264.79,
+    "start": 254.15,
+    "end": 264.5,
     "en": "The wealth tax was narrowly voted down, but had it passed, it would have only raised about 2% of the state's annual output, despite California having one of the world's greatest concentrations of billionaires.",
     "zh": "財富稅以微弱優勢被否決，但即使通過，也只能提高該州年產值的 2% 左右，儘管加州是世界上億萬富翁最集中的地區之一。"
   },
   {
     "id": "seg-52",
-    "start": 264.79,
-    "end": 269.42,
+    "start": 264.5,
+    "end": 270.54,
     "en": "And the figure from Mamdani’s proposal is only around 0.25% of annual output.",
     "zh": "而Mamdani提議的數字僅為年產量的0.25%左右。"
   },
   {
     "id": "seg-53",
     "start": 270.54,
-    "end": 276.74,
+    "end": 277.35,
     "en": "High earners in New York already face a combined federal, state and local top tax rate of 52%.",
     "zh": "紐約的高收入者已經面臨聯邦、州和地方綜合最高稅率 52%。"
   },
   {
     "id": "seg-54",
-    "start": 276.74,
-    "end": 283.38,
+    "start": 277.35,
+    "end": 284.15,
     "en": "And this has a cumulative impact on risk-taking, enterprise and innovation— the lifeblood of economic growth.",
     "zh": "這對經濟成長的命脈——冒險精神、進取精神和創新產生了累積影響。"
   },
   {
     "id": "seg-55",
-    "start": 283.38,
-    "end": 288.54,
+    "start": 284.15,
+    "end": 290.46,
     "en": "Governments run the risk of raising taxes on the rich so much that they become counterproductive.",
     "zh": "政府冒著對富人增稅過多的風險，以至於適得其反。"
   },
   {
     "id": "seg-56",
     "start": 290.46,
-    "end": 296.04,
+    "end": 295.92,
     "en": "Some of California's rich moved business out of the state in protest against the proposed tax.",
     "zh": "加州的一些富人將生意遷出該州，以抗議擬議的稅收。"
   },
   {
     "id": "seg-57",
-    "start": 296.04,
-    "end": 301.07,
+    "start": 295.92,
+    "end": 301.23,
     "en": "Sergey Brin, co-founder of Google, moved much of his business to Nevada in late 2025.",
     "zh": "Google 聯合創始人謝爾蓋·布林 (Sergey Brin) 於 2025 年底將大部分業務遷至內華達州。"
   },
   {
     "id": "seg-58",
-    "start": 301.07,
-    "end": 307.81,
+    "start": 301.23,
+    "end": 309.19,
     "en": "And Peter Thiel, co-founder of PayPal and Palantir, has also reportedly reduced his ties with the Golden State.",
     "zh": "據報道，PayPal 和 Palantir 聯合創始人 Peter Thiel 也減少了與金州勇士隊的聯繫。"
   },
   {
     "id": "seg-59",
-    "start": 307.81,
-    "end": 315.46,
+    "start": 309.19,
+    "end": 315.85,
     "en": "It's tempting for leaders to reach for ways to raise revenue that, in the short term at least, impose the lowest political cost.",
     "zh": "領導人很容易尋求至少在短期內政治成本最低的增加收入的方法。"
   },
   {
     "id": "seg-60",
-    "start": 315.46,
-    "end": 320,
+    "start": 315.85,
+    "end": 319.92,
     "en": "But it's dangerous to assume that the rich can always pay just a little bit more.",
     "zh": "但認為富人總是可以多付一點錢的想法是危險的。"
   },
   {
     "id": "seg-61",
-    "start": 320,
-    "end": 327.42,
+    "start": 319.92,
+    "end": 327.88,
     "en": "Soaking the rich will wreak economic and political damage in the long term, and will still fail to bring in the revenue that governments need.",
     "zh": "從長遠來看，讓富人浸泡會造成經濟和政治傷害，而且仍然無法帶來政府所需的收入。"
   }

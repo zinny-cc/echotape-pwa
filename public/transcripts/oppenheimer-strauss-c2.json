@@ -2,21 +2,21 @@
   {
     "id": "seg-1",
     "start": 0.28,
-    "end": 4.4,
+    "end": 5.64,
     "en": "And how many people were in these, uh, open discussions? Too many.",
     "zh": "有多少人參與了這些，呃，公開討論？太多了。"
   },
   {
     "id": "seg-2",
-    "start": 4.44,
-    "end": 7.78,
+    "start": 5.64,
+    "end": 7.56,
     "en": "Compartmentalization was supposed to be the protocol.",
     "zh": "劃分應該是協議。"
   },
   {
     "id": "seg-3",
-    "start": 7.78,
-    "end": 11.53,
+    "start": 7.56,
+    "end": 11.44,
     "en": "We R a race against the Nazis, and now the race is against the Soviets.",
     "zh": "我們正在與納粹進行競賽，現在我們正在與蘇聯進行競賽。",
     "notes": [
@@ -31,8 +31,8 @@
   },
   {
     "id": "seg-4",
-    "start": 11.53,
-    "end": 12.71,
+    "start": 11.44,
+    "end": 12.48,
     "en": "Not unless we started.",
     "zh": "除非我們開始。",
     "notes": [
@@ -47,126 +47,126 @@
   },
   {
     "id": "seg-5",
-    "start": 12.71,
-    "end": 15.32,
+    "start": 12.48,
+    "end": 16.64,
     "en": "Robert, they just fired a starting gun.",
     "zh": "羅伯特，他們剛剛打響了發令槍。"
   },
   {
     "id": "seg-6",
-    "start": 15.32,
-    "end": 18.58,
+    "start": 16.64,
+    "end": 19.0,
     "en": "What's the nature of the device they detated?",
     "zh": "他們指定的設備的性質是什麼？"
   },
   {
     "id": "seg-7",
-    "start": 18.58,
-    "end": 25.05,
+    "start": 19.0,
+    "end": 25.64,
     "en": "Data indicates it may have been a plutonium implosion device, like the one you built at Los Alamos.",
     "zh": "數據顯示它可能是一個鈽內爆裝置，就像你在洛斯阿拉莫斯建造的那樣。"
   },
   {
     "id": "seg-8",
-    "start": 25.05,
-    "end": 26.62,
+    "start": 25.64,
+    "end": 27.32,
     "en": "The Russians have a bomb.",
     "zh": "俄羅斯人有炸彈。"
   },
   {
     "id": "seg-9",
-    "start": 26.62,
-    "end": 30.89,
+    "start": 27.32,
+    "end": 30.8,
     "en": "Trumman needs to know what's next. What's next? Arms talks.",
     "zh": "杜魯門需要知道接下來會發生什麼事。接下來怎麼辦？武器說話。"
   },
   {
     "id": "seg-10",
-    "start": 30.89,
-    "end": 32.73,
+    "start": 30.8,
+    "end": 33.48,
     "en": "Arms talks, obviously.",
     "zh": "顯然，武器說話。"
   },
   {
     "id": "seg-11",
-    "start": 32.73,
-    "end": 34.56,
+    "start": 33.48,
+    "end": 34.64,
     "en": "What about the super?",
     "zh": "那超級呢？"
   },
   {
     "id": "seg-12",
-    "start": 34.56,
-    "end": 36.56,
+    "start": 34.64,
+    "end": 36.28,
     "en": "Does Truman even know about it?",
     "zh": "杜魯門知道嗎？"
   },
   {
     "id": "seg-13",
-    "start": 36.56,
-    "end": 38.07,
+    "start": 36.28,
+    "end": 38.2,
     "en": "Did we brief him on that?",
     "zh": "我們向他通報了這一情況嗎？"
   },
   {
     "id": "seg-14",
-    "start": 38.07,
-    "end": 39.09,
+    "start": 38.2,
+    "end": 39.52,
     "en": "Not specifically.",
     "zh": "不具體。"
   },
   {
     "id": "seg-15",
-    "start": 39.09,
-    "end": 42.9,
+    "start": 39.52,
+    "end": 42.76,
     "en": "We still don't know if a hydrogen bomb's technically feasible, right?",
     "zh": "我們仍然不知道氫彈在技術上是否可行，對嗎？"
   },
   {
     "id": "seg-16",
-    "start": 42.9,
-    "end": 45.13,
+    "start": 42.76,
+    "end": 44.92,
     "en": "My understanding is that Teller proposed him.",
     "zh": "我的理解是泰勒向他求婚了。"
   },
   {
     "id": "seg-17",
-    "start": 45.13,
-    "end": 48.77,
+    "start": 44.92,
+    "end": 48.24,
     "en": "Yes, that Los Tell's designs have always been wildly impractical.",
     "zh": "是的，羅斯泰爾的設計一直非常不切實際。"
   },
   {
     "id": "seg-18",
-    "start": 48.77,
-    "end": 52.4,
+    "start": 48.24,
+    "end": 52.52,
     "en": "You'd have to deliver by oxcart, not airplane. HBY?",
     "zh": "你必須用牛車來運送，而不是飛機。 HBY？"
   },
   {
     "id": "seg-19",
-    "start": 52.4,
-    "end": 58.52,
+    "start": 52.52,
+    "end": 56.54,
     "en": "Sorry, Dr. Lawence, you want comment?",
     "zh": "抱歉，勞倫斯博士，您想發表評論嗎？"
   },
   {
     "id": "seg-20",
     "start": 58.52,
-    "end": 66.97,
+    "end": 68.6,
     "en": "No, because if it can put us ahead again, the President of the United States needs to know about it.",
     "zh": "不，因為如果它能讓我們再次領先，美國總統就需要知道這一點。"
   },
   {
     "id": "seg-21",
-    "start": 66.97,
-    "end": 75.77,
+    "start": 68.6,
+    "end": 74.68,
     "en": "And if the Russians know about it already, from a spy at Los Alamos, then we got to get going.",
     "zh": "如果俄羅斯人已經從洛斯阿拉莫斯的間諜那裡知道了這件事，那麼我們就得開始了。"
   },
   {
     "id": "seg-22",
-    "start": 75.77,
+    "start": 74.68,
     "end": 81.68,
     "en": "There's no proof there was aspired Los Alamos, Robert.",
     "zh": "沒有證據表明有人渴望進入洛斯阿拉莫斯，羅伯特。"

@@ -2,34 +2,34 @@
   {
     "id": "seg-1",
     "start": 0.32,
-    "end": 2.54,
+    "end": 2.64,
     "en": "You know that wallet can only hold so much money.",
     "zh": "你知道錢包只能裝這麼多錢。"
   },
   {
     "id": "seg-2",
-    "start": 2.54,
-    "end": 4.35,
+    "start": 2.64,
+    "end": 4.56,
     "en": "That wallet can only hold so much money.",
     "zh": "那個錢包只能裝這麼多錢。"
   },
   {
     "id": "seg-3",
-    "start": 4.35,
-    "end": 6.78,
+    "start": 4.56,
+    "end": 6.24,
     "en": "And my pockets can only hold so much money.",
     "zh": "而我的口袋只能裝這麼多錢。"
   },
   {
     "id": "seg-4",
-    "start": 6.78,
-    "end": 7.77,
+    "start": 6.24,
+    "end": 7.04,
     "en": "You feel me?",
     "zh": "你感覺到我了嗎？"
   },
   {
     "id": "seg-5",
-    "start": 7.77,
+    "start": 7.04,
     "end": 9.52,
     "en": "What's my [ __ ] name?",
     "zh": "我的 [__] 叫什麼名字？"
@@ -37,20 +37,20 @@
   {
     "id": "seg-6",
     "start": 9.52,
-    "end": 10.96,
+    "end": 10.48,
     "en": "Hey, what's the deal, guys?",
     "zh": "嘿，夥計們，這是怎麼回事？"
   },
   {
     "id": "seg-7",
-    "start": 10.96,
-    "end": 12.51,
+    "start": 10.48,
+    "end": 12.04,
     "en": "It's your boy, Ty Dolla Sign.",
     "zh": "這是你的孩子，泰·多拉·西格。"
   },
   {
     "id": "seg-8",
-    "start": 12.51,
+    "start": 12.04,
     "end": 14.68,
     "en": "I'm about to show you my essential items.",
     "zh": "我要向你展示我的必需品。"
@@ -58,20 +58,20 @@
   {
     "id": "seg-9",
     "start": 14.68,
-    "end": 18.57,
+    "end": 18.6,
     "en": "One of my essentials when I get on the plane, sometimes I don't even play music.",
     "zh": "這是我上飛機時的必需品之一，有時我甚至不播放音樂。"
   },
   {
     "id": "seg-10",
-    "start": 18.57,
-    "end": 24.16,
+    "start": 18.6,
+    "end": 22.92,
     "en": "I just use the noise cancellation cuz the plane is so [ __ ] loud and I want to go to sleep.",
     "zh": "我只是使用降噪功能，因為飛機聲音太大 [__]，我想睡覺。"
   },
   {
     "id": "seg-11",
-    "start": 24.16,
+    "start": 22.92,
     "end": 27.92,
     "en": "So, shout out to Bose for making such great headphones.",
     "zh": "所以，要向 Bose 致敬，感謝他們製造出如此出色的耳機。"
@@ -79,13 +79,13 @@
   {
     "id": "seg-12",
     "start": 27.92,
-    "end": 33.07,
+    "end": 33.48,
     "en": "Certain times, like I'll stay up the whole night, you know, make myself tired for the plane.",
     "zh": "某些時候，例如我會熬夜，你知道，讓自己在飛機上感到疲倦。"
   },
   {
     "id": "seg-13",
-    "start": 33.07,
+    "start": 33.48,
     "end": 41.6,
     "en": "If I want to go to sleep and I'm I can't get sleepy, then I'll just like have some, you know, cognac or some red wine and try to knock me out.",
     "zh": "如果我想睡覺但又睡不著，那麼我就會喝點干邑白蘭地或紅酒，然後試著讓我昏昏欲睡。"
@@ -93,41 +93,41 @@
   {
     "id": "seg-14",
     "start": 41.6,
-    "end": 44.91,
+    "end": 44.8,
     "en": "Got to have the passport to get where I want to go, you know?",
     "zh": "一定有護照才能到達我想去的地方，你知道嗎？"
   },
   {
     "id": "seg-15",
-    "start": 44.91,
-    "end": 52.52,
+    "start": 44.8,
+    "end": 51.2,
     "en": "Where I just got back from Argentina recently and if I didn't have my passport, I don't know what the [ __ ] I would have done, you know?",
     "zh": "我最近剛從阿根廷回來，如果我沒有護照，我不知道 [ __ ] 我會做什麼，你知道嗎？"
   },
   {
     "id": "seg-16",
-    "start": 52.52,
-    "end": 56.4,
+    "start": 51.2,
+    "end": 54.78,
     "en": "I would have got stuck. Essential.",
     "zh": "我會被卡住的。基本的。"
   },
   {
     "id": "seg-17",
     "start": 57.2,
-    "end": 59.07,
+    "end": 59.0,
     "en": "This is one of my favorite wallets.",
     "zh": "這是我最喜歡的皮夾之一。"
   },
   {
     "id": "seg-18",
-    "start": 59.07,
-    "end": 60.31,
+    "start": 59.0,
+    "end": 61.24,
     "en": "It's a my favorite one.",
     "zh": "這是我最喜歡的一張。"
   },
   {
     "id": "seg-19",
-    "start": 60.31,
+    "start": 61.24,
     "end": 63.48,
     "en": "It's all black, you can't really see but the detail's crazy.",
     "zh": "全是黑的，你看不清，但細節很瘋狂。"
@@ -135,20 +135,20 @@
   {
     "id": "seg-20",
     "start": 63.48,
-    "end": 65.71,
+    "end": 65.08,
     "en": "It has little stars, you know?",
     "zh": "它有小星星，你知道嗎？"
   },
   {
     "id": "seg-21",
-    "start": 65.71,
-    "end": 67.72,
+    "start": 65.08,
+    "end": 67.28,
     "en": "Got my ID, my credit cards.",
     "zh": "拿到了我的身分證，我的信用卡。"
   },
   {
     "id": "seg-22",
-    "start": 67.72,
+    "start": 67.28,
     "end": 69.88,
     "en": "I got some pounds in England.",
     "zh": "我在英國賺了一些英鎊。"
@@ -156,27 +156,27 @@
   {
     "id": "seg-23",
     "start": 69.88,
-    "end": 77.12,
+    "end": 77.48,
     "en": "I love more beat-up wallet cuz you can operate better in your jeans and [ __ ] This is another wallet.",
     "zh": "我更喜歡破舊的錢包，因為你穿著牛仔褲可以更好地操作，[__]這是另一個錢包。"
   },
   {
     "id": "seg-24",
-    "start": 77.12,
-    "end": 84.48,
+    "start": 77.48,
+    "end": 84.76,
     "en": "This one really is like all my memberships to clubs and [ __ ] when you go to the airport, like if I go to United or Delta or American or whatever.",
     "zh": "這真的就像我所有的俱樂部會員資格一樣，當你去機場時，就像我去聯合航空、達美航空、美國航空或其他地方一樣。"
   },
   {
     "id": "seg-25",
-    "start": 84.48,
-    "end": 87.69,
+    "start": 84.76,
+    "end": 87.68,
     "en": "I really keep all those cards in here just in case they try to play me.",
     "zh": "我真的把所有這些牌都放在這裡，以防萬一他們想玩我。"
   },
   {
     "id": "seg-26",
-    "start": 87.69,
+    "start": 87.68,
     "end": 96.52,
     "en": "When I come up with my ticket and all these dudes they don't really want me in there and [ __ ] But, yeah, [ __ ] I got a membership.",
     "zh": "當我拿出我的票時，所有這些傢伙並不真的希望我在那裡，並且 [ __ ] 但是，是的，[ __ ] 我獲得了會員資格。"
@@ -184,13 +184,13 @@
   {
     "id": "seg-27",
     "start": 96.52,
-    "end": 98.97,
+    "end": 99.16,
     "en": "These are my cigarettes.",
     "zh": "這些是我的香煙。"
   },
   {
     "id": "seg-28",
-    "start": 98.97,
+    "start": 99.16,
     "end": 100.84,
     "en": "My cigarette weed.",
     "zh": "我的煙草。"
@@ -198,27 +198,27 @@
   {
     "id": "seg-29",
     "start": 100.84,
-    "end": 101.69,
+    "end": 101.88,
     "en": "Louis the 13th.",
     "zh": "路易十三世。"
   },
   {
     "id": "seg-30",
-    "start": 101.69,
-    "end": 103.67,
+    "start": 101.88,
+    "end": 103.68,
     "en": "He's got two different vibes for me.",
     "zh": "他對我來說有兩種不同的感覺。"
   },
   {
     "id": "seg-31",
-    "start": 103.67,
-    "end": 105.43,
+    "start": 103.68,
+    "end": 105.56,
     "en": "The tall ones or the short ones.",
     "zh": "是高的還是矮的。"
   },
   {
     "id": "seg-32",
-    "start": 105.43,
+    "start": 105.56,
     "end": 110.48,
     "en": "However much time I have, so I choose and smoke weed all day, every day.",
     "zh": "不管我有多少時間，所以我每天都會選擇抽大麻。"
@@ -233,48 +233,48 @@
   {
     "id": "seg-34",
     "start": 112.04,
-    "end": 115.36,
+    "end": 114.02,
     "en": "We're in California right now.",
     "zh": "我們現在可是在加州"
   },
   {
     "id": "seg-35",
     "start": 117.56,
-    "end": 119.47,
+    "end": 119.84,
     "en": "These are my favorite cones.",
     "zh": "這些是我最喜歡的圓錐體。"
   },
   {
     "id": "seg-36",
-    "start": 119.47,
-    "end": 121.38,
+    "start": 119.84,
+    "end": 122.04,
     "en": "This is the Khalifa edition.",
     "zh": "這是哈利法版本。"
   },
   {
     "id": "seg-37",
-    "start": 121.38,
-    "end": 124.68,
+    "start": 122.04,
+    "end": 125.04,
     "en": "It's basic cones, you know, makes my life easier.",
     "zh": "你知道，這是基本的錐體，讓我的生活更輕鬆。"
   },
   {
     "id": "seg-38",
-    "start": 124.68,
-    "end": 136.23,
+    "start": 125.04,
+    "end": 136.32,
     "en": "You always get a perfect joint when you use these cones, so I see a lot of people like pour the weed, you know, wherever on a surface and they just take the straws and stuff it for like [ __ ] 10 minutes to make one joint.",
     "zh": "當你使用這些錐體時，你總是會得到一個完美的接頭，所以我看到很多人喜歡把雜草倒在表面的任何地方，他們只是拿起吸管，塞進[__] 10分鐘，就形成一個接頭。"
   },
   {
     "id": "seg-39",
-    "start": 136.23,
-    "end": 137.28,
+    "start": 136.32,
+    "end": 137.44,
     "en": "That is not the way.",
     "zh": "事實並非如此。"
   },
   {
     "id": "seg-40",
-    "start": 137.28,
+    "start": 137.44,
     "end": 144.04,
     "en": "All you have to do is take like a piece of paper, make it into a little funnel or whatever and pour the [ __ ] in, you know?",
     "zh": "你要做的就是拿一張紙，把它做成一個小漏斗或其他什麼東西，然後把[__]倒進去，你知道嗎？"
@@ -289,13 +289,13 @@
   {
     "id": "seg-42",
     "start": 146.8,
-    "end": 148.34,
+    "end": 148.6,
     "en": "This is my old MacBook.",
     "zh": "這是我的舊 MacBook。"
   },
   {
     "id": "seg-43",
-    "start": 148.34,
+    "start": 148.6,
     "end": 155.4,
     "en": "I like this one cuz it has like my ProTools, my Fruity Loops, my emails, everything, you know?",
     "zh": "我喜歡這個，因為它有我的 ProTools、我的 Fruity Loops、我的電子郵件，一切，你知道嗎？"
@@ -310,62 +310,62 @@
   {
     "id": "seg-45",
     "start": 159.88,
-    "end": 162.66,
+    "end": 161.84,
     "en": "That [ __ ] gets kind of annoying sometimes.",
     "zh": "[__] 有時會有點煩人。"
   },
   {
     "id": "seg-46",
-    "start": 162.66,
-    "end": 165.02,
+    "start": 161.84,
+    "end": 163.28,
     "en": "I love this one right here, you know?",
     "zh": "我喜歡這裡的這個，你知道嗎？"
   },
   {
     "id": "seg-47",
-    "start": 165.02,
-    "end": 167.12,
+    "start": 163.28,
+    "end": 165.74,
     "en": "We ride till the wheels fall off.",
     "zh": "我們一直騎到輪子掉下來為止。"
   },
   {
     "id": "seg-48",
     "start": 168.36,
-    "end": 170.46,
+    "end": 170.36,
     "en": "It's essential for me to have a book on me.",
     "zh": "對我來說，有一本關於我的書是很重要的。"
   },
   {
     "id": "seg-49",
-    "start": 170.46,
-    "end": 174.48,
+    "start": 170.36,
+    "end": 174.64,
     "en": "This is the current book I'm reading right now, The Power of Now by Eckhart Tolle.",
     "zh": "這是我現在正在讀的書，埃克哈特·托爾（Eckhart Tolle）的《當下的力量》。"
   },
   {
     "id": "seg-50",
-    "start": 174.48,
-    "end": 176.03,
+    "start": 174.64,
+    "end": 175.6,
     "en": "It just keeps me on point.",
     "zh": "它只是讓我保持專注。"
   },
   {
     "id": "seg-51",
-    "start": 176.03,
-    "end": 182.01,
+    "start": 175.6,
+    "end": 181.68,
     "en": "I like to always like have something to read when I'm on a plane, if I wake up and this is my current book.",
     "zh": "當我在飛機上時，我總是喜歡讀點東西，如果我醒來，這就是我目前的書。"
   },
   {
     "id": "seg-52",
-    "start": 182.01,
-    "end": 182.87,
+    "start": 181.68,
+    "end": 182.4,
     "en": "It's really good.",
     "zh": "真的很好。"
   },
   {
     "id": "seg-53",
-    "start": 182.87,
+    "start": 182.4,
     "end": 184.32,
     "en": "You guys should check it out.",
     "zh": "你們應該檢查一下。"
@@ -373,20 +373,20 @@
   {
     "id": "seg-54",
     "start": 184.32,
-    "end": 185.24,
+    "end": 185.16,
     "en": "It's a good one.",
     "zh": "這是一件好事。"
   },
   {
     "id": "seg-55",
-    "start": 185.24,
-    "end": 190.12,
+    "start": 185.16,
+    "end": 190.28,
     "en": "So far, I'm only on like the second chapter, but this dude knows what he's talking about.",
     "zh": "到目前為止，我只看到了第二章，但這傢伙知道他在說什麼。"
   },
   {
     "id": "seg-56",
-    "start": 190.12,
+    "start": 190.28,
     "end": 191.16,
     "en": "[ __ ] with him.",
     "zh": "我喜歡他"
@@ -394,111 +394,111 @@
   {
     "id": "seg-57",
     "start": 191.16,
-    "end": 193.01,
+    "end": 193.24,
     "en": "My next essential is a speaker.",
     "zh": "我的下一個必備品是揚聲器。"
   },
   {
     "id": "seg-58",
-    "start": 193.01,
-    "end": 194.34,
+    "start": 193.24,
+    "end": 194.72,
     "en": "This one's pretty big.",
     "zh": "這個還蠻大的"
   },
   {
     "id": "seg-59",
-    "start": 194.34,
-    "end": 200.34,
+    "start": 194.72,
+    "end": 200.16,
     "en": "I usually have the the smaller one, but this is the new one they just came out with, the Boombox by JBL.",
     "zh": "我通常使用較小的一款，但這是他們剛推出的新產品，JBL 的 Boombox。"
   },
   {
     "id": "seg-60",
-    "start": 200.34,
-    "end": 201.25,
+    "start": 200.16,
+    "end": 201.04,
     "en": "It's very loud.",
     "zh": "聲音很大。"
   },
   {
     "id": "seg-61",
-    "start": 201.25,
-    "end": 202.49,
+    "start": 201.04,
+    "end": 202.36,
     "en": "It has a lot of bass.",
     "zh": "它有很多低音。"
   },
   {
     "id": "seg-62",
-    "start": 202.49,
-    "end": 210.41,
+    "start": 202.36,
+    "end": 210.2,
     "en": "I'm in a lot of dressing rooms all day and I love music and I always like to have something to listen to, so I [ __ ] with these.",
     "zh": "我整天待在很多更衣室裡，我喜歡音樂，而且我總是喜歡聽一些東西，所以我 [__] 喜歡這些。"
   },
   {
     "id": "seg-63",
-    "start": 210.41,
-    "end": 213.95,
+    "start": 210.2,
+    "end": 214.08,
     "en": "Right now, I'm listening to my brother Serpent With Feet.",
     "zh": "現在，我正在聽我的兄弟「腳蛇」的演講。"
   },
   {
     "id": "seg-64",
-    "start": 213.95,
-    "end": 217.08,
+    "start": 214.08,
+    "end": 217.24,
     "en": "I'm also listening to Kid Cudi Ghosts, Jorja Smith.",
     "zh": "我也在聽 Jorja Smith 的 Kid Cudi Ghosts。"
   },
   {
     "id": "seg-65",
-    "start": 217.08,
-    "end": 229.41,
+    "start": 217.24,
+    "end": 229.48,
     "en": "My brother Neo just dropped his new album, Memphis May Fire, the new Kanye West Ye album, you know, Drake singles that he's been dropping, Joe Moses the Suwu EP, A$AP Rocky, Pusha's album.",
     "zh": "我哥哥 Neo 剛發行了他的新專輯《Memphis May Fire》、Kanye West Ye 的新專輯、Drake 的單曲、Joe Moses the Suwu EP、A$AP Rocky、Pusha 的專輯。"
   },
   {
     "id": "seg-66",
-    "start": 229.41,
-    "end": 235.54,
+    "start": 229.48,
+    "end": 235.4,
     "en": "Post Malone put me onto uh Foxes and like that's probably like one of the greatest bands I've ever heard.",
     "zh": "Post Malone 讓我加入了呃 Foxes，這可能是我聽過的最偉大的樂團之一。"
   },
   {
     "id": "seg-67",
-    "start": 235.54,
-    "end": 238.25,
+    "start": 235.4,
+    "end": 238.12,
     "en": "I'm listening to uh me and Jeremiah's new [ __ ] they just dropped.",
     "zh": "我正在聽呃我和 Jeremiah 的新專輯 [__]，他們剛剛掉了。"
   },
   {
     "id": "seg-68",
-    "start": 238.25,
-    "end": 241.45,
+    "start": 238.12,
+    "end": 241.36,
     "en": "Not trying to plug my own [ __ ] but it's it's in the playlist.",
     "zh": "不是試圖插入我自己的 [ __ ]，但它在播放清單中。"
   },
   {
     "id": "seg-69",
-    "start": 241.45,
-    "end": 243.15,
+    "start": 241.36,
+    "end": 243.16,
     "en": "Yeah, check out my playlist, man.",
     "zh": "是的，看看我的播放列表，夥計。"
   },
   {
     "id": "seg-70",
-    "start": 243.15,
-    "end": 254.56,
+    "start": 243.16,
+    "end": 254.2,
     "en": "Um it's your boy Ty Dolla Sign, nothing but fire, wide-ranging, dope ass [ __ ] This is my portable jewelry case for when I want want to take all this [ __ ] off.",
     "zh": "嗯，這是你的男孩 Ty Dolla Sign，除了火之外什麼都沒有，範圍廣泛，令人興奮的屁股 [ __ ] 這是我的便攜式首飾盒，當我想把所有這些 [ __ ] 脫掉時用。"
   },
   {
     "id": "seg-71",
-    "start": 254.56,
-    "end": 257.29,
+    "start": 254.2,
+    "end": 256.8,
     "en": "In here right now, I think I have some grills.",
     "zh": "現在在這裡，我想我有一些烤架。"
   },
   {
     "id": "seg-72",
-    "start": 257.29,
+    "start": 256.8,
     "end": 258.92,
     "en": "Yeah, this is my top grill.",
     "zh": "是的，這是我的頂級烤架。"
@@ -513,7 +513,7 @@
   {
     "id": "seg-74",
     "start": 260.92,
-    "end": 268.6,
+    "end": 265.74,
     "en": "This is my blue grills, top and the bottom, blue diamonds. Blue diamonds.",
     "zh": "這是我的藍色烤架，頂部和底部，藍色鑽石。藍色鑽石。"
   },
@@ -527,34 +527,34 @@
   {
     "id": "seg-76",
     "start": 273.4,
-    "end": 287.13,
+    "end": 287.8,
     "en": "It's white gold, VVS diamonds, and then I put out Beach House 3, and my first single was love you better, so I made a gang of chains for the fans, and then I got two for myself, and then I bought myself my first Rolex.",
     "zh": "是白金的，VVS鑽石，然後我出了《Beach House 3》，我的第一張單曲是《愛你更好》，所以我給歌迷做了一幫鍊子，然後我給自己買了兩條，然後我給自己買了第一塊勞力士。"
   },
   {
     "id": "seg-77",
-    "start": 287.13,
-    "end": 289.14,
+    "start": 287.8,
+    "end": 289.04,
     "en": "I thought it was pretty dope.",
     "zh": "我覺得很酷。"
   },
   {
     "id": "seg-78",
-    "start": 289.14,
-    "end": 295.52,
+    "start": 289.04,
+    "end": 295.96,
     "en": "And then came this ring and this bracelet, and this ring, and this necklace right here.",
     "zh": "然後這個戒指和這個手鐲，還有這個戒指，還有這條項鍊就在這裡。"
   },
   {
     "id": "seg-79",
-    "start": 295.52,
-    "end": 297.58,
+    "start": 295.96,
+    "end": 297.66,
     "en": "There you go, my jewelry.",
     "zh": "給你，我的珠寶。"
   },
   {
     "id": "seg-80",
-    "start": 297.58,
+    "start": 299.4,
     "end": 303.52,
     "en": "All of these items come from my backpack, except that big ass speaker.",
     "zh": "所有這些東西都來自我的背包，除了那個大屁股揚聲器。"
@@ -562,55 +562,55 @@
   {
     "id": "seg-81",
     "start": 303.52,
-    "end": 306.12,
+    "end": 306.8,
     "en": "This is one of my many backpacks, Supreme.",
     "zh": "這是我眾多背包之一，Supreme。"
   },
   {
     "id": "seg-82",
-    "start": 306.12,
-    "end": 313.02,
+    "start": 306.8,
+    "end": 312.84,
     "en": "You know, you can always count on Supreme to have some some uh good [ __ ] that's easy to carry through airports.",
     "zh": "你知道，Supreme 總是可以提供一些易於攜帶穿過機場的好東西。"
   },
   {
     "id": "seg-83",
-    "start": 313.02,
-    "end": 314.6,
+    "start": 312.84,
+    "end": 314.2,
     "en": "We do a lot of traveling.",
     "zh": "我們經常旅行。"
   },
   {
     "id": "seg-84",
-    "start": 314.6,
-    "end": 318.84,
+    "start": 314.2,
+    "end": 319.56,
     "en": "The duffel bag vibe gets too heavy, so I [ __ ] with the backpacks for sure.",
     "zh": "行李袋的感覺太重了，所以我[__]肯定帶著背包。"
   },
   {
     "id": "seg-85",
-    "start": 318.84,
-    "end": 320.76,
+    "start": 319.56,
+    "end": 321.32,
     "en": "Yo guys, thanks for checking me out.",
     "zh": "夥計們，謝謝你們來看我。"
   },
   {
     "id": "seg-86",
-    "start": 320.76,
-    "end": 324.19,
+    "start": 321.32,
+    "end": 325.12,
     "en": "Make sure you check out my new music on streaming sites right now.",
     "zh": "請務必立即在串流媒體網站上查看我的新音樂。"
   },
   {
     "id": "seg-87",
-    "start": 324.19,
-    "end": 327.74,
+    "start": 325.12,
+    "end": 327.88,
     "en": "It's your boy Ty Dolla Sign, Taylor Gang or Die, the movement stupid.",
     "zh": "這是你的孩子 Ty Dolla Sign，Taylor Gang or Die，動作愚蠢。"
   },
   {
     "id": "seg-88",
-    "start": 327.74,
+    "start": 327.88,
     "end": 331.56,
     "en": "Stop playing with us. Woah.",
     "zh": "別再玩我們了。哇哦。"

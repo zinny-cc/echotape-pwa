@@ -9,7 +9,7 @@
   {
     "id": "seg-2",
     "start": 7.74,
-    "end": 13.92,
+    "end": 13.95,
     "en": "Olive oil is a principal ingredient, one of the top three ingredients you use in your life.",
     "zh": "橄欖油是主要成分之一，也是你生活中最重要的三種成分之一。",
     "notes": [
@@ -25,13 +25,13 @@
   {
     "id": "seg-3",
     "start": 13.95,
-    "end": 14.82,
+    "end": 14.93,
     "en": "It's olive oil.",
     "zh": "這是橄欖油。"
   },
   {
     "id": "seg-4",
-    "start": 14.82,
+    "start": 14.93,
     "end": 16.23,
     "en": "It's garlic, it's onions.",
     "zh": "這是大蒜，這是洋蔥。"
@@ -39,14 +39,14 @@
   {
     "id": "seg-5",
     "start": 16.23,
-    "end": 17.85,
+    "end": 18.57,
     "en": "There's no luxury onion brands.",
     "zh": "沒有高端洋蔥品牌。"
   },
   {
     "id": "seg-6",
     "start": 18.57,
-    "end": 20.52,
+    "end": 21.36,
     "en": "There's no luxury garlic brands.",
     "zh": "沒有高檔大蒜品牌。其實"
   },
@@ -60,14 +60,14 @@
   {
     "id": "seg-8",
     "start": 24.75,
-    "end": 29.4,
+    "end": 30.0,
     "en": "Meet Andrew Benin, co-founder and CEO of Graza, an olive oil startup company.",
     "zh": "認識安德魯貝南，他是橄欖油新創公司 Graza 的聯合創始人兼執行長。這款精油沒有"
   },
   {
     "id": "seg-9",
-    "start": 30,
-    "end": 39.06,
+    "start": 30.0,
+    "end": 39.36,
     "en": "Rather than use the standard glass bottle and vintage label aesthetic, its oil is packaged in a green plastic squeeze bottle with some friendly cartoons on the label.",
     "zh": "它沒有使用標準的玻璃瓶和復古標籤美學，而是將其包裝在綠色塑膠擠壓瓶中，標籤上有一些友好的卡通圖案。",
     "notes": [
@@ -83,14 +83,14 @@
   {
     "id": "seg-10",
     "start": 39.36,
-    "end": 45.43,
+    "end": 45.36,
     "en": "But despite its product's quirky appearance, Graza has garnered rave reviews from consumers and food critics alike.",
     "zh": "儘管產品外觀奇特，格拉薩還是贏得了消費者和食品評論家的好評。"
   },
   {
     "id": "seg-11",
-    "start": 45.43,
-    "end": 54.42,
+    "start": 45.36,
+    "end": 54.9,
     "en": "We believe that olive oil should have a punch, a kick, and kind of a slap in the face effect and better taste damn good.",
     "zh": "我們相信橄欖油應該有一種衝擊力、踢力和一種打臉的效果，而且味道更好。",
     "notes": [
@@ -106,21 +106,21 @@
   {
     "id": "seg-12",
     "start": 54.9,
-    "end": 62.37,
+    "end": 62.8,
     "en": "My name is Andrew Benin, I'm 31 years old, and my company, Graza, is projected to bring in more than $48 million this year.",
     "zh": "我叫安德魯貝南，今年 31 歲，我的公司 Graza 今年預計營收將超過 4,800 萬美元。 2013 年"
   },
   {
     "id": "seg-13",
     "start": 70.17,
-    "end": 82.14,
+    "end": 82.17,
     "en": "After graduating with a business degree from Binghamton University in 2013, Andrew worked for a variety of successful direct-to-consumer companies like Warby Parker and Casper, but he had trouble finding his niche.",
     "zh": "2013 年從賓厄姆頓大學獲得商業學位後，安德魯曾在 Warby Parker 和 Casper 等多家成功的直接面向消費者的公司工作過，但他很難找到自己的定位。"
   },
   {
     "id": "seg-14",
     "start": 82.17,
-    "end": 86.19,
+    "end": 86.22,
     "en": "It wasn't until a trip to visit his wife's parents that inspiration struck.",
     "zh": "直到一次去探望妻子父母的旅行，他才獲得了靈感。"
   },
@@ -141,13 +141,13 @@
   {
     "id": "seg-17",
     "start": 99.27,
-    "end": 104.84,
+    "end": 105.02,
     "en": "Andrew found that olive oil in Spain had a bolder, bigger flavor than what he was buying off the shelves in the US.",
     "zh": "安德魯發現西班牙的橄欖油比他在美國貨架上購買的橄欖油味道更濃鬱、更濃鬱。"
   },
   {
     "id": "seg-18",
-    "start": 104.84,
+    "start": 105.02,
     "end": 107.16,
     "en": "The quality of the oil there was better.",
     "zh": "那裡的油質量更好。",
@@ -180,7 +180,7 @@
   {
     "id": "seg-20",
     "start": 110.49,
-    "end": 113.79,
+    "end": 113.15,
     "en": "It didn't have a chance to be blended with anything else.",
     "zh": "它沒有機會與其他任何東西混合。",
     "notes": [
@@ -195,7 +195,7 @@
   },
   {
     "id": "seg-21",
-    "start": 113.79,
+    "start": 113.15,
     "end": 119.4,
     "en": "It didn't have a chance to be bulk stored for two years and then sold and traded as a commodity.",
     "zh": "它沒有機會被批量儲存兩年，然後作為商品出售和交易。"
@@ -203,7 +203,7 @@
   {
     "id": "seg-22",
     "start": 119.4,
-    "end": 120.84,
+    "end": 121.5,
     "en": "It was just fresh from the source.",
     "zh": "這是剛從源頭取下來的新鮮貨。"
   },
@@ -217,20 +217,20 @@
   {
     "id": "seg-24",
     "start": 126.9,
-    "end": 132.73,
+    "end": 132.45,
     "en": "He took them to Chef Michael Anthony, at whose Michelin-starred restaurant Gramercy Tavern, Andrew had once worked.",
     "zh": "他把它們帶到主廚邁克爾安東尼那裡，安德魯曾經在他的米其林星級餐廳 Gramercy Tavern 工作過。"
   },
   {
     "id": "seg-25",
-    "start": 132.73,
-    "end": 142.65,
+    "start": 132.45,
+    "end": 142.22,
     "en": "When you're trying these oils in a Michelin star restaurant, a certain ethos and ego starts to build up where you're like, oh, this is the top notch stuff.",
     "zh": "當您在米其林星級餐廳嘗試這些油時，某種精神和自我就會開始建立起來，您會想，哦，這是一流的東西。"
   },
   {
     "id": "seg-26",
-    "start": 142.65,
+    "start": 142.22,
     "end": 144.72,
     "en": "And a luxury brand is almost started.",
     "zh": "一個奢侈品牌也即將起步。"
@@ -252,35 +252,35 @@
   {
     "id": "seg-29",
     "start": 151.38,
-    "end": 154.71,
+    "end": 154.85,
     "en": "Now your job is to make it available for as many people as you can.",
     "zh": "現在你的工作是讓盡可能多的人可以使用它。"
   },
   {
     "id": "seg-30",
-    "start": 154.71,
-    "end": 163.05,
+    "start": 154.85,
+    "end": 163.32,
     "en": "With that thought in mind, Andrew set about building what would become Graza, named after the Spanish village Grazalema, the first stop on his olive oil tour.",
     "zh": "帶著這個想法，安德魯開始建造後來的格拉薩，以西班牙村莊格拉薩萊馬命名，這是他橄欖油之旅的第一站。"
   },
   {
     "id": "seg-31",
     "start": 163.32,
-    "end": 167.94,
+    "end": 167.97,
     "en": "He partnered up with an acquaintance, Allen Dushi, who became his co-founder and COO.",
     "zh": "一位熟人艾倫·杜什合作，後者成為他的聯合創始人兼首席營運長。"
   },
   {
     "id": "seg-32",
     "start": 167.97,
-    "end": 169.38,
+    "end": 169.98,
     "en": "All they needed now was a product.",
     "zh": "他們現在只需要一款產品。"
   },
   {
     "id": "seg-33",
     "start": 169.98,
-    "end": 172.47,
+    "end": 172.5,
     "en": "More specifically, they needed an olive.",
     "zh": "更確切地說，他們需要的是一顆橄欖。"
   },
@@ -294,7 +294,7 @@
   {
     "id": "seg-35",
     "start": 176.85,
-    "end": 184.17,
+    "end": 184.2,
     "en": "We wanted that flavor, we wanted that bite, and we wanted the oxidative stability, which is important if you're going to export olive oil.",
     "zh": "我們想要那種味道，我們想要那種口感，我們想要氧化穩定性，如果你要出口橄欖油，這一點很重要。"
   },
@@ -308,7 +308,7 @@
   {
     "id": "seg-37",
     "start": 188.76,
-    "end": 194.4,
+    "end": 194.43,
     "en": "In a commodity market, your path of least resistance is sourcing the commodity.",
     "zh": "在大宗商品市場中，阻力最小的路徑就是採購大宗商品。"
   },
@@ -322,7 +322,7 @@
   {
     "id": "seg-39",
     "start": 205.11,
-    "end": 207.69,
+    "end": 207.72,
     "en": "Reason number one was we liked how it tasted.",
     "zh": "原因一是我們喜歡它的味道。"
   },
@@ -343,7 +343,7 @@
   {
     "id": "seg-42",
     "start": 217.23,
-    "end": 225.51,
+    "end": 226.2,
     "en": "They're this Castile soap and this kind of 900 milliliter behemoth of a bottle that takes forever to wash off because it's so soapy.",
     "zh": "它們是卡斯蒂利亞肥皂和這種 900 毫升的龐然大物，需要很長時間才能洗掉，因為它太肥皂了。",
     "notes": [
@@ -359,7 +359,7 @@
   {
     "id": "seg-43",
     "start": 226.2,
-    "end": 231.22,
+    "end": 231.52,
     "en": "And probably that extra moment was enough to be like, \"That's it!",
     "zh": "或許正是那額外的一瞬間，足以讓人恍然大悟： 「就是它了！"
   },
@@ -436,27 +436,27 @@
   {
     "id": "seg-54",
     "start": 259.9,
-    "end": 263.64,
+    "end": 263.83,
     "en": "Andrew raised $230,000 in pre-launch capital over a year.",
     "zh": "Andrew 在一年內籌集了 23 萬美元的啟動前資金。"
   },
   {
     "id": "seg-55",
-    "start": 263.64,
-    "end": 270.31,
+    "start": 263.83,
+    "end": 270.0,
     "en": "Meanwhile, the Graza team sent bottles of olive oil to online influencers, hoping they would post about the product.",
     "zh": "同時，格拉薩團隊向線上影響者發送了幾瓶橄欖油，希望他們能夠發布有關該產品的資訊。"
   },
   {
     "id": "seg-56",
-    "start": 270.31,
-    "end": 276.17,
+    "start": 270.0,
+    "end": 275.64,
     "en": "Our strategy, if you want to call it that, at the beginning, was get our product out into the world.",
     "zh": "我們的策略，如果你想這樣稱呼的話，一開始就是將我們的產品推向世界。"
   },
   {
     "id": "seg-57",
-    "start": 276.17,
+    "start": 275.64,
     "end": 277.87,
     "en": "Get other people using it.",
     "zh": "讓其他人使用它。"
@@ -464,21 +464,21 @@
   {
     "id": "seg-58",
     "start": 277.87,
-    "end": 279.04,
+    "end": 279.61,
     "en": "No one's going to listen to us.",
     "zh": "沒人會聽我們的。"
   },
   {
     "id": "seg-59",
     "start": 279.61,
-    "end": 281.2,
+    "end": 281.23,
     "en": "We have no credibility.",
     "zh": "我們毫無信譽可言。"
   },
   {
     "id": "seg-60",
     "start": 281.23,
-    "end": 282.55,
+    "end": 283.36,
     "en": "We're in zero retail stores.",
     "zh": "我們目前沒有開設任何零售門市。"
   },
@@ -492,7 +492,7 @@
   {
     "id": "seg-62",
     "start": 286.63,
-    "end": 289.81,
+    "end": 290.11,
     "en": "Graza's website went live in January 2022.",
     "zh": "Graza 的網站於 2022 年 1 月上線。"
   },
@@ -520,13 +520,13 @@
   {
     "id": "seg-66",
     "start": 296.26,
-    "end": 301.88,
+    "end": 301.84,
     "en": "We had raised enough money for what was six months of operating with this amount of inventory, and it was all gone.",
     "zh": "我們已經籌集了足夠的資金來維持六個月的庫存量，但一切都消失了。"
   },
   {
     "id": "seg-67",
-    "start": 301.88,
+    "start": 301.84,
     "end": 304.12,
     "en": "Whole Foods reached out on day two.",
     "zh": "全食超市在第二天伸出了援手。"
@@ -541,13 +541,13 @@
   {
     "id": "seg-69",
     "start": 310.48,
-    "end": 314.16,
+    "end": 314.07,
     "en": "It's kind of the if you can do it there, you can maybe do it anywhere.",
     "zh": "就好像如果你能在那裡做到，那麼你也許可以在任何地方做到。"
   },
   {
     "id": "seg-70",
-    "start": 314.16,
+    "start": 314.07,
     "end": 322.24,
     "en": "Since that day, Graza's sales have skyrocketed from $4.4 million in 2022 to $19.7 million in 2023.",
     "zh": "從那天起，Graza 的銷售額從 2022 年的 440 萬美元飆升至 2023 年的 1,970 萬美元。"
@@ -555,7 +555,7 @@
   {
     "id": "seg-71",
     "start": 322.24,
-    "end": 326.98,
+    "end": 327.01,
     "en": "The business is projecting $48.4 million in sales by the end of 2024.",
     "zh": "該公司預計到 2024 年底銷售額將達到 4,840 萬美元。"
   },
@@ -585,14 +585,14 @@
   {
     "id": "seg-74",
     "start": 336.58,
-    "end": 340.61,
+    "end": 339.91,
     "en": "Andrew puts much of Graza's initial success down to good reviews.",
     "zh": "安德魯將格拉薩最初的成功很大程度歸功於好評。"
   },
   {
     "id": "seg-75",
-    "start": 340.61,
-    "end": 351.11,
+    "start": 339.91,
+    "end": 350.86,
     "en": "I mean, we had Bon Appetit covering the business, and we had Food & Wine covering the business, and it was another spike and it was like the best roller coaster you could ever imagine being on.",
     "zh": "我的意思是，我們有 Bon Appetit 涵蓋業務，我們有 Food & Wine 涵蓋業務，這是另一個高峰，就像你能想像到的最好的過山車。",
     "notes": [
@@ -607,7 +607,7 @@
   },
   {
     "id": "seg-76",
-    "start": 351.11,
+    "start": 350.86,
     "end": 355.33,
     "en": "Also important is Graza's presence on social media and on influencers accounts.",
     "zh": "同樣重要的是格拉札在社群媒體和影響者帳號上的存在。"
@@ -629,13 +629,13 @@
   {
     "id": "seg-79",
     "start": 365.86,
-    "end": 374.71,
+    "end": 374.78,
     "en": "You got someone with a million followers, you're not going to give them a $35 bottle of olive oil for the outsized return on that investment for a young brand.",
     "zh": "如果你有一個擁有 100 萬粉絲的人，你不會為了給一個年輕品牌帶來巨額投資回報而給他們一瓶 35 美元的橄欖油。"
   },
   {
     "id": "seg-80",
-    "start": 374.71,
+    "start": 374.78,
     "end": 375.88,
     "en": "So we do that.",
     "zh": "所以我們就這麼做了。"
@@ -643,20 +643,20 @@
   {
     "id": "seg-81",
     "start": 375.88,
-    "end": 376.81,
+    "end": 376.86,
     "en": "We do it proudly.",
     "zh": "我們自豪地這樣做。"
   },
   {
     "id": "seg-82",
-    "start": 376.81,
-    "end": 382.12,
+    "start": 376.86,
+    "end": 381.75,
     "en": "But he also says that Graza's growth is helped by its product simplicity and moderate pricing.",
     "zh": "但他也表示，格拉薩的成長得益於其產品的簡單性和適中的定價。"
   },
   {
     "id": "seg-83",
-    "start": 382.12,
+    "start": 381.75,
     "end": 387.67,
     "en": "Sizzle retails for $16 on Graza's website, while Drizzle retails for $21.",
     "zh": "Sizzle 在 Graza 網站上的零售價為 16 美元，而 Drizzle 的零售價為 21 美元。"
@@ -664,13 +664,13 @@
   {
     "id": "seg-84",
     "start": 387.67,
-    "end": 392.13,
+    "end": 391.97,
     "en": "Some people will buy Drizzle because they want to spend 20 bucks.",
     "zh": "有些人會購買 Drizzle，因為他們想花 20 美元。"
   },
   {
     "id": "seg-85",
-    "start": 392.13,
+    "start": 391.97,
     "end": 397.21,
     "en": "Some people will only buy Sizzle because it's cheaper, and that's what they can afford.",
     "zh": "有些人只會購買 Sizzle，因為它更便宜，而且這是他們買得起的。"
@@ -678,13 +678,13 @@
   {
     "id": "seg-86",
     "start": 397.21,
-    "end": 400.36,
+    "end": 400.03,
     "en": "This model helped us address as many people as possible.",
     "zh": "這個模型幫助我們向盡可能多的人提供幫助。"
   },
   {
     "id": "seg-87",
-    "start": 400.36,
+    "start": 400.03,
     "end": 406.48,
     "en": "Graza also offers subscription plans where customers can receive recurring orders of both oils for 10% off.",
     "zh": "Graza 還提供訂閱計劃，客戶可以以 10% 的折扣收到這兩種油的定期訂單。"
@@ -699,20 +699,20 @@
   {
     "id": "seg-89",
     "start": 414.4,
-    "end": 423.27,
+    "end": 422.87,
     "en": "We're working with probably 150 different farms now, and very frequently we're buying 100% of their production.",
     "zh": "我們現在正在與大約 150 個不同的農場合作，我們經常購買他們 100% 的產品。"
   },
   {
     "id": "seg-90",
-    "start": 423.27,
-    "end": 433.04,
+    "start": 422.87,
+    "end": 433.49,
     "en": "We're buying, you know, 100,000 liters of olive oil from one farm, stamping that as its own lot, and then bottling, for example, 200,000 bottles of that.",
     "zh": "你知道，我們從農場購買 100,000 公升橄欖油，將其標記為自己的批次，然後裝瓶，例如 200,000 瓶。"
   },
   {
     "id": "seg-91",
-    "start": 433.04,
+    "start": 433.49,
     "end": 435.43,
     "en": "And that hasn't gotten easier over time.",
     "zh": "隨著時間的推移，這並沒有變得更容易。"
@@ -736,13 +736,13 @@
   {
     "id": "seg-93",
     "start": 437.68,
-    "end": 443.78,
+    "end": 443.56,
     "en": "Graza has raised about $10 million in capital since it started, almost all of which has gone to purchasing inventory.",
     "zh": "自成立以來，Graza 已籌集了約 1000 萬美元的資金，幾乎所有資金都用於購買庫存。"
   },
   {
     "id": "seg-94",
-    "start": 443.78,
+    "start": 443.56,
     "end": 450.94,
     "en": "Andrew says the pressure to maintain quality and meet customer demand has caused him to act rashly on at least one occasion.",
     "zh": "安德魯表示，維持品質和滿足客戶需求的壓力導致他至少有一次魯莽行事。"
@@ -757,14 +757,14 @@
   {
     "id": "seg-96",
     "start": 462.28,
-    "end": 465.97,
+    "end": 466.76,
     "en": "Biggest failure was letting my emotions get the most of me.",
     "zh": "最大的失敗是讓我的情緒佔據了我的大部分。"
   },
   {
     "id": "seg-97",
-    "start": 465.97,
-    "end": 474.88,
+    "start": 466.76,
+    "end": 474.75,
     "en": "My emotions, when they're channeled in a positive way, can do a lot of good, but the second I let them manifest in a negative way, they'll do outsized harm.",
     "zh": "當我的情緒以正面的方式表達時，可以帶來很多好處，但一旦我讓它們以負面的方式表現出來，它們就會造成巨大的傷害。",
     "notes": [
@@ -779,7 +779,7 @@
   },
   {
     "id": "seg-98",
-    "start": 474.88,
+    "start": 474.75,
     "end": 487.63,
     "en": "So I tread lightly now when I have thoughts that are rooted in frustration, and I tread lightly in what is the public domain as well, because once you put something out there, you definitely lose control.",
     "zh": "所以，當我有源自於挫折感的想法時，我現在會小心行事，在公共領域我也會小心行事，因為一旦你把東西放在那裡，你肯定會失控。",
@@ -803,13 +803,13 @@
   {
     "id": "seg-100",
     "start": 499.57,
-    "end": 510.39,
+    "end": 510.47,
     "en": "In May 2024, the company launched its newest venture, recyclable olive oil refills for their squeeze bottles sold in yet another unorthodox container: a beer can.",
     "zh": "2024 年 5 月，該公司推出了最新的業務，為他們的擠壓瓶補充可回收的橄欖油，並用另一種非正統的容器（啤酒罐）進行銷售。"
   },
   {
     "id": "seg-101",
-    "start": 510.39,
+    "start": 510.47,
     "end": 523.18,
     "en": "We thought of the Beer Can Refill, which is a one-to-one refill for our Sizzle squeeze bottles, which are 750ml, and then a regular tallboy for Drizzle, which is 500ml.",
     "zh": "我們想到了啤酒罐補充裝，它是我們的 Sizzle 擠壓瓶（750 毫升）的一對一補充裝，然後是 Drizzle（500 毫升）的常規高腳男孩。"
@@ -817,14 +817,14 @@
   {
     "id": "seg-102",
     "start": 523.18,
-    "end": 533.28,
+    "end": 533.31,
     "en": "On our website, we sell them as a starter kit, which comes with two squeeze bottles, two refills and a funnel that we worked with OXO to design and provide.",
     "zh": "在我們的網站上，我們將它們作為入門套件出售，其中配有兩個擠壓瓶、兩個補充裝和一個漏斗，這些是我們與 OXO 合作設計和提供的。"
   },
   {
     "id": "seg-103",
     "start": 533.31,
-    "end": 538.98,
+    "end": 539.01,
     "en": "Despite these innovations, Andrew says that for now, Graza is going to focus on what it does best.",
     "zh": "儘管進行了這些創新，但安德魯表示，目前 Graza 將專注於自己最擅長的領域。簡約之中蘊含著",
     "notes": [
@@ -840,14 +840,14 @@
   {
     "id": "seg-104",
     "start": 539.01,
-    "end": 540.57,
+    "end": 541.32,
     "en": "There's a lot of pride in simplicity.",
     "zh": "許多自豪感。簡單本身就很"
   },
   {
     "id": "seg-105",
     "start": 541.32,
-    "end": 542.34,
+    "end": 542.85,
     "en": "There's a lot of value in simplicity.",
     "zh": "有價值。現在人們"
   },
@@ -861,14 +861,14 @@
   {
     "id": "seg-107",
     "start": 547.29,
-    "end": 550.96,
+    "end": 550.24,
     "en": "Graza's, an olive oil company, and not just any olive oil company.",
     "zh": "格拉薩是一家橄欖油公司，而不僅僅是一家橄欖油公司。"
   },
   {
     "id": "seg-108",
-    "start": 550.96,
-    "end": 553.2,
+    "start": 550.24,
+    "end": 553.32,
     "en": "We're incredible olive oil at scale now.",
     "zh": "我們現在的橄欖油規模令人難以置信。"
   },
@@ -889,7 +889,7 @@
   {
     "id": "seg-111",
     "start": 563.55,
-    "end": 565.89,
+    "end": 566.48,
     "en": "This is the one that I thought to try to start.",
     "zh": "這是我打算嘗試開始做的。"
   }

@@ -2,35 +2,35 @@
   {
     "id": "seg-1",
     "start": 1.48,
-    "end": 3.66,
+    "end": 3.96,
     "en": "Time to take this job and shove it.",
     "zh": "是時候接受這份工作並推動它了。"
   },
   {
     "id": "seg-2",
-    "start": 3.66,
-    "end": 5.29,
+    "start": 3.96,
+    "end": 5.4,
     "en": "I want to work for myself.",
     "zh": "我想為自己工作。"
   },
   {
     "id": "seg-3",
-    "start": 5.29,
-    "end": 9.54,
+    "start": 5.4,
+    "end": 8.88,
     "en": "I'm going to start Wells Media, a diversified content creator.",
     "zh": "我將創辦 Wells Media，一家多元化的內容創作者。"
   },
   {
     "id": "seg-4",
-    "start": 9.54,
-    "end": 12.68,
+    "start": 8.88,
+    "end": 10.9,
     "en": "It's going to be so awesome.",
     "zh": "這將會非常棒。"
   },
   {
     "id": "seg-5",
     "start": 15.28,
-    "end": 27.12,
+    "end": 25.46,
     "en": "But before I take over the media world and become the next billionaire who, I don't know, runs for president with a really bad comb over, here are the top best most important steps to starting your own business.",
     "zh": "但在我接管媒體世界並成為下一個億萬富翁之前，我不知道，在競選總統時，我的梳子非常糟糕，以下是創辦自己的企業的最重要的最重要的步驟。",
     "notes": [
@@ -53,49 +53,49 @@
   {
     "id": "seg-6",
     "start": 27.88,
-    "end": 30.87,
+    "end": 31.84,
     "en": "First, ask some hard questions like, am I a risk-taker?",
     "zh": "首先，問一些棘手的問題，例如我是一個冒險者嗎？"
   },
   {
     "id": "seg-7",
-    "start": 30.87,
-    "end": 35.25,
+    "start": 31.84,
+    "end": 35.2,
     "en": "Am I ready to live on peanut butter and jelly sandwiches for the next 2 years?",
     "zh": "我準備好在接下來的兩年裡靠花生醬和果凍三明治過活了嗎？"
   },
   {
     "id": "seg-8",
-    "start": 35.25,
-    "end": 36.26,
+    "start": 35.2,
+    "end": 36.48,
     "en": "Skip vacations.",
     "zh": "跳過假期。"
   },
   {
     "id": "seg-9",
-    "start": 36.26,
-    "end": 38.28,
+    "start": 36.48,
+    "end": 38.52,
     "en": "Can I solve problems on my own?",
     "zh": "我可以自己解決問題嗎？"
   },
   {
     "id": "seg-10",
-    "start": 38.28,
-    "end": 44.66,
+    "start": 38.52,
+    "end": 43.08,
     "en": "And most importantly, does my idea fill a real need that people will pay for?",
     "zh": "最重要的是，我的想法是否滿足了人們願意付費的真正需求？"
   },
   {
     "id": "seg-11",
-    "start": 44.66,
-    "end": 48.64,
+    "start": 43.08,
+    "end": 48.72,
     "en": "Yes, yes, yes, yes, and I think so.",
     "zh": "是的，是的，是的，是的，我想是的。"
   },
   {
     "id": "seg-12",
     "start": 48.72,
-    "end": 49.79,
+    "end": 50.36,
     "en": "Second, make a plan.",
     "zh": "其次，制定計劃。",
     "notes": [
@@ -110,28 +110,28 @@
   },
   {
     "id": "seg-13",
-    "start": 49.79,
-    "end": 56.75,
+    "start": 50.36,
+    "end": 56.52,
     "en": "The Small Business Administration has all kinds of tools to walk people through creating a 3-to-5-year business plan.",
     "zh": "小型企業管理局擁有各種工具來引導人們制定 3 到 5 年的商業計劃。"
   },
   {
     "id": "seg-14",
-    "start": 56.75,
-    "end": 60,
+    "start": 56.52,
+    "end": 60.0,
     "en": "Hmm, who's my target audience? Earth.",
     "zh": "嗯，誰是我的目標受眾？地球。"
   },
   {
     "id": "seg-15",
-    "start": 60,
-    "end": 63.67,
+    "start": 60.0,
+    "end": 63.04,
     "en": "How much money will I make after 3 years? A lot.",
     "zh": "3年後我能賺多少錢？很多。"
   },
   {
     "id": "seg-16",
-    "start": 63.67,
+    "start": 63.04,
     "end": 66.44,
     "en": "Clearly, I need to do more research.",
     "zh": "顯然，我需要做更多研究。"
@@ -139,35 +139,35 @@
   {
     "id": "seg-17",
     "start": 66.44,
-    "end": 68.14,
+    "end": 68.0,
     "en": "Third, set up the business.",
     "zh": "第三，創辦企業。"
   },
   {
     "id": "seg-18",
-    "start": 68.14,
-    "end": 70.09,
+    "start": 68.0,
+    "end": 69.52,
     "en": "What kind of company will I be?",
     "zh": "我會成為一家甚麼樣的公司？"
   },
   {
     "id": "seg-19",
-    "start": 70.09,
-    "end": 72.77,
+    "start": 69.52,
+    "end": 72.76,
     "en": "Sole proprietor, S corp, limited liability?",
     "zh": "獨資經營者、S 企業、有限責任公司？"
   },
   {
     "id": "seg-20",
-    "start": 72.77,
-    "end": 75.47,
+    "start": 72.76,
+    "end": 75.2,
     "en": "Again, the SBA has tools to help me decide.",
     "zh": "同樣，SBA 有工具可以幫助我做出決定。"
   },
   {
     "id": "seg-21",
-    "start": 75.47,
-    "end": 77.45,
+    "start": 75.2,
+    "end": 78.08,
     "en": "Also, pick a name, Wells Media.",
     "zh": "另外，選一個名字：Wells Media。",
     "notes": [
@@ -182,7 +182,7 @@
   },
   {
     "id": "seg-22",
-    "start": 77.45,
+    "start": 78.08,
     "end": 84.96,
     "en": "Open a bank account under that name doing business as and check with the city and state about necessary business licenses.",
     "zh": "以此名稱開設銀行帳戶開展業務，並向所在城市和州核實必要的營業執照。"
@@ -190,27 +190,27 @@
   {
     "id": "seg-23",
     "start": 84.96,
-    "end": 86.11,
+    "end": 86.48,
     "en": "Fourth, get funding.",
     "zh": "第四，獲得資金。"
   },
   {
     "id": "seg-24",
-    "start": 86.11,
-    "end": 92.57,
+    "start": 86.48,
+    "end": 93.16,
     "en": "The SBA says sometimes you can get special loans if you're a minority owned business or, hey, one owned by a woman.",
     "zh": "小型企業管理局表示，如果您是少數族裔企業，或是女性擁有的企業，有時您可以獲得特別貸款。"
   },
   {
     "id": "seg-25",
-    "start": 92.57,
-    "end": 101.13,
+    "start": 93.16,
+    "end": 100.92,
     "en": "And banks or potential investors will want to see evidence, research, that my business, my content is desirable before they'll give me money.",
     "zh": "銀行或潛在投資者在給我錢之前會希望看到證據和研究，證明我的業務、我的內容是令人滿意的。"
   },
   {
     "id": "seg-26",
-    "start": 101.13,
+    "start": 100.92,
     "end": 106.24,
     "en": "They're not just going to invest in my idea, even though it is an awesome idea.",
     "zh": "他們不僅會投資我的想法，即使這是一個很棒的想法。"
@@ -218,13 +218,13 @@
   {
     "id": "seg-27",
     "start": 106.24,
-    "end": 108.05,
+    "end": 108.56,
     "en": "Finally, work, work, work.",
     "zh": "最後，工作、工作、工作。"
   },
   {
     "id": "seg-28",
-    "start": 108.05,
+    "start": 108.56,
     "end": 111.48,
     "en": "And maybe keep your day job, at least for a while.",
     "zh": "也許可以保留你的日常工作，至少一段時間。",
@@ -241,7 +241,7 @@
   {
     "id": "seg-29",
     "start": 111.48,
-    "end": 123.36,
+    "end": 121.62,
     "en": "Think I will continue working at CNBC until Wells Media takes off because all work and no play now is a small price to pay for eventual total world media domination.",
     "zh": "我想我會繼續在 CNBC 工作，直到 Wells Media 起飛，因為現在只工作不娛樂只是最終全面統治世界媒體的一個很小的代價。",
     "notes": [
@@ -256,35 +256,35 @@
   },
   {
     "id": "seg-30",
-    "start": 125,
-    "end": 128.37,
+    "start": 125.0,
+    "end": 128.52,
     "en": "Hey YouTubers, are you looking to land your dream gig or start your own business?",
     "zh": "嘿 YouTubers，您是否正在尋找夢想中的工作或開始自己的事業？"
   },
   {
     "id": "seg-31",
-    "start": 128.37,
-    "end": 129.76,
+    "start": 128.52,
+    "end": 130.04,
     "en": "Well, you found the right place.",
     "zh": "嗯，你找對地方了。"
   },
   {
     "id": "seg-32",
-    "start": 129.76,
-    "end": 134,
+    "start": 130.04,
+    "end": 134.0,
     "en": "You can learn from fellow entrepreneurs and peers that are embarking on their own journeys.",
     "zh": "您可以向正在踏上自己旅程的企業家和同行學習。"
   },
   {
     "id": "seg-33",
-    "start": 134,
-    "end": 141.17,
+    "start": 134.0,
+    "end": 141.16,
     "en": "Subscribe by clicking right here and click on all the videos around me or the I right here to join CNBC on the journey to make it.",
     "zh": "點擊此處訂閱，然後點擊我周圍的所有影片或「我在這裡」加入 CNBC，踏上成功之路。"
   },
   {
     "id": "seg-34",
-    "start": 141.17,
+    "start": 141.16,
     "end": 146.52,
     "en": "We're going to motivate and inspire you, but you'll have to bring the fire.",
     "zh": "我們將激勵和激勵你，但你必須帶來火焰。"

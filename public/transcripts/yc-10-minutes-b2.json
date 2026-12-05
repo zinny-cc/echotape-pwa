@@ -1,7 +1,7 @@
 [
   {
     "id": "seg-1",
-    "start": 0,
+    "start": 0.0,
     "end": 5.2,
     "en": "think about building the product before talking to users.",
     "zh": "先考慮如何打造產品，再考慮如何與用戶溝通。"
@@ -9,27 +9,27 @@
   {
     "id": "seg-2",
     "start": 5.2,
-    "end": 7.36,
+    "end": 7.72,
     "en": ">> I would say like a six.",
     "zh": ">> 我想說像六。"
   },
   {
     "id": "seg-3",
-    "start": 7.36,
-    "end": 13.81,
+    "start": 7.72,
+    "end": 13.68,
     "en": "Sometimes you do need to like show the person it working before they'll like believe you.",
     "zh": "有時，您確實需要向人們展示它的工作原理，然後他們才會相信您。"
   },
   {
     "id": "seg-4",
-    "start": 13.81,
-    "end": 19.97,
+    "start": 13.68,
+    "end": 19.6,
     "en": "I I think when it comes to like building a full-fledged 100% product, generally that's not advised.",
     "zh": "我認為，當涉及到構建成熟的 100% 產品時，通常不建議這樣做。"
   },
   {
     "id": "seg-5",
-    "start": 19.97,
+    "start": 19.6,
     "end": 25.72,
     "en": ">> What do you think about if the product is great, it will sell itself?",
     "zh": ">> 您認為如果產品很棒，它就會自我推銷？"
@@ -37,14 +37,14 @@
   {
     "id": "seg-6",
     "start": 25.72,
-    "end": 27.28,
+    "end": 27.0,
     "en": ">> I think this is true.",
     "zh": ">> 我認為這是真的。"
   },
   {
     "id": "seg-7",
-    "start": 27.28,
-    "end": 39.88,
+    "start": 27.0,
+    "end": 40.24,
     "en": "Um a lot of times, if it's a really, really good product that is truly differentiated or you know, 10x better or 10x cheaper, generally it can sell itself, but it always helps to have a GTM motion as well.",
     "zh": "嗯，很多時候，如果這是一個非常非常好的產品，真正與眾不同，或者你知道，好 10 倍或便宜 10 倍，通常它可以自行銷售，但擁有 GTM 運動也總是有幫助的。",
     "notes": [
@@ -59,14 +59,14 @@
   },
   {
     "id": "seg-8",
-    "start": 39.88,
-    "end": 44,
+    "start": 40.24,
+    "end": 44.0,
     "en": "So, you shouldn't just be relying on product-led growth eventually.",
     "zh": "因此，您最終不應該僅僅依賴產品主導的成長。"
   },
   {
     "id": "seg-9",
-    "start": 44,
+    "start": 44.0,
     "end": 47.52,
     "en": ">> What do you think about launching before everything feels polished?",
     "zh": "產品驅動的成長。你覺得在一切都還不完善的情況下就發布產品怎麼樣？"
@@ -74,13 +74,13 @@
   {
     "id": "seg-10",
     "start": 47.52,
-    "end": 49.32,
+    "end": 49.28,
     "en": ">> I think this is 10 out of 10 advice.",
     "zh": ">> 我認為這是十分之十的建議。"
   },
   {
     "id": "seg-11",
-    "start": 49.32,
+    "start": 49.28,
     "end": 55.08,
     "en": "Um generally you should launch as soon as possible, as soon as you have something that you think is valuable to someone.",
     "zh": "嗯，一般來說，一旦你擁有了你認為對某人有價值的東西，你應該盡快啟動。"
@@ -88,20 +88,20 @@
   {
     "id": "seg-12",
     "start": 55.08,
-    "end": 57.6,
+    "end": 56.4,
     "en": "Uh you should just launch it.",
     "zh": "呃，你應該啟動它。"
   },
   {
     "id": "seg-13",
-    "start": 57.6,
-    "end": 61.56,
+    "start": 56.4,
+    "end": 59.2,
     "en": "Uh I think a lot of people just wait too long.",
     "zh": "呃，我想很多人都等太久了。"
   },
   {
     "id": "seg-14",
-    "start": 61.56,
+    "start": 59.2,
     "end": 66.92,
     "en": "Um and that just uh it just demotivates people when when they're just like building forever.",
     "zh": "嗯，當人們只想永遠建造時，這只會讓他們失去動力。"
@@ -123,20 +123,20 @@
   {
     "id": "seg-17",
     "start": 78.08,
-    "end": 81.4,
+    "end": 82.2,
     "en": "Generally being well capitalized uh is a good thing.",
     "zh": "一般來說，資本充足是件好事。"
   },
   {
     "id": "seg-18",
-    "start": 81.4,
-    "end": 84.03,
+    "start": 82.2,
+    "end": 84.08,
     "en": "You don't want to raise too little money.",
     "zh": "你不想籌集太少的錢。"
   },
   {
     "id": "seg-19",
-    "start": 84.03,
+    "start": 84.08,
     "end": 89.72,
     "en": "If you do raise too much at a very high valuation, you have to kind of justify it in the next round.",
     "zh": "如果你確實以非常高的估值籌集了太多資金，你必須在下一輪證明其合理性。"
@@ -144,13 +144,13 @@
   {
     "id": "seg-20",
     "start": 89.72,
-    "end": 95.44,
+    "end": 94.64,
     "en": "So, you have to have even more traction and even more uh kind of stuff going for you.",
     "zh": "所以，你必須有更多的牽引力和更多適合你的東西。"
   },
   {
     "id": "seg-21",
-    "start": 95.44,
+    "start": 94.64,
     "end": 101.2,
     "en": "So, I would put this at like a kind of seven out of 10.",
     "zh": "所以，我認為這是十分之七。"
@@ -158,13 +158,13 @@
   {
     "id": "seg-22",
     "start": 101.2,
-    "end": 108.29,
+    "end": 107.52,
     "en": "Uh maybe seven and a half, because yeah, it it just means that going into the next round, you need to have way more traction.",
     "zh": "呃，也許是七個半，因為是的，這只是意味著進入下一輪，你需要有更多的牽引力。"
   },
   {
     "id": "seg-23",
-    "start": 108.29,
+    "start": 107.52,
     "end": 110.08,
     "en": "So, yeah, they hit it or you don't.",
     "zh": "所以，是的，要嘛他們成功，要嘛你沒有。"
@@ -195,7 +195,7 @@
   {
     "id": "seg-26",
     "start": 116.16,
-    "end": 123.28,
+    "end": 123.24,
     "en": "Generally, if you're providing value to customers, you always want to charge unless it's like in your business model that you won't charge.",
     "zh": "一般來說，如果你為客戶提供價值，你總是想收費，除非你的商業模式中你不會收費。",
     "notes": [
@@ -210,8 +210,8 @@
   },
   {
     "id": "seg-27",
-    "start": 123.28,
-    "end": 132.03,
+    "start": 123.24,
+    "end": 131.16,
     "en": "Because if you're giving it away for free or you're just not charging them, then you don't know if you're actually providing value.",
     "zh": "因為如果你免費贈送或只是不向他們收費，那麼你不知道你是否真正提供了價值。",
     "notes": [
@@ -226,8 +226,8 @@
   },
   {
     "id": "seg-28",
-    "start": 132.03,
-    "end": 142.27,
+    "start": 131.16,
+    "end": 142.68,
     "en": "If you are doing something that's like way, way better or just a much just a better experience, like people will pay, especially if you're replacing product that all people are already pay for.",
     "zh": "如果你正在做的事情是一種更好的方式，或者只是一種更好的體驗，例如人們會付費，特別是如果你要替換所有人已經付費的產品。",
     "notes": [
@@ -242,7 +242,7 @@
   },
   {
     "id": "seg-29",
-    "start": 142.27,
+    "start": 142.68,
     "end": 145.76,
     "en": "Yeah, so charge as soon as possible.",
     "zh": "是的，所以盡快充電。"

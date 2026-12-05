@@ -16,7 +16,7 @@
   {
     "id": "seg-3",
     "start": 9.92,
-    "end": 11.72,
+    "end": 12.02,
     "en": "What went wrong?",
     "zh": "哪裡出了問題？",
     "notes": [
@@ -32,13 +32,13 @@
   {
     "id": "seg-4",
     "start": 15.04,
-    "end": 16.33,
+    "end": 16.28,
     "en": "Hello, I'm Pippa.",
     "zh": "你好，我是皮帕。"
   },
   {
     "id": "seg-5",
-    "start": 16.33,
+    "start": 16.28,
     "end": 17.4,
     "en": "And I'm Becca.",
     "zh": "我是貝卡。"
@@ -60,7 +60,7 @@
   {
     "id": "seg-8",
     "start": 32.24,
-    "end": 35.76,
+    "end": 36.16,
     "en": "So let's hear more about this story.",
     "zh": "那麼，讓我們來詳細了解這個故事。"
   },
@@ -104,13 +104,13 @@
   {
     "id": "seg-13",
     "start": 69.52,
-    "end": 72,
+    "end": 72.0,
     "en": "This is from the New York Times.",
     "zh": "這是《紐約時報》的報導。"
   },
   {
     "id": "seg-14",
-    "start": 72,
+    "start": 72.0,
     "end": 77.16,
     "en": "U.N. Climate Talks Collapse in a Bitter Clash Over Fossil Fuels.",
     "zh": "聯合國氣候談判因化石燃料的激烈衝突而破裂。"
@@ -118,13 +118,13 @@
   {
     "id": "seg-15",
     "start": 77.16,
-    "end": 80,
+    "end": 80.0,
     "en": "And that headline, again from the New York Times.",
     "zh": "這個標題又來自《紐約時報》。"
   },
   {
     "id": "seg-16",
-    "start": 80,
+    "start": 80.0,
     "end": 84.4,
     "en": "U.N. Climate Talks Collapse in a Bitter Clash Over Fossil Fuels.",
     "zh": "聯合國氣候談判因化石燃料的激烈衝突而破裂。"
@@ -209,7 +209,7 @@
   {
     "id": "seg-28",
     "start": 147.2,
-    "end": 149.12,
+    "end": 149.38,
     "en": "He never recovered.",
     "zh": "他再也沒能康復。",
     "notes": [
@@ -225,7 +225,7 @@
   {
     "id": "seg-29",
     "start": 153.24,
-    "end": 158.48,
+    "end": 158.73,
     "en": "We've had bitter, unpleasant, involving anger or unhappiness.",
     "zh": "我們經歷過痛苦、不愉快、牽涉其中的憤怒或不快樂。"
   },
@@ -239,7 +239,7 @@
   {
     "id": "seg-31",
     "start": 165.88,
-    "end": 167.72,
+    "end": 168.01,
     "en": "It sounds horrible.",
     "zh": "聽起來太可怕了。"
   },
@@ -330,13 +330,13 @@
   {
     "id": "seg-44",
     "start": 234.88,
-    "end": 238.15,
+    "end": 238.13,
     "en": "And that headline, again from the Guardian.",
     "zh": "這個標題又來自《衛報》。"
   },
   {
     "id": "seg-45",
-    "start": 238.15,
+    "start": 238.13,
     "end": 243.64,
     "en": "Cop31 draft climate text dissected: what it says and what it means.",
     "zh": "剖析COP31"
@@ -372,13 +372,13 @@
   {
     "id": "seg-50",
     "start": 260.76,
-    "end": 265,
+    "end": 265.0,
     "en": "You might have dissected an insect or an animal when you were at school.",
     "zh": "你可能在學校的時候解剖過昆蟲或動物。"
   },
   {
     "id": "seg-51",
-    "start": 265,
+    "start": 265.0,
     "end": 270.04,
     "en": "It involves carefully cutting it up to look at different parts and how they fit together.",
     "zh": "這需要仔細地將其切割開，觀察不同的部分以及它們是如何組合在一起的。",
@@ -395,13 +395,13 @@
   {
     "id": "seg-52",
     "start": 270.04,
-    "end": 275,
+    "end": 275.0,
     "en": "We can dissect things like texts too, and that's the meaning in the headline.",
     "zh": "我們也可以像分析文本一樣分析事物，這就是標題的意思。"
   },
   {
     "id": "seg-53",
-    "start": 275,
+    "start": 275.0,
     "end": 282.56,
     "en": "It means the writer is going to separate the draft climate agreement into smaller parts to understand what it means.",
     "zh": "這意味著作者將把氣候協議草案拆分成更小的部分，以便理解其意義。"
@@ -437,7 +437,7 @@
   {
     "id": "seg-58",
     "start": 303.52,
-    "end": 311.76,
+    "end": 312.29,
     "en": "I call my friend every weekend after our favourite TV show is on, to dissect what happened and what we think might happen next.",
     "zh": "每個週末，在我們最喜歡的電視節目"
   },
@@ -451,7 +451,7 @@
   {
     "id": "seg-60",
     "start": 322.12,
-    "end": 328.28,
+    "end": 328.78,
     "en": "For example, the couple went to counselling to dissect what was going wrong in their relationship.",
     "zh": "例如，這對夫婦去諮詢，剖析他們的關係中出了什麼問題。",
     "notes": [
@@ -571,13 +571,13 @@
   {
     "id": "seg-72",
     "start": 397.44,
-    "end": 400.66,
+    "end": 401.05,
     "en": "And that headline, again from New Scientist.",
     "zh": "這個標題又來自《新科學家》。"
   },
   {
     "id": "seg-73",
-    "start": 400.66,
+    "start": 401.05,
     "end": 405.88,
     "en": "COP31 collapse has shattered the pretence of a global climate consensus.",
     "zh": "第三十一屆聯合國氣候變遷大會（COP31）的失敗粉碎了全球氣候共識的假象。"
@@ -592,13 +592,13 @@
   {
     "id": "seg-75",
     "start": 414.96,
-    "end": 418.78,
+    "end": 418.7,
     "en": "We're interested in this word pretence. Yes, Pippa.",
     "zh": "我們對假裝這個詞很感興趣。是的，皮帕。"
   },
   {
     "id": "seg-76",
-    "start": 418.78,
+    "start": 418.7,
     "end": 425.4,
     "en": "Pretence is when a person or a group of people pretend something, when in reality it's not true.",
     "zh": "假裝是指一個人或一群人假裝某件事，但實際上並非如此。"
@@ -636,13 +636,13 @@
   {
     "id": "seg-79",
     "start": 443.12,
-    "end": 445.96,
+    "end": 445.76,
     "en": "We have a couple of common phrases with pretence.",
     "zh": "我們有一些常見的假裝短語。"
   },
   {
     "id": "seg-80",
-    "start": 445.96,
+    "start": 445.76,
     "end": 451.12,
     "en": "We can talk about keeping up a pretence, which means continue pretending something.",
     "zh": "我們可以談論“保持假裝”，這意味著繼續假裝某事。"
@@ -673,7 +673,7 @@
   {
     "id": "seg-83",
     "start": 465.52,
-    "end": 472.88,
+    "end": 474.6,
     "en": "For example, when my sister tells me a boring story, I make no pretence of actually listening to what she says.",
     "zh": "例如，當我的妹妹告訴我一個無聊的故事時，我根本不會假裝認真聽她講什麼。",
     "notes": [

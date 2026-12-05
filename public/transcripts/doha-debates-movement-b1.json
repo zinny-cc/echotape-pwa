@@ -9,13 +9,13 @@
   {
     "id": "seg-2",
     "start": 6.7,
-    "end": 11,
+    "end": 11.0,
     "en": ">> Bright red tracer streaks from helicopters light up the sky.",
     "zh": "與執法人員的激烈槍戰中被捕。直升機射出的鮮紅色曳光彈照亮了夜空。"
   },
   {
     "id": "seg-3",
-    "start": 11,
+    "start": 11.0,
     "end": 14.9,
     "en": "Gunshots sending fans at this baseball game scrambling for safety.",
     "zh": "棒球比賽現場槍聲四起，球迷紛紛尋找安全地點。"
@@ -30,7 +30,7 @@
   {
     "id": "seg-5",
     "start": 17.4,
-    "end": 27.6,
+    "end": 26.0,
     "en": ">> He's accused of importing drugs including methamphetamine and cocaine into America with a $5 million US dollar bounty on his head.",
     "zh": ">> 他被指控向美國進口冰毒和可卡因等毒品，並懸賞 500 萬美元捉拿他的人頭。"
   },
@@ -44,20 +44,20 @@
   {
     "id": "seg-7",
     "start": 38.1,
-    "end": 50.79,
+    "end": 51.0,
     "en": "Fausto Isidro Meza Flores, known as El Chapo Isidro, and seven others were detained by Mexican special forces after an operation on Friday that killed at least 11 people.",
     "zh": "福斯托·伊西德羅·梅薩·弗洛雷斯（Fausto Isidro Meza Flores）（綽號“矮子伊西德羅”）和其他七人在周五的一次導致至少 11 人死亡的行動後被墨西哥特種部隊拘留。"
   },
   {
     "id": "seg-8",
-    "start": 50.79,
-    "end": 52.92,
+    "start": 51.0,
+    "end": 53.2,
     "en": "But who is El Chapo Isidro?",
     "zh": "但矮子伊西德羅是誰？"
   },
   {
     "id": "seg-9",
-    "start": 52.92,
+    "start": 53.2,
     "end": 55.6,
     "en": "Why was he wanted by the FBI?",
     "zh": "為什麼他會被FBI通緝？"
@@ -72,13 +72,13 @@
   {
     "id": "seg-11",
     "start": 59.6,
-    "end": 66.23,
+    "end": 66.5,
     "en": "Well, we'll answer all of that over the next 10 minutes or so, but let's begin with the operation on Friday.",
     "zh": "好吧，我們將在接下來的 10 分鐘左右回答所有這些問題，但讓我們從週五的手術開始。"
   },
   {
     "id": "seg-12",
-    "start": 66.23,
+    "start": 66.5,
     "end": 78.5,
     "en": "Well, Mexico's defense secretary says elite forces entered the crucial area where he was hiding out and using US intelligence for the whereabouts of Meza Flores.",
     "zh": "墨西哥國防部長表示，精銳部隊進入了他藏身的關鍵地區，並利用美國情報來確定梅薩·弗洛雷斯的下落。"
@@ -86,27 +86,27 @@
   {
     "id": "seg-13",
     "start": 78.5,
-    "end": 92.06,
+    "end": 92.3,
     "en": "Well, they descended on his location using stealth and surprise establishing a perimeter to prevent him from escaping, but they came under attack from gunfire and explosives before entering the property and arresting Meza Flores.",
     "zh": "好吧，他們利用隱密和突然襲擊的方式襲擊了他的位置，建立了一個邊界以防止他逃跑，但他們在進入房屋並逮捕梅薩·弗洛雷斯之前遭到了槍擊和爆炸物的攻擊。"
   },
   {
     "id": "seg-14",
-    "start": 92.06,
-    "end": 103.4,
+    "start": 92.3,
+    "end": 102.0,
     "en": "Take a look at this footage from Mexican TV, the reporter who had to take cover as live fire flew all around him as gunshots rang out.",
     "zh": "看看墨西哥電視台的這段鏡頭，槍聲響起，記者不得不躲在周圍，槍聲四起。"
   },
   {
     "id": "seg-15",
     "start": 114.63,
-    "end": 148.31,
+    "end": 146.49,
     "en": ">> [clears throat] >> Incredible footage that.",
     "zh": ">> [清喉嚨] >> 令人難以置信的鏡頭。"
   },
   {
     "id": "seg-16",
-    "start": 148.31,
+    "start": 146.49,
     "end": 154.09,
     "en": "So who is Here's our Global Affairs reporter Mimi Swaby.",
     "zh": "這位是我們的全球事務記者 Mimi Swaby。"
@@ -114,20 +114,20 @@
   {
     "id": "seg-17",
     "start": 154.09,
-    "end": 158.09,
+    "end": 158.19,
     "en": ">> He was first indicted in 2012 for drug trafficking charges.",
     "zh": ">> 他於 2012 年首次因販毒指控被起訴。"
   },
   {
     "id": "seg-18",
-    "start": 158.09,
-    "end": 164.55,
+    "start": 158.19,
+    "end": 164.29,
     "en": "He was then indicted again in 2019 for drug trafficking charges, violations and possessions of firearm.",
     "zh": "隨後，他於 2019 年再次因販毒、違法和持有槍支等罪名被起訴。"
   },
   {
     "id": "seg-19",
-    "start": 164.55,
+    "start": 164.29,
     "end": 168.89,
     "en": "He is one of the leaders of one of the factions of the Sinaloa cartel.",
     "zh": "他是錫那羅亞販毒集團某一派別的領導人之一。"
@@ -135,27 +135,27 @@
   {
     "id": "seg-20",
     "start": 168.89,
-    "end": 173.48,
+    "end": 172.69,
     "en": "So an incredibly powerful cartel in Mexico.",
     "zh": "墨西哥有一個極其強大的卡特爾。"
   },
   {
     "id": "seg-21",
-    "start": 173.48,
-    "end": 184.12,
+    "start": 172.69,
+    "end": 184.29,
     "en": "He is the head of the also criminal organization and he's accused of torture, kidnapping and extortion alongside a whole host of other charges.",
     "zh": "他也是這個犯罪組織的頭目，被指控犯有酷刑、綁架和勒索罪以及其他一系列指控。"
   },
   {
     "id": "seg-22",
-    "start": 184.12,
-    "end": 194.56,
+    "start": 184.29,
+    "end": 194.09,
     "en": "But the US have an extradition order against him mainly for him being in charge, according to them, of the transportation and influx of drugs into the US.",
     "zh": "但美國對他下達了引渡令，據他們稱，主要是因為他負責向美國運輸和流入毒品。"
   },
   {
     "id": "seg-23",
-    "start": 194.56,
+    "start": 194.09,
     "end": 197.29,
     "en": "A whole host of drugs against his name.",
     "zh": "一大堆針對他名字的毒品。"
@@ -163,13 +163,13 @@
   {
     "id": "seg-24",
     "start": 197.29,
-    "end": 200.26,
+    "end": 200.39,
     "en": ">> Well, our Mexico correspondent Will Grant is with us.",
     "zh": ">> 好吧，我們的墨西哥記者威爾格蘭特和我們在一起。"
   },
   {
     "id": "seg-25",
-    "start": 200.26,
+    "start": 200.39,
     "end": 203.29,
     "en": "Starting off with a couple of quick fire questions, Will.",
     "zh": "威爾，先問幾個快速問題。"
@@ -193,20 +193,20 @@
   {
     "id": "seg-27",
     "start": 207.29,
-    "end": 210.14,
+    "end": 209.89,
     "en": ">> It means shorty basically.",
     "zh": ">> 基本上就是矮子的意思。"
   },
   {
     "id": "seg-28",
-    "start": 210.14,
-    "end": 218.87,
+    "start": 209.89,
+    "end": 219.59,
     "en": "And of course everybody associates it mainly with This is another man entirely.",
     "zh": "當然，每個人主要將其與“這完全是另一個人”聯繫在一起。"
   },
   {
     "id": "seg-29",
-    "start": 218.87,
+    "start": 219.59,
     "end": 224.69,
     "en": ">> And is El Chapo related to the El Chapo?",
     "zh": ">> El Chapo 和 El Chapo 有關係嗎？"
@@ -221,14 +221,14 @@
   {
     "id": "seg-31",
     "start": 231.49,
-    "end": 238.29,
+    "end": 238.39,
     "en": "led, as you know, the Sinaloa cartel is incarcerated in the United States.",
     "zh": "集團。如你所知，錫那羅亞販毒集團的頭目目前被關押在美國。"
   },
   {
     "id": "seg-32",
     "start": 238.39,
-    "end": 253.88,
+    "end": 253.39,
     "en": "led the organization, the Guassawi cartel, which uh has now come under fire by the authorities in Mexico, uh also known as the Well, more from you in a moment.",
     "zh": "領導這個組織的是瓜薩維卡特爾，該組織現在受到墨西哥當局的攻擊，呃也被稱為“井”，稍後你會詳細介紹。",
     "notes": [
@@ -243,7 +243,7 @@
   },
   {
     "id": "seg-33",
-    "start": 253.88,
+    "start": 253.39,
     "end": 264.19,
     "en": "but the US Assistant Attorney General has described Mesa Flores as the most dangerous man in Mexico, accusing him of flooding the US with deadly substances.",
     "zh": "但美國助理總檢察長稱梅薩·弗洛雷斯是墨西哥最危險的人，指責他向美國傾銷致命物質。"
@@ -265,13 +265,13 @@
   {
     "id": "seg-36",
     "start": 283.39,
-    "end": 291.12,
+    "end": 291.19,
     "en": ">> He's not exactly a member of the Sinaloa cartel, but he belongs to the wider network of groups tied to it in the Sinaloa region.",
     "zh": ">> 他並不完全是錫那羅亞販毒集團的成員，但他屬於錫那羅亞地區與其有聯繫的更廣泛的組織網絡。"
   },
   {
     "id": "seg-37",
-    "start": 291.12,
+    "start": 291.19,
     "end": 298.09,
     "en": "Today, in fact, Chapo Isidro is allied with La Maza, the faction fighting El Chapo's sons.",
     "zh": "事實上，今天矮子伊西德羅與拉馬扎結盟，該派係與矮子的兒子們作戰。"
@@ -279,13 +279,13 @@
   {
     "id": "seg-38",
     "start": 298.09,
-    "end": 304.53,
+    "end": 304.89,
     "en": "The Sinaloa cartel was born in the 1980s under Joaquín El Chapo Guzmán and Ismael El Mayo Zambada.",
     "zh": "錫那羅亞販毒集團誕生於 20 世紀 80 年代，由華金·矮子·古茲曼 (Joaquín El Chapo Guzmán) 和伊斯梅爾·埃爾·馬約·贊巴達 (Ismael El Mayo Zambada) 領導。"
   },
   {
     "id": "seg-39",
-    "start": 304.53,
+    "start": 304.89,
     "end": 308.89,
     "en": "It grew from a regional network into a global business.",
     "zh": "它從區域網路發展成為全球業務。"
@@ -293,27 +293,27 @@
   {
     "id": "seg-40",
     "start": 308.89,
-    "end": 316.17,
+    "end": 317.69,
     "en": "That began to change when El Chapo was captured, escaped, and then finally extradited to the United States in 2017.",
     "zh": "當「矮子」被捕、逃跑並最終於 2017 年被引渡到美國時，情況開始改變。"
   },
   {
     "id": "seg-41",
-    "start": 316.17,
-    "end": 324.78,
+    "start": 317.69,
+    "end": 325.09,
     "en": "Then in 2024, El Mayo was arrested in Texas, reportedly after being lured there by one of El Chapo's sons.",
     "zh": "然後在 2024 年，埃爾·梅奧在德克薩斯州被捕，據報道，他是被矮子的一個兒子引誘到那裡的。"
   },
   {
     "id": "seg-42",
-    "start": 324.78,
-    "end": 327.37,
+    "start": 325.09,
+    "end": 327.59,
     "en": "That betrayal split the cartel in two.",
     "zh": "這次背叛將卡特爾分裂為兩部分。"
   },
   {
     "id": "seg-43",
-    "start": 327.37,
+    "start": 327.59,
     "end": 334.19,
     "en": "Since then, the war between those factions has left thousands of people dead and thousands more missing.",
     "zh": "從那時起，這些派系之間的戰爭已造成數千人死亡，數千人失蹤。"
@@ -321,13 +321,13 @@
   {
     "id": "seg-44",
     "start": 334.19,
-    "end": 338.66,
+    "end": 338.09,
     "en": "The cartel has diversified and become a multinational business.",
     "zh": "該卡特爾已經多元化並成為跨國企業。"
   },
   {
     "id": "seg-45",
-    "start": 338.66,
+    "start": 338.09,
     "end": 341.59,
     "en": "It may be weaker, but it's far from gone.",
     "zh": "它可能會變弱，但還遠遠沒有消失。"
@@ -342,7 +342,7 @@
   {
     "id": "seg-47",
     "start": 348.59,
-    "end": 350.56,
+    "end": 350.49,
     "en": "So who else is actually on it?",
     "zh": "那麼還有誰真正參與其中呢？",
     "notes": [
@@ -364,21 +364,21 @@
   },
   {
     "id": "seg-48",
-    "start": 350.56,
-    "end": 354.62,
+    "start": 350.49,
+    "end": 354.19,
     "en": "That's one of the most searched questions after this operation.",
     "zh": "這是這次手術後搜尋次數最多的問題之一。"
   },
   {
     "id": "seg-49",
-    "start": 354.62,
-    "end": 357.66,
+    "start": 354.19,
+    "end": 357.49,
     "en": "So Will, people are intrigued by all of this.",
     "zh": "威爾，人們對這一切都很感興趣。"
   },
   {
     "id": "seg-50",
-    "start": 357.66,
+    "start": 357.49,
     "end": 360.19,
     "en": "Who else is on the most wanted list?",
     "zh": "通緝名單還有誰？",
@@ -409,48 +409,48 @@
   {
     "id": "seg-53",
     "start": 378.8,
-    "end": 384.18,
+    "end": 383.19,
     "en": "But in terms of here in Latin America, there are three main names that stand out.",
     "zh": "但就拉丁美洲而言，有三個主要名字脫穎而出。"
   },
   {
     "id": "seg-54",
-    "start": 384.18,
-    "end": 390.82,
+    "start": 383.19,
+    "end": 390.6,
     "en": "There's Giovanni Mosquera Serrano, known as El Viejo, who leads the Tren de Aragua in Venezuela.",
     "zh": "喬瓦尼·莫斯克拉·塞拉諾（Giovanni Mosquera Serrano），綽號“El Viejo”，是委內瑞拉 Tren de Aragua 的領導者。"
   },
   {
     "id": "seg-55",
-    "start": 390.82,
-    "end": 396.76,
+    "start": 390.6,
+    "end": 396.6,
     "en": "There's the head of the ELN, the left-wing army, guerrilla army in Colombia.",
     "zh": "這是哥倫比亞左翼軍隊、哥倫比亞遊擊隊「民族解放軍」的領導人。"
   },
   {
     "id": "seg-56",
-    "start": 396.76,
-    "end": 398.86,
+    "start": 396.6,
+    "end": 398.89,
     "en": "That's Wilver Villegas.",
     "zh": "那是威爾弗·維勒加斯。"
   },
   {
     "id": "seg-57",
-    "start": 398.86,
-    "end": 401.48,
+    "start": 398.89,
+    "end": 401.7,
     "en": "And there is Yulian Archaga.",
     "zh": "還有尤連·阿卡加。"
   },
   {
     "id": "seg-58",
-    "start": 401.48,
-    "end": 408.44,
+    "start": 401.7,
+    "end": 408.3,
     "en": "Now he is the head or accused of being the head of MS-13 gang in Honduras.",
     "zh": "現在他是洪都拉斯MS-13團伙的頭目或被指控為頭目。"
   },
   {
     "id": "seg-59",
-    "start": 408.44,
+    "start": 408.3,
     "end": 414.3,
     "en": "So that's the sort of international drug crime element here in Latin America on that list.",
     "zh": "這就是名單上拉丁美洲的國際毒品犯罪要素。"
@@ -465,7 +465,7 @@
   {
     "id": "seg-61",
     "start": 424.89,
-    "end": 435.2,
+    "end": 436.1,
     "en": "Sheinbaum has stressed that she is keen to work with the US authorities to capture high-profile targets as long as Mexican sovereignty is actually respected.",
     "zh": "希因鮑姆強調，只要墨西哥主權確實受到尊重，她就熱衷於與美國當局合作捕捉引人注目的目標。",
     "notes": [
@@ -480,8 +480,8 @@
   },
   {
     "id": "seg-62",
-    "start": 435.2,
-    "end": 445.33,
+    "start": 436.1,
+    "end": 445.4,
     "en": "Well, let's go back to Will because Mexico has been under pressure from Donald Trump to step up their efforts to tackle drug-related crimes since he returned to the White House.",
     "zh": "好吧，讓我們回到威爾，因為自從唐納德·特朗普重返白宮以來，墨西哥一直面臨唐納德·特朗普的壓力，要求其加強打擊毒品相關犯罪。",
     "notes": [
@@ -496,7 +496,7 @@
   },
   {
     "id": "seg-63",
-    "start": 445.33,
+    "start": 445.4,
     "end": 449.6,
     "en": "So it's a win for President Sheinbaum, isn't it?",
     "zh": "所以這是希因鮑姆總統的勝利，不是嗎？"
@@ -504,13 +504,13 @@
   {
     "id": "seg-64",
     "start": 449.6,
-    "end": 450.1,
+    "end": 450.0,
     "en": ">> It is.",
     "zh": ">> 是的。"
   },
   {
     "id": "seg-65",
-    "start": 449.95,
+    "start": 450.0,
     "end": 451.1,
     "en": "I mean, it's an interesting one.",
     "zh": "我的意思是，這是一件有趣的事。"
@@ -532,20 +532,20 @@
   {
     "id": "seg-68",
     "start": 469.1,
-    "end": 480.96,
+    "end": 480.19,
     "en": "So she is under pressure to achieve those results, but she's also working with US intelligence to locate key leaders and has had success in that regard.",
     "zh": "因此，她面臨著實現這些成果的壓力，但她也與美國情報部門合作尋找關鍵領導人，並在這方面取得了成功。"
   },
   {
     "id": "seg-69",
-    "start": 480.96,
-    "end": 490.65,
+    "start": 480.19,
+    "end": 490.9,
     "en": "One thinks of the bringing down of the head of the Jalisco New Generation cartel just before the World Cup.",
     "zh": "人們會想到世界盃前夕，哈利斯科新一代販毒集團頭目被打倒。"
   },
   {
     "id": "seg-70",
-    "start": 490.65,
+    "start": 490.9,
     "end": 501.6,
     "en": "And again, seen as a major step and an important step for President Chainbaum's own efforts on public security here in Mexico, irrespective of anything President Trump wants her to do.",
     "zh": "再次，這被視為重要的一步，也是查恩鮑姆總統自己在墨西哥公共安全方面所做努力的重要一步，無論川普總統希望她做什麼。"
@@ -553,13 +553,13 @@
   {
     "id": "seg-71",
     "start": 501.6,
-    "end": 511.18,
+    "end": 510.7,
     "en": ">> Now, the US has requested the extradition of Mesa Flores, but Mexican officials haven't yet decided whether they will act on that request.",
     "zh": ">> 現在，美國已要求引渡梅薩·弗洛雷斯，但墨西哥官員尚未決定是否會按照這項請求採取行動。"
   },
   {
     "id": "seg-72",
-    "start": 511.18,
+    "start": 510.7,
     "end": 515.4,
     "en": "So, Will, a final thought, what actually happens next?",
     "zh": "那麼，威爾，最後一個想法，接下來到底會發生什麼事？",
@@ -576,28 +576,28 @@
   {
     "id": "seg-73",
     "start": 515.4,
-    "end": 517.97,
+    "end": 518.1,
     "en": ">> I suspect he will be extradited.",
     "zh": ">> 我怀疑他会被引渡。"
   },
   {
     "id": "seg-74",
-    "start": 517.97,
-    "end": 532.26,
+    "start": 518.1,
+    "end": 532.5,
     "en": "It tends to be the way that the particular key big fish, the kingpins end up in US prisons where they have no possibilities of managing their empires from inside jail or certainly far fewer possibilities of that.",
     "zh": "這往往是特別關鍵的大魚、主要人物最終被關進美國監獄的方式，在那裡他們不可能在監獄內管理自己的帝國，或者說這種可能性肯定要小得多。"
   },
   {
     "id": "seg-75",
-    "start": 532.26,
-    "end": 534.77,
+    "start": 532.5,
+    "end": 533.9,
     "en": "There's a couple of things that could happen.",
     "zh": "有几件事可能会发生。"
   },
   {
     "id": "seg-76",
-    "start": 534.77,
-    "end": 544.14,
+    "start": 533.9,
+    "end": 544.1,
     "en": "One, of course, is that the organization itself will be heavily damaged by this because the second in command was also taken along with El Chapo Isidro.",
     "zh": "當然，其一是組織本身將因此受到嚴重損害，因為二號人物也與矮子伊西德羅一起被帶走。",
     "notes": [
@@ -612,14 +612,14 @@
   },
   {
     "id": "seg-77",
-    "start": 544.14,
-    "end": 550.32,
+    "start": 544.1,
+    "end": 550.4,
     "en": "And secondly, of course, the question about about extradition, we'll wait and see how that one plays out.",
     "zh": "其次，當然，關於引渡的問題，我們將拭​​目以待。"
   },
   {
     "id": "seg-78",
-    "start": 550.32,
+    "start": 550.4,
     "end": 554.8,
     "en": "Political wranglings on that between Mexico City and Washington.",
     "zh": "墨西哥城和華盛頓之間就此展開政治角力。"
@@ -627,13 +627,13 @@
   {
     "id": "seg-79",
     "start": 554.8,
-    "end": 557.46,
+    "end": 556.6,
     "en": ">> Well, Grant, thanks very much.",
     "zh": ">> 嗯，格兰特，非常感谢。"
   },
   {
     "id": "seg-80",
-    "start": 557.46,
+    "start": 556.6,
     "end": 561.6,
     "en": "And that is the arrest of El Chapo Isidro explained.",
     "zh": "这就是矮子伊西德罗被捕的原因。"

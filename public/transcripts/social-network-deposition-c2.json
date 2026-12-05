@@ -2,7 +2,7 @@
   {
     "id": "seg-1",
     "start": 0.33,
-    "end": 3.79,
+    "end": 4.42,
     "en": "...did you know Tyler and Cameron came from a family of means?",
     "zh": "你知道泰勒和卡麥隆出身富裕家庭嗎？"
   },
@@ -16,14 +16,14 @@
   {
     "id": "seg-3",
     "start": 5.95,
-    "end": 7.69,
+    "end": 8.78,
     "en": "Did you know their father was wealthy?",
     "zh": "你知道他們的父親很有錢嗎？"
   },
   {
     "id": "seg-4",
     "start": 8.78,
-    "end": 10.38,
+    "end": 10.39,
     "en": "I'm not sure why you're asking.",
     "zh": "我不太明白你為什麼這麼問。"
   },
@@ -37,14 +37,14 @@
   {
     "id": "seg-6",
     "start": 12.45,
-    "end": 14.64,
+    "end": 15.68,
     "en": "-It's not important to you. -Sy.",
     "zh": "-這對你來說並不重要。 -Sy。"
   },
   {
     "id": "seg-7",
     "start": 15.68,
-    "end": 17.52,
+    "end": 17.65,
     "en": "Did you know that they came from money?",
     "zh": "你知道它們是用錢買來的嗎？"
   },
@@ -72,14 +72,14 @@
   {
     "id": "seg-11",
     "start": 24.97,
-    "end": 25.98,
+    "end": 26.45,
     "en": "If you say so.",
     "zh": "如果你這麼說的話。"
   },
   {
     "id": "seg-12",
     "start": 26.45,
-    "end": 30.05,
+    "end": 30.28,
     "en": "Howard Winklevoss founded a firm whose assets are in the hundreds of millions.",
     "zh": "霍華德·溫克萊沃斯創立了一家資產達數億美元的公司。"
   },
@@ -100,28 +100,28 @@
   {
     "id": "seg-15",
     "start": 35.2,
-    "end": 35.93,
+    "end": 35.97,
     "en": "They pointed that out.",
     "zh": "他們指出了這一點。 -打擾一下，請進。"
   },
   {
     "id": "seg-16",
     "start": 35.97,
-    "end": 37.61,
+    "end": 37.53,
     "en": "-Excuse us for inviting you in.",
     "zh": "-抱歉我們邀請您進來。"
   },
   {
     "id": "seg-17",
-    "start": 37.61,
-    "end": 39.06,
+    "start": 37.53,
+    "end": 38.88,
     "en": "-To the bike room. Please.",
     "zh": "-去自行車房。請。"
   },
   {
     "id": "seg-18",
-    "start": 39.06,
-    "end": 42.79,
+    "start": 38.88,
+    "end": 44.63,
     "en": "So it's safe to say you were aware that my clients had money.",
     "zh": "所以可以肯定地說你知道我的客戶有錢。"
   },
@@ -142,7 +142,7 @@
   {
     "id": "seg-21",
     "start": 50.25,
-    "end": 51.88,
+    "end": 51.89,
     "en": "...you didn't ask my clients for it.",
     "zh": "你不向我的客戶借錢呢？"
   },
@@ -156,7 +156,7 @@
   {
     "id": "seg-23",
     "start": 54.61,
-    "end": 57.43,
+    "end": 57.61,
     "en": "I went to my friend for the money because that's who I wanted to be partners with.",
     "zh": "我去找朋友借錢，因為我想跟他合夥。"
   },
@@ -170,7 +170,7 @@
   {
     "id": "seg-25",
     "start": 60.46,
-    "end": 61.94,
+    "end": 63.11,
     "en": "...and he was also my best friend.",
     "zh": "而且他也是我最好的朋友。",
     "notes": [
@@ -186,7 +186,7 @@
   {
     "id": "seg-26",
     "start": 63.11,
-    "end": 66.9,
+    "end": 66.98,
     "en": "Your best friend is suing you for $600 million.",
     "zh": "你最好的朋友起訴你，索賠 6億美元。",
     "notes": [
@@ -202,14 +202,14 @@
   {
     "id": "seg-27",
     "start": 66.98,
-    "end": 67.99,
+    "end": 67.96,
     "en": "I didn't know that.",
     "zh": "我不知道。"
   },
   {
     "id": "seg-28",
-    "start": 67.99,
-    "end": 68.7,
+    "start": 67.96,
+    "end": 69.17,
     "en": "Tell me more.",
     "zh": "告訴我更多。"
   },
@@ -262,14 +262,14 @@
   {
     "id": "seg-33",
     "start": 78.2,
-    "end": 81.82,
+    "end": 82.02,
     "en": "Mr. Saverin, what happened after the initial launch? It exploded.",
     "zh": "Saverin 先生，首次啟動後發生了什麼事？它爆炸了。"
   },
   {
     "id": "seg-34",
-    "start": 81.82,
-    "end": 84.08,
+    "start": 82.02,
+    "end": 84.13,
     "en": "Everybody on campus was using it.",
     "zh": "校園裡的每個人都在使用它。"
   },
@@ -297,21 +297,21 @@
   {
     "id": "seg-38",
     "start": 93.55,
-    "end": 98.08,
+    "end": 98.14,
     "en": "...15 Pulitzer Prize winners, two future Olympians, and a movie star.",
     "zh": "……15 位普立茲獎得主、兩位未來的奧運選手和一位電影明星。那位"
   },
   {
     "id": "seg-39",
     "start": 98.14,
-    "end": 100.3,
+    "end": 99.96,
     "en": "Who was the movie star?",
     "zh": "電影明星是誰？"
   },
   {
     "id": "seg-40",
-    "start": 100.3,
-    "end": 102.1,
+    "start": 99.96,
+    "end": 102.47,
     "en": "Does it matter? No.",
     "zh": "有關係嗎？不。"
   }

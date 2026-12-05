@@ -2,13 +2,13 @@
   {
     "id": "seg-1",
     "start": 2.21,
-    "end": 4.21,
+    "end": 5.0,
     "en": "Who do you think I am?",
     "zh": "你覺得我是誰？"
   },
   {
     "id": "seg-2",
-    "start": 5,
+    "start": 5.0,
     "end": 7.01,
     "en": "You think I want you dead?",
     "zh": "你以為我想讓你死嗎？"
@@ -16,21 +16,21 @@
   {
     "id": "seg-3",
     "start": 7.01,
-    "end": 11.22,
+    "end": 12.39,
     "en": "I'll be broken when you die. Mmhmm.",
     "zh": "你死後我會心碎。嗯。那"
   },
   {
     "id": "seg-4",
     "start": 12.39,
-    "end": 13.84,
+    "end": 13.97,
     "en": "How's the boy doing?",
     "zh": "那男孩怎麼樣了？"
   },
   {
     "id": "seg-5",
-    "start": 13.84,
-    "end": 15.35,
+    "start": 13.97,
+    "end": 15.47,
     "en": "Is he getting better?",
     "zh": "他好起來了嗎？",
     "notes": [
@@ -46,14 +46,14 @@
   {
     "id": "seg-6",
     "start": 15.47,
-    "end": 16.85,
+    "end": 17.29,
     "en": "He's, he's fine.",
     "zh": "他沒事。"
   },
   {
     "id": "seg-7",
     "start": 19.14,
-    "end": 25.65,
+    "end": 26.9,
     "en": "So, look, my thing is I want out.",
     "zh": "所以，你看，我的想法是我想退出。"
   },
@@ -67,7 +67,7 @@
   {
     "id": "seg-9",
     "start": 31.49,
-    "end": 33.49,
+    "end": 34.58,
     "en": "Life's not knights on horseback.",
     "zh": "生活並非騎士騎馬馳騁。"
   },
@@ -81,34 +81,34 @@
   {
     "id": "seg-11",
     "start": 37.62,
-    "end": 40.37,
+    "end": 40.97,
     "en": "It's a fight for a knife in the mud.",
     "zh": "這是一場在泥濘中爭奪刀子的戰鬥。"
   },
   {
     "id": "seg-12",
     "start": 44.46,
-    "end": 50.34,
+    "end": 50.71,
     "en": "Like, I don't really know where my life goes from here.",
     "zh": "我真的不知道我的人生接下來會走向何方。"
   },
   {
     "id": "seg-13",
     "start": 52.63,
-    "end": 56.72,
+    "end": 57.27,
     "en": "Maybe I could, I don't know.",
     "zh": "也許可以，我不知道。"
   },
   {
     "id": "seg-14",
     "start": 57.27,
-    "end": 60.07,
+    "end": 60.56,
     "en": "But I can't do jack shit.",
     "zh": "但我不能做傑克狗屎。"
   },
   {
     "id": "seg-15",
-    "start": 60.07,
+    "start": 60.56,
     "end": 61.69,
     "en": "So here it is.",
     "zh": "所以就是這樣。"
@@ -123,7 +123,7 @@
   {
     "id": "seg-17",
     "start": 64.23,
-    "end": 66.73,
+    "end": 67.36,
     "en": "2 bill and a chunky asset.",
     "zh": "200萬美元和一大筆資產。"
   },
@@ -144,7 +144,7 @@
   {
     "id": "seg-20",
     "start": 73.49,
-    "end": 76.43,
+    "end": 76.78,
     "en": "I keep Fikret, Jess, and I'm gone.",
     "zh": "我留下菲克雷特，傑西，然後我就走了。",
     "notes": [
@@ -159,35 +159,35 @@
   },
   {
     "id": "seg-21",
-    "start": 76.43,
-    "end": 81.71,
+    "start": 76.78,
+    "end": 82.08,
     "en": "I'm a ghost, divested, off the board, complete disinheritance.",
     "zh": "我是一個幽靈，被剝奪了，脫離了董事會，完全被剝奪了繼承權。"
   },
   {
     "id": "seg-22",
     "start": 82.08,
-    "end": 85.25,
+    "end": 86.88,
     "en": "Won't even speak at your memorial. We're done.",
     "zh": "甚至不願在你的追悼會上發言。我們完成了。"
   },
   {
     "id": "seg-23",
     "start": 86.88,
-    "end": 89.09,
+    "end": 91.17,
     "en": "Well, I need to think about it.",
     "zh": "嗯，我需要考慮一下。"
   },
   {
     "id": "seg-24",
     "start": 91.17,
-    "end": 92.32,
+    "end": 92.3,
     "en": "Well, you already.",
     "zh": "好吧，你已經。"
   },
   {
     "id": "seg-25",
-    "start": 92.32,
+    "start": 92.3,
     "end": 94.01,
     "en": "You offered at my birthday.",
     "zh": "你在我生日那天提出了。"
@@ -195,13 +195,13 @@
   {
     "id": "seg-26",
     "start": 94.01,
-    "end": 95.91,
+    "end": 95.93,
     "en": "That was for fun.",
     "zh": "那是為了好玩。"
   },
   {
     "id": "seg-27",
-    "start": 95.91,
+    "start": 95.93,
     "end": 100.02,
     "en": "Dad we can't do this bullshit forever.",
     "zh": "爸爸，我們不能永遠做這種廢話。"
@@ -209,13 +209,13 @@
   {
     "id": "seg-28",
     "start": 100.02,
-    "end": 102.29,
+    "end": 102.64,
     "en": "Maybe I want you close.",
     "zh": "也許我想要你靠近。"
   },
   {
     "id": "seg-29",
-    "start": 102.29,
+    "start": 102.64,
     "end": 104.27,
     "en": "You can do the mail.",
     "zh": "你可以發郵件。"
@@ -223,7 +223,7 @@
   {
     "id": "seg-30",
     "start": 104.27,
-    "end": 107.02,
+    "end": 107.65,
     "en": "Keep you rattling around. I can't.",
     "zh": "讓你繼續晃蕩吧。我不能。",
     "notes": [
@@ -239,14 +239,14 @@
   {
     "id": "seg-31",
     "start": 107.65,
-    "end": 110.98,
+    "end": 112.19,
     "en": "I tried, but I thought that I could change things.",
     "zh": "我試過了，但我以為我可以改變現狀。"
   },
   {
     "id": "seg-32",
     "start": 112.19,
-    "end": 118.45,
+    "end": 119.2,
     "en": "But I'm not as There's things you're able to do that I can't.",
     "zh": "但我並不像你那樣，有些事你能做到，而我做不到。"
   },
@@ -260,14 +260,14 @@
   {
     "id": "seg-34",
     "start": 128.75,
-    "end": 132.59,
+    "end": 132.88,
     "en": "And so is the world. Hmm. Well.",
     "zh": "世界亦是如此。唔。"
   },
   {
     "id": "seg-35",
     "start": 132.88,
-    "end": 134.34,
+    "end": 135.43,
     "en": "I'm better than you.",
     "zh": "我比你好。",
     "notes": [
@@ -282,15 +282,15 @@
   },
   {
     "id": "seg-36",
-    "start": 134.34,
-    "end": 141.93,
+    "start": 135.43,
+    "end": 141.97,
     "en": "You're - you know, I - I hate to say this because I love you, but you're kind of evil.",
     "zh": "你——你知道，我——我不想這麼說，因為我愛你，但你有點邪惡。"
   },
   {
     "id": "seg-37",
     "start": 141.97,
-    "end": 144.64,
+    "end": 144.85,
     "en": "Don't talk about things you don't understand.",
     "zh": "不要談論你不明白的事。"
   },
@@ -304,7 +304,7 @@
   {
     "id": "seg-39",
     "start": 146.52,
-    "end": 156.49,
+    "end": 156.61,
     "en": "But what you've done is you've monetized all the fucking the American resentments of class and race.",
     "zh": "但你所做的是，你把美國人對階級和種族的所有仇恨都貨幣化了。",
     "notes": [
@@ -320,7 +320,7 @@
   {
     "id": "seg-40",
     "start": 156.61,
-    "end": 158.91,
+    "end": 159.16,
     "en": "And I thought I was just telling folks the weather.",
     "zh": "我當時以為我只是在告訴大家天氣狀況。"
   },
@@ -334,49 +334,49 @@
   {
     "id": "seg-42",
     "start": 161.29,
-    "end": 163.33,
+    "end": 165.41,
     "en": "You just noticed, did you?",
     "zh": "你現在才注意到，是嗎？是"
   },
   {
     "id": "seg-43",
     "start": 165.41,
-    "end": 167.09,
+    "end": 166.79,
     "en": "Yeah, maybe I did.",
     "zh": "是的，也許我做到了。"
   },
   {
     "id": "seg-44",
-    "start": 167.09,
-    "end": 168.33,
+    "start": 166.79,
+    "end": 168.67,
     "en": "Oh, fuck off.",
     "zh": "哦，滾蛋吧。"
   },
   {
     "id": "seg-45",
     "start": 168.67,
-    "end": 170.29,
+    "end": 170.79,
     "en": "Fine, you know what?",
     "zh": "好吧，你知道嗎？"
   },
   {
     "id": "seg-46",
     "start": 172.8,
-    "end": 174.34,
+    "end": 174.84,
     "en": "I don't give a fuck.",
     "zh": "我根本不在乎。"
   },
   {
     "id": "seg-47",
     "start": 174.84,
-    "end": 176.84,
+    "end": 177.41,
     "en": "Not everyone can live this life.",
     "zh": "並非人人都能過這樣的生活。"
   },
   {
     "id": "seg-48",
     "start": 179.6,
-    "end": 182.06,
+    "end": 182.81,
     "en": "I'm a great revolutionary.",
     "zh": "我是一位偉大的革命家。加"
   },
@@ -397,76 +397,76 @@
   {
     "id": "seg-51",
     "start": 193.23,
-    "end": 196.45,
+    "end": 197.74,
     "en": "I fucking know things about the world, or I wouldn't turn a buck.",
     "zh": "我他媽的對這個世界了解很多事情，否則我一分錢也賺不到。"
   },
   {
     "id": "seg-52",
     "start": 197.74,
-    "end": 200.87,
+    "end": 201.62,
     "en": "Maybe Not necessarily nice things.",
     "zh": "或許未必是好事。隨便吧"
   },
   {
     "id": "seg-53",
     "start": 201.62,
-    "end": 203.75,
+    "end": 203.33,
     "en": "Look, whatever.",
     "zh": "看看，無論如何。"
   },
   {
     "id": "seg-54",
-    "start": 203.75,
-    "end": 205.87,
+    "start": 203.33,
+    "end": 206.75,
     "en": "Let me out. ok?",
     "zh": "讓我出去。好的？"
   },
   {
     "id": "seg-55",
     "start": 206.75,
-    "end": 209.18,
+    "end": 209.96,
     "en": "Pay up and let me out.",
     "zh": "付了錢就放我出去。"
   },
   {
     "id": "seg-56",
-    "start": 209.18,
-    "end": 211.71,
+    "start": 209.96,
+    "end": 212.13,
     "en": "I don't want to be you.",
     "zh": "我不想成為你。"
   },
   {
     "id": "seg-57",
     "start": 212.13,
-    "end": 213.67,
+    "end": 214.19,
     "en": "I'm a good guy.",
     "zh": "我是一個好人。"
   },
   {
     "id": "seg-58",
     "start": 219.84,
-    "end": 224.97,
+    "end": 226.68,
     "en": "How long was that kid alive before he started sucking in water?",
     "zh": "那孩子在開始吸水前活了多久？"
   },
   {
     "id": "seg-59",
     "start": 226.68,
-    "end": 228.8,
+    "end": 228.65,
     "en": "Couple of minutes?",
     "zh": "幾分鐘？"
   },
   {
     "id": "seg-60",
-    "start": 228.8,
-    "end": 233.66,
+    "start": 228.65,
+    "end": 235.15,
     "en": "Three, four, five? Long time. Two minutes?",
     "zh": "三、四、五？很久。兩分鐘？"
   },
   {
     "id": "seg-61",
-    "start": 233.66,
+    "start": 235.15,
     "end": 236.69,
     "en": "What were you even doing?",
     "zh": "你到底在做什麼？"
@@ -474,35 +474,35 @@
   {
     "id": "seg-62",
     "start": 236.69,
-    "end": 240.21,
+    "end": 240.62,
     "en": "Chasing a bit of tail?",
     "zh": "追一點尾巴？"
   },
   {
     "id": "seg-63",
-    "start": 240.21,
-    "end": 243.28,
+    "start": 240.62,
+    "end": 243.7,
     "en": "Hey, are you queer?",
     "zh": "嘿，你是同性戀嗎？"
   },
   {
     "id": "seg-64",
     "start": 243.7,
-    "end": 245.79,
+    "end": 247.21,
     "en": "Did you try to fuck him?",
     "zh": "你試圖和他發生性關係嗎？"
   },
   {
     "id": "seg-65",
     "start": 247.21,
-    "end": 250.65,
+    "end": 251.5,
     "en": "Or was it just the drugs?",
     "zh": "或只是藥物的作用？"
   },
   {
     "id": "seg-66",
-    "start": 250.65,
-    "end": 254.65,
+    "start": 251.5,
+    "end": 255.38,
     "en": "I'm better than you. Sure.",
     "zh": "我比你好。當然。",
     "notes": [
@@ -517,15 +517,15 @@
   },
   {
     "id": "seg-67",
-    "start": 254.65,
-    "end": 257.73,
+    "start": 255.38,
+    "end": 258.93,
     "en": "You're my son.",
     "zh": "你是我的兒子。"
   },
   {
     "id": "seg-68",
-    "start": 257.73,
-    "end": 260.8,
+    "start": 258.93,
+    "end": 262.47,
     "en": "I did my best.",
     "zh": "我盡力了。",
     "notes": [
@@ -541,28 +541,28 @@
   {
     "id": "seg-69",
     "start": 262.47,
-    "end": 267.98,
+    "end": 268.47,
     "en": "And whenever you fucked up, I cleaned up your shit.",
     "zh": "每次你搞砸了，我都幫你收拾殘局。"
   },
   {
     "id": "seg-70",
     "start": 271.94,
-    "end": 274.73,
+    "end": 276.61,
     "en": "And I'm a bad person?",
     "zh": "那我是個壞人嗎？"
   },
   {
     "id": "seg-71",
     "start": 276.61,
-    "end": 280.77,
+    "end": 281.95,
     "en": "Fuck off, kiddo. Good night.",
     "zh": "滾蛋吧，小子。晚安。"
   },
   {
     "id": "seg-72",
-    "start": 280.77,
-    "end": 283.49,
+    "start": 281.95,
+    "end": 283.91,
     "en": "We're out of here.",
     "zh": "我們離開這裡了。"
   }

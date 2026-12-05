@@ -9,69 +9,69 @@
   {
     "id": "seg-2",
     "start": 20.91,
-    "end": 23,
+    "end": 23.79,
     "en": "As she's gone.",
     "zh": "當她走了。"
   },
   {
     "id": "seg-3",
-    "start": 23,
-    "end": 25.54,
+    "start": 23.79,
+    "end": 26.15,
     "en": "I go on. Gone. Wet?",
     "zh": "我繼續。走了。濕的？"
   },
   {
     "id": "seg-4",
-    "start": 25.54,
-    "end": 31.85,
+    "start": 26.15,
+    "end": 31.95,
     "en": "Med school, medical school. California. Really? Yeah.",
     "zh": "醫學院，醫學院。加州。真的嗎？是的。"
   },
   {
     "id": "seg-5",
-    "start": 31.89,
-    "end": 33.53,
+    "start": 31.95,
+    "end": 32.76,
     "en": "What was this?",
     "zh": "這是什麼？"
   },
   {
     "id": "seg-6",
-    "start": 33.53,
-    "end": 36.11,
+    "start": 32.76,
+    "end": 34.89,
     "en": "Looks like a week ago.",
     "zh": "看起來像一周前。"
   },
   {
     "id": "seg-7",
     "start": 38.89,
-    "end": 42.34,
+    "end": 40.79,
     "en": "That sucks.",
     "zh": "太糟糕了。"
   },
   {
     "id": "seg-8",
     "start": 44.15,
-    "end": 46.83,
+    "end": 47.53,
     "en": "So when are you done with those meetings?",
     "zh": "那你什麼時候結束這些會議呢？"
   },
   {
     "id": "seg-9",
-    "start": 46.83,
-    "end": 48.6,
+    "start": 47.53,
+    "end": 49.76,
     "en": "Like the week after I'm 21.",
     "zh": "就像我 21 歲之後的一週。"
   },
   {
     "id": "seg-10",
-    "start": 48.6,
-    "end": 52.16,
+    "start": 49.76,
+    "end": 52.39,
     "en": "You know they're gonna hook you up with a job or what?",
     "zh": "你知道他們會為你安排一份工作還是什麼？"
   },
   {
     "id": "seg-11",
-    "start": 52.16,
+    "start": 52.39,
     "end": 57.49,
     "en": "Yeah, if I can sit in a room and do the long division for the next 50 years.",
     "zh": "是的，如果我能在接下來的 50 年裡坐在一個房間裡做長除法就好了。"
@@ -79,21 +79,21 @@
   {
     "id": "seg-12",
     "start": 57.49,
-    "end": 60.3,
+    "end": 60.19,
     "en": "Probably make some nice bank, though.",
     "zh": "不過，也許可以做一些不錯的銀行。"
   },
   {
     "id": "seg-13",
-    "start": 60.3,
-    "end": 62.09,
+    "start": 60.19,
+    "end": 62.08,
     "en": "We have [ __ ] lab rat.",
     "zh": "我們有[__]實驗室老鼠。"
   },
   {
     "id": "seg-14",
-    "start": 62.09,
-    "end": 63.42,
+    "start": 62.08,
+    "end": 63.49,
     "en": "Better than this [ __ ].",
     "zh": "比這個[__]更好。",
     "notes": [
@@ -108,7 +108,7 @@
   },
   {
     "id": "seg-15",
-    "start": 63.96,
+    "start": 63.49,
     "end": 65.21,
     "en": "Way out of here.",
     "zh": "離開這裡吧。"
@@ -116,14 +116,14 @@
   {
     "id": "seg-16",
     "start": 65.21,
-    "end": 67.03,
+    "end": 68.27,
     "en": "I want to way out of here for?",
     "zh": "我想離開這裡是為了什麼？"
   },
   {
     "id": "seg-17",
-    "start": 67.03,
-    "end": 76.42,
+    "start": 68.27,
+    "end": 74.57,
     "en": "I mean, I'm gonna [ __ ] live here the rest of my life, you know, be neighbors, you know, we'll have little kids, [ __ ] take him a little league together.",
     "zh": "我的意思是，我將 [ __ ] 餘生都住在這裡，你知道，成為鄰居，你知道，我們會有小孩子，[ __ ] 帶著他一起玩小聯盟。",
     "notes": [
@@ -138,15 +138,15 @@
   },
   {
     "id": "seg-18",
-    "start": 76.42,
-    "end": 77.41,
+    "start": 74.57,
+    "end": 75.92,
     "en": "I fully failed.",
     "zh": "我徹底失敗了。"
   },
   {
     "id": "seg-19",
     "start": 78.64,
-    "end": 82.63,
+    "end": 82.18,
     "en": "Look, you're my best friend, so don't take this the wrong way.",
     "zh": "聽著，你是我最好的朋友，所以別誤會。",
     "notes": [
@@ -168,8 +168,8 @@
   },
   {
     "id": "seg-20",
-    "start": 82.63,
-    "end": 90.82,
+    "start": 82.18,
+    "end": 90.58,
     "en": "20 years, if you're still living here, coming over my house, watch the Patriots game, you're still working construction, I'll [ __ ] kill you.",
     "zh": "20 年了，如果你還住在這裡，來我家看愛國者隊的比賽，你還在做建築工，我會 [__] 殺了你。",
     "notes": [
@@ -184,36 +184,36 @@
   },
   {
     "id": "seg-21",
-    "start": 90.82,
-    "end": 92.69,
+    "start": 90.58,
+    "end": 92.75,
     "en": "That's not a threat, that's a fact.",
     "zh": "這不是威脅，這是事實。"
   },
   {
     "id": "seg-22",
-    "start": 92.69,
-    "end": 94.26,
+    "start": 92.75,
+    "end": 94.52,
     "en": "I'll [ __ ] kill you.",
     "zh": "我會[__]殺了你。"
   },
   {
     "id": "seg-23",
-    "start": 94.83,
-    "end": 95.72,
+    "start": 94.52,
+    "end": 95.53,
     "en": "[ __ ] soccer-mom.",
     "zh": "[ __ ] 足球媽媽。"
   },
   {
     "id": "seg-24",
-    "start": 95.72,
-    "end": 98.49,
+    "start": 95.53,
+    "end": 98.75,
     "en": "Look, you got something none of us.",
     "zh": "聽著，你得到了我們沒有的東西。"
   },
   {
     "id": "seg-25",
-    "start": 98.49,
-    "end": 100.86,
+    "start": 98.75,
+    "end": 100.55,
     "en": "Oh, come on, why is it always this?",
     "zh": "哦，拜託，為什麼總是這樣？",
     "notes": [
@@ -228,29 +228,29 @@
   },
   {
     "id": "seg-26",
-    "start": 100.86,
-    "end": 104.18,
+    "start": 100.55,
+    "end": 102.8,
     "en": "I mean, I [ __ ] owe it to myself to do this, that would.",
     "zh": "我的意思是，我 [ __ ] 应该这样做，那样做。"
   },
   {
     "id": "seg-27",
-    "start": 104.18,
-    "end": 105.21,
+    "start": 102.8,
+    "end": 104.99,
     "en": "No, no, [ __ ] you!",
     "zh": "不，不，[__]你！"
   },
   {
     "id": "seg-28",
-    "start": 105.21,
-    "end": 108.31,
+    "start": 104.99,
+    "end": 109.27,
     "en": "You don't owe it to yourself, you owe it to me.",
     "zh": "你不欠你自己，你欠我。"
   },
   {
     "id": "seg-29",
-    "start": 108.31,
-    "end": 116.75,
+    "start": 109.27,
+    "end": 116.8,
     "en": "It's tomorrow, I'm gonna wake up and I'll be 50 and I'll still be doing this [ __ ], that's all right, that's fine.",
     "zh": "明天，我一觉醒来，我就 50 岁了，我仍然会做这个 [__]，没关系，没关系。",
     "notes": [
@@ -265,7 +265,7 @@
   },
   {
     "id": "seg-30",
-    "start": 116.75,
+    "start": 116.8,
     "end": 122.43,
     "en": "I mean, just sitting on a winning lottery ticket, it's too much of a [ __ ] to cash in it.",
     "zh": "我的意思是，仅仅坐在一张中奖彩票上，就很难兑现它。"
@@ -273,70 +273,70 @@
   {
     "id": "seg-31",
     "start": 122.43,
-    "end": 127.76,
+    "end": 128.48,
     "en": "That's [ __ ] as I do [ __ ] anything to have what you got.",
     "zh": "這就是 [ __ ]，因為我會 [ __ ] 做任何事來獲得你所擁有的。"
   },
   {
     "id": "seg-32",
-    "start": 127.76,
-    "end": 130.68,
+    "start": 128.48,
+    "end": 131.42,
     "en": "So would any of these [ __ ] guys.",
     "zh": "這些 [__] 人也會如此。"
   },
   {
     "id": "seg-33",
-    "start": 130.68,
-    "end": 133.75,
+    "start": 131.42,
+    "end": 134.88,
     "en": "Be an insult to lots of us still here in 20 minutes.",
     "zh": "20 分钟后，这对我们很多人来说都是一种侮辱。"
   },
   {
     "id": "seg-34",
-    "start": 133.75,
-    "end": 137.1,
+    "start": 134.88,
+    "end": 137.24,
     "en": "Hanging around here, it's a [ __ ] waste of your time.",
     "zh": "在這裡閒逛，[__]浪費你的時間。"
   },
   {
     "id": "seg-35",
-    "start": 137.1,
-    "end": 138.63,
+    "start": 137.24,
+    "end": 138.75,
     "en": "You don't know that.",
     "zh": "你不知道這一點。"
   },
   {
     "id": "seg-36",
-    "start": 138.63,
-    "end": 139.62,
+    "start": 138.75,
+    "end": 140.01,
     "en": "I don't know.",
     "zh": "我不知道。"
   },
   {
     "id": "seg-37",
-    "start": 139.62,
-    "end": 140.76,
+    "start": 140.01,
+    "end": 140.67,
     "en": "You don't know.",
     "zh": "你不知道。"
   },
   {
     "id": "seg-38",
-    "start": 140.76,
-    "end": 141.76,
+    "start": 140.67,
+    "end": 141.33,
     "en": "I don't know.",
     "zh": "我不知道。"
   },
   {
     "id": "seg-39",
-    "start": 141.76,
-    "end": 144.2,
+    "start": 141.33,
+    "end": 144.51,
     "en": "Let me tell you what I do every day.",
     "zh": "讓我告訴你我每天都在做什麼。"
   },
   {
     "id": "seg-40",
-    "start": 144.2,
-    "end": 150.6,
+    "start": 144.51,
+    "end": 150.3,
     "en": "I come by your house, I pick you up, we go out, we have a few drinks and a few laughs, and it's great.",
     "zh": "我來你家，接你，我們出去，我們喝了幾杯酒，開懷大笑，這真是太棒了。",
     "notes": [
@@ -358,8 +358,8 @@
   },
   {
     "id": "seg-41",
-    "start": 150.6,
-    "end": 153.07,
+    "start": 150.3,
+    "end": 153.47,
     "en": "You know what the best part of my day is?",
     "zh": "你知道我一天中最美好的時光是什麼嗎？",
     "notes": [
@@ -374,28 +374,28 @@
   },
   {
     "id": "seg-42",
-    "start": 153.07,
-    "end": 157.81,
+    "start": 153.47,
+    "end": 157.76,
     "en": "For about ten seconds, from when I pull up to the curb, when I get to your door.",
     "zh": "大約十秒鐘，從我把車停到路邊，到我到你家門口。"
   },
   {
     "id": "seg-43",
-    "start": 157.81,
-    "end": 163.05,
+    "start": 157.76,
+    "end": 162.56,
     "en": "Cuz I think maybe I'll get up there and I'll knock on the door, you won't be there.",
     "zh": "因為我想也許我會站起來敲門，但你不會在那裡。"
   },
   {
     "id": "seg-44",
-    "start": 163.05,
-    "end": 169.8,
+    "start": 162.56,
+    "end": 168.53,
     "en": "No goodbyes, I know, see you later, no nothing. Just left.",
     "zh": "沒有再見，我知道，待會兒見，什麼都沒有。剛剛離開。"
   },
   {
     "id": "seg-45",
-    "start": 169.8,
+    "start": 168.53,
     "end": 171.68,
     "en": "But I know.",
     "zh": "但我知道。"

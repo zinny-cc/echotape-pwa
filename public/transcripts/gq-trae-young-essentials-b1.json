@@ -9,20 +9,20 @@
   {
     "id": "seg-2",
     "start": 3.51,
-    "end": 8.46,
+    "end": 7.9,
     "en": "So maybe my trainer will get mad sometimes, but he know that I work out enough. I'm good.",
     "zh": "所以也許我的教練有時會生氣，但他知道我運動得夠多了。我很好。"
   },
   {
     "id": "seg-3",
-    "start": 8.46,
-    "end": 10.31,
+    "start": 7.9,
+    "end": 9.78,
     "en": "[chill music] What's up, GQ sports?",
     "zh": "[放鬆音樂] 怎麼樣，GQ 運動？"
   },
   {
     "id": "seg-4",
-    "start": 10.31,
+    "start": 9.78,
     "end": 12.62,
     "en": "It's Trae Young with the Atlanta Hawks here.",
     "zh": "我是亞特蘭大老鷹隊的特雷楊。"
@@ -30,20 +30,20 @@
   {
     "id": "seg-5",
     "start": 12.62,
-    "end": 15.31,
+    "end": 14.89,
     "en": "And I'm here to show y'all a couple of my essentials I got.",
     "zh": "我來這裡是為了向大家展示我所擁有的一些必需品。"
   },
   {
     "id": "seg-6",
-    "start": 15.31,
-    "end": 25.52,
+    "start": 14.89,
+    "end": 25.74,
     "en": "[upbeat music] I'm a big card guy.",
     "zh": "[歡快的音樂]我是個大牌迷。"
   },
   {
     "id": "seg-7",
-    "start": 25.52,
+    "start": 25.74,
     "end": 28.14,
     "en": "I always gotta have cards with me.",
     "zh": "我必須隨身攜帶卡片。"
@@ -86,14 +86,14 @@
   {
     "id": "seg-13",
     "start": 56.66,
-    "end": 60,
+    "end": 60.0,
     "en": "When you playing cards, you gotta have a speaker.",
     "zh": "當你打牌的時候，你必須要有一個揚聲器。"
   },
   {
     "id": "seg-14",
-    "start": 60,
-    "end": 60.8,
+    "start": 60.0,
+    "end": 60.83,
     "en": "I always got it.",
     "zh": "我總是明白。"
   },
@@ -163,14 +163,14 @@
   {
     "id": "seg-24",
     "start": 85.84,
-    "end": 87.94,
+    "end": 87.81,
     "en": "That's going to be a show one day, but he can hoop.",
     "zh": "有一天這將成為一場表演，但他可以打籃球。"
   },
   {
     "id": "seg-25",
-    "start": 87.94,
-    "end": 88.44,
+    "start": 87.81,
+    "end": 88.46,
     "en": "He can hoop.",
     "zh": "他可以打籃球。"
   },
@@ -226,13 +226,13 @@
   {
     "id": "seg-33",
     "start": 104.6,
-    "end": 107.07,
+    "end": 107.12,
     "en": "Those four probably the best. A hat.",
     "zh": "這四個可能是最好的。一頂帽子。"
   },
   {
     "id": "seg-34",
-    "start": 107.07,
+    "start": 107.12,
     "end": 108.71,
     "en": "I always keep a hat with me.",
     "zh": "我總是隨身帶著一頂帽子。"
@@ -324,7 +324,7 @@
   {
     "id": "seg-47",
     "start": 148.4,
-    "end": 153.4,
+    "end": 154.11,
     "en": "You got the 11 at the top, got the basketball.",
     "zh": "你得到了頂部的 11，得到了籃球。"
   },
@@ -359,20 +359,20 @@
   {
     "id": "seg-52",
     "start": 171.53,
-    "end": 173.36,
+    "end": 173.49,
     "en": "I had never gotten a chain.",
     "zh": "我從來沒有得到過一條鍊子。"
   },
   {
     "id": "seg-53",
-    "start": 173.36,
-    "end": 175.12,
+    "start": 173.49,
+    "end": 174.79,
     "en": "I mean, I'm from Oklahoma.",
     "zh": "我是說，我來自俄克拉荷馬州。"
   },
   {
     "id": "seg-54",
-    "start": 175.12,
+    "start": 174.79,
     "end": 178.88,
     "en": "So [laughs] coming down to Atlanta, getting this.",
     "zh": "所以[笑]來到亞特蘭大，得到這個。"
@@ -464,13 +464,13 @@
   {
     "id": "seg-67",
     "start": 227.64,
-    "end": 232.69,
+    "end": 232.3,
     "en": "And that Chain he gave me, it was probably, I mean, my welcome to Atlanta moment.",
     "zh": "他給我的那條鍊子，我的意思是，這可能是我歡迎來到亞特蘭大的時刻。"
   },
   {
     "id": "seg-68",
-    "start": 232.69,
+    "start": 232.3,
     "end": 236.35,
     "en": "- [Interviewer] Now that the ball has changed, do you have any thoughts on that?",
     "zh": "- [訪談者]現在球已經變了，你對此有什麼想法嗎？"
@@ -534,7 +534,7 @@
   {
     "id": "seg-77",
     "start": 266.97,
-    "end": 268.16,
+    "end": 269.99,
     "en": "Like always remember.",
     "zh": "就像永遠記得一樣。"
   },
@@ -653,13 +653,13 @@
   {
     "id": "seg-94",
     "start": 336.59,
-    "end": 337.63,
+    "end": 337.77,
     "en": "I love these.",
     "zh": "我喜歡這些。"
   },
   {
     "id": "seg-95",
-    "start": 337.63,
+    "start": 337.77,
     "end": 339.35,
     "en": "They go with anything.",
     "zh": "他們可以搭配任何東西。"
@@ -793,7 +793,7 @@
   {
     "id": "seg-114",
     "start": 406.12,
-    "end": 408.17,
+    "end": 409.22,
     "en": "You got to put the glasses on.",
     "zh": "你得戴上眼鏡。"
   },
@@ -884,20 +884,20 @@
   {
     "id": "seg-127",
     "start": 454.97,
-    "end": 456.17,
+    "end": 456.87,
     "en": "Gone get a blue one, yo.",
     "zh": "去買一件藍色的吧，喲。"
   },
   {
     "id": "seg-128",
     "start": 458.65,
-    "end": 459.91,
+    "end": 460.43,
     "en": "Oh yeah, essential.",
     "zh": "哦，是的，必不可少。"
   },
   {
     "id": "seg-129",
-    "start": 459.91,
+    "start": 460.43,
     "end": 465.54,
     "en": "I always have some mints, usually Altoids, if I ain't got'em, my security got it on him.",
     "zh": "我總是有一些薄荷糖，通常是Altoids，如果我沒有拿到，我的保安就會抓到他。"
@@ -905,13 +905,13 @@
   {
     "id": "seg-130",
     "start": 465.54,
-    "end": 470.03,
+    "end": 469.81,
     "en": "Yes, after you eat your candy and M&M's, you got to go straight to the mints.",
     "zh": "是的，吃完糖果和 M&M 巧克力豆後，您必須直接去吃薄荷糖。"
   },
   {
     "id": "seg-131",
-    "start": 470.03,
+    "start": 469.81,
     "end": 472.43,
     "en": "- [Interviewer] Does the mint count as candy?",
     "zh": "- [訪談者]薄荷算糖果嗎？"
@@ -919,13 +919,13 @@
   {
     "id": "seg-132",
     "start": 472.43,
-    "end": 474.07,
+    "end": 474.19,
     "en": "- Ooh, that's a good question.",
     "zh": "- 哦，這是個好問題。"
   },
   {
     "id": "seg-133",
-    "start": 474.07,
+    "start": 474.19,
     "end": 477.4,
     "en": "I don't know, that's the first time I've ever been asked that.",
     "zh": "我不知道，這是我第一次被問到這個問題。"
@@ -975,13 +975,13 @@
   {
     "id": "seg-140",
     "start": 500.22,
-    "end": 503,
+    "end": 503.0,
     "en": "I don't like to have bad breath, Some people do.",
     "zh": "我不喜歡有口臭，有些人卻喜歡。"
   },
   {
     "id": "seg-141",
-    "start": 503,
+    "start": 503.0,
     "end": 504.36,
     "en": "That's just how it is.",
     "zh": "就是這樣。"

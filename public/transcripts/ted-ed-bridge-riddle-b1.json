@@ -271,13 +271,13 @@
   {
     "id": "seg-22",
     "start": 161.29,
-    "end": 163.58,
+    "end": 163.21,
     "en": "Only three minutes have passed.",
     "zh": "僅僅過了三分鐘。"
   },
   {
     "id": "seg-23",
-    "start": 163.58,
+    "start": 163.21,
     "end": 164.79,
     "en": "So far, so good.",
     "zh": "到目前為止，一切都很好。"
@@ -393,7 +393,7 @@
   {
     "id": "seg-32",
     "start": 210.59,
-    "end": 213.41,
+    "end": 213.9,
     "en": "Maybe next summer, you'll just stick to the library.",
     "zh": "或許，明年夏天你只會想泡在圖書館內。"
   }

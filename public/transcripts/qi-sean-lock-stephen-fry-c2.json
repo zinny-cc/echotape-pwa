@@ -1,7 +1,7 @@
 [
   {
     "id": "seg-1",
-    "start": 0,
+    "start": 0.0,
     "end": 3.2,
     "en": "What do bananas grow on?",
     "zh": "香蕉生長在什麼上面？"
@@ -9,34 +9,34 @@
   {
     "id": "seg-2",
     "start": 3.2,
-    "end": 11.56,
+    "end": 10.22,
     "en": "Yes, well they're monocotyledons and they grow up like that and they grow on banana trees they call but they're not really trees.",
     "zh": "是的，它們是單子葉植物，它們就是這樣生長的，它們生長在被稱為香蕉樹的植物上，但它們實際上並不是樹。"
   },
   {
     "id": "seg-3",
-    "start": 14,
-    "end": 15.25,
+    "start": 14.0,
+    "end": 15.16,
     "en": "Take it back Stewart.",
     "zh": "把它還給斯圖爾特。"
   },
   {
     "id": "seg-4",
-    "start": 15.25,
-    "end": 21.86,
+    "start": 15.16,
+    "end": 21.64,
     "en": "15 bananas they are a herb distinguished by not having a woody stem essentially and by dying back after seeding.",
     "zh": "15 香蕉它們是一種草本植物，其特徵是本質上沒有木質莖，並且播種後會枯死。"
   },
   {
     "id": "seg-5",
-    "start": 21.86,
-    "end": 22.81,
+    "start": 21.64,
+    "end": 23.12,
     "en": ">> They walk.",
     "zh": ">> 他們走路。"
   },
   {
     "id": "seg-6",
-    "start": 22.81,
+    "start": 23.12,
     "end": 23.76,
     "en": ">> I'm sorry?",
     "zh": ">> 對不起？"
@@ -51,7 +51,7 @@
   {
     "id": "seg-8",
     "start": 26.88,
-    "end": 30.04,
+    "end": 30.16,
     "en": ">> Nurse, he's out of bed again.",
     "zh": "走路。護士，他又下床了。是的"
   },
@@ -65,14 +65,14 @@
   {
     "id": "seg-10",
     "start": 31.72,
-    "end": 37.44,
+    "end": 36.18,
     "en": ">> I'VE BEEN TO COLUMBIA, I traveled to Columbia and I went to a banana plantation there.",
     "zh": "，他們會走路，他們會移動。我去過哥倫比亞，我去哥倫比亞旅行過，我還參觀了那裡的一個香蕉種植園。"
   },
   {
     "id": "seg-11",
     "start": 39.84,
-    "end": 47.43,
+    "end": 47.52,
     "en": "I went to a banana plantation and I was admiring this banana and I said hold on a minute, I said hold on a minute to the guy.",
     "zh": "我去了一個香蕉種植園，我很欣賞這個香蕉，我對那個人說等一下，等一下。",
     "notes": [
@@ -87,7 +87,7 @@
   },
   {
     "id": "seg-12",
-    "start": 47.43,
+    "start": 47.52,
     "end": 50.28,
     "en": "Why? He said that big patch to the left of the field.",
     "zh": "為什麼？他說的是場地左邊的那塊地。"
@@ -102,21 +102,21 @@
   {
     "id": "seg-14",
     "start": 53.76,
-    "end": 55.19,
+    "end": 55.16,
     "en": "And they they need a lot of room.",
     "zh": "他們需要很大的空間。"
   },
   {
     "id": "seg-15",
-    "start": 55.19,
-    "end": 58.05,
+    "start": 55.16,
+    "end": 58.28,
     "en": "So you basically need lots of room cuz plants they move, they walk.",
     "zh": "所以你基本上需要很多空間，因為植物會移動、行走。"
   },
   {
     "id": "seg-16",
-    "start": 58.05,
-    "end": 65.44,
+    "start": 58.28,
+    "end": 63.86,
     "en": "So they have to make the field slightly larger than you would you plant a strip and then you leave a strip cuz they just move across that.",
     "zh": "所以他們必須把田地弄得比你稍微大一點，你會種植一條帶，然後你留下一條帶，因為他們只是穿過那條帶。",
     "notes": [
@@ -155,35 +155,35 @@
   {
     "id": "seg-19",
     "start": 84.12,
-    "end": 89.9,
+    "end": 89.88,
     "en": "Giggling in the back row is the intelligent voice in my head tells me you're absolutely right Sean.",
     "zh": "後排咯咯地笑是我腦海中聰明的聲音告訴我你是絕對正確的肖恩。"
   },
   {
     "id": "seg-20",
-    "start": 89.9,
-    "end": 96.57,
+    "start": 89.88,
+    "end": 92.98,
     "en": "They do walk, they walk up to 40 cm IN A LIFETIME.",
     "zh": "他們確實會走路，一生最多能走 40 公分。"
   },
   {
     "id": "seg-21",
-    "start": 96.57,
-    "end": 100.65,
+    "start": 98.8,
+    "end": 99.52,
     "en": ">> >> THANK YOU FOR WATCHING.",
     "zh": ">> >> 感謝您的觀看。"
   },
   {
     "id": "seg-22",
-    "start": 100.65,
-    "end": 106.12,
+    "start": 99.52,
+    "end": 104.38,
     "en": "DO REMEMBER TO subscribe to the QI channel and click here to watch more videos.",
     "zh": "請記得訂閱 QI 頻道並點擊此處觀看更多影片。"
   },
   {
     "id": "seg-23",
     "start": 120.24,
-    "end": 122.97,
+    "end": 121.52,
     "en": ">> Well, please come on.",
     "zh": ">> 那麼，請加油。",
     "notes": [
@@ -198,7 +198,7 @@
   },
   {
     "id": "seg-24",
-    "start": 122.97,
+    "start": 121.52,
     "end": 124.72,
     "en": "Pick something.",
     "zh": "選擇一些東西。",

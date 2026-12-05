@@ -2,13 +2,13 @@
   {
     "id": "seg-1",
     "start": 23.6,
-    "end": 25.28,
+    "end": 25.36,
     "en": "I hate eating alone.",
     "zh": "我討厭一個人吃飯。"
   },
   {
     "id": "seg-2",
-    "start": 25.28,
+    "start": 25.36,
     "end": 28.32,
     "en": ">> So do I. >> You know, you don't actually have to keep doing that.",
     "zh": ">> 我也是。 >> 你知道，你其實不必繼續這樣做。",
@@ -39,13 +39,13 @@
   {
     "id": "seg-4",
     "start": 30.64,
-    "end": 31.28,
+    "end": 31.36,
     "en": ">> Here you go.",
     "zh": ">> 給你。"
   },
   {
     "id": "seg-5",
-    "start": 31.28,
+    "start": 31.36,
     "end": 32.64,
     "en": "Swipe these from the tech fridge.",
     "zh": "從科技冰箱拿出這些。"
@@ -53,34 +53,34 @@
   {
     "id": "seg-6",
     "start": 32.64,
-    "end": 34.2,
+    "end": 34.88,
     "en": ">> Oh, nice going.",
     "zh": ">> 噢，進展順利。"
   },
   {
     "id": "seg-7",
-    "start": 34.2,
-    "end": 44.28,
+    "start": 34.88,
+    "end": 41.06,
     "en": ">> You want a slice? >> Sure. Thanks. Cheers. >> Cheers.",
     "zh": ">> 你想要一片嗎？ >> 當然。謝謝。乾杯。 >> 乾杯。"
   },
   {
     "id": "seg-8",
     "start": 48.64,
-    "end": 53.12,
+    "end": 52.64,
     "en": ">> I noticed a couple hours ago you had a meeting with another possible CEO.",
     "zh": ">> 我注意到幾個小時前您與另一位可能的執行長會面。"
   },
   {
     "id": "seg-9",
-    "start": 53.12,
-    "end": 54.17,
+    "start": 52.64,
+    "end": 53.92,
     "en": "I saw him arrive.",
     "zh": "我看見他來了。"
   },
   {
     "id": "seg-10",
-    "start": 54.17,
+    "start": 53.92,
     "end": 55.04,
     "en": "How'd that go?",
     "zh": "怎麼樣？"
@@ -88,34 +88,34 @@
   {
     "id": "seg-11",
     "start": 55.04,
-    "end": 58.25,
+    "end": 58.32,
     "en": ">> It was going well until he called us.",
     "zh": ">> 一切進展順利，直到他打電話給我們。"
   },
   {
     "id": "seg-12",
-    "start": 58.25,
-    "end": 61.77,
+    "start": 58.32,
+    "end": 60.56,
     "en": "I believe the term he used was a chick site.",
     "zh": "我相信他用的這個詞是一個小雞網站。"
   },
   {
     "id": "seg-13",
-    "start": 61.77,
-    "end": 65.06,
+    "start": 60.56,
+    "end": 64.96,
     "en": "[sighs] And I didn't hear anything he said after that.",
     "zh": "此後我沒有聽到他說任何話。"
   },
   {
     "id": "seg-14",
-    "start": 65.06,
-    "end": 67.9,
+    "start": 64.96,
+    "end": 67.68,
     "en": "Apparently selling clothes makes us a chick site.",
     "zh": "顯然，賣衣服讓我們成為了一個小雞網站。"
   },
   {
     "id": "seg-15",
-    "start": 67.9,
+    "start": 67.68,
     "end": 70.32,
     "en": "I mean, really, how is this not legit?",
     "zh": "我的意思是，真的，這怎麼不合法？"
@@ -123,34 +123,34 @@
   {
     "id": "seg-16",
     "start": 70.32,
-    "end": 71.73,
+    "end": 71.36,
     "en": ">> I couldn't agree more.",
     "zh": ">> 我完全同意。"
   },
   {
     "id": "seg-17",
-    "start": 71.73,
-    "end": 74.17,
+    "start": 71.36,
+    "end": 73.76,
     "en": "I find that surprising. >> Really?",
     "zh": "我覺得這很令人驚訝。 >> 真的嗎？"
   },
   {
     "id": "seg-18",
-    "start": 74.17,
-    "end": 76.32,
+    "start": 73.76,
+    "end": 75.46,
     "en": "Sexism and business?",
     "zh": "性別歧視和商業？"
   },
   {
     "id": "seg-19",
-    "start": 76.32,
-    "end": 81.86,
+    "start": 77.68,
+    "end": 82.08,
     "en": ">> So, what did you do for workmen before you retired?",
     "zh": ">> 那麼，您退休前為勞工做了什麼？"
   },
   {
     "id": "seg-20",
-    "start": 81.86,
+    "start": 82.08,
     "end": 84.32,
     "en": ">> I was a VP for Dex One.",
     "zh": ">> 我是 Dex One 的副總裁。"
@@ -165,13 +165,13 @@
   {
     "id": "seg-22",
     "start": 85.6,
-    "end": 87.74,
+    "end": 87.52,
     "en": ">> No, I was in charge of printing.",
     "zh": ">> 不，我負責印刷。"
   },
   {
     "id": "seg-23",
-    "start": 87.74,
+    "start": 87.52,
     "end": 90.24,
     "en": "Before that, I ran sales and advertising.",
     "zh": "在此之前，我負責銷售和廣告。"
@@ -179,48 +179,48 @@
   {
     "id": "seg-24",
     "start": 90.24,
-    "end": 93.48,
+    "end": 91.54,
     "en": ">> Big jobs.",
     "zh": "此之前，我負責銷售和廣告業務。大任務。"
   },
   {
     "id": "seg-25",
     "start": 93.84,
-    "end": 98.44,
+    "end": 96.34,
     "en": "Wasn't this a factory that used to make phone books?",
     "zh": "這裡以前不是生產電話簿的工廠嗎？"
   },
   {
     "id": "seg-26",
     "start": 101.44,
-    "end": 105.28,
+    "end": 102.82,
     "en": "No. >> What? >> What?",
     "zh": "不。什麼？什麼？"
   },
   {
     "id": "seg-27",
     "start": 105.28,
-    "end": 111.4,
+    "end": 109.3,
     "en": ">> This is where you worked >> for almost 40 years.",
     "zh": "什麼？你在這裡工作了近40年。"
   },
   {
     "id": "seg-28",
     "start": 112.16,
-    "end": 114.55,
+    "end": 114.64,
     "en": ">> Yeah. For 20ome years.",
     "zh": ">> 是的。 20多年來。"
   },
   {
     "id": "seg-29",
-    "start": 114.55,
-    "end": 117.12,
+    "start": 114.64,
+    "end": 116.48,
     "en": "I sat right by that window.",
     "zh": "我就坐在那個窗戶旁邊。"
   },
   {
     "id": "seg-30",
-    "start": 117.12,
+    "start": 116.48,
     "end": 118.96,
     "en": "That was my office.",
     "zh": "那是我的辦公室。"
@@ -228,7 +228,7 @@
   {
     "id": "seg-31",
     "start": 118.96,
-    "end": 120.99,
+    "end": 121.76,
     "en": "It was a few steps up back then.",
     "zh": "那時候還高了幾步。",
     "notes": [
@@ -243,14 +243,14 @@
   },
   {
     "id": "seg-32",
-    "start": 120.99,
-    "end": 123.26,
+    "start": 121.76,
+    "end": 124.08,
     "en": "You look out over the whole factory.",
     "zh": "你可以俯瞰整個工廠。"
   },
   {
     "id": "seg-33",
-    "start": 123.26,
+    "start": 124.08,
     "end": 125.84,
     "en": "Our printing presses were in that corner.",
     "zh": "我們的印刷機就在那個角落。"
@@ -258,13 +258,13 @@
   {
     "id": "seg-34",
     "start": 125.84,
-    "end": 128.51,
+    "end": 128.32,
     "en": "That's why the floor dips back there.",
     "zh": "這就是為什麼地板會向後傾斜。"
   },
   {
     "id": "seg-35",
-    "start": 128.51,
+    "start": 128.32,
     "end": 129.28,
     "en": ">> No way.",
     "zh": ">> 沒辦法。"
@@ -272,42 +272,42 @@
   {
     "id": "seg-36",
     "start": 129.28,
-    "end": 131.93,
+    "end": 132.56,
     "en": ">> I know everything about this building or used to.",
     "zh": ">> 我了解或曾經了解這棟建築的一切。"
   },
   {
     "id": "seg-37",
-    "start": 131.93,
-    "end": 134.84,
+    "start": 132.56,
+    "end": 134.8,
     "en": "You know the sycamores on the other side of the building?",
     "zh": "你知道大樓另一邊的梧桐樹嗎？"
   },
   {
     "id": "seg-38",
-    "start": 134.84,
-    "end": 135.75,
+    "start": 134.8,
+    "end": 135.76,
     "en": "The big the big one.",
     "zh": "大的就大的。"
   },
   {
     "id": "seg-39",
-    "start": 135.75,
-    "end": 136.51,
+    "start": 135.76,
+    "end": 136.24,
     "en": ">> Yeah, the big one.",
     "zh": ">> 是的，很大的一個。"
   },
   {
     "id": "seg-40",
-    "start": 136.51,
-    "end": 137.01,
+    "start": 136.24,
+    "end": 136.96,
     "en": "I love them.",
     "zh": "我愛他們。"
   },
   {
     "id": "seg-41",
     "start": 136.96,
-    "end": 141.24,
+    "end": 139.14,
     "en": ">> Yeah, I remember the day they were planted.",
     "zh": "對，就是那件大事。我喜歡它們。是的，我還記得它們種下的那一天。"
   },
@@ -321,14 +321,14 @@
   {
     "id": "seg-43",
     "start": 144.88,
-    "end": 148.24,
+    "end": 146.56,
     "en": ">> Well, it feels like home.",
     "zh": ">> 嗯，感覺就像在家一樣。"
   },
   {
     "id": "seg-44",
-    "start": 148.24,
-    "end": 153.56,
+    "start": 146.56,
+    "end": 151.46,
     "en": "It's remodeled, but home.",
     "zh": "虽然是改建的，但是还是家。"
   },
@@ -342,21 +342,21 @@
   {
     "id": "seg-46",
     "start": 158.56,
-    "end": 160,
+    "end": 160.0,
     "en": ">> Well, I've been trying to figure it out.",
     "zh": "原來你在用Facebook啊？嗯，我一直在努力弄清楚。"
   },
   {
     "id": "seg-47",
-    "start": 160,
-    "end": 161.84,
+    "start": 160.0,
+    "end": 160.96,
     "en": "I joined about 10 minutes ago.",
     "zh": "我大约 10 分钟前加入。"
   },
   {
     "id": "seg-48",
-    "start": 161.84,
-    "end": 164.33,
+    "start": 160.96,
+    "end": 164.24,
     "en": "[snorts] >> Well, better late than never.",
     "zh": "[哼哼]>>好吧，迟到总比不到好。",
     "notes": [
@@ -378,7 +378,7 @@
   },
   {
     "id": "seg-49",
-    "start": 164.33,
+    "start": 164.24,
     "end": 165.52,
     "en": "You have some help?",
     "zh": "你有什麼幫助嗎？"
@@ -402,7 +402,7 @@
   {
     "id": "seg-51",
     "start": 168.32,
-    "end": 172.44,
+    "end": 170.34,
     "en": ">> No, I need a diversion.",
     "zh": "更重要的事要做。不，我需要轉移注意力。"
   },
@@ -423,7 +423,7 @@
   {
     "id": "seg-54",
     "start": 174.96,
-    "end": 182.64,
+    "end": 179.46,
     "en": ">> Uh, if you want to look up all those hotties from high school, you do. Say cheese. >> Cheese.",
     "zh": ">> 呃，如果你想找所有高中時期的美女，你就可以。說起司。 >> 起司。"
   },
@@ -437,13 +437,13 @@
   {
     "id": "seg-56",
     "start": 188.16,
-    "end": 188.89,
+    "end": 189.44,
     "en": ">> Uh, all right.",
     "zh": ">> 呃，好。"
   },
   {
     "id": "seg-57",
-    "start": 188.89,
+    "start": 189.44,
     "end": 199.28,
     "en": "So, there are all these questions for your profile that you can answer if you want to or not, [clears throat] like religious views, political views, people who inspire you.",
     "zh": "所以，你的個人資料中有所有這些問題，無論你願意與否，你都可以回答，[清嗓子]比如宗教觀點、政治觀點、激勵你的人。"
@@ -451,7 +451,7 @@
   {
     "id": "seg-58",
     "start": 199.28,
-    "end": 207.19,
+    "end": 207.52,
     "en": ">> Jules Austin, >> I'm not trying to brownnose you, but I've been in business a long time and I've never run across anyone quite like you.",
     "zh": ">> 朱爾斯奧斯汀，>> 我並不是想奉承你，但我從業很久了，從來沒有遇到過像你這樣的人。",
     "notes": [
@@ -473,21 +473,21 @@
   },
   {
     "id": "seg-59",
-    "start": 207.19,
-    "end": 208.37,
+    "start": 207.52,
+    "end": 208.96,
     "en": "You do inspire, Jules.",
     "zh": "你确实鼓舞人心，朱尔斯。"
   },
   {
     "id": "seg-60",
-    "start": 208.37,
-    "end": 214.17,
+    "start": 208.96,
+    "end": 214.8,
     "en": "I just knew at the end of the day that a woman with a glass of wine and a laptop had real shopping potential.",
     "zh": "一天結束時我才知道，一個拿著一杯酒和一台筆記型電腦的女人具有真正的購物潛力。"
   },
   {
     "id": "seg-61",
-    "start": 214.17,
+    "start": 214.8,
     "end": 217.2,
     "en": "And if you could actually promise her things would fit.",
     "zh": "如果你真的能向她保證一切都會合適。",
@@ -504,7 +504,7 @@
   {
     "id": "seg-62",
     "start": 217.2,
-    "end": 221.12,
+    "end": 219.3,
     "en": ">> See, that's what I mean. >> Okay.",
     "zh": "她保證衣服一定合身就好了。你看，這就是我的意思。好的。"
   },
@@ -518,13 +518,13 @@
   {
     "id": "seg-64",
     "start": 222.4,
-    "end": 223.06,
+    "end": 223.76,
     "en": ">> I do.",
     "zh": ">> 我願意。"
   },
   {
     "id": "seg-65",
-    "start": 223.06,
+    "start": 223.76,
     "end": 226.16,
     "en": "You're never wrong to do the right thing.",
     "zh": "做正確的事永遠不會錯。",
@@ -555,13 +555,13 @@
   {
     "id": "seg-67",
     "start": 227.36,
-    "end": 233.83,
+    "end": 233.68,
     "en": ">> Yeah, but I'm pretty sure Mark Twain said it first. >> Okay.",
     "zh": ">> 是的，但我很確定是馬克吐溫先說的。 >> 好的。"
   },
   {
     "id": "seg-68",
-    "start": 233.83,
+    "start": 233.68,
     "end": 234.96,
     "en": "Favorite music.",
     "zh": "最喜歡的音樂。"
@@ -569,20 +569,20 @@
   {
     "id": "seg-69",
     "start": 234.96,
-    "end": 236.41,
+    "end": 236.48,
     "en": ">> Uh jeez, Sam Cook.",
     "zh": ">> 呃天啊，山姆·库克。"
   },
   {
     "id": "seg-70",
-    "start": 236.41,
-    "end": 238.39,
+    "start": 236.48,
+    "end": 237.92,
     "en": "One of my all-time favorites.",
     "zh": "我一直以來的最愛之一。"
   },
   {
     "id": "seg-71",
-    "start": 238.39,
+    "start": 237.92,
     "end": 240.56,
     "en": "Love Miles Davis, Billy Holiday.",
     "zh": "喜歡邁爾斯戴維斯、比利哈樂黛。"
@@ -590,13 +590,13 @@
   {
     "id": "seg-72",
     "start": 240.56,
-    "end": 242.26,
+    "end": 242.08,
     "en": ">> Oh, she was great, right?",
     "zh": ">> 哦，她很棒，對吧？"
   },
   {
     "id": "seg-73",
-    "start": 242.26,
+    "start": 242.08,
     "end": 244.96,
     "en": "I mean, she could just like >> transport you.",
     "zh": "我的意思是，她可能只是喜歡 >> 運送你。"
@@ -611,13 +611,13 @@
   {
     "id": "seg-75",
     "start": 250.08,
-    "end": 252.2,
+    "end": 252.32,
     "en": ">> Love Clancy. Loved them.",
     "zh": ">> 愛克蘭西。愛他們。"
   },
   {
     "id": "seg-76",
-    "start": 252.2,
+    "start": 252.32,
     "end": 254.16,
     "en": "Crazy about Harry Potter.",
     "zh": "為哈利波特瘋狂。"
@@ -625,20 +625,20 @@
   {
     "id": "seg-77",
     "start": 254.16,
-    "end": 255.51,
+    "end": 255.6,
     "en": ">> Matt loves Harry Potter, too.",
     "zh": ">> 馬特也喜歡哈利波特。"
   },
   {
     "id": "seg-78",
-    "start": 255.51,
-    "end": 256.48,
+    "start": 255.6,
+    "end": 256.16,
     "en": ">> Oh, man. >> Yeah.",
     "zh": ">> 哦，夥計。 >> 是的。"
   },
   {
     "id": "seg-79",
-    "start": 256.48,
+    "start": 256.16,
     "end": 258.88,
     "en": "I like read them all the week they came out.",
     "zh": "我喜歡在它們出版的整個星期都閱讀它們。"
@@ -653,41 +653,41 @@
   {
     "id": "seg-81",
     "start": 261.68,
-    "end": 262.76,
+    "end": 262.48,
     "en": ">> Um, okay.",
     "zh": ">> 嗯，好的。"
   },
   {
     "id": "seg-82",
-    "start": 262.76,
-    "end": 265.51,
+    "start": 262.48,
+    "end": 264.0,
     "en": "What's your relationship status?",
     "zh": "你的感情狀況如何？"
   },
   {
     "id": "seg-83",
-    "start": 265.51,
-    "end": 269.44,
+    "start": 264.0,
+    "end": 268.0,
     "en": "Are you married or single? What?",
     "zh": "你已婚還是單身？什麼？"
   },
   {
     "id": "seg-84",
-    "start": 269.44,
-    "end": 274.2,
+    "start": 268.0,
+    "end": 272.1,
     "en": "Or >> I'm sorry.",
     "zh": "或 >> 對不起。"
   },
   {
     "id": "seg-85",
     "start": 275.2,
-    "end": 280.5,
+    "end": 281.92,
     "en": ">> I think we should just stay single then. >> Yeah. >> Okay.",
     "zh": ">> 我認為我們應該保持單身。 >> 是的。 >> 好的。"
   },
   {
     "id": "seg-86",
-    "start": 280.5,
+    "start": 281.92,
     "end": 284.4,
     "en": "Do you know what you need now?",
     "zh": "你知道你現在需要什麼嗎？"
@@ -716,48 +716,48 @@
   {
     "id": "seg-90",
     "start": 290.24,
-    "end": 294.85,
+    "end": 293.62,
     "en": ">> We You can friend me. >> Okay. Thank you. >> Okay.",
     "zh": ">> 我們你可以加我當好友。 >> 好的。謝謝。 >> 好的。"
   },
   {
     "id": "seg-91",
-    "start": 294.85,
-    "end": 297.22,
+    "start": 298.32,
+    "end": 300.08,
     "en": "Okay, congratulations.",
     "zh": "好的，恭喜你。"
   },
   {
     "id": "seg-92",
-    "start": 297.22,
-    "end": 303.21,
+    "start": 300.08,
+    "end": 303.2,
     "en": "You are now officially part of the Facebook generation.",
     "zh": "您現在正式成為 Facebook 世代的一員。"
   },
   {
     "id": "seg-93",
-    "start": 303.21,
-    "end": 304.9,
+    "start": 303.2,
+    "end": 305.84,
     "en": ">> Good deal.",
     "zh": ">> 好交易。"
   },
   {
     "id": "seg-94",
-    "start": 304.9,
-    "end": 308.44,
+    "start": 305.84,
+    "end": 308.96,
     "en": ">> Um, you done? >> Yes. Thank you. >> Okay.",
     "zh": ">> 嗯，你完成了嗎？ >> 是的。謝謝。 >> 好的。"
   },
   {
     "id": "seg-95",
-    "start": 308.44,
-    "end": 311.62,
+    "start": 308.96,
+    "end": 312.08,
     "en": "Well, I have uh got another hour of work.",
     "zh": "好吧，我還有一個小時的工作。"
   },
   {
     "id": "seg-96",
-    "start": 311.62,
+    "start": 312.08,
     "end": 313.44,
     "en": "You you okay with that?",
     "zh": "你還好嗎？"
@@ -765,13 +765,13 @@
   {
     "id": "seg-97",
     "start": 313.44,
-    "end": 315.68,
+    "end": 316.32,
     "en": ">> Of course.",
     "zh": ">> 當然。"
   },
   {
     "id": "seg-98",
-    "start": 315.68,
+    "start": 316.32,
     "end": 321.28,
     "en": ">> This was great, Jules. >> Yeah.",
     "zh": ">> 這太棒了，朱爾斯。 >> 是的。"
@@ -779,55 +779,55 @@
   {
     "id": "seg-99",
     "start": 321.28,
-    "end": 325.12,
+    "end": 324.48,
     "en": "It was nice to have an adult conversation with an adult man.",
     "zh": "與成年男子進行成人對話真是太好了。"
   },
   {
     "id": "seg-100",
-    "start": 325.12,
-    "end": 326.51,
+    "start": 324.48,
+    "end": 325.28,
     "en": "You know what I mean?",
     "zh": "你知道我的意思？"
   },
   {
     "id": "seg-101",
-    "start": 326.51,
-    "end": 334.12,
+    "start": 325.28,
+    "end": 332.02,
     "en": "Like not about work, not about I know what you mean.",
     "zh": "就像不是關於工作，不是關於我知道你的意思。"
   },
   {
     "id": "seg-102",
     "start": 349.12,
-    "end": 362.31,
+    "end": 362.72,
     "en": "[snorts] >> [snorts] >> Oh, we're here. >> Yeah.",
     "zh": "[哼哼] >> [哼哼] >> 哦，我們到了。 >> 是的。"
   },
   {
     "id": "seg-103",
-    "start": 362.31,
-    "end": 364,
+    "start": 362.72,
+    "end": 364.0,
     "en": ">> Was I snoring?",
     "zh": ">> 我打鼾了嗎？"
   },
   {
     "id": "seg-104",
-    "start": 364,
-    "end": 368,
+    "start": 364.0,
+    "end": 368.0,
     "en": ">> No, no, no. Just sleeping. >> Sorry.",
     "zh": "？不，不，不。正在睡覺。對不起。"
   },
   {
     "id": "seg-105",
-    "start": 368,
-    "end": 372.28,
+    "start": 368.0,
+    "end": 371.68,
     "en": ">> My parents are sleep researchers and they've been studying my sleep my whole life.",
     "zh": ">> 我的父母是睡眠研究人員，他們一輩子都在研究我的睡眠。"
   },
   {
     "id": "seg-106",
-    "start": 372.28,
+    "start": 371.68,
     "end": 374.32,
     "en": "Apparently, I'm a classic noisy sleeper.",
     "zh": "顯然，我是一個典型的吵鬧睡眠者。"
@@ -835,21 +835,21 @@
   {
     "id": "seg-107",
     "start": 374.32,
-    "end": 378.07,
+    "end": 376.0,
     "en": ">> Fun getting to know me, huh?",
     "zh": ">> 了解我很有趣，是嗎？"
   },
   {
     "id": "seg-108",
-    "start": 378.07,
-    "end": 379.24,
+    "start": 376.0,
+    "end": 377.3,
     "en": ">> It is.",
     "zh": ">> 是的。"
   },
   {
     "id": "seg-109",
     "start": 380.24,
-    "end": 384.58,
+    "end": 384.56,
     "en": "I never fall asleep in the car, so that was actually amazing.",
     "zh": "我從來沒有在車上睡著，所以這真是太棒了。",
     "notes": [
@@ -871,7 +871,7 @@
   },
   {
     "id": "seg-110",
-    "start": 384.58,
+    "start": 384.56,
     "end": 386.4,
     "en": "Apologize for the racket.",
     "zh": "為球拍道歉。"
@@ -886,7 +886,7 @@
   {
     "id": "seg-112",
     "start": 388.48,
-    "end": 392.52,
+    "end": 390.42,
     "en": ">> I'll pretend I believe you.",
     "zh": "注意到了。我會假裝相信你。"
   },
@@ -909,13 +909,13 @@
   {
     "id": "seg-114",
     "start": 395.12,
-    "end": 396.62,
+    "end": 397.2,
     "en": "Just looks happy to me.",
     "zh": "我只是看起來很高興。"
   },
   {
     "id": "seg-115",
-    "start": 396.62,
+    "start": 397.2,
     "end": 402.64,
     "en": "Like if it was in a kids book, it would make you feel good when you turned the page and saw it.",
     "zh": "就像是在一本兒童讀物中一樣，當你翻過一頁看到它時，你會感覺很好。"
@@ -923,14 +923,14 @@
   {
     "id": "seg-116",
     "start": 402.64,
-    "end": 406.45,
+    "end": 403.76,
     "en": ">> You know what I mean?",
     "zh": ">> 你知道我的意思嗎？"
   },
   {
     "id": "seg-117",
-    "start": 406.45,
-    "end": 409.04,
+    "start": 403.76,
+    "end": 407.3,
     "en": ">> I do. >> Wow.",
     "zh": ">> 我願意。 >> 哇。"
   },

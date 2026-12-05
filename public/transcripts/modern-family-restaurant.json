@@ -2,49 +2,49 @@
   {
     "id": "seg-1",
     "start": 0.2,
-    "end": 0.91,
+    "end": 1.68,
     "en": "M, so good.",
     "zh": "米，真好。"
   },
   {
     "id": "seg-2",
-    "start": 0.91,
-    "end": 2.46,
+    "start": 1.68,
+    "end": 3.04,
     "en": "I want a cheeseburger.",
     "zh": "我想要一個起司漢堡。"
   },
   {
     "id": "seg-3",
-    "start": 2.46,
-    "end": 4.79,
+    "start": 3.04,
+    "end": 5.08,
     "en": "This is a special soup called fa.",
     "zh": "這是一種特殊的湯，叫做fa。"
   },
   {
     "id": "seg-4",
-    "start": 4.79,
-    "end": 7.01,
+    "start": 5.08,
+    "end": 7.56,
     "en": "You told me not to say that word.",
     "zh": "你告訴我不要說那個字。"
   },
   {
     "id": "seg-5",
-    "start": 7.01,
-    "end": 8.04,
+    "start": 7.56,
+    "end": 8.88,
     "en": "It is delicious.",
     "zh": "很好吃。"
   },
   {
     "id": "seg-6",
-    "start": 8.04,
-    "end": 10.09,
+    "start": 8.88,
+    "end": 11.36,
     "en": "This is the food of your people.",
     "zh": "這是你們人民的食物。"
   },
   {
     "id": "seg-7",
-    "start": 10.09,
-    "end": 11.88,
+    "start": 11.36,
+    "end": 12.64,
     "en": "Can I get you anything else?",
     "zh": "我還能幫你找別的嗎？",
     "notes": [
@@ -59,8 +59,8 @@
   },
   {
     "id": "seg-8",
-    "start": 11.88,
-    "end": 18.31,
+    "start": 12.64,
+    "end": 18.24,
     "en": "Actually, um, we're just trying to teach our daughter about your country, and as I'm saying that, I'm hoping you're from Vietnam.",
     "zh": "事實上，嗯，我們只是想教導我們的女兒了解你們的國家，正如我所說，我希望你們來自越南。",
     "notes": [
@@ -75,50 +75,50 @@
   },
   {
     "id": "seg-9",
-    "start": 18.31,
-    "end": 19.26,
+    "start": 18.24,
+    "end": 19.6,
     "en": "I was born there.",
     "zh": "我出生在那裡。"
   },
   {
     "id": "seg-10",
-    "start": 19.26,
-    "end": 20.09,
+    "start": 19.6,
+    "end": 20.72,
     "en": "So was Lily.",
     "zh": "莉莉也是如此。"
   },
   {
     "id": "seg-11",
-    "start": 20.09,
-    "end": 24.2,
+    "start": 20.72,
+    "end": 23.68,
     "en": "Oh, it's a beautiful country, uh, my family still lives there.",
     "zh": "哦，這是一個美麗的國家，呃，我的家人還住在那裡。"
   },
   {
     "id": "seg-12",
-    "start": 24.2,
-    "end": 25.24,
+    "start": 23.68,
+    "end": 25.0,
     "en": "I hate Vietnam.",
     "zh": "我討厭越南。"
   },
   {
     "id": "seg-13",
-    "start": 25.24,
-    "end": 26.98,
+    "start": 25.0,
+    "end": 26.84,
     "en": "Lily, honey, we don't hate.",
     "zh": "莉莉，親愛的，我們不討厭。"
   },
   {
     "id": "seg-14",
-    "start": 26.98,
+    "start": 26.84,
     "end": 28.54,
     "en": "I hate Vietnam.",
     "zh": "我討厭越南。"
   },
   {
     "id": "seg-15",
-    "start": 28.54,
-    "end": 31.83,
+    "start": 30.36,
+    "end": 32.4,
     "en": "Okay, oh, we need just a second.",
     "zh": "好吧，哦，我們需要一點時間。",
     "notes": [
@@ -133,50 +133,50 @@
   },
   {
     "id": "seg-16",
-    "start": 31.83,
-    "end": 33.56,
+    "start": 32.4,
+    "end": 33.84,
     "en": "Lily, that was rude.",
     "zh": "莉莉，這太粗魯了。"
   },
   {
     "id": "seg-17",
-    "start": 33.56,
-    "end": 34.85,
+    "start": 33.84,
+    "end": 35.24,
     "en": "I want to go home.",
     "zh": "我想回家。"
   },
   {
     "id": "seg-18",
-    "start": 34.85,
-    "end": 39.89,
+    "start": 35.24,
+    "end": 39.68,
     "en": "No, it's important that you celebrate the culture of your ancestors.",
     "zh": "不，慶祝祖先的文化很重要。"
   },
   {
     "id": "seg-19",
-    "start": 39.89,
-    "end": 41.5,
+    "start": 39.68,
+    "end": 41.6,
     "en": "You are Vietnamese.",
     "zh": "你是越南人。"
   },
   {
     "id": "seg-20",
-    "start": 41.5,
-    "end": 43.8,
+    "start": 41.6,
+    "end": 44.48,
     "en": "No, I'm not, I'm gay, I'm gay.",
     "zh": "不，我不是，我是同性戀，我是同性戀。"
   },
   {
     "id": "seg-21",
-    "start": 43.8,
-    "end": 46.86,
+    "start": 44.48,
+    "end": 47.16,
     "en": "Honey, no, you're not gay, you are just confused.",
     "zh": "親愛的，不，你不是同性戀，你只是很困惑。"
   },
   {
     "id": "seg-22",
-    "start": 46.86,
-    "end": 48.67,
+    "start": 47.16,
+    "end": 48.6,
     "en": "Oh my God, what is wrong with me?",
     "zh": "天哪，我這是怎麼了？",
     "notes": [
@@ -191,14 +191,14 @@
   },
   {
     "id": "seg-23",
-    "start": 48.67,
-    "end": 49.34,
+    "start": 48.6,
+    "end": 49.64,
     "en": "It's like I.",
     "zh": "就像我一樣。"
   },
   {
     "id": "seg-24",
-    "start": 49.34,
+    "start": 49.64,
     "end": 51.72,
     "en": "Oh please, we have tons of lesbian friends.",
     "zh": "喔拜託，我們有很多女同志朋友。"
@@ -206,42 +206,42 @@
   {
     "id": "seg-25",
     "start": 51.72,
-    "end": 53.85,
+    "end": 53.96,
     "en": "God, that you would reference our friends and not us.",
     "zh": "天哪，你會提到我們的朋友而不是我們。"
   },
   {
     "id": "seg-26",
-    "start": 53.85,
-    "end": 55,
+    "start": 53.96,
+    "end": 55.08,
     "en": "It's okay, we should just go.",
     "zh": "沒關係，我們該走了。"
   },
   {
     "id": "seg-27",
-    "start": 55,
-    "end": 57.81,
+    "start": 55.08,
+    "end": 57.8,
     "en": "No, nobody's going anywhere until she finishes the whole soup.",
     "zh": "不，在她喝完整湯之前誰都不能去任何地方。"
   },
   {
     "id": "seg-28",
-    "start": 57.81,
-    "end": 58.88,
+    "start": 57.8,
+    "end": 59.24,
     "en": "No, Gloria, it's fine.",
     "zh": "不，格洛麗亞，沒關係。"
   },
   {
     "id": "seg-29",
-    "start": 58.88,
-    "end": 59.63,
+    "start": 59.24,
+    "end": 60.12,
     "en": "It's not fine.",
     "zh": "這不太好。"
   },
   {
     "id": "seg-30",
-    "start": 59.63,
-    "end": 69.05,
+    "start": 60.12,
+    "end": 69.56,
     "en": "That's the problem with this country, nobody cares where they come from, they just want cheeseburgers and prep school, and they have forgotten about Colombia.",
     "zh": "這就是這個國家的問題，沒有人關心他們來自哪裡，他們只想要起司漢堡和預科學校，而他們忘記了哥倫比亞。",
     "notes": [
@@ -256,28 +256,28 @@
   },
   {
     "id": "seg-31",
-    "start": 69.05,
-    "end": 75.75,
+    "start": 69.56,
+    "end": 76.28,
     "en": "Okay, I can't help but feel that maybe you're bringing something to the table that's possibly, uh, not at all about Lily.",
     "zh": "好吧，我忍不住覺得，也許你帶來的東西可能，呃，根本不是關於莉莉的。"
   },
   {
     "id": "seg-32",
-    "start": 75.75,
-    "end": 81.93,
+    "start": 76.28,
+    "end": 82.72,
     "en": "I think you're right, it's just that I feel like I'm losing my children to America.",
     "zh": "我認為你是對的，只是我覺得我正在失去我的孩子到美國。"
   },
   {
     "id": "seg-33",
-    "start": 81.93,
-    "end": 87.34,
+    "start": 82.72,
+    "end": 87.36,
     "en": "They're just going to grow up and become boring old white people.",
     "zh": "他們只會長大，成為無聊的老白人。"
   },
   {
     "id": "seg-34",
-    "start": 87.34,
+    "start": 87.36,
     "end": 90.72,
     "en": "Most of our friends are white, actually.",
     "zh": "事實上，我們大多數朋友都是白人。",
@@ -294,42 +294,42 @@
   {
     "id": "seg-35",
     "start": 90.72,
-    "end": 95.74,
+    "end": 95.48,
     "en": "Okay, can everybody just calm down and go back to their own conversations, just, thank you.",
     "zh": "好吧，大家能不能冷靜下來，回到自己的話題上來，謝謝。"
   },
   {
     "id": "seg-36",
-    "start": 95.74,
-    "end": 97.66,
+    "start": 95.48,
+    "end": 98.4,
     "en": "Hey, hey, what's going on with you?",
     "zh": "嘿嘿，你怎麼了？"
   },
   {
     "id": "seg-37",
-    "start": 97.66,
-    "end": 103.46,
+    "start": 98.4,
+    "end": 103.64,
     "en": "Manny has forgotten most of his Spanish, and yo, I'm sure he's not even going to learn it.",
     "zh": "曼尼已經忘記了大部分西班牙語，喲，我確信他甚至不會學它。"
   },
   {
     "id": "seg-38",
-    "start": 103.46,
-    "end": 109.97,
+    "start": 103.64,
+    "end": 109.84,
     "en": "I know this is silly, but I just don't like feeling like I'm so different from the rest of my family.",
     "zh": "我知道這很愚蠢，但我只是不喜歡感覺自己與家人有如此不同。"
   },
   {
     "id": "seg-39",
-    "start": 109.97,
-    "end": 111.78,
+    "start": 109.84,
+    "end": 112.2,
     "en": "Oh honey, it feels so lonely.",
     "zh": "噢，親愛的，感覺好孤獨。"
   },
   {
     "id": "seg-40",
-    "start": 111.78,
-    "end": 116.62,
+    "start": 112.2,
+    "end": 117.0,
     "en": "Wait just a second, Lily, is that why you want to be gay, to be more like your daddy?",
     "zh": "等一下，莉莉，這就是你想成為同性戀、變得更像你爸爸的原因嗎？",
     "notes": [
@@ -344,8 +344,8 @@
   },
   {
     "id": "seg-41",
-    "start": 116.62,
-    "end": 120.96,
+    "start": 117.0,
+    "end": 120.84,
     "en": "Oh honey, no, the three of us are a family even though we come from different places.",
     "zh": "喔親愛的，不，我們三個雖然來自不同的地方，卻是一家人。",
     "notes": [
@@ -360,8 +360,8 @@
   },
   {
     "id": "seg-42",
-    "start": 120.96,
-    "end": 127.55,
+    "start": 120.84,
+    "end": 127.28,
     "en": "You know, you were born in Vietnam, and I grew up in a city, and even though he never talks about it, your daddy grew up on a farm.",
     "zh": "你知道，你出生在越南，我在城市長大，儘管你爸爸從不談論這件事，但他是在農場長大的。",
     "notes": [
@@ -376,7 +376,7 @@
   },
   {
     "id": "seg-43",
-    "start": 127.55,
+    "start": 127.28,
     "end": 132.24,
     "en": "Yeah, the point is, is that we're a family because we love each other, okay?",
     "zh": "是的，重點是，我們是一家人，因為我們彼此相愛，好嗎？"
@@ -384,35 +384,35 @@
   {
     "id": "seg-44",
     "start": 132.24,
-    "end": 138.01,
+    "end": 138.08,
     "en": "And you know what, you just cost a scene in a restaurant, and you can't get any more like your daddies than that.",
     "zh": "你知道嗎，你只是在餐廳裡拍了一場戲，你再也找不到比這更像你爸爸的了。"
   },
   {
     "id": "seg-45",
-    "start": 138.01,
-    "end": 141.1,
+    "start": 138.08,
+    "end": 141.72,
     "en": "Maybe I'll just take Manny and Joe to Colombia this summer.",
     "zh": "也許今年夏天我會帶曼尼和喬去哥倫比亞。"
   },
   {
     "id": "seg-46",
-    "start": 141.1,
-    "end": 142.58,
+    "start": 141.72,
+    "end": 143.2,
     "en": "I think that's a great idea.",
     "zh": "我認為這是個好主意。"
   },
   {
     "id": "seg-47",
-    "start": 142.58,
-    "end": 147.13,
+    "start": 143.2,
+    "end": 147.64,
     "en": "I really think that keeping in touch with your heritage only enriches our culture.",
     "zh": "我真的認為與你的傳統保持聯繫只會豐富我們的文化。"
   },
   {
     "id": "seg-48",
-    "start": 147.13,
-    "end": 155.8,
+    "start": 147.64,
+    "end": 156.0,
     "en": "Absolutely, I think we would all be better off if people would go back to where they came from.",
     "zh": "當然，我認為如果人們能回到他們原來的地方，我們都會過得更好。",
     "notes": [
@@ -427,8 +427,8 @@
   },
   {
     "id": "seg-49",
-    "start": 155.8,
-    "end": 161,
+    "start": 156.0,
+    "end": 161.0,
     "en": "I, I'll pull the car around. Yes.",
     "zh": "我，我把車拉過來。是的。"
   }

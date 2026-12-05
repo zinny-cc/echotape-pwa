@@ -1,8 +1,8 @@
 [
   {
     "id": "seg-1",
-    "start": 0,
-    "end": 9.77,
+    "start": 0.0,
+    "end": 9.88,
     "en": "In math, you can't truly pick things at random because formulas always give the same result, which is why computers don't have true random number generators.",
     "zh": "在數學中，您無法真正隨機選擇事物，因為公式總是給出相同的結果，這就是為什麼計算機沒有真正的隨機數產生器。",
     "notes": [
@@ -24,8 +24,8 @@
   },
   {
     "id": "seg-2",
-    "start": 9.77,
-    "end": 16.1,
+    "start": 9.88,
+    "end": 16.08,
     "en": "Instead, they usually run an algorithm on your current local time to generate numbers that appear random.",
     "zh": "相反，他們通常會在您當前的當地時間運行演算法來產生隨機的數字。",
     "notes": [
@@ -40,8 +40,8 @@
   },
   {
     "id": "seg-3",
-    "start": 16.1,
-    "end": 20.35,
+    "start": 16.08,
+    "end": 20.8,
     "en": "So, if we can't pick randomly, how do we select anything in math?",
     "zh": "那麼，如果我們不能隨機選擇，我們如何在數學中選擇任何東西？",
     "notes": [
@@ -56,7 +56,7 @@
   },
   {
     "id": "seg-4",
-    "start": 20.35,
+    "start": 20.8,
     "end": 24.52,
     "en": "Well, the only way is to follow a rule of some sort.",
     "zh": "好吧，唯一的方法就是遵循某種規則。"
@@ -64,20 +64,20 @@
   {
     "id": "seg-5",
     "start": 24.52,
-    "end": 27.57,
+    "end": 27.96,
     "en": "So, a rule could be always choose the smallest thing.",
     "zh": "所以，一條規則總是可以選擇最小的東西。"
   },
   {
     "id": "seg-6",
-    "start": 27.57,
-    "end": 32.43,
+    "start": 27.96,
+    "end": 32.52,
     "en": "For example, if we're looking at whole positive integers, the smallest is one.",
     "zh": "例如，如果我們正在查看整個正整數，則最小的是 1。"
   },
   {
     "id": "seg-7",
-    "start": 32.43,
+    "start": 32.52,
     "end": 35.76,
     "en": "For prime numbers, it would be two. Easy.",
     "zh": "對於素數來說，它是兩個。簡單的。"
@@ -85,13 +85,13 @@
   {
     "id": "seg-8",
     "start": 35.76,
-    "end": 37.75,
+    "end": 37.76,
     "en": "But, what about the real numbers?",
     "zh": "但是，真實數字又如何呢？"
   },
   {
     "id": "seg-9",
-    "start": 37.75,
+    "start": 37.76,
     "end": 44.4,
     "en": "That's any number, positive, negative, whole, fraction, even irrational, like pi or the square root of two.",
     "zh": "它可以是任何數字，正數、負數、整數、分數，甚至是無理數，例如 pi 或二的平方根。"
@@ -106,20 +106,20 @@
   {
     "id": "seg-11",
     "start": 46.92,
-    "end": 48.19,
+    "end": 48.44,
     "en": "It's impossible.",
     "zh": "這是不可能的。"
   },
   {
     "id": "seg-12",
-    "start": 48.19,
-    "end": 52,
+    "start": 48.44,
+    "end": 52.0,
     "en": "The real numbers stretch off to negative infinity.",
     "zh": "實數延伸至負無窮大。"
   },
   {
     "id": "seg-13",
-    "start": 52,
+    "start": 52.0,
     "end": 60.04,
     "en": "Even if we try to fix our rule by making it super specific, like choose the smallest number after one, we still get stuck.",
     "zh": "一直延伸到負無窮大。即使我們嘗試透過使其非常具體來修正我們的規則，例如選擇 1 之後的最小數字，我們仍然會遇到"
@@ -171,13 +171,13 @@
   {
     "id": "seg-19",
     "start": 92.16,
-    "end": 98,
+    "end": 98.0,
     "en": "He took on the task of putting the real numbers in a definitive order, even if it killed him.",
     "zh": "1870 年的一個人。他承擔起將真實數字按確定順序排列的任務，即使"
   },
   {
     "id": "seg-20",
-    "start": 98,
+    "start": 98.0,
     "end": 101.76,
     "en": "And, it nearly did.",
     "zh": "這會要了他的命。而且，它差點就成功了。"

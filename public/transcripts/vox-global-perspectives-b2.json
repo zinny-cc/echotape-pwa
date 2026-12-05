@@ -1,15 +1,15 @@
 [
   {
     "id": "seg-1",
-    "start": 0,
-    "end": 6.8,
+    "start": 0.0,
+    "end": 6.88,
     "en": "Prime Minister of India Narendra modi is cracking down on the recent Gen Z cockroach party protests.",
     "zh": "印度總理莫迪正在鎮壓最近由 Z世代「蟑螂黨」發起的抗議活動。"
   },
   {
     "id": "seg-2",
-    "start": 6.8,
-    "end": 13.35,
+    "start": 6.88,
+    "end": 13.52,
     "en": "We are witnessing a massive crackdown on student activists across the country.",
     "zh": "我們正在目睹全國範圍內對學生維權人士的大規模鎮壓。據報道，自抗議活動正式取消以來，",
     "notes": [
@@ -24,22 +24,22 @@
   },
   {
     "id": "seg-3",
-    "start": 13.35,
-    "end": 20.94,
+    "start": 13.52,
+    "end": 21.04,
     "en": "Police and states governed by Modi's BJP have reportedly arrested over 100 students in the days since the protest was officially called off.",
     "zh": "據報道，自抗議活動正式取消以來，警方和莫迪人民黨管轄的邦已逮捕了 100 多名學生。"
   },
   {
     "id": "seg-4",
-    "start": 20.94,
-    "end": 35.49,
+    "start": 21.04,
+    "end": 35.76,
     "en": "An online movement with one of the most unusual names in politics, the Cockroach Junta party took to the streets of New Delhi in protest, and helped force India's education minister, a man who is one of Modi's top advisors, to resign.",
     "zh": "蟑螂軍政府是一場政治上最不尋常的名字之一的線上運動，它走上新德里街頭抗議，並幫助迫使印度教育部長（莫迪的高級顧問之一）辭職。"
   },
   {
     "id": "seg-5",
-    "start": 35.74,
-    "end": 41.37,
+    "start": 35.76,
+    "end": 41.48,
     "en": "It was a big win for the social media fueled youth movement, but it may come at a cost.",
     "zh": "這對社群媒體推動的青年運動來說是一場重大勝利，但也可能付出代價。",
     "notes": [
@@ -54,22 +54,22 @@
   },
   {
     "id": "seg-6",
-    "start": 41.37,
-    "end": 47.71,
+    "start": 41.48,
+    "end": 47.8,
     "en": "Prime Minister Modi was one of the first Indian politicians to make social media central to his political strategy.",
     "zh": "莫迪總理是最早將社群媒體作為政治戰略核心的印度政治家之一。"
   },
   {
     "id": "seg-7",
     "start": 47.8,
-    "end": 50.09,
+    "end": 50.12,
     "en": "Modi was so politically savvy.",
     "zh": "莫迪的政治手腕真是高明。"
   },
   {
     "id": "seg-8",
-    "start": 50.09,
-    "end": 55.35,
+    "start": 50.12,
+    "end": 55.48,
     "en": "He understood the intrinsic power of these tools well before everybody else.",
     "zh": "他比任何人都更早地認識到這些工具的內在力量。",
     "notes": [
@@ -84,8 +84,8 @@
   },
   {
     "id": "seg-9",
-    "start": 55.35,
-    "end": 65.23,
+    "start": 55.48,
+    "end": 65.32,
     "en": "Now, in the wake of the Cockroach Party protests, India's government is censoring social media, removing posts related to the Cockroach Janta Party and their success.",
     "zh": "現在，在蟑螂黨抗議活動之後，印度政府正在審查社群媒體，刪除與蟑螂黨及其成功相關的貼文。",
     "notes": [
@@ -100,15 +100,15 @@
   },
   {
     "id": "seg-10",
-    "start": 65.23,
-    "end": 75.49,
+    "start": 65.32,
+    "end": 75.52,
     "en": "Social media has been the only avenue that that people have had to voice their discontent, disagreement and criticism of the government.",
     "zh": "社群媒體一直是人們表達不滿、分歧和批評政府的唯一途徑。"
   },
   {
     "id": "seg-11",
-    "start": 75.49,
-    "end": 83.96,
+    "start": 75.52,
+    "end": 85.2,
     "en": "The same internet that fueled Prime Minister Modi's rise to power is increasingly being used to control a movement challenging his government.",
     "zh": "推動莫迪總理上台的網路越來越多地被用來控制挑戰其政府的運動。",
     "notes": [
@@ -123,63 +123,63 @@
   },
   {
     "id": "seg-12",
-    "start": 85.17,
-    "end": 93.64,
+    "start": 85.2,
+    "end": 93.8,
     "en": "In 2014, Narendra modi was elected to be the Prime Minister of India, having campaigned on a platform of economic growth and anti-corruption.",
     "zh": "2014年，莫迪以經濟成長和反貪腐為競選綱領，當選印度總理。"
   },
   {
     "id": "seg-13",
     "start": 93.8,
-    "end": 98.77,
+    "end": 98.88,
     "en": "He was able to get this message out using what was then a cutting edge tool: the internet.",
     "zh": "他利用當時最先進的工具—— 網路——將這訊息傳遞了出去。"
   },
   {
     "id": "seg-14",
-    "start": 98.77,
-    "end": 109.11,
+    "start": 98.88,
+    "end": 109.12,
     "en": "In 2014, it was doing simple things like creating mass registries of people, cell phone numbers, and communicating with them via SMS.",
     "zh": "2014年，它做了一些簡單的事情，例如創建大量人員登記冊、手機號碼，並透過簡訊與他們溝通。"
   },
   {
     "id": "seg-15",
-    "start": 109.11,
-    "end": 113.55,
+    "start": 109.12,
+    "end": 113.32,
     "en": "These are things that are kind of commonplace in America, but in 2014, they were they were quite new.",
     "zh": "這些事情在美國已經司空見慣，但在 2014 年，它們還是相當新穎的。"
   },
   {
     "id": "seg-16",
-    "start": 113.55,
-    "end": 116.62,
+    "start": 113.32,
+    "end": 116.76,
     "en": "And then in the 2019 election, he doubled down on this strategy.",
     "zh": "然後在2019年的選舉中，他加倍推行了這個策略。"
   },
   {
     "id": "seg-17",
-    "start": 116.7,
-    "end": 122.29,
+    "start": 116.76,
+    "end": 122.36,
     "en": "He said that the election of 2019 is going to be fought on mobile phone.",
     "zh": "他說，2019年的選舉將在手機上進行。"
   },
   {
     "id": "seg-18",
-    "start": 122.29,
-    "end": 127.75,
+    "start": 122.36,
+    "end": 127.76,
     "en": "Today, Prime Minister Modi has the largest social media following of any world leader currently in office.",
     "zh": "如今，莫迪總理是所有在任世界領導人中社群媒體粉絲最多的。"
   },
   {
     "id": "seg-19",
-    "start": 127.75,
-    "end": 137.43,
+    "start": 127.76,
+    "end": 137.44,
     "en": "So of course, nowadays, if you if you look at any political party in India, they will be using a variety of social media tools, but they've all been kind of playing catch up to where Modi was.",
     "zh": "當然，現在，如果你看看印度的任何政黨，他們都會使用各種社群媒體工具，但他們都在追趕莫迪的腳步。"
   },
   {
     "id": "seg-20",
-    "start": 137.43,
+    "start": 137.44,
     "end": 142.92,
     "en": "Now in 2026, there's growing disillusionment with the promises that Prime Minister Modi made.",
     "zh": "如今到了2026年，人們對莫迪總理的承諾越來越失望。",
@@ -196,20 +196,20 @@
   {
     "id": "seg-21",
     "start": 142.92,
-    "end": 145.52,
+    "end": 145.32,
     "en": "And it all came to a head after a leaked exam.",
     "zh": "這一切最終在一次考題外洩後爆發。"
   },
   {
     "id": "seg-22",
-    "start": 145.52,
-    "end": 153.86,
+    "start": 145.32,
+    "end": 153.84,
     "en": "In India, every person who aspires to go to college or to finish high school even needs to pass a centrally administered exam.",
     "zh": "在印度，每個想上大學或完成高中學業的人都需要通過中央統一組織的考試。"
   },
   {
     "id": "seg-23",
-    "start": 153.86,
+    "start": 153.84,
     "end": 163.16,
     "en": "What happened in this particular case was the exam paper was leaked in advance, which forced the authorities to call off the exam, to postpone it, reschedule it for a different time.",
     "zh": "在這個特殊案例中，由於試卷被提前洩露，當局被迫取消考試、推遲考試、重新安排考試時間。"
@@ -217,104 +217,104 @@
   {
     "id": "seg-24",
     "start": 163.16,
-    "end": 170.96,
+    "end": 171.04,
     "en": "India has seen dozens of national and state exams canceled, annulled, or reconducted because of leaks or other breakdowns in the testing system.",
     "zh": "由於考試系統洩漏或其他故障，印度已有數十項國家和州考試被取消、取消或重新進行。"
   },
   {
     "id": "seg-25",
     "start": 171.04,
-    "end": 174.97,
+    "end": 175.36,
     "en": "This latest example led to widespread outrage and even suicides.",
     "zh": "最近的這起事件引發了廣泛的憤怒，甚至導致了自殺事件。目前，"
   },
   {
     "id": "seg-26",
-    "start": 175.34,
-    "end": 186.23,
+    "start": 175.36,
+    "end": 186.28,
     "en": "This is happening in a time where nearly 40% of graduates between 15 and 25 years old in India are unemployed, making these exams crucial to any chance of securing a stable future.",
     "zh": "發生這種情況的時候，印度 15 歲至 25 歲之間的畢業生中有近 40% 處於失業狀態，因此這些考試對於確保穩定的未來至關重要。"
   },
   {
     "id": "seg-27",
-    "start": 186.23,
-    "end": 198.56,
+    "start": 186.28,
+    "end": 198.6,
     "en": "I think a lot of young Indians have been kind of led to believe this gospel of meritocracy, that if they work hard and they study hard, and they do well on these exams, they'll get a place at a college.",
     "zh": "我認為很多年輕的印度人都被引導相信精英主義的福音，如果他們努力工作、努力學習，並且在考試中取得好成績，他們就會在大學獲得一席之地。"
   },
   {
     "id": "seg-28",
-    "start": 198.56,
-    "end": 207.62,
+    "start": 198.6,
+    "end": 207.6,
     "en": "And that will allow them to get a well-paying job, and become sort of part of this kind of, you know, aspirational middle class or upper middle class.",
     "zh": "這將使他們獲得一份高薪工作，並成為這種有抱負的中產階級或上層中產階級的一部分。"
   },
   {
     "id": "seg-29",
-    "start": 207.62,
-    "end": 217.93,
+    "start": 207.6,
+    "end": 217.92,
     "en": "The fact that these exams don't work the way they should, the fact that they're not enough jobs being created, the fact that even if you're lucky enough to get a job, it may not pay what you think you're worth.",
     "zh": "事實上，這些考試並沒有按照應有的方式進行，事實上，它們沒有創造足夠的就業機會，事實上，即使你足夠幸運地找到了工作，它也可能無法支付你認為值得的工資。"
   },
   {
     "id": "seg-30",
-    "start": 217.93,
-    "end": 225.68,
+    "start": 217.92,
+    "end": 224.62,
     "en": "There have been this kind of gathering sense of frustration amongst kind of India's Gen Z. There are youngsters like cockroaches.",
     "zh": "在印度的 Z 世代中，這種挫敗感正在不斷累積。有些年輕人就像蟑螂一樣。"
   },
   {
     "id": "seg-31",
-    "start": 225.77,
-    "end": 228.19,
+    "start": 226.96,
+    "end": 228.12,
     "en": "They don't get any employment.",
     "zh": "他們找不到工作。"
   },
   {
     "id": "seg-32",
-    "start": 228.19,
-    "end": 229.73,
+    "start": 228.12,
+    "end": 229.8,
     "en": "They don't have any place in profession.",
     "zh": "他們在專業領域沒有任何立足之地。"
   },
   {
     "id": "seg-33",
-    "start": 229.73,
-    "end": 236.9,
+    "start": 229.8,
+    "end": 236.96,
     "en": "This comment from India's Chief Justice in May of 2026 landed poorly with India's already frustrated youth.",
     "zh": "印度首席大法官在 2026 年 5 月發表的這番言論，激怒了印度本已感到沮喪的年輕人。"
   },
   {
     "id": "seg-34",
-    "start": 236.9,
-    "end": 244.28,
+    "start": 236.96,
+    "end": 244.44,
     "en": "It became the catalyst that launched the satirical social media account for the Cockroach Janta Party or the Cockroach People's Party.",
     "zh": "它成為蟑螂詹塔黨或蟑螂人民黨推出諷刺社群媒體帳號的催化劑。"
   },
   {
     "id": "seg-35",
-    "start": 244.53,
-    "end": 245.53,
+    "start": 244.44,
+    "end": 245.36,
     "en": "And it went viral.",
     "zh": "它迅速傳播開來。"
   },
   {
     "id": "seg-36",
-    "start": 245.53,
-    "end": 250.08,
+    "start": 245.36,
+    "end": 250.48,
     "en": "The Instagram account for the Cockroach Janta Party gained over 26 million followers.",
     "zh": "Cockroach Janta Party 的 Instagram 帳號擁有超過 2,600 萬粉絲。"
   },
   {
     "id": "seg-37",
-    "start": 250.33,
-    "end": 261.18,
+    "start": 250.48,
+    "end": 261.24,
     "en": "That's a quarter of the number of Instagram followers Prime Minister Modi has Tech and social media and politics has been a mainstay of Indian campaigning elections for at least a dozen years.",
     "zh": "這是莫迪總理擁有的 Instagram 粉絲數量的四分之一。至少十幾年來，科技和社群媒體和政治一直是印度競選選舉的支柱。"
   },
   {
     "id": "seg-38",
-    "start": 261.18,
+    "start": 261.24,
     "end": 274.4,
     "en": "But we haven't really seen this kind of very, you know, young, slick, AI infected kind of viral memes play such a central role in kind of mass politics.",
     "zh": "但我們還沒有真正看到這種非常年輕、圓滑、受人工智慧感染的病毒迷因在大眾政治中發揮如此核心的作用。"
@@ -322,98 +322,98 @@
   {
     "id": "seg-39",
     "start": 274.4,
-    "end": 276.53,
+    "end": 276.6,
     "en": "So this was, I think, an inflection point.",
     "zh": "所以，我認為這是一個轉捩點。你"
   },
   {
     "id": "seg-40",
-    "start": 276.53,
-    "end": 281.89,
+    "start": 276.6,
+    "end": 281.72,
     "en": "And, you know, it was it was a kind of poignant one, because here you have a ruling party, a government.",
     "zh": "而且，你知道，這是令人心酸的事情，因為這裡有一個執政黨，一個政府。"
   },
   {
     "id": "seg-41",
-    "start": 281.89,
-    "end": 300.01,
+    "start": 281.72,
+    "end": 300.04,
     "en": "which has had such a large technological advantage over the opposition, over its opponents, being kind of outsmarted, outplayed by a leaderless, brand new group of kind of dilettantes who are protesting but who are very conversant in the current technology.",
     "zh": "它相對於反對派、相對於對手擁有如此巨大的技術優勢，但卻被一群無領導的、全新的業餘愛好者所擊敗，他們正在抗議，但他們非常熟悉當前的技術。"
   },
   {
     "id": "seg-42",
-    "start": 300.09,
-    "end": 303.34,
+    "start": 300.04,
+    "end": 303.52,
     "en": "This kind of played out like a David versus Goliath story.",
     "zh": "這件事的發展就像大衛戰勝歌利亞的故事一樣。"
   },
   {
     "id": "seg-43",
-    "start": 303.43,
+    "start": 303.52,
     "end": 314.56,
     "en": "Despite attempts by Modi's government to shut down internet and cell phone service to curb the protests, the Cockroach Janta Party succeeded in forcing one of Modi's closest ministers to resign.",
     "zh": "儘管莫迪政府試圖關閉網路和手機服務以遏制抗議活動，但蟑螂黨成功迫使莫迪最親密的部長之一辭職。"
   },
   {
     "id": "seg-44",
-    "start": 314.65,
-    "end": 317.98,
+    "start": 314.56,
+    "end": 318.08,
     "en": "But this rare concession appears to have prompted a broader crackdown.",
     "zh": "但這罕見的讓步似乎引發了更大範圍的打擊行動。"
   },
   {
     "id": "seg-45",
-    "start": 317.98,
-    "end": 323.32,
+    "start": 318.08,
+    "end": 323.4,
     "en": "It's the latest move from a government that has become increasingly restrictive of free speech.",
     "zh": "這是政府日益限制言論自由的最新舉措。"
   },
   {
     "id": "seg-46",
-    "start": 323.32,
-    "end": 330.5,
+    "start": 323.4,
+    "end": 330.52,
     "en": "Over the last five years, the Indian government has built what I call the infrastructure for censorship.",
     "zh": "言論自由的最新舉措。在過去五年裡，印度政府建立了我稱為審查制度的基礎設施。"
   },
   {
     "id": "seg-47",
-    "start": 330.5,
-    "end": 343.37,
+    "start": 330.52,
+    "end": 343.28,
     "en": "And they've created a criminal liability for social media platforms in that an employee of, let's say, a company like Facebook or Twitter can be sent to jail if they don't comply with orders from the Indian government.",
     "zh": "他們也為社群媒體平台設定了刑事責任，像是 Facebook 或 Twitter 這樣的公司的員工如果不遵守印度政府的命令，可能會被送進監獄。"
   },
   {
     "id": "seg-48",
-    "start": 343.37,
-    "end": 355.54,
+    "start": 343.28,
+    "end": 355.6,
     "en": "Following the protests, Delhi Police filed charges over social media posts they deemed derogatory, malicious and defamatory, demanding the platforms take them down, as well as providing the information of the users.",
     "zh": "抗議活動結束後，德里警方對他們認為具有貶損、惡意和誹謗性的社交媒體帖子提出指控，要求這些平台刪除這些帖子，並提供用戶資訊。"
   },
   {
     "id": "seg-49",
-    "start": 355.54,
-    "end": 360.69,
+    "start": 355.6,
+    "end": 360.76,
     "en": "And police used AI powered facial recognition software to identify protesters.",
     "zh": "警方利用人工智慧臉部辨識軟體來辨識抗議者。"
   },
   {
     "id": "seg-50",
-    "start": 360.69,
-    "end": 362.53,
+    "start": 360.76,
+    "end": 362.56,
     "en": "Some of the protesters are still in jail.",
     "zh": "部分抗議者仍被關押。"
   },
   {
     "id": "seg-51",
-    "start": 362.53,
-    "end": 364.99,
+    "start": 362.56,
+    "end": 365.08,
     "en": "Freedom of speech, is suffering. Hi friends.",
     "zh": "言論自由正遭受衝擊。大家好。"
   },
   {
     "id": "seg-52",
-    "start": 364.99,
-    "end": 370.29,
+    "start": 365.08,
+    "end": 370.36,
     "en": "Prime Minister Modi has made it clear that he is not accepting this movement's criticisms of his government.",
     "zh": "莫迪總理已明確表示，他不接受該運動對其政府的批評。",
     "notes": [
@@ -428,50 +428,50 @@
   },
   {
     "id": "seg-53",
-    "start": 370.54,
-    "end": 377.25,
+    "start": 370.36,
+    "end": 377.28,
     "en": "In a recent Instagram video, he told the CJP that abuse solves nothing and that he forgives the misguided protesters.",
     "zh": "在最近的一段 Instagram 影片中，他告訴 CJP，濫用權力解決不了任何問題，他原諒了那些誤入歧途的抗議者。"
   },
   {
     "id": "seg-54",
-    "start": 377.25,
-    "end": 387.92,
+    "start": 377.28,
+    "end": 388.12,
     "en": "I think the legacy of the Cockroach Janta Party protests is going to be that it's going lead to the the strengthening of censorship laws in India.",
     "zh": "我認為蟑螂簡塔黨抗議活動的遺產將是它將導致印度審查制度的加強。"
   },
   {
     "id": "seg-55",
-    "start": 388.01,
-    "end": 390.72,
+    "start": 388.12,
+    "end": 391.04,
     "en": "And this isn't exactly new in Indian politics.",
     "zh": "這在印度政壇並非什麼新鮮事。在印度，"
   },
   {
     "id": "seg-56",
-    "start": 390.72,
-    "end": 393.71,
+    "start": 391.04,
+    "end": 393.6,
     "en": "Every government tries to censor social media in India.",
     "zh": "每一屆政府都試圖審查社群媒體。在印度，"
   },
   {
     "id": "seg-57",
-    "start": 393.71,
-    "end": 399,
+    "start": 393.6,
+    "end": 399.12,
     "en": "Every government tries to suppress criticism and and the media in India.",
     "zh": "每個政府都試圖壓制批評聲音和媒體。"
   },
   {
     "id": "seg-58",
-    "start": 399,
-    "end": 405.27,
+    "start": 399.12,
+    "end": 405.32,
     "en": "The question is, how much further will Modi's government go to censor its people and restrict free speech?",
     "zh": "問題是，莫迪政府還會走多遠，才會對民眾進行審查，限制言論自由？"
   },
   {
     "id": "seg-59",
-    "start": 405.52,
-    "end": 410.64,
+    "start": 405.32,
+    "end": 410.72,
     "en": "And they're going to try and evolve mechanisms to try and ensure that this never happens again.",
     "zh": "他們將努力完善相關機制，以確保此類事件不再發生。",
     "notes": [
@@ -486,22 +486,22 @@
   },
   {
     "id": "seg-60",
-    "start": 410.64,
-    "end": 416.58,
+    "start": 410.72,
+    "end": 416.68,
     "en": "The real success of the Cockroach Junta party may be how it pushed new issues to the forefront of Indian politics.",
     "zh": "蟑螂黨真正的成功之處或許在於它將一些新議題推到了印度政治的前沿。"
   },
   {
     "id": "seg-61",
-    "start": 416.58,
-    "end": 425.26,
+    "start": 416.68,
+    "end": 425.36,
     "en": "I think one of the puzzles for people who've studied Indian politics for a long time is why haven't basic human rights, like health and education kind of been on the political agenda?",
     "zh": "我認為長期研究印度政治的人們的困惑之一是，為什麼健康和教育等基本人權沒有被提上政治議程？"
   },
   {
     "id": "seg-62",
-    "start": 425.26,
-    "end": 432.01,
+    "start": 425.36,
+    "end": 432.16,
     "en": "And, you know, I think one legacy is that these protests have really made those issues mass issues.",
     "zh": "而且，我認為其中一個影響是，這些抗議活動真正使這些問題成為了群眾性問題。",
     "notes": [
@@ -516,56 +516,56 @@
   },
   {
     "id": "seg-63",
-    "start": 432.01,
-    "end": 434.77,
+    "start": 432.16,
+    "end": 434.72,
     "en": "I feel like the older generations are kind of accepted.",
     "zh": "我覺得老一輩挺被社會接納的。這就是"
   },
   {
     "id": "seg-64",
-    "start": 434.77,
-    "end": 438.4,
+    "start": 434.72,
+    "end": 438.36,
     "en": "The fact that this is just how the country works and learn to live with it.",
     "zh": "這個國家的運作方式，你必須學會接受。"
   },
   {
     "id": "seg-65",
-    "start": 438.4,
-    "end": 442.82,
+    "start": 438.36,
+    "end": 443.24,
     "en": "But I like the fact that kids are not willing to stick with that.",
     "zh": "但我喜歡孩子不願意墨守成規這一點。"
   },
   {
     "id": "seg-66",
-    "start": 443.15,
-    "end": 448.7,
+    "start": 443.24,
+    "end": 448.68,
     "en": "They could start to drive party platforms, what politicians talk about, what voters demand.",
     "zh": "他們可以開始左右政黨綱領、政治人物的言論以及選民的需求。我認為"
   },
   {
     "id": "seg-67",
-    "start": 448.7,
-    "end": 452.99,
+    "start": 448.68,
+    "end": 453.46,
     "en": "And I think, you know, if that were to happen, that would be just a massive sea change.",
     "zh": "選民的需求。我認為，如果這種情況真的發生，那將是一場巨大的變革。"
   },
   {
     "id": "seg-68",
-    "start": 458.79,
-    "end": 460.04,
+    "start": 458.88,
+    "end": 460.08,
     "en": "Thanks so much for watching.",
     "zh": "非常感謝您的觀看。"
   },
   {
     "id": "seg-69",
-    "start": 460.04,
-    "end": 461.29,
+    "start": 460.08,
+    "end": 461.2,
     "en": "If you're not already a member.",
     "zh": "如果您還不是會員。"
   },
   {
     "id": "seg-70",
-    "start": 461.29,
+    "start": 461.2,
     "end": 468.88,
     "en": "Head over to Patreon.com/Vox to get access to more stories, stay updated on our work, and help support ambitious reporting.",
     "zh": "請造訪 Patreon.com/Vox，以獲取更多報道，了解我們的最新工作進展，並支持我們開展更雄心勃勃的新聞報道。支持"
@@ -573,28 +573,28 @@
   {
     "id": "seg-71",
     "start": 468.88,
-    "end": 471.51,
+    "end": 471.56,
     "en": "It's so important to support independent journalism.",
     "zh": "獨立新聞業至關重要。"
   },
   {
     "id": "seg-72",
-    "start": 471.51,
-    "end": 478.02,
+    "start": 471.56,
+    "end": 478.0,
     "en": "Your membership allows us to make really cool videos, research interesting stories, and also dig into the investigative reporting.",
     "zh": "您的會員資格使我們能夠製作非常酷的視頻，研究有趣的故事，並深入進行調查報告。"
   },
   {
     "id": "seg-73",
-    "start": 478.14,
-    "end": 486.74,
+    "start": 478.0,
+    "end": 486.8,
     "en": "And if it doesn't make financial sense for you to support us today, you can still follow us on Patreon for free and stay up to date on all of the great reporting going on at Vox.",
     "zh": "如果您今天支持我們沒有經濟意義，您仍然可以在 Patreon 上免費關注我們，並隨時了解 Vox 上發生的所有精彩報導。"
   },
   {
     "id": "seg-74",
-    "start": 486.74,
-    "end": 487.74,
+    "start": 486.8,
+    "end": 488.0,
     "en": "Thanks!",
     "zh": "謝謝！"
   }

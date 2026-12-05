@@ -2,13 +2,13 @@
   {
     "id": "seg-1",
     "start": 0.27,
-    "end": 2.64,
+    "end": 2.17,
     "en": "[ Telephone rings ] -Dunder Mifflin.",
     "zh": "[電話響了] -Dunder Mifflin。"
   },
   {
     "id": "seg-2",
-    "start": 2.64,
+    "start": 2.17,
     "end": 3.54,
     "en": "This is Erin.",
     "zh": "這是艾琳。"
@@ -53,13 +53,13 @@
   {
     "id": "seg-6",
     "start": 22.12,
-    "end": 23.64,
+    "end": 23.69,
     "en": "Let me be more specific.",
     "zh": "讓我說得更具體一點。"
   },
   {
     "id": "seg-7",
-    "start": 23.64,
+    "start": 23.69,
     "end": 29.46,
     "en": "Michael ate an entire family-sized chicken pot pie for lunch, and then he promptly fell asleep.",
     "zh": "邁克爾午餐吃了一整個家庭大小的雞肉餡餅，然後他很快就睡著了。",
@@ -76,7 +76,7 @@
   {
     "id": "seg-8",
     "start": 29.46,
-    "end": 38.2,
+    "end": 38.31,
     "en": "So we're all trying to be very quiet so as to not wake him up before 5:00 p.m., which actually should be in about...",
     "zh": "所以我們都盡量保持安靜，以免在下午 5:00 之前吵醒他，實際上應該是在…",
     "notes": [
@@ -113,13 +113,13 @@
   {
     "id": "seg-11",
     "start": 46.51,
-    "end": 47.26,
+    "end": 47.31,
     "en": "-I can do it.",
     "zh": "-我能做到。"
   },
   {
     "id": "seg-12",
-    "start": 47.26,
+    "start": 47.31,
     "end": 48.72,
     "en": "-What do you need from me?",
     "zh": "-你需要我做什麼？"
@@ -134,13 +134,13 @@
   {
     "id": "seg-14",
     "start": 52.55,
-    "end": 56.69,
+    "end": 56.23,
     "en": "How that horse became a doctor, I don't know.",
     "zh": "我不知道那匹馬是怎麼成為醫生的。"
   },
   {
     "id": "seg-15",
-    "start": 56.69,
+    "start": 56.23,
     "end": 60.29,
     "en": "[ Laughs ] No, I'm kidding.",
     "zh": "[笑] 不，我開玩笑的。"
@@ -155,55 +155,55 @@
   {
     "id": "seg-17",
     "start": 64.6,
-    "end": 71.6,
+    "end": 72.5,
     "en": "-[ Mumbling ] [ Horn honks ].",
     "zh": "-[咕噥][喇叭鳴響]。"
   },
   {
     "id": "seg-18",
     "start": 74.24,
-    "end": 77.21,
+    "end": 76.62,
     "en": "Like clockwork.",
     "zh": "像鐘錶一樣準時。"
   },
   {
     "id": "seg-19",
-    "start": 79.58,
-    "end": 87.8,
+    "start": 84.35,
+    "end": 88.35,
     "en": "[ Loud forced laughter ] Oh, no. -Uh-oh.",
     "zh": "[大聲強笑]哦，不。 -呃-哦。"
   },
   {
     "id": "seg-20",
-    "start": 87.8,
-    "end": 88.83,
+    "start": 88.35,
+    "end": 89.25,
     "en": "What's so funny?",
     "zh": "有什麼好笑的？"
   },
   {
     "id": "seg-21",
-    "start": 88.83,
-    "end": 91.31,
+    "start": 89.25,
+    "end": 91.21,
     "en": "-You had to be there. -Oh, yay.",
     "zh": "-你必須在那裡。 -哦，是的。"
   },
   {
     "id": "seg-22",
-    "start": 91.31,
-    "end": 93.15,
+    "start": 91.21,
+    "end": 91.73,
     "en": "Geography joke.",
     "zh": "地理笑話。"
   },
   {
     "id": "seg-23",
-    "start": 93.15,
-    "end": 97.51,
+    "start": 91.73,
+    "end": 97.43,
     "en": "[ Laughs ] Oh, m-- Oh, wow. Okay. All right.",
     "zh": "[笑]哦，哦，哇。好的。好的。"
   },
   {
     "id": "seg-24",
-    "start": 97.51,
+    "start": 97.43,
     "end": 99.27,
     "en": "Let's all go home. Go on.",
     "zh": "我們都回家吧。繼續。"
@@ -211,13 +211,13 @@
   {
     "id": "seg-25",
     "start": 99.27,
-    "end": 101.4,
+    "end": 101.5,
     "en": "See you all tamale. -Good night.",
     "zh": "再見，大家都是玉米粉蒸肉。 -晚安。"
   },
   {
     "id": "seg-26",
-    "start": 101.4,
+    "start": 101.5,
     "end": 102.44,
     "en": "-See you later!",
     "zh": "-稍後見！"
@@ -232,7 +232,7 @@
   {
     "id": "seg-28",
     "start": 108.41,
-    "end": 111.48,
+    "end": 112.28,
     "en": "-[ Imitates gunfire ] -[ Imitates gunfire ].",
     "zh": "-[模仿槍聲]-[模仿槍聲]。"
   }

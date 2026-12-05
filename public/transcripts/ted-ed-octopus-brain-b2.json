@@ -92,13 +92,13 @@
   {
     "id": "seg-10",
     "start": 84.37,
-    "end": 87,
+    "end": 87.0,
     "en": "This is where things get even more interesting.",
     "zh": "這也是事情變得更有趣的地方"
   },
   {
     "id": "seg-11",
-    "start": 87,
+    "start": 87.0,
     "end": 92.84,
     "en": "Vertebrates like us have a rigid skeleton to support our bodies, with joints that allow us to move.",
     "zh": "像人類這樣的脊椎動物有著堅硬的骨骼以支撐身體還有關節可使我們移動身體"
@@ -220,13 +220,13 @@
   {
     "id": "seg-26",
     "start": 184.09,
-    "end": 200.04,
+    "end": 199.6,
     "en": "This gives it amazing flexibility and creativity when facing a new situation or problem, whether its opening a bottle to reach food, escaping through a maze, moving around in a new environment, changing the texture and the color of its skin to blend into the scenery.",
     "zh": "這賦予了它在面對新情況或問題時驚人的靈活性和創造力，無論是打開瓶子去拿食物，逃離迷宮，在新環境中移動，改變皮膚的紋理和顏色以融入風景。"
   },
   {
     "id": "seg-27",
-    "start": 200.04,
+    "start": 199.6,
     "end": 203.65,
     "en": "or even mimicking other creatures to scare away enemies.",
     "zh": "或 even mimicking other creatures to scare away enemies."
@@ -271,7 +271,7 @@
   {
     "id": "seg-32",
     "start": 234.06,
-    "end": 240.79,
+    "end": 241.18,
     "en": "Who knows what other forms of intelligent life are possible, or how they process the world around them.",
     "zh": "誰知道還有什麼不同形式的智能生命存在及他們如何處理其四周的世界"
   }

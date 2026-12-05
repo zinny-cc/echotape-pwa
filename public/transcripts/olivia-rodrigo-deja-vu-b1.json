@@ -2,7 +2,7 @@
   {
     "id": "seg-1",
     "start": 13.71,
-    "end": 20.27,
+    "end": 20.29,
     "en": "Did you know that every time musicians pick up their instruments, there are fireworks going off all over their brain?",
     "zh": "知道每當音樂家彈奏他們的樂器時他們腦裡是到處在施放煙火嗎?",
     "notes": [
@@ -18,28 +18,28 @@
   {
     "id": "seg-2",
     "start": 20.29,
-    "end": 26.84,
+    "end": 26.87,
     "en": "On the outside, they may look calm and focused, reading the music and making the precise and practiced movements required.",
     "zh": "由外表看來，他們很冷靜、專注看著樂譜，做出所需的準確和熟練動作"
   },
   {
     "id": "seg-3",
     "start": 26.87,
-    "end": 29.35,
+    "end": 30.12,
     "en": "But inside their brains, there's a party going on.",
     "zh": "但他們的腦裡正開著一個派對"
   },
   {
     "id": "seg-4",
     "start": 30.12,
-    "end": 31.39,
+    "end": 31.41,
     "en": "How do we know this?",
     "zh": "我們怎麼知道呢?"
   },
   {
     "id": "seg-5",
     "start": 31.41,
-    "end": 43.44,
+    "end": 43.47,
     "en": "Well, in the last few decades, neuroscientists have made enormous breakthroughs in understanding how our brains work by monitoring them in real time with instruments like fMRI and PET scanners.",
     "zh": "在過去的幾十年裡，神經科學家透過使用 fMRI 和 PET 掃描儀等儀器即時監測大腦，在理解我們的大腦如何運作方面取得了巨大突破。",
     "notes": [
@@ -55,21 +55,21 @@
   {
     "id": "seg-6",
     "start": 43.47,
-    "end": 53.01,
+    "end": 53.03,
     "en": "When people are hooked up to these machines, tasks, such as reading or doing math problems, each have corresponding areas of the brain where activity can be observed.",
     "zh": "當人們與這些機器、任務（例如閱讀或做數學題）聯繫在一起時，每個任務都有相應的大腦區域可以觀察到活動。"
   },
   {
     "id": "seg-7",
     "start": 53.03,
-    "end": 58.28,
+    "end": 58.3,
     "en": "But when researchers got the participants to listen to music, they saw fireworks.",
     "zh": "但給研究參與者聽音樂時神經學家看到了煙火"
   },
   {
     "id": "seg-8",
     "start": 58.3,
-    "end": 70.03,
+    "end": 70.05,
     "en": "Multiple areas of their brains were lighting up at once, as they processed the sound, took it apart to understand elements like melody and rhythm, and then put it all back together into unified musical experience.",
     "zh": "當他們處理聲音，將其分解以理解旋律和節奏等元素，然後將它們重新組合成統一的音樂體驗時，他們大腦的多個區域同時亮起。",
     "notes": [
@@ -85,7 +85,7 @@
   {
     "id": "seg-9",
     "start": 70.05,
-    "end": 77.39,
+    "end": 77.41,
     "en": "And our brains do all this work in the split second between when we first hear the music and when our foot starts to tap along.",
     "zh": "這些大腦運作發生在聽到音樂和腳開始打節拍的一瞬間",
     "notes": [
@@ -101,7 +101,7 @@
   {
     "id": "seg-10",
     "start": 77.41,
-    "end": 85.89,
+    "end": 85.92,
     "en": "But when scientists turned from observing the brains of music listeners to those of musicians, the little backyard fireworks became a jubilee.",
     "zh": "但當科學家從觀察音樂聽眾的大腦轉向觀察音樂家的大腦時，後院的小煙火變成了一場慶典。",
     "notes": [
@@ -117,63 +117,63 @@
   {
     "id": "seg-11",
     "start": 85.92,
-    "end": 95.49,
+    "end": 95.52,
     "en": "It turns out that while listening to music engages the brain in some pretty interesting activities, playing music is the brain's equivalent of a full-body workout.",
     "zh": "事實證明，聽音樂可以讓大腦參與一些非常有趣的活動，而播放音樂則相當於對大腦進行全身運動。"
   },
   {
     "id": "seg-12",
     "start": 95.52,
-    "end": 105.51,
+    "end": 106.23,
     "en": "The neuroscientists saw multiple areas of the brain light up, simultaneously processing different information in intricate, interrelated, and astonishingly fast sequences.",
     "zh": "神經科學家發現大腦的多個區域被點亮，同時以錯綜複雜、相互關聯且速度驚人的順序處理不同的資訊。"
   },
   {
     "id": "seg-13",
     "start": 106.23,
-    "end": 109.86,
+    "end": 109.88,
     "en": "But what is it about making music that sets the brain alight?",
     "zh": "但究竟彈奏音樂是如何將大腦點亮?"
   },
   {
     "id": "seg-14",
     "start": 109.88,
-    "end": 114.48,
+    "end": 114.5,
     "en": "The research is still fairly new, but neuroscientists have a pretty good idea.",
     "zh": "雖然該研究才剛起步但神經科學家有不錯的理念"
   },
   {
     "id": "seg-15",
     "start": 114.5,
-    "end": 123.31,
+    "end": 123.34,
     "en": "Playing a musical instrument engages practically every area of the brain at once, especially the visual, auditory, and motor cortices.",
     "zh": "演奏樂器幾乎同時調動大腦的每個區域，尤其是視覺、聽覺和運動皮質。"
   },
   {
     "id": "seg-16",
     "start": 123.34,
-    "end": 133.59,
+    "end": 133.62,
     "en": "As with any other workout, disciplined, structured practice in playing music strengthens those brain functions, allowing us to apply that strength to other activities.",
     "zh": "與其他運動一樣，有紀律、結構化的演奏音樂練習可以增強這些大腦功能，使我們能夠將這種力量運用到其他活動中。"
   },
   {
     "id": "seg-17",
     "start": 133.62,
-    "end": 142.78,
+    "end": 142.81,
     "en": "The most obvious difference between listening to music and playing it is that the latter requires fine motor skills, which are controlled in both hemispheres of the brain.",
     "zh": "聽音樂和演奏音樂之間最明顯的區別是後者需要精細的運動技能，而這些技能是由大腦的兩個半球控制的。"
   },
   {
     "id": "seg-18",
     "start": 142.81,
-    "end": 151.94,
+    "end": 151.97,
     "en": "It also combines the linguistic and mathematical precision, in which the left hemisphere is more involved, with the novel and creative content that the right excels in.",
     "zh": "它還將左半球更多參與的語言和數學精確性與右半球擅長的新穎和創造性內容結合起來。"
   },
   {
     "id": "seg-19",
     "start": 151.97,
-    "end": 166.19,
+    "end": 166.21,
     "en": "For these reasons, playing music has been found to increase the volume and activity in the brain's corpus callosum, the bridge between the two hemispheres, allowing messages to get across the brain faster and through more diverse routes.",
     "zh": "由於這些原因，人們發現演奏音樂可以增加大腦胼胝體（兩個半球之間的橋樑）的音量和活動，從而使訊息更快地透過更多樣化的途徑傳遞到大腦。",
     "notes": [
@@ -189,84 +189,84 @@
   {
     "id": "seg-20",
     "start": 166.21,
-    "end": 172.32,
+    "end": 172.34,
     "en": "This may allow musicians to solve problems more effectively and creatively, in both academic and social settings.",
     "zh": "這能使音樂家在學術和社會環境裡更有效、有創意的解決問題"
   },
   {
     "id": "seg-21",
     "start": 172.34,
-    "end": 186.49,
+    "end": 186.08,
     "en": "Because making music also involves crafting and understanding its emotional content and message, musicians often have higher levels of executive function, a category of interlinked tasks that includes planning, strategizing.",
     "zh": "由於製作音樂也涉及製作和理解其情感內容和訊息，音樂家通常具有更高層次的執行功能，這是一類相互關聯的任務，包括計劃、策略。"
   },
   {
     "id": "seg-22",
-    "start": 186.49,
-    "end": 193.23,
+    "start": 186.08,
+    "end": 193.25,
     "en": "and attention to detail and requires simultaneous analysis of both cognitive and emotional aspects.",
     "zh": "注重細節，需要同時分析認知和情感面。"
   },
   {
     "id": "seg-23",
     "start": 193.25,
-    "end": 196.48,
+    "end": 197.2,
     "en": "This ability also has an impact on how our memory systems work.",
     "zh": "這種能力也能影響記憶系統的運作"
   },
   {
     "id": "seg-24",
     "start": 197.2,
-    "end": 205.45,
+    "end": 205.48,
     "en": "And, indeed, musicians exhibit enhanced memory functions, creating, storing, and retrieving memories more quickly and efficiently.",
     "zh": "的確，音樂家有提高的記憶力功能能更快、有效創造、儲存、重拾記憶"
   },
   {
     "id": "seg-25",
     "start": 205.48,
-    "end": 218.58,
+    "end": 219.71,
     "en": "Studies have found that musicians appear to use their highly connected brains to give each memory multiple tags, such as a conceptual tag, an emotional tag, an audio tag, and a contextual tag, like a good Internet search engine.",
     "zh": "研究發現，音樂家似乎利用他們高度連接的大腦為每個記憶賦予多個標籤，例如概念標籤、情緒標籤、音訊標籤和上下文標籤，就像一個好的網路搜尋引擎一樣。"
   },
   {
     "id": "seg-26",
     "start": 219.71,
-    "end": 225.15,
+    "end": 225.17,
     "en": "How do we know that all these benefits are unique to music, as opposed to, say, sports or painting?",
     "zh": "那如何得知這些是音樂特有的益處而不是運動或繪畫等會有的益處?"
   },
   {
     "id": "seg-27",
     "start": 225.17,
-    "end": 229.47,
+    "end": 229.5,
     "en": "Or could it be that people who go into music were already smarter to begin with?",
     "zh": "或者接觸音樂的人會不會一開始就比較聰明?"
   },
   {
     "id": "seg-28",
     "start": 229.5,
-    "end": 241.71,
+    "end": 241.73,
     "en": "Neuroscientists have explored these issues, but so far, they have found that the artistic and aesthetic aspects of learning to play a musical instrument are different from any other activity studied, including other arts.",
     "zh": "神經科學家已經探索了這些問題，但到目前為止，他們發現學習演奏樂器的藝術和美學方面不同於所研究的任何其他活動，包括其他藝術。"
   },
   {
     "id": "seg-29",
     "start": 241.73,
-    "end": 247.04,
+    "end": 246.81,
     "en": "And several randomized studies of participants, who showed the same levels of cognitive function.",
     "zh": "几项对参与者的随机研究显示，他们的认知功能水平相同。"
   },
   {
     "id": "seg-30",
-    "start": 247.04,
-    "end": 256.18,
+    "start": 246.81,
+    "end": 256.89,
     "en": "And neural processing at the start, found that those who were exposed to a period of music learning showed enhancement in multiple brain areas, compared to the others.",
     "zh": "一開始的神經處理發現，與其他人相比，那些接觸過一段時間音樂學習的人的多個大腦區域都表現出增強。"
   },
   {
     "id": "seg-31",
     "start": 256.89,
-    "end": 268.49,
+    "end": 268.96,
     "en": "This recent research about the mental benefits of playing music has advanced our understanding of mental function, revealing the inner rhythms and complex interplay that make up the amazing orchestra of our brain.",
     "zh": "最近這項關於演奏音樂對心理益處的研究增進了我們對心理功能的理解，揭示了構成我們大腦的令人驚嘆的管弦樂隊的內在節奏和復雜的相互作用。"
   }

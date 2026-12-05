@@ -1,7 +1,7 @@
 [
   {
     "id": "seg-1",
-    "start": 0,
+    "start": 0.0,
     "end": 5.31,
     "en": "ROGER MARTIN: This thing called planning has been around for a long, long time.",
     "zh": "羅傑馬丁：規劃這種東西已經存在很久很久了。"
@@ -104,13 +104,13 @@
   {
     "id": "seg-13",
     "start": 49.23,
-    "end": 59.33,
+    "end": 58.79,
     "en": "A whole list of them, and they all sound good, but the results of all of those are not going to make the company happy because they didn't have a strategy.",
     "zh": "一整個清單，聽起來都不錯，但所有這些的結果都不會讓公司滿意，因為他們沒有策略。"
   },
   {
     "id": "seg-14",
-    "start": 59.33,
+    "start": 58.79,
     "end": 64.96,
     "en": "[MUSIC PLAYING] So what's a strategy?",
     "zh": "[音樂播放] 那麼，什麼是策略？"
@@ -118,13 +118,13 @@
   {
     "id": "seg-15",
     "start": 64.96,
-    "end": 73.61,
+    "end": 73.59,
     "en": "A strategy is an integrative set of choices that positions you on a playing field of your choice in a way that you win.",
     "zh": "策略是一組綜合的選擇，它使您在自己選擇的競爭環境中以獲勝的方式定位。"
   },
   {
     "id": "seg-16",
-    "start": 73.61,
+    "start": 73.59,
     "end": 75.09,
     "en": "So there's a theory.",
     "zh": "所以有一個理論。"
@@ -183,13 +183,13 @@
   {
     "id": "seg-22",
     "start": 100.39,
-    "end": 112,
+    "end": 112.0,
     "en": "Planning does not have to have any such coherence, and it typically is what people in manufacturing want-- the few things they want, to build a new plant, and the marketing people want to launch a new brand.",
     "zh": "規劃不必具有任何這樣的一致性，這通常是製造業人員想要的——他們想要的幾件事，建立一個新工廠，而行銷人員想要推出一個新品牌。"
   },
   {
     "id": "seg-23",
-    "start": 112,
+    "start": 112.0,
     "end": 131.18,
     "en": "and the talent people want to hire more people-- that tends to be a list that has no internal coherence to it and no specification of a way that that is going to accomplish collectively some goal for the company.",
     "zh": "人才想要雇用更多的人——這往往是一個沒有內部一致性的清單，也沒有具體說明如何集體實現公司的某個目標。"
@@ -313,13 +313,13 @@
   {
     "id": "seg-38",
     "start": 197.57,
-    "end": 199.87,
+    "end": 200.51,
     "en": "They decide, not you.",
     "zh": "他們決定，而不是你。"
   },
   {
     "id": "seg-39",
-    "start": 199.87,
+    "start": 200.51,
     "end": 202.28,
     "en": "That's a harder trick.",
     "zh": "這是一個更難的技巧。"
@@ -522,7 +522,7 @@
   {
     "id": "seg-63",
     "start": 382.59,
-    "end": 392.54,
+    "end": 391.75,
     "en": "And the main playing to play players have to share a smaller pie that's left over after Southwest takes whatever share it wants.",
     "zh": "在西南航空拿走了它想要的任何份額後，主要的玩家必須分享剩餘的較小的餡餅。",
     "notes": [
@@ -537,7 +537,7 @@
   },
   {
     "id": "seg-64",
-    "start": 392.54,
+    "start": 391.75,
     "end": 406.11,
     "en": "[MUSIC PLAYING] If you're trying to escape this planning trap, this comfort trap of doing something that's comfortable but not good for you, how do you start?",
     "zh": "[音樂播放] 如果你想擺脫這個計劃陷阱，這個做一些讓你舒服但對你不利的事情的舒適陷阱，你該如何開始？"
@@ -640,13 +640,13 @@
   {
     "id": "seg-76",
     "start": 472.89,
-    "end": 481.82,
+    "end": 482.32,
     "en": "What would have to be true about ourselves, about the industry, about competition, about customers for this strategy to work?",
     "zh": "為了使這項策略發揮作用，我們自己、產業、競爭和客戶必須具備哪些真實條件？"
   },
   {
     "id": "seg-77",
-    "start": 481.82,
+    "start": 482.32,
     "end": 483.12,
     "en": "Why do you do that?",
     "zh": "為什麼這麼做？"
@@ -754,7 +754,7 @@
   {
     "id": "seg-91",
     "start": 560.14,
-    "end": 567,
+    "end": 567.0,
     "en": "If you do strategy, it gives you the best possible chance of winning.",
     "zh": "如果你制定計劃，那就等於保證失敗。制定策略能讓你擁有最大的獲勝機會。",
     "notes": [

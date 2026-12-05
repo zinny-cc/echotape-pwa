@@ -1,15 +1,15 @@
 [
   {
     "id": "seg-1",
-    "start": 0,
-    "end": 4.51,
+    "start": 0.0,
+    "end": 3.62,
     "en": "you? Yeah, I'm sorry.",
     "zh": "你？是的，對不起。"
   },
   {
     "id": "seg-2",
-    "start": 4.51,
-    "end": 12.27,
+    "start": 5.92,
+    "end": 10.76,
     "en": "Are you planning to keep this up until you get yourself killed?",
     "zh": "你打算繼續這樣下去直到你被殺嗎？",
     "notes": [
@@ -24,21 +24,21 @@
   },
   {
     "id": "seg-3",
-    "start": 12.27,
-    "end": 14,
+    "start": 10.76,
+    "end": 14.0,
     "en": "I think it's time.",
     "zh": "我想是時候了。"
   },
   {
     "id": "seg-4",
-    "start": 14,
-    "end": 18.24,
+    "start": 14.0,
+    "end": 18.44,
     "en": "Do you want to know why most people live and die without accomplishing a single damn thing?",
     "zh": "你想知道為什麼大多數人生老病死都沒有完成任何一件該死的事嗎？"
   },
   {
     "id": "seg-5",
-    "start": 18.24,
+    "start": 18.44,
     "end": 21.12,
     "en": "It's because THEY'VE LOST THEIR IMAGINATIONS.",
     "zh": "這是因為他們已經失去了想像力。"
@@ -60,7 +60,7 @@
   {
     "id": "seg-8",
     "start": 32.24,
-    "end": 36.16,
+    "end": 34.42,
     "en": "Why should anyone have to be special?",
     "zh": "他們根本無法理解偉大。為什麼有人一定要特殊？"
   },
@@ -81,7 +81,7 @@
   {
     "id": "seg-11",
     "start": 48.32,
-    "end": 52.6,
+    "end": 50.94,
     "en": "My son doesn't have to be better than anyone.",
     "zh": "我的兒子不必比任何人優秀。",
     "notes": [
@@ -97,14 +97,14 @@
   {
     "id": "seg-12",
     "start": 53.56,
-    "end": 58.39,
+    "end": 57.56,
     "en": "After all, just look at him.",
     "zh": "畢竟只要看他一眼就可以了。"
   },
   {
     "id": "seg-13",
-    "start": 58.39,
-    "end": 60.72,
+    "start": 57.56,
+    "end": 58.9,
     "en": "He's so cute.",
     "zh": "他真可愛。"
   },
