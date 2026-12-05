@@ -19,7 +19,7 @@ import type { NewsArticle, NewsArticleMeta, NewsCategory } from "@/lib/types";
 import { BottomNav } from "@/components/BottomNav";
 
 const READ_STORAGE_KEY = "meowtape_read_news_v1";
-const LIVE_NEWS_CACHE_KEY = "meowtape_live_news_v1";
+const LIVE_NEWS_CACHE_KEY = "meowtape_live_news_v2";
 
 function loadCachedLiveArticles(): NewsArticle[] {
   try {

@@ -1,4 +1,5 @@
 import { NextRequest, NextResponse } from "next/server";
+import { translateManyEnToZhTw } from "@/lib/translate";
 import type { NewsArticle, NewsCategory } from "@/lib/types";
 
 const FEEDS: Array<{ category: NewsCategory; url: string }> = [
@@ -58,14 +59,6 @@ function decodeHtml(str: string): string {
     .replace(/&#x2013;|&#8211;|&ndash;/g, "–")
     .replace(/&nbsp;/g, " ")
     .replace(/\u200B/g, "")
-    .replace(/\s+/g, " ")
-    .trim();
-}
-
-function cleanZh(str: string): string {
-  return str
-    .replace(/([\u4e00-\u9fff，。！？、：；])\s+([\u4e00-\u9fff，。！？、：；])/g, "$1$2")
-    .replace(/([\u4e00-\u9fff，。！？、：；])\s+([\u4e00-\u9fff，。！？、：；])/g, "$1$2")
     .replace(/\s+/g, " ")
     .trim();
 }
@@ -206,42 +199,7 @@ function extractParagraphsFromHtml(html: string): string[] {
 }
 
 async function translateBatchZh(texts: string[]): Promise<string[]> {
-  try {
-    const res = await fetch(
-      `https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=zh-TW&dt=t&q=${encodeURIComponent(
-        texts.join("\n")
-      )}`
-    );
-    if (res.ok) {
-      const data = (await res.json()) as [Array<[string]>];
-      const lines = (data[0] || [])
-        .map((x) => x[0])
-        .join("")
-        .split("\n")
-        .map(cleanZh);
-      if (lines.length === texts.length && lines.every(Boolean)) {
-        return lines;
-      }
-    }
-  } catch {}
-
-  const out: string[] = [];
-  for (const t of texts) {
-    try {
-      const r = await fetch(
-        `https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=zh-TW&dt=t&q=${encodeURIComponent(
-          t
-        )}`
-      );
-      if (r.ok) {
-        const d = (await r.json()) as [Array<[string]>];
-        out.push(cleanZh((d[0] || []).map((x) => x[0]).join("")));
-        continue;
-      }
-    } catch {}
-    out.push("");
-  }
-  return out;
+  return translateManyEnToZhTw(texts, 4);
 }
 
 async function fetchLatestForFeed(feed: {

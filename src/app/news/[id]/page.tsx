@@ -41,7 +41,7 @@ import type {
 import { WordSheet } from "@/components/WordSheet";
 
 const READ_STORAGE_KEY = "meowtape_read_news_v1";
-const LIVE_NEWS_CACHE_KEY = "meowtape_live_news_v1";
+const LIVE_NEWS_CACHE_KEY = "meowtape_live_news_v2";
 
 function findCachedLiveArticle(id: string): NewsArticle | null {
   try {

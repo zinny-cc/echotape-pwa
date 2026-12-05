@@ -5,6 +5,7 @@ import {
   lookupCuratedPhrase,
   type DetectedPhraseMatch,
 } from "@/lib/phrases";
+import { translateEnToZhTw } from "@/lib/translate";
 
 export interface SenseItem {
   zh: string;
@@ -334,14 +335,14 @@ export async function GET(request: NextRequest) {
   const timer = setTimeout(() => controller.abort(), 6500);
 
   try {
-    const [googleResult, freeDictResult, contextZhResult] = await Promise.all([
+    const [googleResult, freeDictResult, contextZh] = await Promise.all([
       fetchGoogleRich(lookupQuery, true, controller.signal),
       !isPhraseQuery
         ? fetchFreeDictionary(query, controller.signal)
         : Promise.resolve(null),
       context && context.length <= 260
-        ? fetchGoogleRich(context, false, controller.signal)
-        : Promise.resolve(null),
+        ? translateEnToZhTw(context, controller.signal)
+        : Promise.resolve(""),
     ]);
 
     // Build per-POS sense collections combining Oxford (Google `dt=md`) + Wiktionary (`freedictionaryapi.com`)
@@ -544,7 +545,7 @@ export async function GET(request: NextRequest) {
       pos,
       zh,
       contextPosHint: contextPosHint || undefined,
-      contextZh: contextZhResult?.primary || "",
+      contextZh: contextZh || "",
       meanings,
       enDefinition: firstWithEn?.enDefinitions?.[0] || "",
       example: firstWithEx?.example || "",

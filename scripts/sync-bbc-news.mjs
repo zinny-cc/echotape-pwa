@@ -219,10 +219,38 @@ function extractOgImage(html) {
 }
 
 async function translateSingleZh(text) {
+  const trimmed = String(text || "").trim();
+  if (!trimmed) return "";
+
+  // Primary: MyMemory (ModernMT neural engine, zero API key, much better on headlines/idioms)
+  if (Buffer.byteLength(trimmed, "utf8") <= 480) {
+    try {
+      const res = await fetch(
+        `https://api.mymemory.translated.net/get?q=${encodeURIComponent(
+          trimmed
+        )}&langpair=en|zh-TW&de=meowtape%40users.noreply.github.com`
+      );
+      if (res.ok) {
+        const data = await res.json();
+        const t = (data?.responseData?.translatedText || "").trim();
+        if (
+          !data?.quotaFinished &&
+          data?.responseStatus === 200 &&
+          t &&
+          !/MYMEMORY WARNING|QUERY LENGTH LIMIT|INVALID LANGUAGE/i.test(t) &&
+          /[\u4e00-\u9fff]/.test(t)
+        ) {
+          return cleanZh(t);
+        }
+      }
+    } catch {}
+  }
+
+  // Fallback: Google Translate
   for (let attempt = 0; attempt < 3; attempt++) {
     try {
       const res = await fetch(
-        `https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=zh-TW&dt=t&q=${encodeURIComponent(text)}`
+        `https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=zh-TW&dt=t&q=${encodeURIComponent(trimmed)}`
       );
       if (res.ok) {
         const data = await res.json();
