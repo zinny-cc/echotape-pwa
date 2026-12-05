@@ -133,6 +133,7 @@ export interface PetGameState {
   cans: Record<CanId, number>;
   cats: Record<CatId, CatStatus>;
   daily: DailyWordRewardState;
+  rewardedArticleIds?: string[];
 }
 
 export type NewsCategory = "World" | "Tech" | "Culture";

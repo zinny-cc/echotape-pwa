@@ -6,6 +6,7 @@ import type { CanId, CatId, CatMood, CatStatus, PetGameState } from "./types";
 export const DAILY_WORD_GOAL = 5;
 export const DAILY_GOAL_REWARD_CC = 50;
 export const BONUS_STEP_REWARD_CC = 25;
+export const ARTICLE_READ_REWARD_CC = 20;
 export const HUNGRY_AFTER_HOURS = 18;
 export const ANGRY_AFTER_HOURS = 24;
 
@@ -223,6 +224,43 @@ export async function recordDailyWordLearned(
     earnedCoins,
     dailyCount: count,
     justHitDailyGoal,
+  };
+}
+
+export interface ArticleReadRewardResult {
+  state: PetGameState;
+  earnedCoins: number;
+  alreadyClaimed: boolean;
+}
+
+/**
+ * Grants +20 CC coins once per finished BBC News article!
+ */
+export async function recordArticleReadReward(
+  articleId: string
+): Promise<ArticleReadRewardResult> {
+  const state = await loadPetState();
+  const normalized = articleId.trim().toLowerCase();
+  const existing = state.rewardedArticleIds ?? [];
+  if (!normalized || existing.includes(normalized)) {
+    return {
+      state,
+      earnedCoins: 0,
+      alreadyClaimed: true,
+    };
+  }
+
+  const nextState: PetGameState = {
+    ...state,
+    ccCoins: state.ccCoins + ARTICLE_READ_REWARD_CC,
+    rewardedArticleIds: [...existing, normalized].slice(-200),
+  };
+
+  await saveStoredPetState(nextState);
+  return {
+    state: nextState,
+    earnedCoins: ARTICLE_READ_REWARD_CC,
+    alreadyClaimed: false,
   };
 }
 

@@ -255,7 +255,7 @@ export default function PetsPage() {
             Verdi 與 牛肝菌
           </h1>
           <p className="mt-0.5 text-xs text-ink-muted">
-            點牠們互動撒嬌或看哈氣，每日學 5 字領 CC 幣買罐頭
+            學單字或讀完 BBC 報導都能賺 CC 幣買罐頭餵貓咪
           </p>
         </div>
 

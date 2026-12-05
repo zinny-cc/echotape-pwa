@@ -283,8 +283,14 @@ export default function VocabPage() {
   return (
     <main className="min-h-dvh px-4 pt-5 pb-28">
       {studyMode === "list" && (
-        <header className="mb-4 flex items-center justify-between gap-2">
-          <h1 className="font-serif text-2xl font-semibold text-ink">單字卡片盒</h1>
+        <header className="mb-4 flex items-start justify-between gap-2">
+          <div>
+            <div className="mb-1 inline-flex items-center gap-1.5 rounded-full border border-paper-border bg-paper-card px-2.5 py-0.5 font-mono text-[10px] uppercase tracking-widest text-ink-muted">
+              <BookmarkCheck className="h-3 w-3 text-sage" />
+              VOCAB DECK · 單字本
+            </div>
+            <h1 className="font-serif text-2xl font-semibold text-ink">單字卡片盒</h1>
+          </div>
           <span className="shrink-0 rounded-2xl border border-paper-border bg-paper-card px-3 py-1 font-mono text-xs font-semibold text-sage-dark">
             {words.length} 字
           </span>

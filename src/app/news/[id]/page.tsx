@@ -25,7 +25,12 @@ import {
   getAllSavedWords,
   saveWord,
 } from "@/lib/db";
-import { DAILY_WORD_GOAL, recordDailyWordLearned } from "@/lib/pets";
+import {
+  ARTICLE_READ_REWARD_CC,
+  DAILY_WORD_GOAL,
+  recordArticleReadReward,
+  recordDailyWordLearned,
+} from "@/lib/pets";
 import {
   speakNaturalEnglish,
   stopSpeaking,
@@ -266,9 +271,25 @@ export default function NewsReaderPage() {
     return created;
   };
 
-  const handleFinishReading = () => {
+  const handleFinishReading = async () => {
     markArticleRead(articleId);
     setMarkedRead(true);
+    try {
+      const reward = await recordArticleReadReward(articleId);
+      if (reward.earnedCoins > 0) {
+        setCoinToast({
+          message: `完成本篇報導！獲得 +${reward.earnedCoins} CC 幣，快去 CC狗窩餵貓咪`,
+          earned: reward.earnedCoins,
+        });
+        if (coinToastTimerRef.current) {
+          window.clearTimeout(coinToastTimerRef.current);
+        }
+        coinToastTimerRef.current = window.setTimeout(
+          () => setCoinToast(null),
+          4500
+        );
+      }
+    } catch {}
   };
 
   if (loading) {
@@ -527,8 +548,9 @@ export default function NewsReaderPage() {
               <h2 className="mt-2 font-serif text-base font-semibold text-ink">
                 已完成本篇 BBC 英文閱讀！
               </h2>
-              <p className="mt-1 text-xs text-ink-muted">
-                把剛剛收藏的新聞單字拿去測驗，還能再幫 Verdi 跟牛肝菌賺 CC 幣喔
+              <p className="mt-1 inline-flex items-center gap-1 rounded-full bg-ochre-soft px-2.5 py-0.5 font-mono text-[11px] font-semibold text-[#8B6824]">
+                <Coins className="h-3.5 w-3.5 text-ochre" />
+                完讀獎勵 +{ARTICLE_READ_REWARD_CC} CC 幣已入帳
               </p>
               <div className="mt-4 flex justify-center gap-2.5">
                 <Link
@@ -555,8 +577,8 @@ export default function NewsReaderPage() {
                 onClick={handleFinishReading}
                 className="retro-pill mt-3 inline-flex items-center gap-1.5 rounded-full bg-sage px-5 py-2.5 text-xs font-semibold text-paper-card hover:bg-sage-dark"
               >
-                <CheckCircle2 className="h-4 w-4" />
-                標記本篇已讀完
+                <Coins className="h-4 w-4 text-ochre-soft" />
+                標記已讀並領取 +{ARTICLE_READ_REWARD_CC} CC 幣
               </button>
             </>
           )}
