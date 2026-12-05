@@ -10,11 +10,9 @@ import {
   GraduationCap,
   Layers,
   Plus,
-  Search,
   Sparkles,
   Trash2,
   Volume2,
-  WifiOff,
   X,
 } from "lucide-react";
 import {
@@ -146,7 +144,6 @@ export default function VocabPage() {
   const [newColName, setNewColName] = useState("");
   const [newColTone, setNewColTone] = useState<CollectionTone>("terracotta");
 
-  const [query, setQuery] = useState("");
   const [tab, setTab] = useState<FilterTab>("all");
   const [loading, setLoading] = useState(true);
   const [studyMode, setStudyMode] = useState<"list" | "flashcards" | "quiz">("list");
@@ -192,18 +189,12 @@ export default function VocabPage() {
   }, [words, selectedCollectionId]);
 
   const filteredWords = useMemo(() => {
-    const q = query.trim().toLowerCase();
     return wordsInSelectedCollection.filter((item) => {
       if (tab === "learning" && item.mastered) return false;
       if (tab === "mastered" && !item.mastered) return false;
-      if (!q) return true;
-      return (
-        item.word.toLowerCase().includes(q) ||
-        item.zh.toLowerCase().includes(q) ||
-        (item.contextSentence ?? "").toLowerCase().includes(q)
-      );
+      return true;
     });
-  }, [wordsInSelectedCollection, query, tab]);
+  }, [wordsInSelectedCollection, tab]);
 
   const activeCollection =
     selectedCollectionId === "ALL"
@@ -291,21 +282,14 @@ export default function VocabPage() {
 
   return (
     <main className="min-h-dvh px-4 pt-5 pb-28">
-      <header className="mb-4 flex items-start justify-between gap-2">
-        <div>
-          <div className="mb-1 inline-flex items-center gap-1.5 rounded-full border border-paper-border bg-paper-card px-2.5 py-0.5 font-mono text-[10px] uppercase tracking-wider text-ink-muted">
-            <WifiOff className="h-3 w-3 text-sage" />
-            OFFLINE READY · INDEXEDDB
-          </div>
-          <h1 className="font-serif text-2xl font-semibold text-ink">離線單字卡片盒</h1>
-          <p className="mt-0.5 text-xs text-ink-muted">
-            翻卡滑動學習、依主題分盒整理，並支援拼字／聽音／閱讀隨堂測驗
-          </p>
-        </div>
-        <span className="shrink-0 rounded-2xl border border-paper-border bg-paper-card px-3 py-1.5 font-mono text-xs font-semibold text-sage-dark">
-          {words.length} 字
-        </span>
-      </header>
+      {studyMode === "list" && (
+        <header className="mb-4 flex items-center justify-between gap-2">
+          <h1 className="font-serif text-2xl font-semibold text-ink">單字卡片盒</h1>
+          <span className="shrink-0 rounded-2xl border border-paper-border bg-paper-card px-3 py-1 font-mono text-xs font-semibold text-sage-dark">
+            {words.length} 字
+          </span>
+        </header>
+      )}
 
       {studyMode === "flashcards" ? (
         <VocabFlashcards
@@ -518,19 +502,8 @@ export default function VocabPage() {
             </section>
           )}
 
-          {/* Search & Mastery Filter */}
-          <div className="mb-4 space-y-2.5">
-            <div className="relative">
-              <Search className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-ink-subtle" />
-              <input
-                type="search"
-                value={query}
-                onChange={(e) => setQuery(e.target.value)}
-                placeholder="搜尋單字、中文解釋或原句..."
-                className="w-full rounded-2xl border border-paper-border bg-paper-card py-2.5 pl-10 pr-4 text-sm text-ink placeholder:text-ink-subtle focus:border-sage focus:outline-none"
-              />
-            </div>
-
+          {/* Mastery Filter */}
+          <div className="mb-4">
             <div className="grid grid-cols-3 gap-2">
               {(
                 [
