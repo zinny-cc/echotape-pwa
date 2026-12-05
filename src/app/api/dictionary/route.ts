@@ -148,7 +148,7 @@ async function fetchGoogleRich(
         for (const item of rawItems.slice(0, 4)) {
           const en = typeof item?.[0] === "string" ? stripHtmlTags(item[0]) : "";
           const ex = typeof item?.[2] === "string" ? stripHtmlTags(item[2]) : "";
-          if (en) {
+          if (en && !/^(?:simple past|past participle|present participle|plural|third-person)\b/i.test(en)) {
             senses.push({ en, example: ex || undefined });
           }
         }
@@ -229,6 +229,18 @@ function extractWiktionaryZhTw(translations?: FreeDictTranslation[]): string[] {
   return out;
 }
 
+// Matches Wiktionary inflection pointers so we can resolve missing verb/noun lemmas
+// (e.g. "present participle and gerund of soar" -> lemma "soar", "past participle of break" -> "break")
+const WIKTIONARY_INFLECTION_RE =
+  /^(?:simple past(?: and past participle)?|past participle|present participle(?: and gerund)?|third-person singular[^.]*?|plural)\s+of\s+([a-zA-Z][a-zA-Z'-]{1,30})\b/i;
+
+function cleanExampleText(raw: string): string {
+  return stripHtmlTags(raw)
+    .replace(/\s*https?:\/\/\S+/gi, "")
+    .replace(/\s+\./g, ".")
+    .trim();
+}
+
 /**
  * Open Wiktionary-backed FreeDictionaryAPI (with `?translations=true`) for IPA +
  * comprehensive multi-POS senses + curated Traditional Chinese sense terms
@@ -255,6 +267,7 @@ async function fetchFreeDictionary(word: string, signal: AbortSignal) {
 
     let ipa = "";
     const meaningsByPos = new Map<string, RawSenseCandidate[]>();
+    const inflections: Array<{ pos: string; lemma: string }> = [];
 
     for (const entry of entries) {
       if (!ipa) {
@@ -268,7 +281,19 @@ async function fetchFreeDictionary(word: string, signal: AbortSignal) {
       for (const s of (entry.senses || []).slice(0, 15)) {
         const def = s.definition?.trim();
         if (!def) continue;
-        // Skip bare inflection pointers like "present participle and gerund of bruise"
+        // Capture inflection lemma (e.g. soaring v. -> soar) so we can resolve missing verb/noun meanings!
+        const inflMatch = def.match(WIKTIONARY_INFLECTION_RE);
+        if (inflMatch) {
+          const lemma = inflMatch[1].toLowerCase().trim();
+          if (
+            lemma &&
+            lemma !== word.toLowerCase() &&
+            !inflections.some((x) => x.pos === shortPos && x.lemma === lemma)
+          ) {
+            inflections.push({ pos: shortPos, lemma });
+          }
+          continue;
+        }
         if (/^(simple past|past participle|present participle|plural of|third-person)/i.test(def)) {
           continue;
         }
@@ -277,9 +302,10 @@ async function fetchFreeDictionary(word: string, signal: AbortSignal) {
           continue;
         }
         const zhHints = extractWiktionaryZhTw(s.translations);
+        const cleanedEx = s.examples?.[0] ? cleanExampleText(s.examples[0]) : "";
         const candidate: RawSenseCandidate = {
           en: def,
-          example: s.examples?.[0] ? stripHtmlTags(s.examples[0]) : undefined,
+          example: cleanedEx || undefined,
           zhHints: zhHints.length > 0 ? zhHints : undefined,
         };
         if (zhHints.length > 0) {
@@ -296,7 +322,7 @@ async function fetchFreeDictionary(word: string, signal: AbortSignal) {
       }
     }
 
-    return { ipa, meaningsByPos };
+    return { ipa, meaningsByPos, inflections };
   } catch {
     return null;
   }
@@ -386,7 +412,8 @@ async function fetchYahooTwDict(
     while ((m = pairRe.exec(html)) !== null) {
       const pos = normalizePos(stripHtmlTags(m[1]));
       const rawExp = stripHtmlTags(m[2]);
-      if (!rawExp) continue;
+      // Skip Yahoo cross-reference stub rows like `pp ▶break`
+      if (!rawExp || pos === "pp" || pos === "pt" || rawExp.startsWith("▶")) continue;
       const terms = rawExp
         .split(/[;；,，]+/)
         .map((t) => t.trim())
@@ -587,6 +614,67 @@ export async function GET(request: NextRequest) {
           if (!isNearDuplicateSense(existingEn, s.en)) {
             bucket.rawSenses.push(s);
           }
+        }
+      }
+    }
+
+    // 2.5. Resolve missing inflected POS from its base lemma!
+    // e.g. "was soaring" -> `soaring` only has standalone `adj.`/`n.` entries, while Wiktionary marks
+    // `[v.] present participle of soar`. Fetch `soar`'s `v.` meanings so `was soaring` accurately shows `v.` FIRST!
+    if (!isPhraseQuery && freeDictResult && freeDictResult.inflections.length > 0) {
+      const missingInflection =
+        freeDictResult.inflections.find(
+          (inf) => inf.pos === contextPosHint && !rawPosSenses.has(inf.pos)
+        ) ??
+        freeDictResult.inflections.find((inf) => !rawPosSenses.has(inf.pos));
+
+      if (missingInflection) {
+        const [lemmaYahoo, lemmaGoogle, lemmaFreeDict] = await Promise.all([
+          fetchYahooTwDict(missingInflection.lemma, controller.signal),
+          fetchGoogleRich(missingInflection.lemma, true, controller.signal),
+          fetchFreeDictionary(missingInflection.lemma, controller.signal),
+        ]);
+        const targetPos = missingInflection.pos;
+        const bucket = getBucket(targetPos);
+
+        if (lemmaYahoo) {
+          for (const g of lemmaYahoo) {
+            if (g.pos !== targetPos) continue;
+            for (const t of g.terms) {
+              if (!bucket.zhTerms.includes(t)) bucket.zhTerms.push(t);
+            }
+          }
+        }
+        if (lemmaGoogle) {
+          for (const g of lemmaGoogle.mdGroups) {
+            if (g.pos !== targetPos) continue;
+            for (const s of g.senses) {
+              if (bucket.rawSenses.length < 5) {
+                bucket.rawSenses.push(s);
+              }
+            }
+          }
+        }
+        if (lemmaFreeDict) {
+          const lemmaSenses = lemmaFreeDict.meaningsByPos.get(targetPos) ?? [];
+          for (const s of lemmaSenses) {
+            if (s.zhHints) {
+              for (const hint of s.zhHints) {
+                if (!bucket.zhTerms.includes(hint)) bucket.zhTerms.push(hint);
+              }
+            }
+            if (bucket.rawSenses.length >= 5) continue;
+            const existingEn = bucket.rawSenses.map((x) => x.en);
+            if (!isNearDuplicateSense(existingEn, s.en)) {
+              bucket.rawSenses.push(s);
+            }
+          }
+        }
+        if (bucket.zhTerms.length === 0 && lemmaGoogle?.primary) {
+          bucket.zhTerms.push(lemmaGoogle.primary);
+        }
+        if (bucket.zhTerms.length === 0 && bucket.rawSenses.length === 0) {
+          rawPosSenses.delete(targetPos);
         }
       }
     }
