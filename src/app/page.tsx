@@ -46,6 +46,7 @@ import type {
   TopicMeta,
 } from "@/lib/types";
 import { BottomNav } from "@/components/BottomNav";
+import { DailyNativeLineCard } from "@/components/DailyNativeLineCard";
 import { ImportModal } from "@/components/ImportModal";
 
 const LEVELS: Array<{ id: "ALL" | CefrLevel; label: string }> = [
@@ -376,6 +377,15 @@ function HomeContent() {
       {/* ================================================================= */}
       {!showingFeed ? (
         <div className="space-y-5">
+          {/* Today's Native TV Line Card + Entry to Scenario Flip Studio */}
+          <DailyNativeLineCard
+            onSavedWordCountChange={() => {
+              getAllSavedWords()
+                .then((list) => setSavedWordCount(list.length))
+                .catch(() => {});
+            }}
+          />
+
           {/* Compact Daily Status & Cat House Strip */}
           <div className="space-y-2">
             <div className="flex items-center justify-between rounded-2xl border border-paper-border bg-paper-card px-3.5 py-2.5">
