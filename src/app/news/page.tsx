@@ -227,7 +227,8 @@ export default function NewsstandPage() {
           閱讀報紙
         </h1>
         <p className="mt-0.5 text-xs text-ink-muted">
-          每天精選 BBC 國際＋科技＋藝文報導
+          每天精選 BBC 國際＋科技＋藝文報導 · 讀完一篇{" "}
+          <span className="font-mono font-semibold text-[#8B6824]">+20 CC 幣</span>
         </p>
       </header>
 
