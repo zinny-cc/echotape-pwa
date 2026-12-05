@@ -43,47 +43,108 @@ interface EchoTapeDB extends DBSchema {
 
 const DB_NAME = "echotape-studio-db";
 const DB_VERSION = 2;
-const PET_STORAGE_KEY = "echotape_pet_state_v1";
 
-let dbPromise: Promise<IDBPDatabase<EchoTapeDB>> | null = null;
+const PET_STORAGE_KEY = "echotape_pet_state_v1";
+const LS_WORDS_KEY = "meowtape_saved_words_v1";
+const LS_COLLECTIONS_KEY = "meowtape_collections_v1";
+const LS_PROGRESS_KEY = "meowtape_progress_v1";
+const LS_CUSTOM_KEY = "meowtape_custom_lessons_v1";
+
+let dbPromise: Promise<IDBPDatabase<EchoTapeDB> | null> | null = null;
 let memoryPetState: PetGameState | null = null;
 
-function getDb(): Promise<IDBPDatabase<EchoTapeDB>> {
-  if (typeof window === "undefined") {
-    return Promise.reject(new Error("IndexedDB is only available in the browser."));
+function readLs<T>(key: string, fallback: T): T {
+  if (typeof window === "undefined") return fallback;
+  try {
+    const raw = window.localStorage.getItem(key);
+    if (!raw) return fallback;
+    return JSON.parse(raw) as T;
+  } catch {
+    return fallback;
   }
+}
+
+function writeLs<T>(key: string, value: T): void {
+  if (typeof window === "undefined") return;
+  try {
+    window.localStorage.setItem(key, JSON.stringify(value));
+  } catch {
+    // Ignore quota errors
+  }
+}
+
+function ensureStores(db: IDBPDatabase<EchoTapeDB>) {
+  if (!db.objectStoreNames.contains("savedWords")) {
+    const wordStore = db.createObjectStore("savedWords", { keyPath: "id" });
+    wordStore.createIndex("by-savedAt", "savedAt");
+  }
+  if (!db.objectStoreNames.contains("progress")) {
+    const progressStore = db.createObjectStore("progress", { keyPath: "id" });
+    progressStore.createIndex("by-lessonId", "lessonId");
+    progressStore.createIndex("by-lastPracticedAt", "lastPracticedAt");
+  }
+  if (!db.objectStoreNames.contains("customLessons")) {
+    db.createObjectStore("customLessons", { keyPath: "id" });
+  }
+  if (!db.objectStoreNames.contains("collections")) {
+    const colStore = db.createObjectStore("collections", { keyPath: "id" });
+    colStore.createIndex("by-createdAt", "createdAt");
+  }
+}
+
+/**
+ * Opens IndexedDB with a strict 700ms timeout and VersionError fallback so an
+ * older tab holding an IndexedDB lock can NEVER freeze /vocab or word saving.
+ * Returns null if IndexedDB is blocked or unavailable, seamlessly falling back to localStorage.
+ */
+function getDb(): Promise<IDBPDatabase<EchoTapeDB> | null> {
+  if (typeof window === "undefined") return Promise.resolve(null);
   if (!dbPromise) {
-    dbPromise = openDB<EchoTapeDB>(DB_NAME, DB_VERSION, {
+    const openAttempt = openDB<EchoTapeDB>(DB_NAME, DB_VERSION, {
       upgrade(db) {
-        if (!db.objectStoreNames.contains("savedWords")) {
-          const wordStore = db.createObjectStore("savedWords", { keyPath: "id" });
-          wordStore.createIndex("by-savedAt", "savedAt");
-        }
-        if (!db.objectStoreNames.contains("progress")) {
-          const progressStore = db.createObjectStore("progress", { keyPath: "id" });
-          progressStore.createIndex("by-lessonId", "lessonId");
-          progressStore.createIndex("by-lastPracticedAt", "lastPracticedAt");
-        }
-        if (!db.objectStoreNames.contains("customLessons")) {
-          db.createObjectStore("customLessons", { keyPath: "id" });
-        }
-        if (!db.objectStoreNames.contains("collections")) {
-          const colStore = db.createObjectStore("collections", { keyPath: "id" });
-          colStore.createIndex("by-createdAt", "createdAt");
-        }
+        ensureStores(db);
       },
       blocking(_currentVersion, _blockedVersion, event) {
         (event.target as IDBDatabase | null)?.close();
         dbPromise = null;
       },
+    }).catch(async (err) => {
+      if (err && (err.name === "VersionError" || String(err).includes("VersionError"))) {
+        return openDB<EchoTapeDB>(DB_NAME, undefined, {
+          blocking(_currentVersion, _blockedVersion, event) {
+            (event.target as IDBDatabase | null)?.close();
+            dbPromise = null;
+          },
+        }).catch(() => null);
+      }
+      return null;
     });
+
+    const timeout = new Promise<null>((resolve) =>
+      window.setTimeout(() => resolve(null), 700)
+    );
+
+    dbPromise = Promise.race([openAttempt, timeout]);
   }
   return dbPromise;
 }
 
+// ============================ COLLECTIONS ============================
+
 export async function getAllCollections(): Promise<VocabCollection[]> {
+  const lsCols = readLs<VocabCollection[]>(LS_COLLECTIONS_KEY, []);
   const db = await getDb();
-  const customCols = await db.getAllFromIndex("collections", "by-createdAt");
+  let customCols: VocabCollection[] = lsCols;
+  if (db) {
+    try {
+      const idbCols = await db.getAllFromIndex("collections", "by-createdAt");
+      const map = new Map<string, VocabCollection>();
+      for (const c of lsCols) map.set(c.id, c);
+      for (const c of idbCols) map.set(c.id, c);
+      customCols = Array.from(map.values()).sort((a, b) => a.createdAt - b.createdAt);
+      writeLs(LS_COLLECTIONS_KEY, customCols);
+    } catch {}
+  }
   const filtered = customCols.filter((c) => c.id !== DEFAULT_COLLECTION_ID);
   return [DEFAULT_COLLECTION, ...filtered];
 }
@@ -92,7 +153,6 @@ export async function createCollection(
   name: string,
   tone: CollectionTone = "terracotta"
 ): Promise<VocabCollection> {
-  const db = await getDb();
   const trimmed = name.trim();
   if (!trimmed) {
     throw new Error("Collection name cannot be empty");
@@ -103,84 +163,150 @@ export async function createCollection(
     tone,
     createdAt: Date.now(),
   };
-  await db.put("collections", col);
+
+  const lsCols = readLs<VocabCollection[]>(LS_COLLECTIONS_KEY, []);
+  writeLs(LS_COLLECTIONS_KEY, [...lsCols.filter((c) => c.id !== col.id), col]);
+
+  const db = await getDb();
+  if (db) {
+    try {
+      await db.put("collections", col);
+    } catch {}
+  }
   return col;
 }
 
 export async function deleteCollection(collectionId: string): Promise<void> {
   if (collectionId === DEFAULT_COLLECTION_ID) return;
+
+  const lsCols = readLs<VocabCollection[]>(LS_COLLECTIONS_KEY, []);
+  writeLs(
+    LS_COLLECTIONS_KEY,
+    lsCols.filter((c) => c.id !== collectionId)
+  );
+  const lsWords = readLs<SavedWord[]>(LS_WORDS_KEY, []);
+  writeLs(
+    LS_WORDS_KEY,
+    lsWords.map((w) =>
+      (w.collectionId ?? DEFAULT_COLLECTION_ID) === collectionId
+        ? { ...w, collectionId: DEFAULT_COLLECTION_ID }
+        : w
+    )
+  );
+
   const db = await getDb();
-  // Move any words in this collection back to default so nothing is lost
-  const allWords = await db.getAll("savedWords");
-  const tx = db.transaction(["savedWords", "collections"], "readwrite");
-  for (const w of allWords) {
-    if ((w.collectionId ?? DEFAULT_COLLECTION_ID) === collectionId) {
-      await tx.objectStore("savedWords").put({
-        ...w,
-        collectionId: DEFAULT_COLLECTION_ID,
-      });
-    }
+  if (db) {
+    try {
+      const allWords = await db.getAll("savedWords");
+      const tx = db.transaction(["savedWords", "collections"], "readwrite");
+      for (const w of allWords) {
+        if ((w.collectionId ?? DEFAULT_COLLECTION_ID) === collectionId) {
+          await tx.objectStore("savedWords").put({
+            ...w,
+            collectionId: DEFAULT_COLLECTION_ID,
+          });
+        }
+      }
+      await tx.objectStore("collections").delete(collectionId);
+      await tx.done;
+    } catch {}
   }
-  await tx.objectStore("collections").delete(collectionId);
-  await tx.done;
 }
 
+// ============================ SAVED WORDS ============================
+
 export async function getAllSavedWords(): Promise<SavedWord[]> {
+  const lsWords = readLs<SavedWord[]>(LS_WORDS_KEY, []);
   const db = await getDb();
-  const words = await db.getAllFromIndex("savedWords", "by-savedAt");
-  return words
+  let combined = lsWords;
+  if (db) {
+    try {
+      const idbWords = await db.getAllFromIndex("savedWords", "by-savedAt");
+      const map = new Map<string, SavedWord>();
+      for (const w of idbWords) map.set(w.id.toLowerCase(), w);
+      for (const w of lsWords) map.set(w.id.toLowerCase(), w);
+      combined = Array.from(map.values()).sort((a, b) => a.savedAt - b.savedAt);
+      writeLs(LS_WORDS_KEY, combined);
+    } catch {}
+  }
+  return combined
     .map((w) => ({
       ...w,
       collectionId: w.collectionId || DEFAULT_COLLECTION_ID,
     }))
-    .reverse();
+    .sort((a, b) => b.savedAt - a.savedAt);
 }
 
 export async function saveWord(word: SavedWord): Promise<void> {
-  const db = await getDb();
-  await db.put("savedWords", {
+  const normalized: SavedWord = {
     ...word,
+    id: word.id.toLowerCase(),
     collectionId: word.collectionId || DEFAULT_COLLECTION_ID,
-  });
+  };
+  const lsWords = readLs<SavedWord[]>(LS_WORDS_KEY, []);
+  writeLs(LS_WORDS_KEY, [
+    ...lsWords.filter((w) => w.id.toLowerCase() !== normalized.id),
+    normalized,
+  ]);
+
+  const db = await getDb();
+  if (db) {
+    try {
+      await db.put("savedWords", normalized);
+    } catch {}
+  }
 }
 
 export async function moveWordToCollection(
   wordId: string,
   collectionId: string
 ): Promise<SavedWord | null> {
-  const db = await getDb();
-  const existing = await db.get("savedWords", wordId.toLowerCase());
+  const key = wordId.toLowerCase();
+  const nextCol = collectionId || DEFAULT_COLLECTION_ID;
+  const all = await getAllSavedWords();
+  const existing = all.find((w) => w.id.toLowerCase() === key);
   if (!existing) return null;
-  const updated: SavedWord = {
-    ...existing,
-    collectionId: collectionId || DEFAULT_COLLECTION_ID,
-  };
-  await db.put("savedWords", updated);
+  const updated: SavedWord = { ...existing, collectionId: nextCol };
+  await saveWord(updated);
   return updated;
 }
 
 export async function deleteSavedWord(id: string): Promise<void> {
+  const key = id.toLowerCase();
+  const lsWords = readLs<SavedWord[]>(LS_WORDS_KEY, []);
+  writeLs(
+    LS_WORDS_KEY,
+    lsWords.filter((w) => w.id.toLowerCase() !== key)
+  );
+
   const db = await getDb();
-  await db.delete("savedWords", id.toLowerCase());
+  if (db) {
+    try {
+      await db.delete("savedWords", key);
+    } catch {}
+  }
 }
 
 export async function toggleWordMastered(id: string): Promise<SavedWord | null> {
-  const db = await getDb();
-  const existing = await db.get("savedWords", id.toLowerCase());
+  const key = id.toLowerCase();
+  const all = await getAllSavedWords();
+  const existing = all.find((w) => w.id.toLowerCase() === key);
   if (!existing) return null;
   const updated: SavedWord = { ...existing, mastered: !existing.mastered };
-  await db.put("savedWords", updated);
+  await saveWord(updated);
   return updated;
 }
+
+// ============================ PROGRESS ============================
 
 export async function recordPracticeAttempt(
   lessonId: string,
   segmentId: string,
   score: number
 ): Promise<PracticeProgress> {
-  const db = await getDb();
   const key = `${lessonId}:${segmentId}`;
-  const existing = await db.get("progress", key);
+  const all = await getAllProgress();
+  const existing = all.find((p) => p.id === key);
   const next: PracticeProgress = {
     id: key,
     lessonId,
@@ -189,39 +315,90 @@ export async function recordPracticeAttempt(
     attempts: (existing?.attempts ?? 0) + 1,
     lastPracticedAt: Date.now(),
   };
-  await db.put("progress", next);
+
+  writeLs(LS_PROGRESS_KEY, [...all.filter((p) => p.id !== key), next]);
+
+  const db = await getDb();
+  if (db) {
+    try {
+      await db.put("progress", next);
+    } catch {}
+  }
   return next;
 }
 
 export async function getLessonProgress(lessonId: string): Promise<PracticeProgress[]> {
-  const db = await getDb();
-  return db.getAllFromIndex("progress", "by-lessonId", lessonId);
+  const all = await getAllProgress();
+  return all.filter((p) => p.lessonId === lessonId);
 }
 
 export async function getAllProgress(): Promise<PracticeProgress[]> {
+  const lsProg = readLs<PracticeProgress[]>(LS_PROGRESS_KEY, []);
   const db = await getDb();
-  return db.getAll("progress");
+  if (db) {
+    try {
+      const idbProg = await db.getAll("progress");
+      const map = new Map<string, PracticeProgress>();
+      for (const p of idbProg) map.set(p.id, p);
+      for (const p of lsProg) map.set(p.id, p);
+      const merged = Array.from(map.values());
+      writeLs(LS_PROGRESS_KEY, merged);
+      return merged;
+    } catch {}
+  }
+  return lsProg;
 }
 
+// ============================ CUSTOM LESSONS ============================
+
 export async function getCustomLessons(): Promise<Lesson[]> {
+  const lsLessons = readLs<Lesson[]>(LS_CUSTOM_KEY, []);
   const db = await getDb();
-  return db.getAll("customLessons");
+  if (db) {
+    try {
+      const idbLessons = await db.getAll("customLessons");
+      const map = new Map<string, Lesson>();
+      for (const l of idbLessons) map.set(l.id, l);
+      for (const l of lsLessons) map.set(l.id, l);
+      const merged = Array.from(map.values());
+      writeLs(LS_CUSTOM_KEY, merged);
+      return merged;
+    } catch {}
+  }
+  return lsLessons;
 }
 
 export async function getCustomLessonById(id: string): Promise<Lesson | undefined> {
-  const db = await getDb();
-  return db.get("customLessons", id);
+  const all = await getCustomLessons();
+  return all.find((l) => l.id === id);
 }
 
 export async function saveCustomLesson(lesson: Lesson): Promise<void> {
+  const all = readLs<Lesson[]>(LS_CUSTOM_KEY, []);
+  writeLs(LS_CUSTOM_KEY, [...all.filter((l) => l.id !== lesson.id), lesson]);
   const db = await getDb();
-  await db.put("customLessons", lesson);
+  if (db) {
+    try {
+      await db.put("customLessons", lesson);
+    } catch {}
+  }
 }
 
 export async function deleteCustomLesson(id: string): Promise<void> {
+  const all = readLs<Lesson[]>(LS_CUSTOM_KEY, []);
+  writeLs(
+    LS_CUSTOM_KEY,
+    all.filter((l) => l.id !== id)
+  );
   const db = await getDb();
-  await db.delete("customLessons", id);
+  if (db) {
+    try {
+      await db.delete("customLessons", id);
+    } catch {}
+  }
 }
+
+// ============================ PET STATE ============================
 
 export async function getStoredPetState(): Promise<PetGameState | undefined> {
   if (typeof window === "undefined") return undefined;
