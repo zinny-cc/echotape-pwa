@@ -1,0 +1,660 @@
+[
+  {
+    "id": "seg-1",
+    "start": 0.22,
+    "end": 3.27,
+    "en": "Two big balls! Two big balls, those are big balls.",
+    "zh": "兩顆大丸子！兩顆大丸子，這丸子真大顆。"
+  },
+  {
+    "id": "seg-2",
+    "start": 3.27,
+    "end": 8.52,
+    "en": "In our new show, Nobody Wants This, my character, Noah, who happens to be a rabbi, falls head over heels in love.",
+    "zh": "在我們的全新影集《誰都不想要》中，我飾演的角色諾亞剛好是一位拉比，他墜入愛河，愛得死去活來。"
+  },
+  {
+    "id": "seg-3",
+    "start": 8.52,
+    "end": 10.86,
+    "en": "You're the rabbi? - It's hot, right?",
+    "zh": "你是拉比嗎？- 很熱，對吧？"
+  },
+  {
+    "id": "seg-4",
+    "start": 10.86,
+    "end": 14.13,
+    "en": "And I play a character named Joanne, the object of his affection.",
+    "zh": "我飾演的角色名叫喬安，是他的心上人。"
+  },
+  {
+    "id": "seg-5",
+    "start": 14.13,
+    "end": 19.27,
+    "en": "And she is kind of sassy and fun, and maybe a little wild for the rabbi.",
+    "zh": "她有點俏皮、有趣，對拉比來說可能有點放蕩不羈。"
+  },
+  {
+    "id": "seg-6",
+    "start": 19.27,
+    "end": 20.94,
+    "en": "It's not us. It's not. - No.",
+    "zh": "不是我們。不是。- 不是。"
+  },
+  {
+    "id": "seg-7",
+    "start": 20.94,
+    "end": 25.23,
+    "en": "But today, Adam and I are gonna be talking about our new show, about ourselves, thoughts on romance.",
+    "zh": "但今天，亞當和我將要聊聊我們的全新節目，聊聊我們自己，以及我們對戀愛的看法。"
+  },
+  {
+    "id": "seg-8",
+    "start": 25.23,
+    "end": 30.36,
+    "en": "And life, all while testing some of the best matzo ball soups across delis in LA.",
+    "zh": "同時在洛杉磯的熟食店品嘗一些最棒的馬佐球湯。"
+  },
+  {
+    "id": "seg-9",
+    "start": 30.36,
+    "end": 32.4,
+    "en": "Ooh, it's good. Do you like matzo ball soup?",
+    "zh": "喔，很好吃。你喜歡猶太麵疙瘩湯嗎？"
+  },
+  {
+    "id": "seg-10",
+    "start": 32.4,
+    "end": 33.54,
+    "en": "I do. - Me too.",
+    "zh": "我喜歡。- 我也是。"
+  },
+  {
+    "id": "seg-11",
+    "start": 33.54,
+    "end": 34.59,
+    "en": "This is just a - It's one of my faves.",
+    "zh": "這只是……這是我的最愛之一。"
+  },
+  {
+    "id": "seg-12",
+    "start": 34.59,
+    "end": 36.33,
+    "en": "Kind of a broth and the balls.",
+    "zh": "有點像湯和丸子。"
+  },
+  {
+    "id": "seg-13",
+    "start": 36.33,
+    "end": 37.53,
+    "en": "I don't see any noodles, I don't see any...",
+    "zh": "我沒看到麵條，我沒看到……"
+  },
+  {
+    "id": "seg-14",
+    "start": 37.53,
+    "end": 39.36,
+    "en": "And that's fine. It's not complex.",
+    "zh": "這沒關係。這並不複雜。"
+  },
+  {
+    "id": "seg-15",
+    "start": 39.36,
+    "end": 42.81,
+    "en": "What's your go-to LA date spot?",
+    "zh": "你在洛杉磯最喜歡的約會地點是哪裡？"
+  },
+  {
+    "id": "seg-16",
+    "start": 42.81,
+    "end": 44.07,
+    "en": "Anywhere my kids are not.",
+    "zh": "任何沒有我孩子的地方。"
+  },
+  {
+    "id": "seg-17",
+    "start": 44.07,
+    "end": 45.18,
+    "en": "Get away from your kids?",
+    "zh": "想暫時遠離孩子？"
+  },
+  {
+    "id": "seg-18",
+    "start": 45.18,
+    "end": 48.63,
+    "en": "Got to sometimes. What about you, what's your date spot?",
+    "zh": "有時候不得不這樣。那你呢？你的約會地點是哪裡？"
+  },
+  {
+    "id": "seg-19",
+    "start": 48.63,
+    "end": 51.21,
+    "en": "There's a dream where it goes like dinner and a movie.",
+    "zh": "有個夢是這樣的：先去吃晚餐，再去電影院看電影。"
+  },
+  {
+    "id": "seg-20",
+    "start": 51.21,
+    "end": 55.77,
+    "en": "Sure. But we are not gonna be awake to do that movie after dinner, so you have to pick one.",
+    "zh": "當然可以。但我們吃完晚餐後就不會再有精神看電影了，所以你得選一部。"
+  },
+  {
+    "id": "seg-21",
+    "start": 55.77,
+    "end": 57.9,
+    "en": "We're so pathetic.",
+    "zh": "我們真可悲。"
+  },
+  {
+    "id": "seg-22",
+    "start": 57.9,
+    "end": 60.96,
+    "en": "The only time we'll push it is if there's a concert.",
+    "zh": "我們只有在有演唱會時才會延後。"
+  },
+  {
+    "id": "seg-23",
+    "start": 60.96,
+    "end": 64.02,
+    "en": "And then we'll meet some people, we'll go to early dinner, and then go see a show.",
+    "zh": "然後我們會見一些人，去吃早晚餐，再去觀賞一場表演。"
+  },
+  {
+    "id": "seg-24",
+    "start": 64.02,
+    "end": 68.52,
+    "en": "What is your number one turnoff on like a first date?",
+    "zh": "在第一次約會時，最讓您反感的行為是什麼？"
+  },
+  {
+    "id": "seg-25",
+    "start": 68.52,
+    "end": 70.2,
+    "en": "Oh geez, I don't know.",
+    "zh": "「噢，我不知道。"
+  },
+  {
+    "id": "seg-26",
+    "start": 70.2,
+    "end": 71.22,
+    "en": "Been a long time.",
+    "zh": "好久不見。"
+  },
+  {
+    "id": "seg-27",
+    "start": 71.22,
+    "end": 72.21,
+    "en": "Can I tell you mine? - Please.",
+    "zh": "我可以告訴你我的嗎？- 當然可以。"
+  },
+  {
+    "id": "seg-28",
+    "start": 72.21,
+    "end": 73.47,
+    "en": "Being rude to the server.",
+    "zh": "對服務人員無禮。"
+  },
+  {
+    "id": "seg-29",
+    "start": 73.47,
+    "end": 76.02,
+    "en": "Oh my gosh. Says so much about who you are.",
+    "zh": "天啊，這充分展現了你的個性。"
+  },
+  {
+    "id": "seg-30",
+    "start": 76.02,
+    "end": 77.4,
+    "en": "Right? - A million percent.",
+    "zh": "對吧？ - 百分之百。"
+  },
+  {
+    "id": "seg-31",
+    "start": 77.4,
+    "end": 80.79,
+    "en": "Yeah. - A million percent.",
+    "zh": "對。- 百萬分之百。"
+  },
+  {
+    "id": "seg-32",
+    "start": 80.79,
+    "end": 84.03,
+    "en": "Let's just go Canter's, since it's our first- We're going Canter's, final answer.",
+    "zh": "我們就去 Canter's 吧，因為這是我們的第一次……我們去 Canter's，這是最終決定。"
+  },
+  {
+    "id": "seg-33",
+    "start": 84.03,
+    "end": 86.72,
+    "en": "- Langer's! All right, all right. - Okay.",
+    "zh": "- 蘭格酒吧！好啦，好啦。- 好的。"
+  },
+  {
+    "id": "seg-34",
+    "start": 86.72,
+    "end": 90.43,
+    "en": "Whoa! One big ball.",
+    "zh": "哇！好大一顆球。"
+  },
+  {
+    "id": "seg-35",
+    "start": 90.43,
+    "end": 93.66,
+    "en": "Wow. Okay. - Here we go.",
+    "zh": "哇，好。- 好了。"
+  },
+  {
+    "id": "seg-36",
+    "start": 93.66,
+    "end": 97.53,
+    "en": "This one's a little more bready than the other one.",
+    "zh": "這款比另一款麵包味更濃一點。"
+  },
+  {
+    "id": "seg-37",
+    "start": 97.53,
+    "end": 98.36,
+    "en": "You're gonna do the whole thing?",
+    "zh": "你要把整件事都做完嗎？"
+  },
+  {
+    "id": "seg-38",
+    "start": 98.36,
+    "end": 100.2,
+    "en": "To see the size of this ball.",
+    "zh": "看看這個球有多大。"
+  },
+  {
+    "id": "seg-39",
+    "start": 100.2,
+    "end": 101.52,
+    "en": "No, I'm not gonna do the whole thing.",
+    "zh": "不，我不會做整件事。"
+  },
+  {
+    "id": "seg-40",
+    "start": 101.52,
+    "end": 103.22,
+    "en": "Do dare me? Yes.",
+    "zh": "你敢不敢？敢。"
+  },
+  {
+    "id": "seg-41",
+    "start": 103.22,
+    "end": 106.35,
+    "en": "Do you have any red flags when it comes to people or relationships?",
+    "zh": "在人際關係方面，您是否有任何警示訊號？"
+  },
+  {
+    "id": "seg-42",
+    "start": 106.35,
+    "end": 110.4,
+    "en": "Yeah, I'll go back to rudeness to, it's such a easy litmus test.",
+    "zh": "對，我會再談到無禮這個話題，這是一個非常簡單的檢驗標準。"
+  },
+  {
+    "id": "seg-43",
+    "start": 110.4,
+    "end": 112.44,
+    "en": "I'm not a fan of moody people.",
+    "zh": "我不喜歡情緒化的人。"
+  },
+  {
+    "id": "seg-44",
+    "start": 112.44,
+    "end": 114.66,
+    "en": "Oh. I don't f*ck with that. - I'm shocked we get along.",
+    "zh": "哦，我才不鳥那套。- 我很驚訝我們能相處得來。"
+  },
+  {
+    "id": "seg-45",
+    "start": 114.66,
+    "end": 116.01,
+    "en": "But I don't find you moody.",
+    "zh": "但我並不覺得你情緒化。"
+  },
+  {
+    "id": "seg-46",
+    "start": 116.01,
+    "end": 123.18,
+    "en": "Really? Okay. In your opinion, what is the best couple's Halloween costume that hasn't been overdone,.",
+    "zh": "真的嗎？好吧。在你看來，最棒的情侶萬聖節裝扮是什麼？不要太誇張的那種。"
+  },
+  {
+    "id": "seg-47",
+    "start": 123.18,
+    "end": 124.39,
+    "en": "Or that has been overdone?",
+    "zh": "還是說已經過度了？"
+  },
+  {
+    "id": "seg-48",
+    "start": 124.39,
+    "end": 126.66,
+    "en": "Wayne and Garth. Wayne and Garth. - Bring it back.",
+    "zh": "韋恩和加斯。韋恩和加斯。- 帶回來。"
+  },
+  {
+    "id": "seg-49",
+    "start": 126.66,
+    "end": 131.61,
+    "en": "It's just enough under the radar where people will be like, \"Oh, that's cool.\"",
+    "zh": "它剛好低調到讓人覺得：「喔，這很酷。」"
+  },
+  {
+    "id": "seg-50",
+    "start": 133.23,
+    "end": 137.28,
+    "en": "I guess I wanna say Canter's again, but I also maybe Nate'n Al's, I'm not sure.",
+    "zh": "我好像又想說 Canter's，但也可能是 Nate'n Al's，我不太確定。"
+  },
+  {
+    "id": "seg-51",
+    "start": 137.28,
+    "end": 140.37,
+    "en": "I don't wanna just keep striking out on Canter's, and you know.",
+    "zh": "我不想一直對 Canter's 失望，你知道的。"
+  },
+  {
+    "id": "seg-52",
+    "start": 140.37,
+    "end": 141.2,
+    "en": "But we got, but look.",
+    "zh": "不過我們有，你看。"
+  },
+  {
+    "id": "seg-53",
+    "start": 141.2,
+    "end": 142.41,
+    "en": "Canter's. - Process of elimination.",
+    "zh": "坎特餐廳。- 排除法。"
+  },
+  {
+    "id": "seg-54",
+    "start": 142.41,
+    "end": 144.48,
+    "en": "- Yes! See? - Yes.",
+    "zh": "- 對吧！看吧？- 對。"
+  },
+  {
+    "id": "seg-55",
+    "start": 144.48,
+    "end": 145.65,
+    "en": "Anyways, little known fact.",
+    "zh": "無論如何，這是一個鮮為人知的事實。"
+  },
+  {
+    "id": "seg-56",
+    "start": 145.65,
+    "end": 148.56,
+    "en": "I met Leighton at Canter's.",
+    "zh": "我在坎特餐廳遇到萊頓。"
+  },
+  {
+    "id": "seg-57",
+    "start": 148.56,
+    "end": 151.08,
+    "en": "You did? And when you saw her, were you like, \"Okay\"?",
+    "zh": "是嗎？當你看到她時，你覺得「還行」嗎？"
+  },
+  {
+    "id": "seg-58",
+    "start": 151.08,
+    "end": 153.94,
+    "en": "Yeah. Yeah, of course.",
+    "zh": "對，對，當然。"
+  },
+  {
+    "id": "seg-59",
+    "start": 153.94,
+    "end": 156.75,
+    "en": "Two big balls! Two big balls, those are big balls.",
+    "zh": "兩顆大丸子！兩顆大丸子，這丸子真大顆。"
+  },
+  {
+    "id": "seg-60",
+    "start": 156.75,
+    "end": 159.72,
+    "en": "You have been in your fair share of romcoms.",
+    "zh": "您演過不少浪漫喜劇。"
+  },
+  {
+    "id": "seg-61",
+    "start": 159.72,
+    "end": 161.64,
+    "en": "I've exhausted the market, some would say.",
+    "zh": "有人會說，我已經把市場都找遍了。"
+  },
+  {
+    "id": "seg-62",
+    "start": 161.64,
+    "end": 164.85,
+    "en": "Which of your past characters do you think is the most like Joanne in Nobody Wants This?",
+    "zh": "您認為自己過去演過的角色中，哪一個最像《沒有人想要這樣》裡的 Joanne？"
+  },
+  {
+    "id": "seg-63",
+    "start": 164.85,
+    "end": 169.62,
+    "en": "I would say a combination of Sarah Marshall and then a movie I did a couple years ago.",
+    "zh": "我會說是莎拉·馬歇爾 (Sarah Marshall) 和我幾年前演的一部電影的結合。"
+  },
+  {
+    "id": "seg-64",
+    "start": 169.62,
+    "end": 171.09,
+    "en": "Called The People We Hate at the Wedding.",
+    "zh": "片名《婚禮上的討厭鬼》。"
+  },
+  {
+    "id": "seg-65",
+    "start": 171.09,
+    "end": 171.92,
+    "en": "A girl named Alice.",
+    "zh": "一個名叫愛麗絲的女孩。"
+  },
+  {
+    "id": "seg-66",
+    "start": 171.92,
+    "end": 174.45,
+    "en": "Both were kind of like, I guess messier.",
+    "zh": "我覺得兩者都比較雜亂。"
+  },
+  {
+    "id": "seg-67",
+    "start": 174.45,
+    "end": 178.53,
+    "en": "Which I do favor those characters that are a little bit wilder and messier.",
+    "zh": "我比較喜歡那些有點狂野、有點雜亂的角色。"
+  },
+  {
+    "id": "seg-68",
+    "start": 178.53,
+    "end": 180.6,
+    "en": "Well 'cause there's more to play with, I guess.",
+    "zh": "我想是因為有更多東西可以玩吧。"
+  },
+  {
+    "id": "seg-69",
+    "start": 180.6,
+    "end": 184.38,
+    "en": "Oh, which of these characters would be your go-to for dating advice and why?",
+    "zh": "噢，你會向哪一個角色尋求約會建議，為什麼？"
+  },
+  {
+    "id": "seg-70",
+    "start": 184.38,
+    "end": 189.63,
+    "en": "You have Veronica Mars, Sarah Marshall, Eleanor Shellstrop.",
+    "zh": "有《俏妞妙探》的薇若妮卡·瑪絲、《爛醉週末》的莎拉·馬歇爾、《善地》的艾莉諾·謝爾斯特羅普。"
+  },
+  {
+    "id": "seg-71",
+    "start": 189.63,
+    "end": 192.21,
+    "en": "In my 20s it would've been Eleanor Shellstrop.",
+    "zh": "在我 20 多歲的時候，答案會是艾莉諾·謝爾斯特羅普。"
+  },
+  {
+    "id": "seg-72",
+    "start": 192.21,
+    "end": 198.63,
+    "en": "'Cause she was kind of a trash bag from Arizona and she did a lot of like red flag social media work.",
+    "zh": "因為她有點像來自亞利桑那州的垃圾，而且她在社群媒體上做了很多像危險訊號那樣的事情。"
+  },
+  {
+    "id": "seg-73",
+    "start": 198.63,
+    "end": 201.09,
+    "en": "But currently it would definitely be Veronica Mars.",
+    "zh": "但目前絕對是《俏妞妙探》。"
+  },
+  {
+    "id": "seg-74",
+    "start": 201.09,
+    "end": 205.59,
+    "en": "Now as an adult, I'm gonna go ahead and need a background check and some light surveillance.",
+    "zh": "現在我已經成年了，我打算進行背景調查，並進行一些輕度的監控。"
+  },
+  {
+    "id": "seg-75",
+    "start": 205.59,
+    "end": 208.08,
+    "en": "Your character, Joanne, takes pride in her work.",
+    "zh": "您扮演的角色 Joanne 對自己的工作感到自豪。"
+  },
+  {
+    "id": "seg-76",
+    "start": 208.08,
+    "end": 213.33,
+    "en": "And she empowers women to be open and honest about their intimate experiences and issues.",
+    "zh": "她也鼓勵女性坦誠分享自己的親密體驗與問題。"
+  },
+  {
+    "id": "seg-77",
+    "start": 213.33,
+    "end": 215.28,
+    "en": "How do you feel you've practiced that in your own life?",
+    "zh": "您覺得自己在生活中是如何實踐這一點的？"
+  },
+  {
+    "id": "seg-78",
+    "start": 215.28,
+    "end": 218.49,
+    "en": "Mm, definitely not as well as Joanne.",
+    "zh": "嗯，絕對沒有喬安做得好。"
+  },
+  {
+    "id": "seg-79",
+    "start": 218.49,
+    "end": 224.85,
+    "en": "But what I like so much about this character is she really feels there's no reason for shame, at all, you know?",
+    "zh": "但我非常喜歡這個角色的地方是，她真的覺得完全沒有感到羞恥的理由，你知道嗎？"
+  },
+  {
+    "id": "seg-80",
+    "start": 224.85,
+    "end": 226.5,
+    "en": "She might be too open and honest.",
+    "zh": "她可能太坦率、太誠實了。"
+  },
+  {
+    "id": "seg-81",
+    "start": 226.5,
+    "end": 228.33,
+    "en": "How do I practice that in real life?",
+    "zh": "我要如何在現實生活中練習？"
+  },
+  {
+    "id": "seg-82",
+    "start": 228.33,
+    "end": 234.21,
+    "en": "Talking about like my journey with mental health and like being open and honest about when I get anxious or depressed.",
+    "zh": "談談我與心理健康的歷程，以及當我感到焦慮或沮喪時，如何坦誠以對。"
+  },
+  {
+    "id": "seg-83",
+    "start": 234.21,
+    "end": 237.66,
+    "en": "It was very scary to say that out loud for the first time, like publicly.",
+    "zh": "第一次大聲說出來，像是在公開場合說出來，感覺很可怕。"
+  },
+  {
+    "id": "seg-84",
+    "start": 237.66,
+    "end": 244.59,
+    "en": "I mean, of course my family knew, but like to say it to a television camera felt against what you're supposed to do.",
+    "zh": "我的意思是，當然我的家人知道，但像是在電視鏡頭前說出來，感覺有違常理。"
+  },
+  {
+    "id": "seg-85",
+    "start": 244.59,
+    "end": 247.2,
+    "en": "But I got such a great and loving response.",
+    "zh": "但我得到了如此美好且充滿愛的回應。"
+  },
+  {
+    "id": "seg-86",
+    "start": 248.8,
+    "end": 252.93,
+    "en": "I'm gonna say Nate'n Al's, even though I'm sure there's five or 10 more delis.",
+    "zh": "我會說是 Nate'n Al's，雖然我敢說還有五、六家熟食店。"
+  },
+  {
+    "id": "seg-87",
+    "start": 252.93,
+    "end": 254.34,
+    "en": "I'm gonna go with you. - I don't think it's Fromin's.",
+    "zh": "我要跟你一起去。- 我不認為這是弗羅明的。"
+  },
+  {
+    "id": "seg-88",
+    "start": 254.34,
+    "end": 255.36,
+    "en": "Should we say Nate'n Al's?",
+    "zh": "我們該說 Nate'n Al's 嗎？"
+  },
+  {
+    "id": "seg-89",
+    "start": 255.36,
+    "end": 259.17,
+    "en": "- Oh! Good job. - You got that.",
+    "zh": "- 哦！做得好。- 你做到了。"
+  },
+  {
+    "id": "seg-90",
+    "start": 259.17,
+    "end": 261,
+    "en": "Number one for me was my favorite, yeah.",
+    "zh": "對我來說，第一張是我最喜歡的，沒錯。"
+  },
+  {
+    "id": "seg-91",
+    "start": 261,
+    "end": 262.8,
+    "en": "I'm gonna go with Canter's.",
+    "zh": "我選 Canter's。"
+  },
+  {
+    "id": "seg-92",
+    "start": 262.8,
+    "end": 264.21,
+    "en": "It has sentimental value.",
+    "zh": "它有情感價值。"
+  },
+  {
+    "id": "seg-93",
+    "start": 264.21,
+    "end": 269.22,
+    "en": "You can watch us make a spicy connection in Nobody Wants This, only on Netflix.",
+    "zh": "你可以在《誰都不想要》中觀看我們如何建立火辣的連結，此劇僅在 Netflix 上獨家播出。"
+  },
+  {
+    "id": "seg-94",
+    "start": 269.22,
+    "end": 270.39,
+    "en": "But not too spicy.",
+    "zh": "但不要太辣。"
+  }
+]

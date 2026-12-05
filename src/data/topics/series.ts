@@ -2,6 +2,215 @@ import type { Lesson } from "@/lib/types";
 
 export const SERIES_LESSONS: Lesson[] = [
   {
+    "id": "friends-joey-rachel-spoil-books",
+    "title": "Friends — Joey & Rachel Spoil Their Books",
+    "subtitleZh": "六人行互爆雷名場面：《鬼店》對決《小婦人》，爆笑生活口語與情緒語調",
+    "channel": "TBS · Friends Season 3",
+    "youtubeId": "613Oc0Q87Lk",
+    "level": "B1",
+    "durationSec": 135,
+    "accent": "US",
+    "tapeNumber": "SERIES · FR-06",
+    "tags": [
+      "Friends",
+      "互爆雷",
+      "美式幽默"
+    ],
+    "category": "Series",
+    "segments": [],
+    "segmentCount": 31
+  },
+  {
+    "id": "friends-joey-bad-birthday-gift",
+    "title": "Friends — Joey's Bad Birthday Gift",
+    "subtitleZh": "六人行挑禮物災難：朋友間互相吐槽與超生活化美式表達",
+    "channel": "TBS · Friends Season 4",
+    "youtubeId": "221F55VPp2M",
+    "level": "B1",
+    "durationSec": 143,
+    "accent": "US",
+    "tapeNumber": "SERIES · FR-05",
+    "tags": [
+      "Friends",
+      "送禮日常",
+      "朋友吐槽"
+    ],
+    "category": "Series",
+    "segments": [],
+    "segmentCount": 34
+  },
+  {
+    "id": "friends-chandler-quits-job",
+    "title": "Friends — Chandler Quits His Job",
+    "subtitleZh": "六人行職場經典：錢德勒想辭職卻一直被加薪，學會職場婉拒與幽默反應",
+    "channel": "TBS · Friends Season 1",
+    "youtubeId": "7dVyEbHRTlU",
+    "level": "B2",
+    "durationSec": 135,
+    "accent": "US",
+    "tapeNumber": "SERIES · FR-04",
+    "tags": [
+      "Friends",
+      "職場幽默",
+      "辭職談判"
+    ],
+    "category": "Series",
+    "segments": [],
+    "segmentCount": 38
+  },
+  {
+    "id": "friends-girls-take-apartment-back",
+    "title": "Friends — The Girls Take Their Apartment Back",
+    "subtitleZh": "六人行搶回公寓大作戰：快節奏美式鬥嘴與討價還價口語",
+    "channel": "TBS · Friends Season 4",
+    "youtubeId": "o-NuXSWtL2s",
+    "level": "B1",
+    "durationSec": 154,
+    "accent": "US",
+    "tapeNumber": "SERIES · FR-03",
+    "tags": [
+      "Friends",
+      "室友鬥嘴",
+      "日常口語"
+    ],
+    "category": "Series",
+    "segments": [],
+    "segmentCount": 35
+  },
+  {
+    "id": "friends-joey-finds-out",
+    "title": "Friends — Joey Finds Out About Monica & Chandler",
+    "subtitleZh": "六人行神級名場面：Joey 發現摩妮卡跟錢德勒秘密交往，反應爆笑又道地",
+    "channel": "TBS · Friends Season 5",
+    "youtubeId": "XZVHmRvfDHM",
+    "level": "B1",
+    "durationSec": 203,
+    "accent": "US",
+    "tapeNumber": "SERIES · FR-02",
+    "tags": [
+      "Friends",
+      "經典名場面",
+      "日常爆笑"
+    ],
+    "category": "Series",
+    "segments": [],
+    "segmentCount": 52
+  },
+  {
+    "id": "nobody-wants-this-deep-over-soup",
+    "title": "Nobody Wants This — Adam Brody & Kristen Bell Get Deep Over Soup",
+    "subtitleZh": "沒人要的我們男女主角對談：真實不照稿的幽默閒聊與道地反應",
+    "channel": "Netflix · Nobody Wants This",
+    "youtubeId": "JXV6LAGGGfI",
+    "level": "B2",
+    "durationSec": 285,
+    "accent": "US",
+    "tapeNumber": "SERIES · NWT-03",
+    "tags": [
+      "Nobody Wants This",
+      "演員對談",
+      "自然閒聊"
+    ],
+    "category": "Series",
+    "segments": [],
+    "segmentCount": 94
+  },
+  {
+    "id": "nobody-wants-this-trailer",
+    "title": "Nobody Wants This — When Joanne Meets Noah",
+    "subtitleZh": "沒人要的我們初遇片段：輕鬆自然的 2020 年代美式浪漫喜劇口語",
+    "channel": "Netflix · Nobody Wants This",
+    "youtubeId": "Xn2PsXD8m4A",
+    "level": "B1",
+    "durationSec": 182,
+    "accent": "US",
+    "tapeNumber": "SERIES · NWT-02",
+    "tags": [
+      "Nobody Wants This",
+      "浪漫喜劇",
+      "日常口語"
+    ],
+    "category": "Series",
+    "segments": [],
+    "segmentCount": 42
+  },
+  {
+    "id": "nobody-wants-this-noah-joanne",
+    "title": "Nobody Wants This — Noah & Joanne's Best Moments",
+    "subtitleZh": "沒人要的我們精選名場面：現代洛杉磯約會調情與機智日常互嗆",
+    "channel": "Netflix · Nobody Wants This",
+    "youtubeId": "2avsuS0VMQE",
+    "level": "B1",
+    "durationSec": 192,
+    "accent": "US",
+    "tapeNumber": "SERIES · NWT-01",
+    "tags": [
+      "Nobody Wants This",
+      "現代戀愛",
+      "機智對話"
+    ],
+    "category": "Series",
+    "segments": [],
+    "segmentCount": 40
+  },
+  {
+    "id": "shameless-fiona-monologue",
+    "title": "Shameless — Fiona's Most Powerful Monologue",
+    "subtitleZh": "無恥之徒經典獨白：爆發力十足的連珠炮美式口語與情感重音",
+    "channel": "SHOWTIME · Shameless",
+    "youtubeId": "5qt2wJ6MLtk",
+    "level": "C1",
+    "durationSec": 171,
+    "accent": "US",
+    "tapeNumber": "SERIES · SH-03",
+    "tags": [
+      "Shameless",
+      "經典獨白",
+      "高階情感"
+    ],
+    "category": "Series",
+    "segments": [],
+    "segmentCount": 28
+  },
+  {
+    "id": "shameless-i-got-rules-now",
+    "title": "Shameless — 'I Got Rules Now' (Fiona Takes Charge)",
+    "subtitleZh": "無恥之徒 Fiona 立下家規：俐落直接的口語交鋒與日常片語",
+    "channel": "SHOWTIME · Shameless",
+    "youtubeId": "xTWiCeAnOeY",
+    "level": "B2",
+    "durationSec": 82,
+    "accent": "US",
+    "tapeNumber": "SERIES · SH-02",
+    "tags": [
+      "Shameless",
+      "立家規",
+      "日常鬥嘴"
+    ],
+    "category": "Series",
+    "segments": [],
+    "segmentCount": 11
+  },
+  {
+    "id": "shameless-not-letting-you-live-here",
+    "title": "Shameless — 'I'm Not Letting You Live Here!' (Fiona & Lip)",
+    "subtitleZh": "無恥之徒姐弟正面衝突：超真實美式家庭口語與情緒張力",
+    "channel": "SHOWTIME · Shameless",
+    "youtubeId": "OSAph2AeZBY",
+    "level": "B2",
+    "durationSec": 109,
+    "accent": "US",
+    "tapeNumber": "SERIES · SH-01",
+    "tags": [
+      "Shameless",
+      "家庭衝突",
+      "美式口語"
+    ],
+    "category": "Series",
+    "segments": [],
+    "segmentCount": 24
+  },
+  {
     "id": "friends-free-coffee",
     "title": "Friends — Free Coffee at Central Perk",
     "subtitleZh": "六人行咖啡廳日常：Joey 假公濟私請喝咖啡、超道地美式口語鬥嘴",

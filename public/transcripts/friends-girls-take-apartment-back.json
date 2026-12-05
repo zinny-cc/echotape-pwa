@@ -1,0 +1,247 @@
+[
+  {
+    "id": "seg-1",
+    "start": 0.08,
+    "end": 2.46,
+    "en": "Those were like the best seats...ever.",
+    "zh": "那些簡直是史上最好的座位。"
+  },
+  {
+    "id": "seg-2",
+    "start": 2.46,
+    "end": 6.96,
+    "en": "Oh, yeah. Hey! Should we give these shirts to the girls you know, kind of like a peace offering?",
+    "zh": "對喔。嘿！我們是不是該把這些 T 恤送給那些女生，當作一種和解的表示？"
+  },
+  {
+    "id": "seg-3",
+    "start": 6.96,
+    "end": 8.47,
+    "en": "Oh, yeah. That's very nice.",
+    "zh": "哦，對，這很好。"
+  },
+  {
+    "id": "seg-4",
+    "start": 8.47,
+    "end": 10.59,
+    "en": "Plus, you know, they were free and they're too small.",
+    "zh": "而且，你知道的，這些是免費的，而且太小了。"
+  },
+  {
+    "id": "seg-5",
+    "start": 15.93,
+    "end": 17.39,
+    "en": "Oh. Oh, God!",
+    "zh": "噢，天啊！"
+  },
+  {
+    "id": "seg-6",
+    "start": 23.69,
+    "end": 25.48,
+    "en": "Hey, you want a beer?",
+    "zh": "嘿，想喝啤酒嗎？"
+  },
+  {
+    "id": "seg-7",
+    "start": 28.28,
+    "end": 30.41,
+    "en": "Whoa! - I know!",
+    "zh": "哇！ - 我知道！"
+  },
+  {
+    "id": "seg-8",
+    "start": 33.37,
+    "end": 35.49,
+    "en": "Open up! Open up! Open up!",
+    "zh": "開門！開門！開門！"
+  },
+  {
+    "id": "seg-9",
+    "start": 37.08,
+    "end": 38.95,
+    "en": "We'll discuss it in the morning.",
+    "zh": "我們明天早上再討論。"
+  },
+  {
+    "id": "seg-10",
+    "start": 46.8,
+    "end": 49.76,
+    "en": "What the hell is going on?",
+    "zh": "這裡是怎麼回事？"
+  },
+  {
+    "id": "seg-11",
+    "start": 49.76,
+    "end": 52.63,
+    "en": "We took our apartment back!",
+    "zh": "我們把公寓拿回來了！"
+  },
+  {
+    "id": "seg-12",
+    "start": 56.1,
+    "end": 58.31,
+    "en": "I had nothing to do with it.",
+    "zh": "這跟我無關。"
+  },
+  {
+    "id": "seg-13",
+    "start": 61.14,
+    "end": 62.98,
+    "en": "Okay. It was my idea.",
+    "zh": "好吧，這是我的主意。"
+  },
+  {
+    "id": "seg-14",
+    "start": 62.98,
+    "end": 65.4,
+    "en": "But I don't feel good about it.",
+    "zh": "但我對此感到不自在。"
+  },
+  {
+    "id": "seg-15",
+    "start": 68.9,
+    "end": 70.44,
+    "en": "We are switching back..",
+    "zh": "我們正在切換回去……"
+  },
+  {
+    "id": "seg-16",
+    "start": 70.44,
+    "end": 74.16,
+    "en": "...right now. No, we're not! We're not leaving!",
+    "zh": "...現在。不，我們不會！我們不走！"
+  },
+  {
+    "id": "seg-17",
+    "start": 74.16,
+    "end": 77.2,
+    "en": "Well, you're gonna have to leave sometime because you both have jobs, and as soon as you do.",
+    "zh": "好吧，你們總有一天得離開，因為你們都有工作，而且一旦你們離開，"
+  },
+  {
+    "id": "seg-18",
+    "start": 77.2,
+    "end": 78.54,
+    "en": "We're switching it back!",
+    "zh": "我們正要切換回去！"
+  },
+  {
+    "id": "seg-19",
+    "start": 78.54,
+    "end": 80.08,
+    "en": "There's nothing you can do to stop us.",
+    "zh": "你無法阻止我們。"
+  },
+  {
+    "id": "seg-20",
+    "start": 80.08,
+    "end": 83.33,
+    "en": "Right, Joe? I don't know. I..",
+    "zh": "對吧，喬？我不知道。我……"
+  },
+  {
+    "id": "seg-21",
+    "start": 86.67,
+    "end": 89.8,
+    "en": "What? - Look. I don't want to move again.",
+    "zh": "什麼？聽著，我不想再搬家了。"
+  },
+  {
+    "id": "seg-22",
+    "start": 92.8,
+    "end": 94.93,
+    "en": "I don't care! This is our apartment!",
+    "zh": "我不在乎！這是我們的公寓！"
+  },
+  {
+    "id": "seg-23",
+    "start": 94.93,
+    "end": 98.1,
+    "en": "And they stole.. You stole!",
+    "zh": "他們偷了……你偷了！"
+  },
+  {
+    "id": "seg-24",
+    "start": 98.1,
+    "end": 100.85,
+    "en": "Our apartment! We won that apartment fair and square.",
+    "zh": "我們的公寓！我們是光明正大地贏得那間公寓的。"
+  },
+  {
+    "id": "seg-25",
+    "start": 100.85,
+    "end": 103.02,
+    "en": "Twice! And I'm getting it back right now.",
+    "zh": "兩次！我現在就要拿回來。"
+  },
+  {
+    "id": "seg-26",
+    "start": 103.02,
+    "end": 105.15,
+    "en": "I'm getting it back right now!",
+    "zh": "我現在就要拿回來！"
+  },
+  {
+    "id": "seg-27",
+    "start": 106.86,
+    "end": 112.07,
+    "en": "Alright.. we figured you might respond this way..",
+    "zh": "好吧……我們猜你可能會這樣回答……"
+  },
+  {
+    "id": "seg-28",
+    "start": 112.07,
+    "end": 113.7,
+    "en": "So we have a backup offer.",
+    "zh": "所以我們還有備案。"
+  },
+  {
+    "id": "seg-29",
+    "start": 113.7,
+    "end": 115.24,
+    "en": "Oh, no, no, no. No more offers.",
+    "zh": "噢，不，不，不。別再提議了。"
+  },
+  {
+    "id": "seg-30",
+    "start": 115.24,
+    "end": 117.16,
+    "en": "You can't offer anything to us.",
+    "zh": "你什麼都不能給我們。"
+  },
+  {
+    "id": "seg-31",
+    "start": 117.16,
+    "end": 119.37,
+    "en": "Let us keep the apartment..",
+    "zh": "讓我們保留這間公寓吧……"
+  },
+  {
+    "id": "seg-32",
+    "start": 119.37,
+    "end": 122.33,
+    "en": "...and.. As a thank you..",
+    "zh": "……還有……為了表達謝意……"
+  },
+  {
+    "id": "seg-33",
+    "start": 124.71,
+    "end": 127,
+    "en": "...Rachel and I will kiss for one minute.",
+    "zh": "……瑞秋和我會親吻一分鐘。"
+  },
+  {
+    "id": "seg-34",
+    "start": 131.51,
+    "end": 134.38,
+    "en": "Totally worth it. That was one good minute.",
+    "zh": "絕對值得。那是一分鐘的美好時光。"
+  },
+  {
+    "id": "seg-35",
+    "start": 134.38,
+    "end": 136.22,
+    "en": "Goodnight. - Goodnight.",
+    "zh": "晚安。- 晚安。"
+  }
+]

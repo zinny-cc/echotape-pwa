@@ -1,0 +1,366 @@
+[
+  {
+    "id": "seg-1",
+    "start": 2.13,
+    "end": 3.63,
+    "en": "Damn Rolos.",
+    "zh": "該死的羅洛糖。"
+  },
+  {
+    "id": "seg-2",
+    "start": 5.67,
+    "end": 7.17,
+    "en": "Hey, you're back. - Hey.",
+    "zh": "嘿，你回來了。- 嘿。"
+  },
+  {
+    "id": "seg-3",
+    "start": 7.17,
+    "end": 8.59,
+    "en": "How was your conference?",
+    "zh": "您的會議進行得如何？"
+  },
+  {
+    "id": "seg-4",
+    "start": 8.59,
+    "end": 10.72,
+    "en": "It was terrible, I fought with..",
+    "zh": "那次很糟，我跟……吵架了。"
+  },
+  {
+    "id": "seg-5",
+    "start": 10.72,
+    "end": 13.1,
+    "en": "...my colleagues, you know, the entire time.",
+    "zh": "……我的同事，你知道的，一直都是。"
+  },
+  {
+    "id": "seg-6",
+    "start": 13.1,
+    "end": 15.89,
+    "en": "Are you kidding with this?",
+    "zh": "你在開玩笑嗎？"
+  },
+  {
+    "id": "seg-7",
+    "start": 15.89,
+    "end": 17.85,
+    "en": "Uh, so your weekend was a total bust?",
+    "zh": "呃，所以你的週末完全泡湯了？"
+  },
+  {
+    "id": "seg-8",
+    "start": 17.85,
+    "end": 21.56,
+    "en": "Uh, no, I got to see Donald Trump waiting for an elevator.",
+    "zh": "呃，不，我看到唐納·川普正在等電梯。"
+  },
+  {
+    "id": "seg-9",
+    "start": 23.27,
+    "end": 24.94,
+    "en": "Hi. - Hey, you're back too.",
+    "zh": "嗨。- 嘿，你也回來了。"
+  },
+  {
+    "id": "seg-10",
+    "start": 24.94,
+    "end": 28.24,
+    "en": "Yeah, um, Chandler, can I talk to you outside for just a second?",
+    "zh": "對了，錢德，我可以跟你到外面聊一下嗎？"
+  },
+  {
+    "id": "seg-11",
+    "start": 28.24,
+    "end": 29.45,
+    "en": "Hey, how was your chef thing?",
+    "zh": "嘿，你的主廚工作怎麼樣了？"
+  },
+  {
+    "id": "seg-12",
+    "start": 29.45,
+    "end": 31.53,
+    "en": "Uh, it was awful.",
+    "zh": "呃，那太糟了。"
+  },
+  {
+    "id": "seg-13",
+    "start": 31.53,
+    "end": 34.12,
+    "en": "Guess some people just don't appreciate really good food.",
+    "zh": "我想有些人就是不懂得欣賞真正美味的食物。"
+  },
+  {
+    "id": "seg-14",
+    "start": 34.12,
+    "end": 39.71,
+    "en": "Well, maybe it was the kind of food that tasted good at first but then...made everybody vomit and have diarrhea.",
+    "zh": "嗯，也許那種食物一開始味道很好，但後來……卻讓所有人都嘔吐和腹瀉。"
+  },
+  {
+    "id": "seg-15",
+    "start": 42.79,
+    "end": 49.97,
+    "en": "Chandler? Monica? Hey. Hey, Mr. Bing.",
+    "zh": "錢德？莫妮卡？嗨。嗨，賓先生。"
+  },
+  {
+    "id": "seg-16",
+    "start": 49.97,
+    "end": 52.3,
+    "en": "That, uh, hotel you stayed at called.",
+    "zh": "呃，你住的飯店打來了。"
+  },
+  {
+    "id": "seg-17",
+    "start": 53.89,
+    "end": 56.89,
+    "en": "Said someone left an eyelash curler in your room.",
+    "zh": "有人說在你的房間裡留了一隻睫毛夾。"
+  },
+  {
+    "id": "seg-18",
+    "start": 59.43,
+    "end": 61.35,
+    "en": "Yes, that was mine.",
+    "zh": "是的，那是我的。"
+  },
+  {
+    "id": "seg-19",
+    "start": 62.9,
+    "end": 66.19,
+    "en": "'Cause I figured you hooked up with some girl and she left it there.",
+    "zh": "因為我以為你跟哪個女生搞在一起，然後她把這東西留在那裡。"
+  },
+  {
+    "id": "seg-20",
+    "start": 66.19,
+    "end": 69.53,
+    "en": "Yes, that would have made more sense.",
+    "zh": "是的，那樣才比較合理。"
+  },
+  {
+    "id": "seg-21",
+    "start": 69.53,
+    "end": 73.53,
+    "en": "You know, I-I don't even feel like I know you anymore, man.",
+    "zh": "你知道嗎？我覺得我好像已經不認識你了。"
+  },
+  {
+    "id": "seg-22",
+    "start": 73.53,
+    "end": 78.87,
+    "en": "Alright, uh.. Look, I'm just gonna ask you this one time, alright? And whatever you say, I'll believe you.",
+    "zh": "好吧，呃……聽著，我只會問你這一次，好嗎？無論你說什麼，我都會相信你。"
+  },
+  {
+    "id": "seg-23",
+    "start": 81.04,
+    "end": 84.04,
+    "en": "Were you...or were you not..",
+    "zh": "你……還是你沒有……"
+  },
+  {
+    "id": "seg-24",
+    "start": 84.04,
+    "end": 85.75,
+    "en": "...on a gay cruise?",
+    "zh": "……參加同志郵輪之旅？"
+  },
+  {
+    "id": "seg-25",
+    "start": 87.63,
+    "end": 90.47,
+    "en": "Hey. - Hey. Hey. - Oh, hey, Monica.",
+    "zh": "嘿。- 嘿。嘿。- 哦，嘿，莫妮卡。"
+  },
+  {
+    "id": "seg-26",
+    "start": 90.47,
+    "end": 92.42,
+    "en": "I heard you saw Donald Trump at your convention.",
+    "zh": "我聽說你在黨代表大會上見到了唐納·川普。"
+  },
+  {
+    "id": "seg-27",
+    "start": 92.42,
+    "end": 94.84,
+    "en": "Yeah. Saw him waiting for an elevator.",
+    "zh": "對，我看到他在等電梯。"
+  },
+  {
+    "id": "seg-28",
+    "start": 98.14,
+    "end": 99.68,
+    "en": "Hey, Rach, can I borrow your eyelash curler?",
+    "zh": "嘿，瑞秋，我可以借你的睫毛夾嗎？"
+  },
+  {
+    "id": "seg-29",
+    "start": 99.68,
+    "end": 102.02,
+    "en": "I think I lost mine. - Yeah, it's in the bathroom.",
+    "zh": "我想我弄丟我的了。- 對，在廁所裡。"
+  },
+  {
+    "id": "seg-30",
+    "start": 107.56,
+    "end": 110.44,
+    "en": "Oh! Oh! Joey, could I talk to you for a second?",
+    "zh": "哎呀！哎呀！喬伊，我可以跟你聊一下嗎？"
+  },
+  {
+    "id": "seg-31",
+    "start": 110.44,
+    "end": 112.82,
+    "en": "Ooh! Oh-h-h! Joey, I need to talk to you..",
+    "zh": "喔！喔喔喔！喬伊，我需要跟你談談……"
+  },
+  {
+    "id": "seg-32",
+    "start": 112.82,
+    "end": 115.28,
+    "en": "Oh! Oh! Oh!",
+    "zh": "哦哦啊"
+  },
+  {
+    "id": "seg-33",
+    "start": 118.24,
+    "end": 119.95,
+    "en": "Oh-h-h!",
+    "zh": "噢！"
+  },
+  {
+    "id": "seg-34",
+    "start": 121.62,
+    "end": 123.25,
+    "en": "No, no, no.",
+    "zh": "不是，不是，不是。"
+  },
+  {
+    "id": "seg-35",
+    "start": 125.04,
+    "end": 129.46,
+    "en": "Yes. Yes.",
+    "zh": "所以走自己的路，"
+  },
+  {
+    "id": "seg-36",
+    "start": 129.46,
+    "end": 133.17,
+    "en": "You? And-and you?",
+    "zh": "你呢？還有你呢？"
+  },
+  {
+    "id": "seg-37",
+    "start": 133.17,
+    "end": 134.59,
+    "en": "Yes, but you cannot tell anyone.",
+    "zh": "可以，但你不能告訴任何人。"
+  },
+  {
+    "id": "seg-38",
+    "start": 134.59,
+    "end": 137.97,
+    "en": "No one knows. How? When?",
+    "zh": "沒人知道。怎麼發生的？什麼時候發生的？"
+  },
+  {
+    "id": "seg-39",
+    "start": 137.97,
+    "end": 140.56,
+    "en": "It happened in London. - In London!",
+    "zh": "事情發生在倫敦。- 在倫敦！"
+  },
+  {
+    "id": "seg-40",
+    "start": 143.18,
+    "end": 147.02,
+    "en": "The reason we didn't tell anyone was 'cause we didn't want to make a big deal out of it.",
+    "zh": "我們之所以沒有告訴任何人，是因為我們不想小題大作。"
+  },
+  {
+    "id": "seg-41",
+    "start": 147.02,
+    "end": 149.86,
+    "en": "But it is a big deal.",
+    "zh": "但這確實是件大事。"
+  },
+  {
+    "id": "seg-42",
+    "start": 149.86,
+    "end": 152.82,
+    "en": "I have to tell someone! - No, no, no.",
+    "zh": "我得告訴別人！ - 不行，不行，不行。"
+  },
+  {
+    "id": "seg-43",
+    "start": 152.82,
+    "end": 154.49,
+    "en": "You can't. - Please, please.",
+    "zh": "你不能。- 求你了，求你了。"
+  },
+  {
+    "id": "seg-44",
+    "start": 154.49,
+    "end": 157.07,
+    "en": "We just don't want to deal with telling everyone, okay?",
+    "zh": "我們只是不想一一告知所有人，好嗎？"
+  },
+  {
+    "id": "seg-45",
+    "start": 157.07,
+    "end": 159.2,
+    "en": "Please, just promise you won't tell.",
+    "zh": "拜託，答應我你不會說出去。"
+  },
+  {
+    "id": "seg-46",
+    "start": 163.16,
+    "end": 164.46,
+    "en": "Alright.",
+    "zh": "好的"
+  },
+  {
+    "id": "seg-47",
+    "start": 166.04,
+    "end": 168.75,
+    "en": "Man, this is unbelievable.",
+    "zh": "天啊，這太不可思議了。"
+  },
+  {
+    "id": "seg-48",
+    "start": 168.75,
+    "end": 172.8,
+    "en": "I mean, it's great. But..",
+    "zh": "我的意思是，這很棒。但是……"
+  },
+  {
+    "id": "seg-49",
+    "start": 172.8,
+    "end": 174.26,
+    "en": "I know, it's great.",
+    "zh": "我知道，很棒。"
+  },
+  {
+    "id": "seg-50",
+    "start": 175.76,
+    "end": 177.89,
+    "en": "Oh, I don't want to see that.",
+    "zh": "噢，我不想看到那個。"
+  },
+  {
+    "id": "seg-51",
+    "start": 181.35,
+    "end": 185.69,
+    "en": "We're so stupid. Do you know what's going on in there?",
+    "zh": "我們真蠢。你知道那裡發生了什麼事嗎？"
+  },
+  {
+    "id": "seg-52",
+    "start": 185.69,
+    "end": 187.81,
+    "en": "They're trying to take Joey.",
+    "zh": "他們想帶走喬伊。"
+  }
+]

@@ -1,0 +1,79 @@
+[
+  {
+    "id": "seg-1",
+    "start": 6.52,
+    "end": 11.28,
+    "en": "Wow, look at the nice tea. What's going on? Hey, I thought you were in rehab.",
+    "zh": "哇，看看這杯好茶。怎麼回事？嘿，我還以為你在勒戒所。"
+  },
+  {
+    "id": "seg-2",
+    "start": 11.28,
+    "end": 14.6,
+    "en": "No, no, I'm released on my own recognizance.",
+    "zh": "不，不，我是以具保候審的方式獲釋。"
+  },
+  {
+    "id": "seg-3",
+    "start": 14.6,
+    "end": 17.96,
+    "en": "Should you even be in here? I'm not an alcoholic.",
+    "zh": "你應該待在這裡嗎？我不是酒鬼。"
+  },
+  {
+    "id": "seg-4",
+    "start": 17.96,
+    "end": 21.2,
+    "en": "I don't have to drink. I just uh enjoy a cocktail or two at the end of a long.",
+    "zh": "我不需要喝酒。我只是在漫長的一天結束後，喜歡喝一兩杯雞尾酒。"
+  },
+  {
+    "id": "seg-5",
+    "start": 21.2,
+    "end": 26.36,
+    "en": "Day. But, I got rules now. I don't drink before 7:00. I don't drink on an empty.",
+    "zh": "白天。不過，我現在有規矩了。我不會在 7 點前喝酒。我不會空腹喝酒。"
+  },
+  {
+    "id": "seg-6",
+    "start": 26.36,
+    "end": 32.68,
+    "en": "Stomach. Always hide the car keys. Give someone your phones so they don't make any embarrassing calls.",
+    "zh": "胃。一定要把車鑰匙藏好。把你的手機交給別人保管，以免打出尷尬的電話。"
+  },
+  {
+    "id": "seg-7",
+    "start": 32.68,
+    "end": 35.8,
+    "en": "No more than 2 oz of alcohol in an hour.",
+    "zh": "一小時內酒精攝取量不得超過 2 盎司。"
+  },
+  {
+    "id": "seg-8",
+    "start": 35.8,
+    "end": 39,
+    "en": "No more than 12 in a night. I get two.",
+    "zh": "一晚最多 12 個。我得到 2 個。"
+  },
+  {
+    "id": "seg-9",
+    "start": 39,
+    "end": 46.24,
+    "en": "Beers per A chip, one shot per chip, and a boilermaker is three chips.",
+    "zh": "每塊籌碼可兌換一杯啤酒，每塊籌碼可兌換一杯烈酒，三塊籌碼可兌換一杯波伊勒梅克 (Boilermaker)。"
+  },
+  {
+    "id": "seg-10",
+    "start": 49.88,
+    "end": 53.96,
+    "en": "And that's 7:00. Two beers, please.",
+    "zh": "現在是 7 點。請給我兩杯啤酒。"
+  },
+  {
+    "id": "seg-11",
+    "start": 53.96,
+    "end": 58.96,
+    "en": "Oh, and uh can you get me an 8-oz glass of water? I got to stay hydrated.",
+    "zh": "噢，呃，你可以幫我拿一杯 8 盎司的水嗎？我得補充水分。"
+  }
+]

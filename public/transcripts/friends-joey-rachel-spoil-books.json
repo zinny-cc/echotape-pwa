@@ -1,0 +1,219 @@
+[
+  {
+    "id": "seg-1",
+    "start": 0.29,
+    "end": 4.21,
+    "en": "Hey! Hi. How's it going?",
+    "zh": "嗨！你好。最近好嗎？"
+  },
+  {
+    "id": "seg-2",
+    "start": 4.21,
+    "end": 6.01,
+    "en": "Good. - Hey, Rach.",
+    "zh": "很好。- 嘿，瑞秋。"
+  },
+  {
+    "id": "seg-3",
+    "start": 6.01,
+    "end": 7.38,
+    "en": "How are you doing with The Shining?",
+    "zh": "《鬼店》看得很順利嗎？"
+  },
+  {
+    "id": "seg-4",
+    "start": 7.38,
+    "end": 10.09,
+    "en": "Oh, Danny just went into Room 217.",
+    "zh": "噢，丹尼剛進了 217 號房。"
+  },
+  {
+    "id": "seg-5",
+    "start": 10.09,
+    "end": 13.72,
+    "en": "Oh...the next part's the best when that dead lady in the bathtub..",
+    "zh": "噢……下一段最精彩了，就是那個死在浴缸裡的女人……"
+  },
+  {
+    "id": "seg-6",
+    "start": 13.72,
+    "end": 15.27,
+    "en": "Oh, no, no, no!",
+    "zh": "噢，不，不，不！"
+  },
+  {
+    "id": "seg-7",
+    "start": 15.27,
+    "end": 16.47,
+    "en": "Come on, you're gonna ruin it.",
+    "zh": "拜託，你會搞砸的。"
+  },
+  {
+    "id": "seg-8",
+    "start": 16.47,
+    "end": 19.02,
+    "en": "Alright. I'll talk in code.",
+    "zh": "好吧，我會用暗語說。"
+  },
+  {
+    "id": "seg-9",
+    "start": 19.02,
+    "end": 21.94,
+    "en": "Remember...when the kid sees those two blanks in the hallway?",
+    "zh": "還記得……當孩子在走廊上看到那兩個空白處時嗎？"
+  },
+  {
+    "id": "seg-10",
+    "start": 21.94,
+    "end": 24.69,
+    "en": "Oh.. - Yeah. That's very cool.",
+    "zh": "喔……對啊，這很酷。"
+  },
+  {
+    "id": "seg-11",
+    "start": 24.69,
+    "end": 29.9,
+    "en": "Oh! All blank and no blank makes blank a blank blank.",
+    "zh": "噢！全都是空白，沒有空白，讓空白變成一個空白的空白。"
+  },
+  {
+    "id": "seg-12",
+    "start": 31.86,
+    "end": 33.58,
+    "en": "Oh, no, no. No, the end.",
+    "zh": "噢，不，不。不，結束了。"
+  },
+  {
+    "id": "seg-13",
+    "start": 33.58,
+    "end": 37.37,
+    "en": "When Jack almost kills them all with that blank but then in the last second, they get away.",
+    "zh": "當傑克差點用那把空槍把他們全殺死時，他們在最後一刻逃脫了。"
+  },
+  {
+    "id": "seg-14",
+    "start": 37.37,
+    "end": 41.88,
+    "en": "Oh! Oh, oh! Joey, I can't believe you just did that.",
+    "zh": "噢！噢，噢！喬伊，我不敢相信你剛剛做了那件事。"
+  },
+  {
+    "id": "seg-15",
+    "start": 41.88,
+    "end": 44.63,
+    "en": "I can't believe she cracked your code.",
+    "zh": "真不敢相信她破解了你的密碼。"
+  },
+  {
+    "id": "seg-16",
+    "start": 49.67,
+    "end": 55.14,
+    "en": "Alright. Okay. Laurie proposes to Joe, and she says no even though she's still in love with him.",
+    "zh": "好吧。蘿莉向喬求婚，但即使她仍愛著他，她還是拒絕了。"
+  },
+  {
+    "id": "seg-17",
+    "start": 55.14,
+    "end": 56.85,
+    "en": "And then he ends up marrying Amy.",
+    "zh": "最後他娶了艾咪。"
+  },
+  {
+    "id": "seg-18",
+    "start": 59.52,
+    "end": 63.31,
+    "en": "Hey! Mine was by accident!",
+    "zh": "嘿！我那次是意外！"
+  },
+  {
+    "id": "seg-19",
+    "start": 63.31,
+    "end": 68.23,
+    "en": "Alright. The boiler explodes and destroys the hotel and kills the dad.",
+    "zh": "好吧。鍋爐爆炸，摧毀了飯店，並殺死了爸爸。"
+  },
+  {
+    "id": "seg-20",
+    "start": 70.74,
+    "end": 71.91,
+    "en": "Beth dies.",
+    "zh": "貝絲死了。"
+  },
+  {
+    "id": "seg-21",
+    "start": 80.45,
+    "end": 84.46,
+    "en": "Beth.. Beth dies? Mm-hmm. - Is that true?",
+    "zh": "貝絲……貝絲死了？嗯哼。是真的嗎？"
+  },
+  {
+    "id": "seg-22",
+    "start": 84.46,
+    "end": 88.71,
+    "en": "If I keep reading, is Beth going to die?",
+    "zh": "如果我繼續讀下去，貝絲會死嗎？"
+  },
+  {
+    "id": "seg-23",
+    "start": 88.71,
+    "end": 90.05,
+    "en": "No, Beth doesn't die.",
+    "zh": "不，貝絲沒有死。"
+  },
+  {
+    "id": "seg-24",
+    "start": 90.05,
+    "end": 92.63,
+    "en": "She doesn't die. Does she, Rachel? - What?",
+    "zh": "她不會死。是嗎，瑞秋？- 什麼？"
+  },
+  {
+    "id": "seg-25",
+    "start": 92.63,
+    "end": 97.93,
+    "en": "Joey's asking if you've just ruined the first book he's ever loved that didn't star Jack Nicholson.",
+    "zh": "喬伊想問你是不是剛毀了他有生以來最喜歡的一本書，而且這本書裡沒有傑克·尼柯遜。"
+  },
+  {
+    "id": "seg-26",
+    "start": 101.73,
+    "end": 104.9,
+    "en": "No. She doesn't die.",
+    "zh": "不，她不會死。"
+  },
+  {
+    "id": "seg-27",
+    "start": 104.9,
+    "end": 107.61,
+    "en": "Then why would you say that?",
+    "zh": "那你為什麼要這麼說？"
+  },
+  {
+    "id": "seg-28",
+    "start": 110.78,
+    "end": 114.53,
+    "en": "Because.. ...I wanted to hurt you.",
+    "zh": "因為……我想傷害你。"
+  },
+  {
+    "id": "seg-29",
+    "start": 116.41,
+    "end": 117.91,
+    "en": "Oh, there they are.",
+    "zh": "喔他們在那裡"
+  },
+  {
+    "id": "seg-30",
+    "start": 117.91,
+    "end": 119.7,
+    "en": "I-I dropped my keys.",
+    "zh": "我……我把鑰匙弄掉了。"
+  },
+  {
+    "id": "seg-31",
+    "start": 119.7,
+    "end": 122.75,
+    "en": "Oh, my! Got them.",
+    "zh": "哎呀！我抓到牠們了。"
+  }
+]
