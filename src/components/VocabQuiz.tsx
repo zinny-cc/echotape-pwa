@@ -50,52 +50,106 @@ function escapeRegExp(str: string): string {
 }
 
 /**
- * Strip English words, phrase prefixes ("on the house：..."), and English
- * parentheticals ("（delicate balance）") from Chinese definitions during a
- * quiz so the English answer is never spoiled inside the prompt or choices.
+ * Distill a saved word's Chinese definition down to ONLY its concise contextual
+ * meaning (matching the article's POS), stripping secondary POS blocks, English
+ * spoilers, and overly long explanations so quiz options stay crisp and readable.
  */
-function sanitizeZhForQuiz(rawZh: string, targetWord?: string): string {
+function sanitizeZhForQuiz(
+  rawZh: string,
+  targetWord?: string,
+  targetPos?: string
+): string {
   let text = rawZh.trim();
   if (!text) return text;
 
-  // 1. Strip pure-ASCII English phrase prefix before colon, e.g. "on the house：店家請客"
+  // 1. Keep ONLY the single contextual POS block when multiple POS are joined by "｜" or "|"
+  if (/[｜|]/.test(text)) {
+    const blocks = text
+      .split(/[｜|]+/)
+      .map((b) => b.trim())
+      .filter(Boolean);
+    if (blocks.length > 0) {
+      const normalizedPos = (targetPos || "").trim().toLowerCase();
+      const matched =
+        normalizedPos && normalizedPos !== "word"
+          ? blocks.find((b) => b.toLowerCase().startsWith(normalizedPos))
+          : null;
+      text = matched ?? blocks[0];
+    }
+  }
+
+  // 2. Cut off any secondary POS clause separated by semicolon, e.g. "v. 走私；adj. 走私的" -> "v. 走私"
+  text = text.replace(
+    /[;；]\s*(?:n\.|v\.|vt\.|vi\.|adj\.|adv\.|prep\.|conj\.|pron\.|interj\.|phr\.\s*v\.|phrase)\b[\s\S]*$/i,
+    ""
+  );
+
+  // 3. Strip leading POS tags like "adj. ", "v. ", "n.[C] ", "phr. v. "
+  text = text.replace(
+    /^(?:n\.(?:\[[CU]\])?|v\.|vt\.|vi\.|adj\.|adv\.|prep\.|conj\.|pron\.|interj\.|phr\.\s*v\.|phrase|ph\.)\s*/i,
+    ""
+  );
+
+  // 4. Strip pure-ASCII English phrase prefix before colon, e.g. "on the house：店家請客"
   text = text.replace(/^[\x00-\x7F]+[：:]\s*/, "");
 
-  // 2. Remove parenthetical remarks that contain English words (3+ letters) or the target word
-  const stripEnglishParens = (match: string, inner: string) => {
+  // 5. Remove parenthetical remarks that contain English words, grammatical notes, or target word
+  const stripParen = (match: string, inner: string) => {
     const hasTarget =
       targetWord &&
       targetWord.length >= 2 &&
       new RegExp(escapeRegExp(targetWord), "i").test(inner);
     const hasEnglishWord = /[a-zA-Z]{2,}/.test(inner);
-    return hasTarget || hasEnglishWord ? "" : match;
+    const isVerboseNote = inner.length > 6 || /過去式|過去分詞|現在分詞|不可數|原指|多作/.test(inner);
+    return hasTarget || hasEnglishWord || isVerboseNote ? "" : match;
   };
-  text = text.replace(/（([^）]*)）/g, stripEnglishParens);
-  text = text.replace(/\(([^)]*)\)/g, stripEnglishParens);
+  text = text.replace(/（([^）]*)）/g, stripParen);
+  text = text.replace(/\(([^)]*)\)/g, stripParen);
 
-  // 3. Mask any direct remaining occurrence of targetWord (case-insensitive)
+  // 6. Mask any direct remaining occurrence of targetWord (case-insensitive)
   if (targetWord && targetWord.trim().length >= 2) {
     const cleanTarget = targetWord.trim();
     text = text.replace(new RegExp(`\\b${escapeRegExp(cleanTarget)}\\b`, "gi"), "___");
-    // Also catch inflectional stem if >= 5 letters (e.g., "observing" vs "observe")
     if (cleanTarget.length >= 5) {
       const stem = cleanTarget.slice(0, -1);
       text = text.replace(new RegExp(`\\b${escapeRegExp(stem)}[a-zA-Z]*\\b`, "gi"), "___");
     }
   }
 
-  // 4. For Chinese-based definitions (not pure English fallback starting with "英解："),
-  // strip leftover standalone English words/phrases so choices stay clean Chinese
+  // 7. Strip leftover standalone English words inside Chinese definitions
   if (!text.startsWith("英解：") && /[\u4e00-\u9fff]/.test(text)) {
     text = text.replace(/[a-zA-Z][a-zA-Z0-9\s'’./?-]*[a-zA-Z]/g, (m) => {
-      // Keep common non-spoiler acronyms like AI / C1 / C2 / CEO / ATM / GDP / Q2
       if (/^(AI|IT|UI|UX|C1|C2|B1|B2|GDP|ATM|CEO|R&D|PWA|FT|BBC|TED|QI)$/i.test(m.trim())) {
         return m;
       }
       return "";
     });
-    text = text.replace(/^[：:、，,/\s-]+/, "").replace(/[：:、，,/\s-]+$/, "");
+    text = text.replace(/^[：:、，,;；/\s-]+/, "").replace(/[：:、，,;；。/\s-]+$/, "");
     text = text.replace(/\s{2,}/g, " ").replace(/（\s*）/g, "").replace(/\(\s*\)/g, "");
+  }
+
+  // 8. Keep concise core meaning (at most 2-3 short glosses, avoiding whole-paragraph dumps)
+  const parts = text
+    .split(/[;；]+/)
+    .map((p) => p.trim())
+    .filter(Boolean);
+  if (parts.length > 1) {
+    text = parts[0].length >= 6 ? parts[0] : parts.slice(0, 2).join("、");
+  }
+  const commaParts = text
+    .split(/[、，,]+/)
+    .map((p) => p.trim())
+    .filter(Boolean);
+  if (commaParts.length > 3) {
+    text = commaParts.slice(0, 3).join("、");
+  }
+  if (text.length > 26) {
+    const firstClause = text.split(/[、，,；;。]/)[0]?.trim();
+    if (firstClause && firstClause.length >= 3 && firstClause.length <= 24) {
+      text = firstClause;
+    } else {
+      text = text.slice(0, 24).replace(/[、，,；;]+$/, "") + "…";
+    }
   }
 
   return text.trim() || "（請依發音或詞性作答）";
@@ -221,11 +275,11 @@ export function VocabQuiz({
     (pool: SavedWord[]): QuizQuestion[] => {
       const shuffled = shuffle(pool).slice(0, 10);
       const allSavedZh = words
-        .map((w) => sanitizeZhForQuiz(w.zh, w.word))
+        .map((w) => sanitizeZhForQuiz(w.zh, w.word, w.pos))
         .filter((z) => z && z !== "（請依發音或詞性作答）");
 
       return shuffled.map((target) => {
-        const correctZh = sanitizeZhForQuiz(target.zh, target.word);
+        const correctZh = sanitizeZhForQuiz(target.zh, target.word, target.pos);
         const distractors = new Set<string>();
 
         for (const zh of shuffle(allSavedZh)) {
@@ -615,7 +669,7 @@ export function VocabQuiz({
                   )}
                 </div>
                 <p className="mt-0.5 truncate pl-6 text-xs text-ink-muted">
-                  {r.word.zh}
+                  {sanitizeZhForQuiz(r.word.zh, r.word.word, r.word.pos)}
                 </p>
               </div>
               <button
@@ -820,6 +874,11 @@ export function VocabQuiz({
                 <Volume2 className="h-3.5 w-3.5" />
               </button>
             </div>
+            {word.contextSentence && (
+              <p className="mt-3 rounded-xl border border-paper-border/70 bg-paper px-3 py-2 text-left text-xs italic leading-relaxed text-ink-muted">
+                “{word.contextSentence}”
+              </p>
+            )}
           </div>
         )}
       </div>
@@ -891,7 +950,7 @@ export function VocabQuiz({
                   </>
                 )}
               </p>
-              <p className="mt-1 text-xs text-ink">{word.zh}</p>
+              <p className="mt-1 text-xs text-ink">{correctOptionZh}</p>
               {word.contextSentence && (
                 <p className="mt-1.5 text-[11px] italic text-ink-muted">
                   “{word.contextSentence}”
