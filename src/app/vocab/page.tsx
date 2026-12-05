@@ -61,6 +61,52 @@ const TONE_PILL: Record<CollectionTone, string> = {
   espresso: "bg-[#EFE8E1] text-[#664833] border-[#8A654A]/30",
 };
 
+const TONE_CARD: Record<
+  CollectionTone,
+  { card: string; bar: string; badge: string }
+> = {
+  sage: {
+    card: "border-sage/35 bg-[#EEF3EE]",
+    bar: "bg-sage",
+    badge: "bg-sage/15 text-sage-dark border-sage/30",
+  },
+  terracotta: {
+    card: "border-terracotta/35 bg-[#F6EAE5]",
+    bar: "bg-terracotta",
+    badge: "bg-terracotta/15 text-terracotta-dark border-terracotta/30",
+  },
+  ochre: {
+    card: "border-ochre/40 bg-[#F7F1E2]",
+    bar: "bg-ochre",
+    badge: "bg-ochre/20 text-[#8B6824] border-ochre/35",
+  },
+  slate: {
+    card: "border-slate-retro/35 bg-[#EAEFF3]",
+    bar: "bg-slate-retro",
+    badge: "bg-slate-retro/15 text-slate-retro border-slate-retro/30",
+  },
+  plum: {
+    card: "border-[#86647B]/35 bg-[#F2EBF0]",
+    bar: "bg-[#86647B]",
+    badge: "bg-[#86647B]/15 text-[#634659] border-[#86647B]/30",
+  },
+  rose: {
+    card: "border-[#B8787D]/35 bg-[#F6ECEC]",
+    bar: "bg-[#B8787D]",
+    badge: "bg-[#B8787D]/15 text-[#8B5055] border-[#B8787D]/30",
+  },
+  olive: {
+    card: "border-[#7A8252]/35 bg-[#F0F2E6]",
+    bar: "bg-[#7A8252]",
+    badge: "bg-[#7A8252]/15 text-[#565D36] border-[#7A8252]/30",
+  },
+  espresso: {
+    card: "border-[#8A654A]/35 bg-[#F2ECE6]",
+    bar: "bg-[#8A654A]",
+    badge: "bg-[#8A654A]/15 text-[#664833] border-[#8A654A]/30",
+  },
+};
+
 const TONE_CHOICES: Array<{ id: CollectionTone; label: string }> = [
   { id: "sage", label: "鼠尾草綠" },
   { id: "terracotta", label: "陶土磚紅" },
@@ -688,21 +734,29 @@ export default function VocabPage() {
                   const boxWords = wordsMatchingTab.filter(
                     (w) => (w.collectionId || DEFAULT_COLLECTION_ID) === col.id
                   );
+                  const style = TONE_CARD[col.tone] ?? TONE_CARD.sage;
                   return (
                     <button
                       key={col.id}
                       type="button"
                       onClick={() => setOpenedBoxId(col.id)}
-                      className="retro-card group flex min-h-[126px] flex-col justify-between rounded-3xl p-4 text-left transition-all hover:border-paper-border-strong active:translate-y-[1px]"
+                      className={`group relative flex min-h-[126px] flex-col justify-between overflow-hidden rounded-3xl border p-4 pt-5 text-left shadow-[0_2px_0_0_rgba(47,44,39,0.06)] transition-all hover:brightness-[0.98] active:translate-y-[1px] ${style.card}`}
                     >
+                      {/* Colored Archival Folder Top Spine */}
+                      <span
+                        aria-hidden="true"
+                        className={`absolute inset-x-0 top-0 h-1.5 ${style.bar}`}
+                      />
                       <div className="flex items-center justify-between gap-2">
                         <span
-                          className={`flex h-9 w-9 items-center justify-center rounded-xl border text-lg leading-none ${TONE_PILL[col.tone]}`}
+                          className="flex h-9 w-9 items-center justify-center rounded-xl border border-paper-card/80 bg-paper-card/90 text-lg leading-none shadow-sm"
                           aria-hidden="true"
                         >
                           {getCollectionEmoji(col)}
                         </span>
-                        <span className="rounded-full border border-paper-border bg-paper-soft px-2 py-0.5 font-mono text-[10px] font-semibold text-ink-muted">
+                        <span
+                          className={`rounded-full border px-2 py-0.5 font-mono text-[10px] font-semibold ${style.badge}`}
+                        >
                           {boxWords.length} 字
                         </span>
                       </div>
@@ -711,7 +765,7 @@ export default function VocabPage() {
                           <h2 className="truncate font-serif text-base font-semibold text-ink">
                             {col.name}
                           </h2>
-                          <ArrowRight className="h-3.5 w-3.5 shrink-0 text-ink-subtle transition-transform group-hover:translate-x-0.5 group-hover:text-ink" />
+                          <ArrowRight className="h-3.5 w-3.5 shrink-0 text-ink-muted transition-transform group-hover:translate-x-0.5 group-hover:text-ink" />
                         </div>
                         <p className="mt-1 line-clamp-1 font-serif text-[11px] text-ink-muted">
                           {boxWords.length > 0
