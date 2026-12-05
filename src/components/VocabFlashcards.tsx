@@ -600,7 +600,7 @@ export function VocabFlashcards({
 
       {/* Interactive Swipeable 3D Card Stack */}
       <div
-        className="relative mx-auto h-[390px] w-full select-none"
+        className="relative mx-auto h-[520px] w-full select-none sm:h-[560px]"
         style={{ perspective: "1200px" }}
       >
         {/* Peeking Next Card Underneath */}
@@ -748,7 +748,7 @@ export function VocabFlashcards({
 
             {/* ==================== BACK FACE (CHINESE + EXAMPLES) ==================== */}
             <div
-              className="retro-card absolute inset-0 flex flex-col justify-between rounded-3xl p-5"
+              className="retro-card absolute inset-0 flex flex-col justify-between rounded-3xl p-4 sm:p-5"
               style={{
                 backfaceVisibility: "hidden",
                 WebkitBackfaceVisibility: "hidden",
@@ -756,7 +756,7 @@ export function VocabFlashcards({
               }}
             >
               {/* Back Top Header */}
-              <div className="flex shrink-0 items-center justify-between gap-2 border-b border-paper-border/70 pb-2.5">
+              <div className="flex shrink-0 items-center justify-between gap-2 border-b border-paper-border/70 pb-2">
                 <div className="min-w-0">
                   <div className="flex flex-wrap items-baseline gap-2">
                     <h3 className="font-serif text-xl font-semibold text-ink">
@@ -783,14 +783,14 @@ export function VocabFlashcards({
               </div>
 
               {/* Scrollable Meanings & Examples */}
-              <div className="my-2.5 flex-1 space-y-3 overflow-y-auto pr-0.5">
+              <div className="my-2 flex-1 space-y-2.5 overflow-y-auto pr-0.5">
                 {/* Complete Chinese Meanings */}
-                <div className="rounded-2xl border border-sage/30 bg-sage-soft/30 px-3.5 py-3">
+                <div className="rounded-2xl border border-sage/30 bg-sage-soft/30 px-3.5 py-2.5">
                   <p className="font-mono text-[9px] font-semibold uppercase tracking-wider text-sage-dark">
                     中文解釋
                   </p>
                   {zhLines.length > 1 ? (
-                    <ul className="mt-1.5 space-y-1">
+                    <ul className="mt-1 space-y-1">
                       {zhLines.map((line, li) => (
                         <li
                           key={li}
@@ -813,7 +813,7 @@ export function VocabFlashcards({
 
                 {/* Article Context Sentence */}
                 {currentCard.contextSentence && (
-                  <div className="rounded-2xl border border-paper-border/80 bg-paper px-3.5 py-2.5">
+                  <div className="rounded-2xl border border-paper-border/80 bg-paper px-3.5 py-2">
                     <div className="flex items-center justify-between gap-2">
                       <span className="font-mono text-[9px] font-semibold uppercase tracking-wider text-ink-subtle">
                         文章原句
@@ -847,7 +847,7 @@ export function VocabFlashcards({
                 {currentCard.example &&
                   currentCard.example.trim().toLowerCase() !==
                     currentCard.contextSentence?.trim().toLowerCase() && (
-                    <div className="rounded-2xl border border-paper-border/70 bg-paper/70 px-3.5 py-2.5">
+                    <div className="rounded-2xl border border-paper-border/70 bg-paper/70 px-3.5 py-2">
                       <span className="font-mono text-[9px] font-semibold uppercase tracking-wider text-ink-subtle">
                         字典例句
                       </span>
