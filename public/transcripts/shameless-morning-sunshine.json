@@ -1,0 +1,121 @@
+[
+  {
+    "id": "seg-1",
+    "start": 15.84,
+    "end": 17.44,
+    "en": "Morning sunshine.",
+    "zh": "早安，小太陽。"
+  },
+  {
+    "id": "seg-2",
+    "start": 17.44,
+    "end": 18.4,
+    "en": "Why didn't you wake me up?",
+    "zh": "你為什麼沒有叫醒我？"
+  },
+  {
+    "id": "seg-3",
+    "start": 18.4,
+    "end": 21.2,
+    "en": "I got to make lunches before work. Already done.",
+    "zh": "我得在上班前準備午餐。已經弄好了。"
+  },
+  {
+    "id": "seg-4",
+    "start": 21.2,
+    "end": 24.4,
+    "en": "Carl, my man, would you like some more French toast?",
+    "zh": "卡爾，老兄，還要再吃一點法式吐司嗎？"
+  },
+  {
+    "id": "seg-5",
+    "start": 24.4,
+    "end": 25.2,
+    "en": "Liam?",
+    "zh": "Liam 呢？"
+  },
+  {
+    "id": "seg-6",
+    "start": 26,
+    "end": 28.16,
+    "en": "Already fed and gone.",
+    "zh": "已經餵飽送走了。"
+  },
+  {
+    "id": "seg-7",
+    "start": 28.16,
+    "end": 30.16,
+    "en": "Why are you eating a popsicle for breakfast?",
+    "zh": "你為什麼早餐吃冰棒？"
+  },
+  {
+    "id": "seg-8",
+    "start": 30.16,
+    "end": 32.32,
+    "en": "Jim said it was okay.",
+    "zh": "吉姆說沒關係。"
+  },
+  {
+    "id": "seg-9",
+    "start": 32.32,
+    "end": 35.36,
+    "en": "I got your smoothie ready to go. Where's Debbie?",
+    "zh": "你的冰沙準備好了。黛比在哪裡？"
+  },
+  {
+    "id": "seg-10",
+    "start": 35.36,
+    "end": 36.88,
+    "en": "Out front like always.",
+    "zh": "像往常一樣在前面。"
+  },
+  {
+    "id": "seg-11",
+    "start": 46.8,
+    "end": 47.92,
+    "en": "Morning, Debs.",
+    "zh": "早安，黛比。"
+  },
+  {
+    "id": "seg-12",
+    "start": 48.96,
+    "end": 50.32,
+    "en": "137 days.",
+    "zh": "137 天。"
+  },
+  {
+    "id": "seg-13",
+    "start": 51.92,
+    "end": 54.08,
+    "en": "When I was nine, he was gone for a year.",
+    "zh": "我九歲那年，他離開了一年。"
+  },
+  {
+    "id": "seg-14",
+    "start": 54.08,
+    "end": 55.68,
+    "en": "He always comes back.",
+    "zh": "他總是會回來。"
+  },
+  {
+    "id": "seg-15",
+    "start": 60.4,
+    "end": 61.2,
+    "en": "Lunch.",
+    "zh": "午餐"
+  },
+  {
+    "id": "seg-16",
+    "start": 66.24,
+    "end": 67.68,
+    "en": "He'll be back, Debs.",
+    "zh": "他會回來的，黛比。"
+  },
+  {
+    "id": "seg-17",
+    "start": 68.96,
+    "end": 70.84,
+    "en": "He always comes back.",
+    "zh": "他總是會回來。"
+  }
+]

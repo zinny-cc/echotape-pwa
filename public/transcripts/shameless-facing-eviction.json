@@ -1,0 +1,142 @@
+[
+  {
+    "id": "seg-1",
+    "start": 2.96,
+    "end": 6.08,
+    "en": "I've got Patrick Gallagher outside with an eviction notice.",
+    "zh": "派翠克·蓋拉格在外面，他拿著一張驅逐通知。"
+  },
+  {
+    "id": "seg-2",
+    "start": 6.08,
+    "end": 7.6,
+    "en": "You're throwing us out?",
+    "zh": "你要把我們趕出去嗎？"
+  },
+  {
+    "id": "seg-3",
+    "start": 7.6,
+    "end": 9.28,
+    "en": "This is supposed to take a couple of weeks.",
+    "zh": "這應該需要幾週的時間。"
+  },
+  {
+    "id": "seg-4",
+    "start": 9.28,
+    "end": 14.08,
+    "en": "Normally, yeah. I'm trying to chill him out, but he's made a couple accusations.",
+    "zh": "正常來講是這樣。我正試著安撫他，但他提出了幾項指控。"
+  },
+  {
+    "id": "seg-5",
+    "start": 14.08,
+    "end": 16.96,
+    "en": "Said you tried to kill him. That's ridiculous.",
+    "zh": "他說你試圖殺了他。這太荒謬了。"
+  },
+  {
+    "id": "seg-6",
+    "start": 16.96,
+    "end": 19.36,
+    "en": "Has a toxicology report from the hospital.",
+    "zh": "有醫院的毒理學報告。"
+  },
+  {
+    "id": "seg-7",
+    "start": 19.36,
+    "end": 22,
+    "en": "Says he won't press charges if you move out tonight.",
+    "zh": "他說如果你今晚搬走，他就不會提出告訴。"
+  },
+  {
+    "id": "seg-8",
+    "start": 22,
+    "end": 23.68,
+    "en": "He can't be serious.",
+    "zh": "他不會是認真的吧。"
+  },
+  {
+    "id": "seg-9",
+    "start": 23.68,
+    "end": 25.36,
+    "en": "Seems to be serious.",
+    "zh": "看起來他是認真的。"
+  },
+  {
+    "id": "seg-10",
+    "start": 25.36,
+    "end": 27.44,
+    "en": "But Patrick loves me.",
+    "zh": "但派翠克愛我。"
+  },
+  {
+    "id": "seg-11",
+    "start": 27.44,
+    "end": 28.08,
+    "en": "Yeah.",
+    "zh": "是的。"
+  },
+  {
+    "id": "seg-12",
+    "start": 28.08,
+    "end": 31.52,
+    "en": "Well, is there a place you can go tonight? No.",
+    "zh": "你今晚有地方可以去嗎？沒有。"
+  },
+  {
+    "id": "seg-13",
+    "start": 31.52,
+    "end": 33.12,
+    "en": "Patrick gave me candy.",
+    "zh": "派翠克給我糖果。"
+  },
+  {
+    "id": "seg-14",
+    "start": 33.12,
+    "end": 34.8,
+    "en": "Debs, go get Lip and Ian, please.",
+    "zh": "黛比，去叫 Lip 和 Ian 過來，拜託。"
+  },
+  {
+    "id": "seg-15",
+    "start": 34.8,
+    "end": 38.24,
+    "en": "And then he got in bed with me and touched me in my nice places.",
+    "zh": "然後他上床和我睡在一起，還摸我敏感的部位。"
+  },
+  {
+    "id": "seg-16",
+    "start": 41.12,
+    "end": 42.96,
+    "en": "What was that about?",
+    "zh": "那是怎麼回事？"
+  },
+  {
+    "id": "seg-17",
+    "start": 42.96,
+    "end": 45.44,
+    "en": "Candy or Patrick touching me?",
+    "zh": "是糖果還是派翠克在摸我？"
+  },
+  {
+    "id": "seg-18",
+    "start": 46.24,
+    "end": 47.92,
+    "en": "Patrick Gallagher.",
+    "zh": "派翠克·蓋拉格 (Patrick Gallagher)。"
+  },
+  {
+    "id": "seg-19",
+    "start": 48.8,
+    "end": 51.52,
+    "en": "And when you say nice places...",
+    "zh": "當你說到好地方時，"
+  },
+  {
+    "id": "seg-20",
+    "start": 54.24,
+    "end": 55.8,
+    "en": "Private places...",
+    "zh": "私密的地方……"
+  }
+]

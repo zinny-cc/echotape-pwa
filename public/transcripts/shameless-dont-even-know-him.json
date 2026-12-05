@@ -1,0 +1,114 @@
+[
+  {
+    "id": "seg-1",
+    "start": 3.12,
+    "end": 5.4,
+    "en": "You are dead if he ever lays eyes on you, and I mean dead.",
+    "zh": "要是他再看到你，你就死定了，我是說真的死定了。"
+  },
+  {
+    "id": "seg-2",
+    "start": 5.4,
+    "end": 13.32,
+    "en": "I nearly peed myself when you hit him. — Well, I did a little.",
+    "zh": "你打他的時候我差點尿出來。——嗯，我確實漏了一點。"
+  },
+  {
+    "id": "seg-3",
+    "start": 13.32,
+    "end": 15.72,
+    "en": "Hey, hey, wait. How many of you guys live here?",
+    "zh": "嘿，等一下，你們到底有幾個人住這裡？"
+  },
+  {
+    "id": "seg-4",
+    "start": 15.72,
+    "end": 21.32,
+    "en": "Not me, I'm one down, but the old guy next door died in March, which I guess technically makes us next-door neighbors.",
+    "zh": "我不住這，我住隔壁那棟，但隔壁老頭三月過世了，所以嚴格來說我們算隔壁鄰居。"
+  },
+  {
+    "id": "seg-5",
+    "start": 21.32,
+    "end": 27.72,
+    "en": "Wait, so you're a nurse? — Veronica used to be. — She worked housekeeping at Cook County, bedpans and sheets.",
+    "zh": "等等，所以妳是護理師？——Veronica 以前是。——她在庫克郡醫院做房務，清便盆跟床單的。"
+  },
+  {
+    "id": "seg-6",
+    "start": 27.72,
+    "end": 35.12,
+    "en": "Fine, but I was offered a place in the nursing school. — Fine, but it never happened. They fired her for selling medical supplies on eBay.",
+    "zh": "好啦，但我有拿到護校名額！——是啊，但根本沒去，她因為在 eBay 上偷賣醫療用品被開除了。"
+  },
+  {
+    "id": "seg-7",
+    "start": 35.12,
+    "end": 37.36,
+    "en": "Will you shut up? We don't even know him!",
+    "zh": "你可以閉嘴嗎？我們根本連他都不認識！"
+  },
+  {
+    "id": "seg-8",
+    "start": 37.36,
+    "end": 43.44,
+    "en": "Steve. — Carl. — Look, Debbie, how you doing, Debbie?",
+    "zh": "我叫 Steve。——Carl。——黛比，妳好嗎？"
+  },
+  {
+    "id": "seg-9",
+    "start": 43.44,
+    "end": 49.72,
+    "en": "Nice watch. — Oh, thanks, Panerai. — What'd that set you back? About six bills?",
+    "zh": "手錶很帥喔。——喔謝謝，沛納海。——這支花了你多少？大概六百塊？"
+  },
+  {
+    "id": "seg-10",
+    "start": 49.72,
+    "end": 57.68,
+    "en": "Plus. — Ian. — Hey, hey, Debbie, why do they call him Lip? — His real name is Philip.",
+    "zh": "不只喔。——Ian。——嘿黛比，為什麼大家叫他 Lip？——他本名是 Philip。"
+  },
+  {
+    "id": "seg-11",
+    "start": 57.68,
+    "end": 63.32,
+    "en": "Yo, Veronica, you got my keys? — What's going on here?",
+    "zh": "欸 Veronica，妳有拿我的鑰匙嗎？——這邊在幹嘛？"
+  },
+  {
+    "id": "seg-12",
+    "start": 63.32,
+    "end": 66.2,
+    "en": "This is Steve, that guy who knocked out the bouncer at Purgatory to defend my honor.",
+    "zh": "這是 Steve，就是在 Purgatory 夜店幫我出頭、打昏保全的那個人。"
+  },
+  {
+    "id": "seg-13",
+    "start": 66.2,
+    "end": 69.8,
+    "en": "My honor! — Yeah, which bouncer? — Jimmy Clifton.",
+    "zh": "幫我出頭啦！——哪個保全？——Jimmy Clifton。"
+  },
+  {
+    "id": "seg-14",
+    "start": 69.8,
+    "end": 76.44,
+    "en": "Jimmy Clifton?! Well, Jesus, man, put it there! Respect!",
+    "zh": "Jimmy Clifton？！天啊老兄，擊個掌！佩服佩服！"
+  },
+  {
+    "id": "seg-15",
+    "start": 76.44,
+    "end": 82.96,
+    "en": "Guy just stands there, doesn't really do anything. — Yeah, you'll be his third conviction, huh? — Third or fourth. — Fourth, yeah.",
+    "zh": "那傢伙就只是站在那裡，沒真的幹嘛。——對啦，你會成為他的第三條前科。——第三還是第四？——第四條。"
+  },
+  {
+    "id": "seg-16",
+    "start": 82.96,
+    "end": 87.31,
+    "en": "I mean, after that much practice, you would think the man would have manslaughter down by now.",
+    "zh": "我是說，練了那麼多次，你會以為他現在對過失殺人早就駕輕就熟了吧。"
+  }
+]

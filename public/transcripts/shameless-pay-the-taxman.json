@@ -1,0 +1,107 @@
+[
+  {
+    "id": "seg-1",
+    "start": 3.72,
+    "end": 5.16,
+    "en": "Hey, you going to school today?",
+    "zh": "嘿，你今天要去上學嗎？"
+  },
+  {
+    "id": "seg-2",
+    "start": 5.16,
+    "end": 10.12,
+    "en": "Oh no, later. Going to skip my first three periods so I can start clocking community service hours.",
+    "zh": "喔不，晚點再去。我打算翹掉前三節課，先去湊社區服務時數。"
+  },
+  {
+    "id": "seg-3",
+    "start": 10.12,
+    "end": 22.68,
+    "en": "Add the last 50 bucks to the property tax, yo. That should bring us right around where we need to be.",
+    "zh": "把最後 50 塊加進房屋稅裡，這樣應該就差不多湊齊了。"
+  },
+  {
+    "id": "seg-4",
+    "start": 22.68,
+    "end": 26.72,
+    "en": "I didn't put in the money from that last toxic waste gig I had yet.",
+    "zh": "我還沒把上次那份清理有毒廢棄物打工的錢放進去。"
+  },
+  {
+    "id": "seg-5",
+    "start": 26.72,
+    "end": 31.04,
+    "en": "Okay, that's cool. Hand it over and I'll drop it off before I go to community service. Pay the taxman.",
+    "zh": "好，沒問題，拿給我，我去社區服務前順路拿去繳稅。"
+  },
+  {
+    "id": "seg-6",
+    "start": 31.04,
+    "end": 34.68,
+    "en": "I don't have it. — Don't have what? — The money.",
+    "zh": "我沒有那筆錢。——沒有什麼？——那筆錢。"
+  },
+  {
+    "id": "seg-7",
+    "start": 34.68,
+    "end": 39,
+    "en": "I used it to put down a deposit on a club night.",
+    "zh": "我拿去付夜店派對之夜的訂金了。"
+  },
+  {
+    "id": "seg-8",
+    "start": 39,
+    "end": 47.52,
+    "en": "All right, Debs, Carl, let's go, school time! — Got to bring Daddy his breakfast first.",
+    "zh": "好了，黛比、卡爾，走吧，該上學了！——得先把早餐拿給爸爸。"
+  },
+  {
+    "id": "seg-9",
+    "start": 47.52,
+    "end": 51.76,
+    "en": "Uh, but the property tax, that's already two weeks late. — We're always two weeks late.",
+    "zh": "呃，可是房屋稅已經遲繳兩週了。——我們每次都遲繳兩週。"
+  },
+  {
+    "id": "seg-10",
+    "start": 51.76,
+    "end": 56.2,
+    "en": "I'll have the money back right after the party. — Wasn't yours to spend! — Yeah, it was, I earned it.",
+    "zh": "派對結束後錢馬上就回來了。——那不是你的錢可以亂花！——明明就是，是我賺的。"
+  },
+  {
+    "id": "seg-11",
+    "start": 56.2,
+    "end": 60.96,
+    "en": "Oh, oh, that's how we're doing this now? Okay, well, I'll take the money I made last week and buy an iPad.",
+    "zh": "喔，現在要這樣玩是吧？好啊，那我就拿我上週賺的錢去買一台 iPad。"
+  },
+  {
+    "id": "seg-12",
+    "start": 60.96,
+    "end": 64.88,
+    "en": "Ian, what are you going to do with your paycheck, huh? New leather jacket?",
+    "zh": "Ian，你薪水打算拿去幹嘛？買件新皮衣嗎？"
+  },
+  {
+    "id": "seg-13",
+    "start": 64.88,
+    "end": 67.88,
+    "en": "I have an opportunity to make some real money here, Lip.",
+    "zh": "我這裡有一個可以賺大錢的機會，Lip。"
+  },
+  {
+    "id": "seg-14",
+    "start": 67.88,
+    "end": 72.4,
+    "en": "It's not that easy. — I've been in the club business a long time. — Yeah, sure you have, slinging cocktails.",
+    "zh": "哪有那麼簡單。——我在夜店這行待很久了。——對啦，都在搖調酒嘛。"
+  },
+  {
+    "id": "seg-15",
+    "start": 72.4,
+    "end": 79.19,
+    "en": "Okay, look, you don't know about promoting a club party. Thanks for the vote of confidence, Lip.",
+    "zh": "好，聽著，你根本不懂辦夜店派對。謝謝你這麼信任我喔，Lip。"
+  }
+]

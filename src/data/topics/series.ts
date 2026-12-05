@@ -97,6 +97,101 @@ export const SERIES_LESSONS: Lesson[] = [
     "segmentCount": 52
   },
   {
+    "id": "shameless-morning-sunshine",
+    "title": "Shameless — 'Morning Sunshine' (Breakfast Routine)",
+    "subtitleZh": "無恥之徒早晨日常：輕鬆好跟讀的 B1 級早餐對話與日常慣用語",
+    "channel": "SHOWTIME · Shameless",
+    "youtubeId": "GwOse-A042Q",
+    "level": "B1",
+    "durationSec": 72,
+    "accent": "US",
+    "tapeNumber": "SERIES · SH-08",
+    "tags": [
+      "Shameless",
+      "早餐日常",
+      "B1口語"
+    ],
+    "category": "Series",
+    "segments": [],
+    "segmentCount": 17
+  },
+  {
+    "id": "shameless-dont-even-know-him",
+    "title": "Shameless — 'Don't Even Know Him' (Pilot Breakfast)",
+    "subtitleZh": "無恥之徒第一集經典：Steve 清晨醒來認識整個 Gallagher 家族與鄰居 Kev & V",
+    "channel": "SHOWTIME · Shameless",
+    "youtubeId": "fi3VwQN2-TA",
+    "level": "B1",
+    "durationSec": 88,
+    "accent": "US",
+    "tapeNumber": "SERIES · SH-07",
+    "tags": [
+      "Shameless",
+      "第一集經典",
+      "生活寒暄"
+    ],
+    "category": "Series",
+    "segments": [],
+    "segmentCount": 16
+  },
+  {
+    "id": "shameless-facing-eviction",
+    "title": "Shameless — 'Facing Eviction' (Eviction Notice)",
+    "subtitleZh": "無恥之徒迫遷危機：警察上門送驅逐令，學會美式生活交涉與口語片語",
+    "channel": "SHOWTIME · Shameless",
+    "youtubeId": "PbQfxQD0Hcs",
+    "level": "B2",
+    "durationSec": 65,
+    "accent": "US",
+    "tapeNumber": "SERIES · SH-06",
+    "tags": [
+      "Shameless",
+      "Fiona",
+      "日常交涉"
+    ],
+    "category": "Series",
+    "segments": [],
+    "segmentCount": 20
+  },
+  {
+    "id": "shameless-pay-the-taxman",
+    "title": "Shameless — 'Pay the Taxman' (Gallagher Morning)",
+    "subtitleZh": "無恥之徒經典廚房日常：全家人湊錢繳房屋稅，超密集道地美式生活口語",
+    "channel": "SHOWTIME · Shameless",
+    "youtubeId": "As_ccwaOgqw",
+    "level": "B2",
+    "durationSec": 80,
+    "accent": "US",
+    "tapeNumber": "SERIES · SH-05",
+    "tags": [
+      "Shameless",
+      "家庭日常",
+      "快節奏口語"
+    ],
+    "category": "Series",
+    "segments": [],
+    "segmentCount": 15
+  },
+  {
+    "id": "shameless-violated-lip",
+    "title": "Shameless — 'Violated' (Lip & Military Police)",
+    "subtitleZh": "無恥之徒爆笑場面：Lip 在大學廁所被憲兵找上門，連珠炮吐槽與美式口語反應",
+    "channel": "SHOWTIME · Shameless",
+    "youtubeId": "swOUKqokROU",
+    "level": "B2",
+    "durationSec": 93,
+    "accent": "US",
+    "tapeNumber": "SERIES · SH-04",
+    "tags": [
+      "Shameless",
+      "Lip",
+      "美式吐槽"
+    ],
+    "category": "Series",
+    "segments": [],
+    "segmentCount": 25
+  },
+  {
     "id": "shameless-fiona-monologue",
     "title": "Shameless — Fiona's Most Powerful Monologue",
     "subtitleZh": "無恥之徒經典獨白：爆發力十足的連珠炮美式口語與情感重音",

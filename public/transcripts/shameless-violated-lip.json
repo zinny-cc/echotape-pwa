@@ -1,0 +1,177 @@
+[
+  {
+    "id": "seg-1",
+    "start": 13.12,
+    "end": 14.24,
+    "en": "Philip Gallagher.",
+    "zh": "菲利普·加拉格爾。"
+  },
+  {
+    "id": "seg-2",
+    "start": 15.68,
+    "end": 16.96,
+    "en": "Yeah. Who's asking?",
+    "zh": "對，你是誰？"
+  },
+  {
+    "id": "seg-3",
+    "start": 16.96,
+    "end": 19.68,
+    "en": "Fort Dearborn Military Police. Can you step out of the stall, please?",
+    "zh": "迪爾伯恩堡憲兵隊。請您走出廁所隔間好嗎？"
+  },
+  {
+    "id": "seg-4",
+    "start": 19.68,
+    "end": 24.32,
+    "en": "Uh, you know, I'm going to be busy for a while, but uh, you can join me if you want to wipe my ass.",
+    "zh": "呃，我接下來還會忙一陣子，不過如果你要幫我擦屁股的話歡迎進來。"
+  },
+  {
+    "id": "seg-5",
+    "start": 28.24,
+    "end": 31.12,
+    "en": "Wait, what the hell, man? Hey, sergeant, wait.",
+    "zh": "等等，搞什麼鬼啊老兄？嘿，中士，等一下。"
+  },
+  {
+    "id": "seg-6",
+    "start": 31.92,
+    "end": 33.36,
+    "en": "You're Philip Gallagher.",
+    "zh": "你是菲利普·加拉格爾。"
+  },
+  {
+    "id": "seg-7",
+    "start": 33.36,
+    "end": 34.8,
+    "en": "Jesus. What the hell is going on?",
+    "zh": "天啊，到底發生什麼事？"
+  },
+  {
+    "id": "seg-8",
+    "start": 34.8,
+    "end": 37.2,
+    "en": "Or you get off on watching guys taking a dump?",
+    "zh": "還是你喜歡看別人大便？"
+  },
+  {
+    "id": "seg-9",
+    "start": 37.2,
+    "end": 39.12,
+    "en": "Is that your social security number?",
+    "zh": "那是您的社會安全號碼嗎？"
+  },
+  {
+    "id": "seg-10",
+    "start": 39.12,
+    "end": 42.08,
+    "en": "Me? Okay. Yeah. Yeah. Yeah.",
+    "zh": "我嗎？好。對。對。對。"
+  },
+  {
+    "id": "seg-11",
+    "start": 42.08,
+    "end": 43.52,
+    "en": "Do you know this man?",
+    "zh": "你認識這個人嗎？"
+  },
+  {
+    "id": "seg-12",
+    "start": 45.84,
+    "end": 48.4,
+    "en": "I've never seen him before in my life.",
+    "zh": "我這輩子從來沒見過他。"
+  },
+  {
+    "id": "seg-13",
+    "start": 48.4,
+    "end": 51.12,
+    "en": "Any idea how he got a hold of your name and social security number?",
+    "zh": "您知道他是怎麼拿到您的姓名和社會安全號碼的嗎？"
+  },
+  {
+    "id": "seg-14",
+    "start": 51.12,
+    "end": 53.84,
+    "en": "No, but it's pretty scary, you know.",
+    "zh": "不，但這挺嚇人的，你知道的。"
+  },
+  {
+    "id": "seg-15",
+    "start": 53.84,
+    "end": 56.32,
+    "en": "I'm feeling pretty violated over here.",
+    "zh": "我覺得自己被侵犯了。"
+  },
+  {
+    "id": "seg-16",
+    "start": 58.24,
+    "end": 59.84,
+    "en": "What's he uh what's he wanted for?",
+    "zh": "他呃，他因為什麼事被通緝？"
+  },
+  {
+    "id": "seg-17",
+    "start": 59.84,
+    "end": 62.16,
+    "en": "For impersonating you, apparently.",
+    "zh": "顯然是因為冒充你。"
+  },
+  {
+    "id": "seg-18",
+    "start": 62.16,
+    "end": 65.12,
+    "en": "Also for attempted theft of government property and being away without leave.",
+    "zh": "還有企圖竊取政府財產和擅離職守。"
+  },
+  {
+    "id": "seg-19",
+    "start": 65.12,
+    "end": 66.64,
+    "en": "No What did he try and steal?",
+    "zh": "不對，他試圖偷什麼？"
+  },
+  {
+    "id": "seg-20",
+    "start": 66.64,
+    "end": 68.72,
+    "en": "Helicopter? Surface-to-air missile?",
+    "zh": "直升機？還是地對空飛彈？"
+  },
+  {
+    "id": "seg-21",
+    "start": 68.72,
+    "end": 70.8,
+    "en": "Army-issue boxer briefs, Sergeant.",
+    "zh": "軍用平口內褲，中士。"
+  },
+  {
+    "id": "seg-22",
+    "start": 72.48,
+    "end": 74.96,
+    "en": "Mr. Gallagher, we may need you to testify.",
+    "zh": "加拉格爾先生，我們可能需要您出庭作證。"
+  },
+  {
+    "id": "seg-23",
+    "start": 74.96,
+    "end": 76.16,
+    "en": "We'll be in touch.",
+    "zh": "我們會和你保持聯繫。"
+  },
+  {
+    "id": "seg-24",
+    "start": 76.16,
+    "end": 78.08,
+    "en": "Well, at ease, gentlemen.",
+    "zh": "好了，各位，請放鬆。"
+  },
+  {
+    "id": "seg-25",
+    "start": 81.76,
+    "end": 83.96,
+    "en": "I've always wanted to say that.",
+    "zh": "我一直都想這麼說。"
+  }
+]
