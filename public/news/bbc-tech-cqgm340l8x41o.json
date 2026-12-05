@@ -4,9 +4,9 @@
   "date": "2026-12-05",
   "publishedAt": "2026-12-04T21:14:42.000Z",
   "titleEn": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
-  "titleZh": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+  "titleZh": "由於持續的人工智慧 (AI) 疑慮，Nvidia 股價暴跌，美國股市亦走跌。",
   "summaryEn": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
-  "summaryZh": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
+  "summaryZh": "科技與人工智慧領域的幾個關鍵問題正困擾著投資人，導致主要的人工智慧類股與整體美國股市走跌。",
   "imageUrl": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/cdaa/live/282eaa60-effc-11f1-9413-21c989950c18.jpg",
   "sourceUrl": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o",
   "readMinutes": 2,
@@ -15,72 +15,72 @@
     {
       "id": "p-1",
       "en": "Why are tech firms worried about our online security?",
-      "zh": "（對照上方英文段落閱讀）"
+      "zh": "為什麼科技公司會擔心我們的網路安全？"
     },
     {
       "id": "p-2",
       "en": "Nvidia shares have tumbled and the broader US market lost ground as fears intensify around the sustainability of the artificial intelligence (AI) boom.",
-      "zh": "（對照上方英文段落閱讀）"
+      "zh": "隨著對人工智慧 (AI) 繁榮的可持續性的擔憂加劇，Nvidia 的股價大幅下跌，整體美國股市也出現回落。"
     },
     {
       "id": "p-3",
       "en": "The tech-heavy Nasdaq Composite Index closed down 2.4% and the S&P 500 ended the day down about 1.5%. Nvidia shares were nearly 9% down at one point in morning trading, before closing nearly 8% down.",
-      "zh": "（對照上方英文段落閱讀）"
+      "zh": "科技股佔比較高的那斯達克綜合指數收盤下跌 2.4%，標準普爾 500 指數收盤下跌約 1.5%。輝達 (Nvidia) 股價在早盤交易中一度下跌近 9%，收盤時下跌近 8%。"
     },
     {
       "id": "p-4",
       "en": "Several key issues in the tech and AI sector weighed on investors' minds, including a report in the Wall Street Journal, not confirmed by the BBC, that OpenAI had missed an internal revenue target.",
-      "zh": "（對照上方英文段落閱讀）"
+      "zh": "科技與人工智慧 (AI) 產業的幾個關鍵議題令投資者憂心忡忡，其中包括《華爾街日報》的一篇報導（BBC 未證實）指出，OpenAI 未能達成內部營收目標。"
     },
     {
       "id": "p-5",
       "en": "Nvidia's fall comes after the company's chief executive Jensen Huang faced a bruising grilling by a senate committee on Capitol Hill on Thursday.",
-      "zh": "（對照上方英文段落閱讀）"
+      "zh": "Nvidia 的股價下跌發生在該公司執行長黃仁勳 (Jensen Huang) 週四在國會山莊的參議院委員會面臨嚴厲質詢之後。"
     },
     {
       "id": "p-6",
       "en": "Nvidia's shares have also been hit by reports from online news site Semafor, that the chip giant could be delaying the filing of its 10-Q quarterly financial report with the Securities and Exchange Commission, which was due on Friday.",
-      "zh": "（對照上方英文段落閱讀）"
+      "zh": "Nvidia 的股價也受到線上新聞網站 Semafor 報導的影響，該報導指出，這家晶片巨擘可能會延後向美國證券交易委員會 (SEC) 提交原定於週五截止的 10-Q 季度財務報告。"
     },
     {
       "id": "p-7",
       "en": "Later on Friday, Nvidia confirmed it would be filing the report late, citing its board's independent investigation into Huang's affair with Alice Huang, and whether there had been violations of export control rules.",
-      "zh": "（對照上方英文段落閱讀）"
+      "zh": "後來在週五，Nvidia 確認將延後提交報告，理由是董事會對黃仁勳與 Alice Huang 的關係進行獨立調查，以及是否違反了出口管制規定。"
     },
     {
       "id": "p-8",
       "en": "Other chipmakers also experienced large falls on Friday, with AMD down 8% and Intel down more than 7% by the end of Friday trading.",
-      "zh": "（對照上方英文段落閱讀）"
+      "zh": "其他晶片製造商的股價在週五也大幅下跌，截至週五收盤時，超微 (AMD) 下跌 8%，英特爾 (Intel) 下跌超過 7%。"
     },
     {
       "id": "p-9",
       "en": "A category of data centre companies, known as neocloud firms, saw heavy falls as well. Coreweave plunged more than 12%, while Nebius fell about 11.5%.",
-      "zh": "（對照上方英文段落閱讀）"
+      "zh": "被稱為新雲端公司的資料中心公司類股也出現大幅下跌。Coreweave 暴跌超過 12%，而 Nebius 則下跌約 11.5%。"
     },
     {
       "id": "p-10",
       "en": "These companies run large warehouses containing expensive computers, which they lease to major AI developers like Anthropic, OpenAI and Meta.",
-      "zh": "（對照上方英文段落閱讀）"
+      "zh": "這些公司經營著大型倉庫，裡面存放著昂貴的電腦，並將這些電腦租賃給 Anthropic、OpenAI 和 Meta 等主要 AI 開發商。"
     },
     {
       "id": "p-11",
       "en": "Kit Rees, investment strategist at Quilter, said there had been plenty of nerves around the tech sector following the Democrats' midterms win last month. In current circumstances, it didn't take much to knock the sector, which then impacted broader US markets, she said.",
-      "zh": "（對照上方英文段落閱讀）"
+      "zh": "Quilter 的投資策略師 Kit Rees 表示，在上個月民主黨贏得中期選舉後，科技類股備受關注。她表示，在目前的情況下，只需一點點的影響就能打擊該產業，進而波及更廣泛的美國市場。"
     },
     {
       "id": "p-12",
       "en": "\"The future of AI depends on whether these companies can generate returns from the amounts they're investing in its development,\" she said.",
-      "zh": "（對照上方英文段落閱讀）"
+      "zh": "她表示：「人工智慧的未來取決於這些公司是否能夠從其投入的開發資金中獲得報酬。」"
     },
     {
       "id": "p-13",
       "en": "\"If the sales aren't coming through as projected, investors will get understandably nervous about whether this will lead to a pullback in investment.",
-      "zh": "（對照上方英文段落閱讀）"
+      "zh": "「如果銷售額未達預期，投資人自然會擔心這是否會導致投資回落。"
     },
     {
       "id": "p-14",
       "en": "\"There's a lot still at stake when it comes to AI and today's moves show that investors are still very much on edge,\" she said.",
-      "zh": "（對照上方英文段落閱讀）"
+      "zh": "她表示：「在人工智慧方面，仍有許多利害關係，而今天的動向顯示投資人仍然非常緊張。」"
     }
   ]
 }
