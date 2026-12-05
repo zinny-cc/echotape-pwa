@@ -73,6 +73,12 @@ function formatDuration(sec: number): string {
   return `${m}:${String(s).padStart(2, "0")}`;
 }
 
+function extractSeriesShowName(lesson: Lesson): string {
+  const head = lesson.title.split(/\s+[—–-]\s+/)[0]?.trim() || lesson.channel;
+  if (/^GQ\b/i.test(head)) return "GQ 演員訪談";
+  return head;
+}
+
 function TopicIcon({
   id,
   className = "h-5 w-5",
@@ -110,6 +116,7 @@ function HomeContent() {
 
   // null = Newsstand Topic Selection Landing Page; value = Topic Feed View
   const [activeTopic, setActiveTopic] = useState<LessonCategory | "ALL" | null>(null);
+  const [selectedShow, setSelectedShow] = useState<string>("ALL");
   const [selectedLevel, setSelectedLevel] = useState<"ALL" | CefrLevel>("ALL");
   const [customLessons, setCustomLessons] = useState<Lesson[]>([]);
   const [progressList, setProgressList] = useState<PracticeProgress[]>([]);
@@ -169,17 +176,35 @@ function HomeContent() {
     [allLessons]
   );
 
+  const seriesShows = useMemo(() => {
+    const map = new Map<string, number>();
+    allLessons
+      .filter((l) => l.category === "Series")
+      .forEach((l) => {
+        const show = extractSeriesShowName(l);
+        map.set(show, (map.get(show) ?? 0) + 1);
+      });
+    return Array.from(map.entries()).map(([name, count]) => ({ name, count }));
+  }, [allLessons]);
+
   const levelCountsInTopic = useMemo(() => {
     const counts: Record<string, number> = { ALL: 0, B1: 0, B2: 0, C1: 0, C2: 0 };
     allLessons.forEach((l) => {
       if (activeTopic && activeTopic !== "ALL" && l.category !== activeTopic) {
         return;
       }
+      if (
+        activeTopic === "Series" &&
+        selectedShow !== "ALL" &&
+        extractSeriesShowName(l) !== selectedShow
+      ) {
+        return;
+      }
       counts.ALL += 1;
       counts[l.level] = (counts[l.level] ?? 0) + 1;
     });
     return counts;
-  }, [allLessons, activeTopic]);
+  }, [allLessons, activeTopic, selectedShow]);
 
   const progressByLesson = useMemo(() => {
     const map = new Map<string, number>();
@@ -196,12 +221,19 @@ function HomeContent() {
       if (activeTopic && activeTopic !== "ALL" && l.category !== activeTopic) {
         return false;
       }
+      if (
+        activeTopic === "Series" &&
+        selectedShow !== "ALL" &&
+        extractSeriesShowName(l) !== selectedShow
+      ) {
+        return false;
+      }
       if (selectedLevel !== "ALL" && l.level !== selectedLevel) {
         return false;
       }
       return true;
     });
-  }, [allLessons, activeTopic, selectedLevel]);
+  }, [allLessons, activeTopic, selectedShow, selectedLevel]);
 
   const activeTopicMeta = useMemo(
     () => TOPICS.find((t) => t.id === activeTopic) ?? null,
@@ -210,12 +242,14 @@ function HomeContent() {
 
   const handleOpenTopic = (topic: LessonCategory | "ALL", level?: "ALL" | CefrLevel) => {
     setActiveTopic(topic);
+    setSelectedShow("ALL");
     setSelectedLevel(level ?? "ALL");
     window.scrollTo({ top: 0, behavior: "smooth" });
   };
 
   const handleResetToTopics = () => {
     setActiveTopic(null);
+    setSelectedShow("ALL");
     setSelectedLevel("ALL");
     window.scrollTo({ top: 0, behavior: "smooth" });
   };
@@ -538,7 +572,10 @@ function HomeContent() {
           <div className="no-scrollbar mb-2.5 flex gap-1.5 overflow-x-auto pb-1">
             <button
               type="button"
-              onClick={() => setActiveTopic("ALL")}
+              onClick={() => {
+                setActiveTopic("ALL");
+                setSelectedShow("ALL");
+              }}
               className={`shrink-0 rounded-full px-3 py-1.5 text-xs font-medium transition-colors ${
                 activeTopic === "ALL"
                   ? "border border-ink bg-ink text-paper-card"
@@ -553,7 +590,10 @@ function HomeContent() {
                 <button
                   key={t.id}
                   type="button"
-                  onClick={() => setActiveTopic(t.id)}
+                  onClick={() => {
+                    setActiveTopic(t.id);
+                    setSelectedShow("ALL");
+                  }}
                   className={`inline-flex shrink-0 items-center gap-1 rounded-full px-3 py-1.5 text-xs font-medium transition-colors ${
                     active
                       ? "border border-ink bg-ink text-paper-card"
@@ -592,6 +632,57 @@ function HomeContent() {
               >
                 <TopicIcon id={activeTopicMeta.id} />
               </span>
+            </div>
+          )}
+
+          {/* Show-by-Show Filter inside Series Topic */}
+          {activeTopic === "Series" && seriesShows.length > 0 && (
+            <div className="mb-3 space-y-1.5">
+              <p className="font-mono text-[10px] font-semibold uppercase tracking-wider text-ink-subtle">
+                BY SHOW · 依影集篩選
+              </p>
+              <div className="flex flex-wrap gap-1.5">
+                <button
+                  type="button"
+                  onClick={() => {
+                    setSelectedShow("ALL");
+                    setSelectedLevel("ALL");
+                  }}
+                  className={`inline-flex items-center gap-1 rounded-full px-3 py-1 text-xs font-medium transition-colors ${
+                    selectedShow === "ALL"
+                      ? "border border-terracotta bg-terracotta text-paper-card"
+                      : "border border-paper-border bg-paper-card text-ink-muted hover:text-ink"
+                  }`}
+                >
+                  <span>全部影集</span>
+                  <span className="font-mono text-[10px] opacity-80">
+                    {topicCounts.Series ?? 0}
+                  </span>
+                </button>
+                {seriesShows.map((show) => {
+                  const active = selectedShow === show.name;
+                  return (
+                    <button
+                      key={show.name}
+                      type="button"
+                      onClick={() => {
+                        setSelectedShow(show.name);
+                        setSelectedLevel("ALL");
+                      }}
+                      className={`inline-flex items-center gap-1 rounded-full px-3 py-1 text-xs font-medium transition-colors ${
+                        active
+                          ? "border border-terracotta bg-terracotta text-paper-card"
+                          : "border border-paper-border bg-paper-card text-ink-muted hover:text-ink"
+                      }`}
+                    >
+                      <span>{show.name}</span>
+                      <span className="font-mono text-[10px] opacity-80">
+                        {show.count}
+                      </span>
+                    </button>
+                  );
+                })}
+              </div>
             </div>
           )}
 
