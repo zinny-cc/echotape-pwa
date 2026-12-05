@@ -41,6 +41,18 @@ import type {
 import { WordSheet } from "@/components/WordSheet";
 
 const READ_STORAGE_KEY = "meowtape_read_news_v1";
+const LIVE_NEWS_CACHE_KEY = "meowtape_live_news_v1";
+
+function findCachedLiveArticle(id: string): NewsArticle | null {
+  try {
+    const raw = window.localStorage.getItem(LIVE_NEWS_CACHE_KEY);
+    if (!raw) return null;
+    const arr = JSON.parse(raw) as NewsArticle[];
+    return Array.isArray(arr) ? arr.find((a) => a.id === id) ?? null : null;
+  } catch {
+    return null;
+  }
+}
 
 function markArticleRead(id: string) {
   try {
@@ -125,17 +137,40 @@ export default function NewsReaderPage() {
     let active = true;
     setMarkedRead(isArticleRead(articleId));
 
-    fetch(`/news/${encodeURIComponent(articleId)}.json`)
-      .then((res) => (res.ok ? res.json() : null))
-      .then((data: NewsArticle | null) => {
-        if (active) setArticle(data);
-      })
-      .catch(() => {
-        if (active) setArticle(null);
-      })
-      .finally(() => {
-        if (active) setLoading(false);
-      });
+    const loadArticle = async () => {
+      try {
+        const res = await fetch(`/news/${encodeURIComponent(articleId)}.json`);
+        if (res.ok) {
+          const data = (await res.json()) as NewsArticle;
+          if (active) setArticle(data);
+          return;
+        }
+      } catch {}
+
+      // Fallback 1: check live-synced cache in localStorage
+      const cached = findCachedLiveArticle(articleId);
+      if (cached) {
+        if (active) setArticle(cached);
+        return;
+      }
+
+      // Fallback 2: check live /api/news response
+      try {
+        const liveRes = await fetch("/api/news");
+        if (liveRes.ok) {
+          const json = (await liveRes.json()) as { articles?: NewsArticle[] };
+          const found = json.articles?.find((a) => a.id === articleId) ?? null;
+          if (active) setArticle(found);
+          return;
+        }
+      } catch {}
+
+      if (active) setArticle(null);
+    };
+
+    loadArticle().finally(() => {
+      if (active) setLoading(false);
+    });
 
     Promise.all([getAllSavedWords(), getAllCollections()])
       .then(([words, cols]) => {

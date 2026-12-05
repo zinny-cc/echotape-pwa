@@ -10,14 +10,74 @@ import {
   Cpu,
   Globe2,
   Newspaper,
+  RefreshCw,
   Sparkles,
 } from "lucide-react";
 import { getAllSavedWords } from "@/lib/db";
 import { hasAnyUrgentCat, loadPetState } from "@/lib/pets";
-import type { NewsArticleMeta, NewsCategory } from "@/lib/types";
+import type { NewsArticle, NewsArticleMeta, NewsCategory } from "@/lib/types";
 import { BottomNav } from "@/components/BottomNav";
 
 const READ_STORAGE_KEY = "meowtape_read_news_v1";
+const LIVE_NEWS_CACHE_KEY = "meowtape_live_news_v1";
+
+function loadCachedLiveArticles(): NewsArticle[] {
+  try {
+    const raw = window.localStorage.getItem(LIVE_NEWS_CACHE_KEY);
+    if (!raw) return [];
+    const parsed = JSON.parse(raw) as NewsArticle[];
+    return Array.isArray(parsed) ? parsed : [];
+  } catch {
+    return [];
+  }
+}
+
+function saveCachedLiveArticles(articles: NewsArticle[]) {
+  try {
+    const existing = loadCachedLiveArticles();
+    const map = new Map<string, NewsArticle>();
+    for (const a of existing) map.set(a.id, a);
+    for (const a of articles) map.set(a.id, a);
+    const merged = Array.from(map.values())
+      .sort(
+        (a, b) =>
+          new Date(b.publishedAt).getTime() - new Date(a.publishedAt).getTime()
+      )
+      .slice(0, 18);
+    window.localStorage.setItem(LIVE_NEWS_CACHE_KEY, JSON.stringify(merged));
+  } catch {}
+}
+
+function mergeArticleMetas(
+  staticList: NewsArticleMeta[],
+  liveList: NewsArticle[]
+): NewsArticleMeta[] {
+  const map = new Map<string, NewsArticleMeta>();
+  for (const a of staticList) map.set(a.id, a);
+  for (const a of liveList) {
+    if (!map.has(a.id)) {
+      map.set(a.id, {
+        id: a.id,
+        category: a.category,
+        date: a.date,
+        publishedAt: a.publishedAt,
+        titleEn: a.titleEn,
+        titleZh: a.titleZh,
+        summaryEn: a.summaryEn,
+        summaryZh: a.summaryZh,
+        imageUrl: a.imageUrl,
+        sourceUrl: a.sourceUrl,
+        readMinutes: a.readMinutes,
+        wordCount: a.wordCount,
+        paragraphCount: a.paragraphs.length,
+      });
+    }
+  }
+  return Array.from(map.values()).sort(
+    (a, b) =>
+      new Date(b.publishedAt).getTime() - new Date(a.publishedAt).getTime()
+  );
+}
 
 function getTodayTaipei(): string {
   const parts = new Intl.DateTimeFormat("en-CA", {
@@ -40,12 +100,34 @@ function formatDateLabel(dateStr: string, todayStr: string): string {
 export default function NewsstandPage() {
   const [articles, setArticles] = useState<NewsArticleMeta[]>([]);
   const [loading, setLoading] = useState(true);
+  const [syncingLive, setSyncingLive] = useState(false);
   const [filter, setFilter] = useState<"ALL" | NewsCategory>("ALL");
   const [readIds, setReadIds] = useState<Set<string>>(new Set());
   const [savedWordCount, setSavedWordCount] = useState(0);
   const [petAlert, setPetAlert] = useState(false);
 
   const todayStr = useMemo(() => getTodayTaipei(), []);
+
+  const syncLiveToday = async (
+    baseStatic: NewsArticleMeta[],
+    force = false
+  ) => {
+    setSyncingLive(true);
+    try {
+      const res = await fetch(force ? "/api/news?force=1" : "/api/news");
+      if (!res.ok) return;
+      const json = (await res.json()) as { articles?: NewsArticle[] };
+      if (Array.isArray(json.articles) && json.articles.length > 0) {
+        saveCachedLiveArticles(json.articles);
+        const allLive = loadCachedLiveArticles();
+        setArticles(mergeArticleMetas(baseStatic, allLive));
+      }
+    } catch {
+      // Offline — keep bundled static articles
+    } finally {
+      setSyncingLive(false);
+    }
+  };
 
   useEffect(() => {
     try {
@@ -56,13 +138,23 @@ export default function NewsstandPage() {
       }
     } catch {}
 
+    const cachedLive = loadCachedLiveArticles();
+
     fetch("/news/index.json")
-      .then((res) => (res.ok ? res.json() : []))
-      .then((data: NewsArticleMeta[]) => {
-        if (Array.isArray(data)) setArticles(data);
-      })
-      .catch(() => {})
-      .finally(() => setLoading(false));
+      .then((res) => (res.ok ? (res.json() as Promise<NewsArticleMeta[]>) : []))
+      .catch(() => [] as NewsArticleMeta[])
+      .then((staticData) => {
+        const safeStatic = Array.isArray(staticData) ? staticData : [];
+        const combined = mergeArticleMetas(safeStatic, cachedLive);
+        setArticles(combined);
+        setLoading(false);
+
+        // If today's date isn't represented yet, automatically fetch today's fresh BBC World + Tech + Culture!
+        const hasToday = combined.some((a) => a.date === todayStr);
+        if (!hasToday) {
+          void syncLiveToday(safeStatic, false);
+        }
+      });
 
     loadPetState()
       .then((s) => setPetAlert(hasAnyUrgentCat(s)))
@@ -71,7 +163,7 @@ export default function NewsstandPage() {
     getAllSavedWords()
       .then((w) => setSavedWordCount(w.length))
       .catch(() => {});
-  }, []);
+  }, [todayStr]);
 
   const counts = useMemo(() => {
     return {
@@ -94,14 +186,21 @@ export default function NewsstandPage() {
     <main className="min-h-dvh px-4 pt-5 pb-28">
       {/* Editorial Broadsheet Masthead */}
       <header className="mb-4 border-b-2 border-ink/80 pb-3">
-        <div className="mb-1 flex items-center justify-between">
+        <div className="mb-1 flex items-center justify-between gap-2">
           <span className="inline-flex items-center gap-1.5 rounded-full border border-paper-border bg-paper-card px-2.5 py-0.5 font-mono text-[10px] uppercase tracking-widest text-ink-muted">
             <Newspaper className="h-3 w-3 text-terracotta" />
             BBC DAILY EDITION
           </span>
-          <span className="font-mono text-[10px] text-ink-subtle">
-            {todayStr} · 每日 08:00 更新
-          </span>
+          <button
+            type="button"
+            disabled={syncingLive}
+            onClick={() => void syncLiveToday(articles, true)}
+            className="inline-flex items-center gap-1 rounded-full border border-paper-border bg-paper-card px-2.5 py-0.5 font-mono text-[10px] font-medium text-sage-dark hover:border-sage disabled:opacity-60"
+            title="立即同步今日最新 BBC 國際、科技與藝文報導"
+          >
+            <RefreshCw className={`h-3 w-3 ${syncingLive ? "animate-spin" : ""}`} />
+            {syncingLive ? "同步中..." : `${todayStr.slice(5)} 同步最新`}
+          </button>
         </div>
         <h1 className="font-serif text-[26px] font-semibold leading-tight tracking-tight text-ink">
           閱讀報紙
