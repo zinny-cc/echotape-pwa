@@ -1,10 +1,23 @@
-export type ExpressionPackId = "banter" | "comeback" | "workplace" | "feelings";
+import { EXPRESSIONS_BATCH_1 } from "./expressions/batch1";
+import { EXPRESSIONS_BATCH_2 } from "./expressions/batch2";
+import { EXPRESSIONS_BATCH_3 } from "./expressions/batch3";
+import { EXPRESSIONS_BATCH_4 } from "./expressions/batch4";
+
+export type ExpressionPackId =
+  | "banter"
+  | "comeback"
+  | "workplace"
+  | "feelings"
+  | "social"
+  | "dating"
+  | "daily"
+  | "opinions";
 
 export interface ExpressionPackMeta {
   id: ExpressionPackId;
   label: string;
   enTag: string;
-  tone: "terracotta" | "sage" | "slate" | "ochre";
+  tone: "terracotta" | "sage" | "slate" | "ochre" | "plum" | "rose" | "olive" | "espresso";
 }
 
 export interface NativeDialogueTurn {
@@ -28,9 +41,13 @@ export const EXPRESSION_PACKS: ExpressionPackMeta[] = [
   { id: "comeback", label: "日常神回覆", enTag: "COMEBACK", tone: "sage" },
   { id: "workplace", label: "職場高情商", enTag: "WORK", tone: "slate" },
   { id: "feelings", label: "情緒人際", enTag: "VIBES", tone: "ochre" },
+  { id: "social", label: "社交聚會", enTag: "SOCIAL", tone: "olive" },
+  { id: "dating", label: "曖昧戀愛", enTag: "DATING", tone: "rose" },
+  { id: "daily", label: "生活突發", enTag: "DAILY", tone: "espresso" },
+  { id: "opinions", label: "觀點辯論", enTag: "TAKES", tone: "plum" },
 ];
 
-export const NATIVE_EXPRESSIONS: NativeExpression[] = [
+const CORE_EXPRESSIONS: NativeExpression[] = [
   // ======================== 1. 吐槽回嘴 (BANTER) ========================
   {
     id: "dont-push-your-luck",
@@ -838,6 +855,14 @@ export const NATIVE_EXPRESSIONS: NativeExpression[] = [
     ],
     nuanceZh: "make someone's day = 讓某人一整天都開心起來，超級加分的暖心句。",
   },
+];
+
+export const NATIVE_EXPRESSIONS: NativeExpression[] = [
+  ...CORE_EXPRESSIONS,
+  ...EXPRESSIONS_BATCH_1,
+  ...EXPRESSIONS_BATCH_2,
+  ...EXPRESSIONS_BATCH_3,
+  ...EXPRESSIONS_BATCH_4,
 ];
 
 export function getTodayExpressionIndex(now = new Date()): number {

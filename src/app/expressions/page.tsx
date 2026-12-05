@@ -54,6 +54,10 @@ const PACK_BADGE: Record<string, string> = {
   sage: "bg-sage-soft text-sage-dark border-sage/25",
   slate: "bg-slate-soft text-slate-retro border-slate-retro/25",
   ochre: "bg-ochre-soft text-[#8B6824] border-ochre/30",
+  plum: "bg-[#EFE7EC] text-[#634659] border-[#86647B]/30",
+  rose: "bg-[#F4E7E8] text-[#8B5055] border-[#B8787D]/30",
+  olive: "bg-[#ECEEE1] text-[#565D36] border-[#7A8252]/30",
+  espresso: "bg-[#EFE8E1] text-[#664833] border-[#8A654A]/30",
 };
 
 function loadMemorizedSet(): Set<string> {
