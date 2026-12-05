@@ -466,7 +466,10 @@ export function inferContextPos(
   const ADJ_MODIFIERS = new Set(["very", "so", "quite", "rather", "extremely", "too", "more", "most", "less", "deeply", "highly"]);
   const NON_NOUN_NEXT = new Set([
     "of", "in", "on", "at", "to", "for", "with", "from", "by", "into", "over", "under", "about", "after", "before",
-    "is", "are", "was", "were", "be", "been", "being", "has", "have", "had", "will", "would", "can", "could", "should", "may", "might",
+    "is", "isn't", "are", "aren't", "was", "wasn't", "were", "weren't", "be", "been", "being",
+    "has", "hasn't", "have", "haven't", "had", "hadn't",
+    "do", "don't", "does", "doesn't", "did", "didn't",
+    "will", "won't", "would", "wouldn't", "can", "can't", "could", "couldn't", "should", "shouldn't", "may", "might", "must", "mustn't",
     "that", "which", "who", "whom", "whose", "where", "when", "while", "as", "and", "or", "but", "if", "because", "than",
   ]);
   const LOOKS_ADJECTIVAL =

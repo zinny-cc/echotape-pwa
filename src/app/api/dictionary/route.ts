@@ -174,24 +174,74 @@ async function fetchGoogleRich(
   }
 }
 
+interface FreeDictTranslation {
+  language?: { code?: string; name?: string };
+  word?: string;
+}
+
 interface FreeDictEntry {
   partOfSpeech?: string;
   pronunciations?: Array<{ type?: string; text?: string }>;
   senses?: Array<{
     definition?: string;
     examples?: string[];
+    translations?: FreeDictTranslation[];
   }>;
 }
 
+interface RawSenseCandidate {
+  en: string;
+  example?: string;
+  zhHints?: string[];
+}
+
+// Pure Simplified-Chinese-only Unicode radical blocks (讠, 钅, 纟, 贝, 车, 马, 门, 鸟, 鱼)
+const SIMPLIFIED_ONLY_RE =
+  /[\u8ba0-\u8c36\u9485-\u9576\u7ea0-\u7f35\u8d1d-\u8d63\u8f66-\u8f99\u9a6c-\u9aa7\u95e8-\u961a\u9e1f-\u9e74\u9c7c-\u9cc6]/;
+
 /**
- * Open Wiktionary-backed FreeDictionaryAPI for IPA + comprehensive multi-POS senses
- * (catches figurative/journalistic senses like `bruising` adj. "Wearisome, arduous.").
+ * Extract clean Traditional Chinese (`zh-TW`) terms from a Wiktionary sense's translations.
+ * Wiktionary formats Mandarin pairs as "繁體 /簡體" (e.g. "聽證會 /听证会") or shared "法案".
+ */
+function extractWiktionaryZhTw(translations?: FreeDictTranslation[]): string[] {
+  if (!Array.isArray(translations) || translations.length === 0) return [];
+  const out: string[] = [];
+  for (const t of translations) {
+    const code = (t.language?.code ?? "").toLowerCase();
+    if (code !== "cmn" && code !== "zh" && code !== "zh-tw" && code !== "zh-hant") {
+      continue;
+    }
+    const raw = (t.word ?? "").trim();
+    if (!raw) continue;
+    // Take Traditional side before "/" when paired as "繁體 /簡體"
+    const trad = (raw.includes("/") ? raw.split("/")[0] : raw)
+      .replace(/[（(][^）)]*[）)]/g, "")
+      .trim();
+    // Skip 1-char ambiguous fragments (e.g. "聼", "衝", "組"), non-CJK, or Simplified-only terms
+    if (trad.length < 2 || trad.length > 10) continue;
+    if (!/[\u4e00-\u9fff]/.test(trad)) continue;
+    if (SIMPLIFIED_ONLY_RE.test(trad)) continue;
+    if (!out.includes(trad)) {
+      out.push(trad);
+    }
+    if (out.length >= 2) break;
+  }
+  return out;
+}
+
+/**
+ * Open Wiktionary-backed FreeDictionaryAPI (with `?translations=true`) for IPA +
+ * comprehensive multi-POS senses + curated Traditional Chinese sense terms
+ * (catches major secondary senses like `hearing` = 聽證會/公聽會, `cabinet` = 內閣, `bill` = 法案/帳單,
+ * and figurative senses like `bruising` adj. "Wearisome, arduous.").
  */
 async function fetchFreeDictionary(word: string, signal: AbortSignal) {
   if (word.includes(" ")) return null;
   try {
     const res = await fetch(
-      `https://freedictionaryapi.com/api/v1/entries/en/${encodeURIComponent(word)}`,
+      `https://freedictionaryapi.com/api/v1/entries/en/${encodeURIComponent(
+        word
+      )}?translations=true`,
       {
         signal,
         headers: { "User-Agent": "MeowTapeApp/1.0" },
@@ -204,34 +254,45 @@ async function fetchFreeDictionary(word: string, signal: AbortSignal) {
     if (entries.length === 0) return null;
 
     let ipa = "";
-    const meaningsByPos = new Map<string, Array<{ en: string; example?: string }>>();
+    const meaningsByPos = new Map<string, RawSenseCandidate[]>();
 
     for (const entry of entries) {
       if (!ipa) {
         ipa = entry.pronunciations?.find((p) => p.text)?.text ?? "";
       }
       const shortPos = normalizePos(entry.partOfSpeech || "");
-      const bucket = meaningsByPos.get(shortPos) ?? [];
-      for (const s of (entry.senses || []).slice(0, 5)) {
+      const existing = meaningsByPos.get(shortPos) ?? [];
+      const withZh: RawSenseCandidate[] = [];
+      const withoutZh: RawSenseCandidate[] = [];
+
+      for (const s of (entry.senses || []).slice(0, 15)) {
         const def = s.definition?.trim();
         if (!def) continue;
         // Skip bare inflection pointers like "present participle and gerund of bruise"
         if (/^(simple past|past participle|present participle|plural of|third-person)/i.test(def)) {
           continue;
         }
-        // Skip obsolete/archaic/dialect clutter if we already have standard senses
-        if (/^\((archaic|obsolete|dated|dialect)\b/i.test(def) && bucket.length >= 2) {
+        // Skip obsolete/archaic/dialect clutter
+        if (/^\((archaic|obsolete|dated|dialect|informal,\s*dated)\b/i.test(def)) {
           continue;
         }
-        if (bucket.length < 4) {
-          bucket.push({
-            en: def,
-            example: s.examples?.[0] ? stripHtmlTags(s.examples[0]) : undefined,
-          });
+        const zhHints = extractWiktionaryZhTw(s.translations);
+        const candidate: RawSenseCandidate = {
+          en: def,
+          example: s.examples?.[0] ? stripHtmlTags(s.examples[0]) : undefined,
+          zhHints: zhHints.length > 0 ? zhHints : undefined,
+        };
+        if (zhHints.length > 0) {
+          withZh.push(candidate);
+        } else {
+          withoutZh.push(candidate);
         }
       }
-      if (bucket.length > 0) {
-        meaningsByPos.set(shortPos, bucket);
+
+      // Prioritize senses with curated Chinese translations (major distinct meanings) first!
+      const merged = [...existing, ...withZh, ...withoutZh].slice(0, 8);
+      if (merged.length > 0) {
+        meaningsByPos.set(shortPos, merged);
       }
     }
 
@@ -348,38 +409,78 @@ async function fetchYahooTwDict(
 }
 
 /**
+ * Lightweight stemmer for sense deduplication ("perceiving" <-> "perceive", "sounds" <-> "sound").
+ */
+function lightStem(token: string): string {
+  let t = token;
+  if (t.length > 5 && t.endsWith("ing")) t = t.slice(0, -3);
+  else if (t.length > 4 && t.endsWith("ed")) t = t.slice(0, -2);
+  else if (t.length > 4 && t.endsWith("es")) t = t.slice(0, -2);
+  else if (t.length > 3 && t.endsWith("s")) t = t.slice(0, -1);
+  if (t.length > 4 && t.endsWith("e")) t = t.slice(0, -1);
+  return t;
+}
+
+/**
  * Check if a candidate English definition is near-duplicate of an already collected sense.
  */
 function isNearDuplicateSense(existingEn: string[], candidate: string): boolean {
-  const STOP = new Set(["that", "this", "which", "from", "with", "into", "about", "being", "having"]);
+  const STOP = new Set([
+    "that",
+    "this",
+    "which",
+    "from",
+    "with",
+    "into",
+    "about",
+    "being",
+    "having",
+    "used",
+    "sense",
+    "faculty",
+    "ability",
+    "act",
+    "action",
+    "process",
+    "state",
+    "something",
+    "someone",
+  ]);
   const norm = (s: string) =>
     s
+      .replace(/^\([^)]*\)\s*/g, "")
       .toLowerCase()
       .replace(/[^a-z\s]/g, " ")
       .replace(/\s+/g, " ")
       .trim();
+  const toStems = (s: string) =>
+    new Set(
+      s
+        .split(" ")
+        .filter((t) => t.length > 3 && !STOP.has(t))
+        .map(lightStem)
+        .filter((t) => t.length >= 3)
+    );
+
   const cNorm = norm(candidate);
-  const cTokens = new Set(
-    cNorm.split(" ").filter((t) => t.length > 3 && !STOP.has(t))
-  );
+  const cTokens = toStems(cNorm);
 
   for (const e of existingEn) {
     const eNorm = norm(e);
     if (eNorm === cNorm) return true;
     // Ultra-short tautological gloss like "That bruises." when "causing a bruise or bruises." exists
     if (cNorm.split(" ").length <= 3 && cTokens.size > 0) {
-      const allCovered = Array.from(cTokens).every((t) => eNorm.includes(t.slice(0, 5)));
+      const allCovered = Array.from(cTokens).every((t) => eNorm.includes(t.slice(0, 4)));
       if (allCovered) return true;
     }
-    if (cTokens.size >= 3) {
-      const eTokens = new Set(
-        eNorm.split(" ").filter((t) => t.length > 3 && !STOP.has(t))
-      );
+    if (cTokens.size >= 2) {
+      const eTokens = toStems(eNorm);
+      if (eTokens.size === 0) continue;
       let overlap = 0;
       cTokens.forEach((t) => {
         if (eTokens.has(t)) overlap++;
       });
-      if (overlap / Math.min(cTokens.size, Math.max(1, eTokens.size)) >= 0.7) {
+      if (overlap / Math.min(cTokens.size, eTokens.size) >= 0.65) {
         return true;
       }
     }
@@ -428,12 +529,12 @@ export async function GET(request: NextRequest) {
     ]);
 
     // Build per-POS sense collections combining Yahoo TW (authoritative zh-TW figurative meanings)
-    // + Oxford (Google `dt=md`) + Wiktionary (`freedictionaryapi.com`)
+    // + Oxford (Google `dt=md`) + Wiktionary (`freedictionaryapi.com?translations=true`)
     const rawPosSenses = new Map<
       string,
       {
         zhTerms: string[];
-        rawSenses: Array<{ en: string; example?: string }>;
+        rawSenses: RawSenseCandidate[];
       }
     >();
 
@@ -461,19 +562,27 @@ export async function GET(request: NextRequest) {
       for (const g of googleResult.mdGroups) {
         const bucket = getBucket(g.pos);
         for (const s of g.senses) {
-          if (bucket.rawSenses.length < 4) {
+          if (bucket.rawSenses.length < 5) {
             bucket.rawSenses.push(s);
           }
         }
       }
     }
 
-    // 2. Supplement with Wiktionary senses from `freedictionaryapi.com` (catches figurative/missing senses!)
+    // 2. Supplement with Wiktionary senses & curated zh-TW translations (`freedictionaryapi.com`)
     if (freeDictResult) {
       for (const [posKey, senses] of freeDictResult.meaningsByPos.entries()) {
         const bucket = getBucket(posKey);
         for (const s of senses) {
-          if (bucket.rawSenses.length >= 4) break;
+          // Always harvest curated Wiktionary zh-TW terms (e.g. "聽證會", "公聽會", "內閣", "法案")
+          if (s.zhHints) {
+            for (const hint of s.zhHints) {
+              if (!bucket.zhTerms.includes(hint)) {
+                bucket.zhTerms.push(hint);
+              }
+            }
+          }
+          if (bucket.rawSenses.length >= 5) continue;
           const existingEn = bucket.rawSenses.map((x) => x.en);
           if (!isNearDuplicateSense(existingEn, s.en)) {
             bucket.rawSenses.push(s);
@@ -525,12 +634,19 @@ export async function GET(request: NextRequest) {
       }
     }
 
-    // 4. Rank POS groups so contextPosHint appears FIRST before translating (prioritizes top senses!)
+    // 4. Rank POS groups so contextPosHint (or a POS matching `contextZh`) appears FIRST before translating
     let orderedEntries = Array.from(rawPosSenses.entries());
     if (contextPosHint && orderedEntries.length > 1) {
       orderedEntries = [
         ...orderedEntries.filter(([pos]) => pos === contextPosHint),
         ...orderedEntries.filter(([pos]) => pos !== contextPosHint),
+      ];
+    } else if (contextZh && orderedEntries.length > 1) {
+      const matchesContextZh = (terms: string[]) =>
+        terms.some((t) => t.length >= 2 && contextZh.includes(t));
+      orderedEntries = [
+        ...orderedEntries.filter(([, b]) => matchesContextZh(b.zhTerms)),
+        ...orderedEntries.filter(([, b]) => !matchesContextZh(b.zhTerms)),
       ];
     }
     orderedEntries = orderedEntries.slice(0, 4);
@@ -540,7 +656,7 @@ export async function GET(request: NextRequest) {
     const sensePointer: Array<{ entryIdx: number; senseIdx: number }> = [];
     orderedEntries.forEach(([, bucket], entryIdx) => {
       bucket.rawSenses.forEach((s, senseIdx) => {
-        if (enBatch.length < 12) {
+        if (enBatch.length < 15) {
           enBatch.push(s.en);
           sensePointer.push({ entryIdx, senseIdx });
         }
@@ -555,16 +671,53 @@ export async function GET(request: NextRequest) {
       translatedLookup.set(`${ptr.entryIdx}:${ptr.senseIdx}`, zhBatch[i] || "");
     });
 
-    // Build final structured multi-POS `meanings`
+    // Build final structured multi-POS `meanings` with context-aware term & sense promotion
     const meanings: PosMeaningGroup[] = orderedEntries.map(([pos, bucket], entryIdx) => {
-      const senses: SenseItem[] = bucket.rawSenses.map((s, senseIdx) => ({
-        zh: translatedLookup.get(`${entryIdx}:${senseIdx}`) || "",
-        en: s.en,
-        example: s.example,
-      }));
+      const enrichedSenses: Array<SenseItem & { _matchedContext: boolean }> =
+        bucket.rawSenses.map((s, senseIdx) => {
+          const translatedDef = translatedLookup.get(`${entryIdx}:${senseIdx}`) || "";
+          const hints = s.zhHints ?? [];
+          const missingHints = hints.filter((h) => !translatedDef.includes(h));
+          let zhText = translatedDef;
+          if (missingHints.length > 0) {
+            // Put any context-matched hint first (e.g. "聽證會、公聽會 — ...")
+            const sortedHints = contextZh
+              ? [
+                  ...missingHints.filter((h) => contextZh.includes(h)),
+                  ...missingHints.filter((h) => !contextZh.includes(h)),
+                ]
+              : missingHints;
+            zhText = translatedDef
+              ? `${sortedHints.join("、")} — ${translatedDef}`
+              : sortedHints.join("、");
+          }
+          const matchedContext = Boolean(
+            contextZh &&
+              (hints.some((h) => h.length >= 2 && contextZh.includes(h)) ||
+                bucket.zhTerms.some(
+                  (t) => t.length >= 2 && contextZh.includes(t) && zhText.includes(t)
+                ))
+          );
+          return {
+            zh: zhText,
+            en: s.en,
+            example: s.example,
+            _matchedContext: matchedContext,
+          };
+        });
+
+      // Promote senses matching `contextZh` to #1 so the learner immediately sees the contextual sense!
+      const orderedSenses: SenseItem[] = (
+        contextZh
+          ? [
+              ...enrichedSenses.filter((s) => s._matchedContext),
+              ...enrichedSenses.filter((s) => !s._matchedContext),
+            ]
+          : enrichedSenses
+      ).map(({ zh: sZh, en, example }) => ({ zh: sZh, en, example }));
 
       // Include Google's crisp `primary` translation on the first matching POS headline when helpful
-      const zhTerms = [...bucket.zhTerms];
+      let zhTerms = [...bucket.zhTerms];
       if (
         entryIdx === 0 &&
         googleResult?.primary &&
@@ -584,17 +737,30 @@ export async function GET(request: NextRequest) {
         }
       }
 
+      // Order zhTerms: 1) exact matches in `contextZh` FIRST (longest first),
+      // 2) concise 2-4 char dictionary headwords ahead of long 5+ char descriptive glosses
+      const contextMatches = contextZh
+        ? zhTerms
+            .filter((t) => t.length >= 2 && contextZh.includes(t))
+            .sort((a, b) => b.length - a.length)
+        : [];
+      const restTerms = zhTerms.filter((t) => !contextMatches.includes(t));
+      const conciseRest = restTerms.filter((t) => t.length <= 4);
+      const longRest = restTerms.filter((t) => t.length > 4);
+      zhTerms = [...contextMatches, ...conciseRest, ...longRest];
+
       return {
         pos,
         zhTerms,
-        senses: senses.length > 0 ? senses : undefined,
-        enDefinitions: senses.length === 0 ? undefined : senses.map((s) => s.en),
-        example: senses.find((s) => s.example)?.example,
+        senses: orderedSenses.length > 0 ? orderedSenses : undefined,
+        enDefinitions:
+          orderedSenses.length === 0 ? undefined : orderedSenses.map((s) => s.en),
+        example: orderedSenses.find((s) => s.example)?.example,
       };
     });
 
     // Build full multi-POS Traditional Chinese summary for complete Vocab Book study
-    // (article's contextual POS always placed FIRST so VocabQuiz extracts it cleanly!)
+    // (article's contextual POS & contextual meaning placed FIRST so VocabQuiz extracts it cleanly!)
     let zh = "";
     let pos = isPhraseQuery ? "phrase" : contextPosHint || "word";
 
@@ -605,7 +771,7 @@ export async function GET(request: NextRequest) {
       const top = meanings[0];
       pos = top.pos || pos;
       const summarizeGroup = (g: PosMeaningGroup) => {
-        if (g.zhTerms.length > 0) return g.zhTerms.slice(0, 4).join("、");
+        if (g.zhTerms.length > 0) return g.zhTerms.slice(0, 5).join("、");
         if (g.senses && g.senses.length > 0) {
           return g.senses
             .map((s) => s.zh)
