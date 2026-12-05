@@ -57,12 +57,21 @@ export interface Lesson {
   isCustom?: boolean;
 }
 
-export type CollectionTone = "sage" | "terracotta" | "ochre" | "slate";
+export type CollectionTone =
+  | "sage"
+  | "terracotta"
+  | "ochre"
+  | "slate"
+  | "plum"
+  | "rose"
+  | "olive"
+  | "espresso";
 
 export interface VocabCollection {
   id: string;
   name: string;
   tone: CollectionTone;
+  emoji?: string;
   createdAt: number;
 }
 

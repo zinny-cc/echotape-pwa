@@ -193,7 +193,7 @@ export default function ExpressionsPage() {
     const cols = await getAllCollections();
     let targetCol = cols.find((c) => c.name === "道地口語");
     if (!targetCol) {
-      targetCol = await createCollection("道地口語", "ochre");
+      targetCol = await createCollection("道地口語", "ochre", "💬");
     }
     await saveWord({
       id: saveId,

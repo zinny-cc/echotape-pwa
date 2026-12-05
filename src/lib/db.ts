@@ -145,13 +145,18 @@ export async function getAllCollections(): Promise<VocabCollection[]> {
       writeLs(LS_COLLECTIONS_KEY, customCols);
     } catch {}
   }
+  const savedDefault = customCols.find((c) => c.id === DEFAULT_COLLECTION_ID);
+  const defaultCol: VocabCollection = savedDefault
+    ? { ...DEFAULT_COLLECTION, ...savedDefault, id: DEFAULT_COLLECTION_ID }
+    : { ...DEFAULT_COLLECTION, emoji: "📚" };
   const filtered = customCols.filter((c) => c.id !== DEFAULT_COLLECTION_ID);
-  return [DEFAULT_COLLECTION, ...filtered];
+  return [defaultCol, ...filtered];
 }
 
 export async function createCollection(
   name: string,
-  tone: CollectionTone = "terracotta"
+  tone: CollectionTone = "terracotta",
+  emoji?: string
 ): Promise<VocabCollection> {
   const trimmed = name.trim();
   if (!trimmed) {
@@ -161,6 +166,7 @@ export async function createCollection(
     id: `col-${Date.now()}-${Math.random().toString(36).slice(2, 6)}`,
     name: trimmed,
     tone,
+    emoji: emoji || "📌",
     createdAt: Date.now(),
   };
 
@@ -174,6 +180,34 @@ export async function createCollection(
     } catch {}
   }
   return col;
+}
+
+export async function updateCollection(
+  collectionId: string,
+  patch: Partial<Pick<VocabCollection, "name" | "tone" | "emoji">>
+): Promise<VocabCollection | null> {
+  const all = await getAllCollections();
+  const existing = all.find((c) => c.id === collectionId);
+  if (!existing) return null;
+  const updated: VocabCollection = {
+    ...existing,
+    ...patch,
+    name: patch.name?.trim() || existing.name,
+  };
+
+  const lsCols = readLs<VocabCollection[]>(LS_COLLECTIONS_KEY, []);
+  writeLs(LS_COLLECTIONS_KEY, [
+    ...lsCols.filter((c) => c.id !== updated.id),
+    updated,
+  ]);
+
+  const db = await getDb();
+  if (db) {
+    try {
+      await db.put("collections", updated);
+    } catch {}
+  }
+  return updated;
 }
 
 export async function deleteCollection(collectionId: string): Promise<void> {

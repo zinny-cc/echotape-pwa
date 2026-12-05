@@ -72,7 +72,16 @@ interface LookupData {
   isPhrase?: boolean;
 }
 
-const NEW_TONES: CollectionTone[] = ["terracotta", "slate", "ochre", "sage"];
+const NEW_TONES: CollectionTone[] = [
+  "terracotta",
+  "slate",
+  "ochre",
+  "sage",
+  "plum",
+  "rose",
+  "olive",
+  "espresso",
+];
 
 // Singleton in-memory cache of the offline Traditional Chinese dictionary (/dict-zh.json)
 let offlineDictPromise: Promise<Record<string, string>> | null = null;

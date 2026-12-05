@@ -11,6 +11,7 @@ import {
   FolderPlus,
   GraduationCap,
   Layers,
+  Palette,
   Plus,
   Sparkles,
   Trash2,
@@ -27,6 +28,7 @@ import {
   moveWordToCollection,
   saveWord,
   toggleWordMastered,
+  updateCollection,
 } from "@/lib/db";
 import type { CollectionTone, SavedWord, VocabCollection } from "@/lib/types";
 import { hasAnyUrgentCat, loadPetState } from "@/lib/pets";
@@ -42,6 +44,10 @@ const TONE_DOT: Record<CollectionTone, string> = {
   terracotta: "bg-terracotta",
   ochre: "bg-ochre",
   slate: "bg-slate-retro",
+  plum: "bg-[#86647B]",
+  rose: "bg-[#B8787D]",
+  olive: "bg-[#7A8252]",
+  espresso: "bg-[#8A654A]",
 };
 
 const TONE_PILL: Record<CollectionTone, string> = {
@@ -49,6 +55,10 @@ const TONE_PILL: Record<CollectionTone, string> = {
   terracotta: "bg-terracotta-soft text-terracotta-dark border-terracotta/30",
   ochre: "bg-ochre-soft text-[#8B6824] border-ochre/30",
   slate: "bg-slate-soft text-slate-retro border-slate-retro/30",
+  plum: "bg-[#EFE7EC] text-[#634659] border-[#86647B]/30",
+  rose: "bg-[#F4E7E8] text-[#8B5055] border-[#B8787D]/30",
+  olive: "bg-[#ECEEE1] text-[#565D36] border-[#7A8252]/30",
+  espresso: "bg-[#EFE8E1] text-[#664833] border-[#8A654A]/30",
 };
 
 const TONE_CHOICES: Array<{ id: CollectionTone; label: string }> = [
@@ -56,7 +66,38 @@ const TONE_CHOICES: Array<{ id: CollectionTone; label: string }> = [
   { id: "terracotta", label: "陶土磚紅" },
   { id: "ochre", label: "復古赭黃" },
   { id: "slate", label: "霧感灰藍" },
+  { id: "plum", label: "煙燻梅紫" },
+  { id: "rose", label: "乾燥玫瑰" },
+  { id: "olive", label: "復古橄欖" },
+  { id: "espresso", label: "烘焙焦糖" },
 ];
+
+const EMOJI_CHOICES = [
+  "📚",
+  "💬",
+  "📰",
+  "🎬",
+  "💼",
+  "✈️",
+  "☕",
+  "🎵",
+  "🔥",
+  "💡",
+  "🌿",
+  "🐱",
+  "✨",
+  "🎯",
+  "🧠",
+  "📌",
+];
+
+function getCollectionEmoji(col: VocabCollection): string {
+  if (col.emoji) return col.emoji;
+  if (col.id === DEFAULT_COLLECTION_ID) return "📚";
+  if (col.name.includes("口語")) return "💬";
+  if (col.name.includes("新聞") || col.name.includes("BBC")) return "📰";
+  return "📌";
+}
 
 const STARTER_SAMPLE_WORDS: Omit<SavedWord, "savedAt">[] = [
   {
@@ -146,6 +187,8 @@ export default function VocabPage() {
   const [creatingCol, setCreatingCol] = useState(false);
   const [newColName, setNewColName] = useState("");
   const [newColTone, setNewColTone] = useState<CollectionTone>("terracotta");
+  const [newColEmoji, setNewColEmoji] = useState<string>("📌");
+  const [editingStyle, setEditingStyle] = useState(false);
 
   const [tab, setTab] = useState<FilterTab>("all");
   const [loading, setLoading] = useState(true);
@@ -211,10 +254,20 @@ export default function VocabPage() {
     e.preventDefault();
     const trimmed = newColName.trim();
     if (!trimmed) return;
-    const created = await createCollection(trimmed, newColTone);
+    const created = await createCollection(trimmed, newColTone, newColEmoji);
     setCollections((prev) => [...prev, created]);
     setNewColName("");
+    setNewColEmoji("📌");
     setCreatingCol(false);
+  };
+
+  const handleUpdateCollectionStyle = async (
+    colId: string,
+    patch: { tone?: CollectionTone; emoji?: string }
+  ) => {
+    const updated = await updateCollection(colId, patch);
+    if (!updated) return;
+    setCollections((prev) => prev.map((c) => (c.id === colId ? updated : c)));
   };
 
   const handleDeleteCollection = async (colId: string) => {
@@ -298,42 +351,123 @@ export default function VocabPage() {
             </span>
           </header>
         ) : (
-          <header className="mb-4 flex items-center justify-between gap-2">
-            <div className="flex items-center gap-2.5">
-              <button
-                type="button"
-                onClick={() => setOpenedBoxId(null)}
-                className="retro-pill inline-flex items-center gap-1 rounded-full bg-paper-card px-3 py-1.5 text-xs font-medium text-ink"
-              >
-                <ArrowLeft className="h-3.5 w-3.5" />
-                卡片盒
-              </button>
-              <div className="flex items-center gap-1.5">
+          <header className="mb-4 space-y-2.5">
+            <div className="flex items-center justify-between gap-2">
+              <div className="flex min-w-0 items-center gap-2.5">
+                <button
+                  type="button"
+                  onClick={() => {
+                    setOpenedBoxId(null);
+                    setEditingStyle(false);
+                  }}
+                  className="retro-pill inline-flex shrink-0 items-center gap-1 rounded-full bg-paper-card px-3 py-1.5 text-xs font-medium text-ink"
+                >
+                  <ArrowLeft className="h-3.5 w-3.5" />
+                  卡片盒
+                </button>
+                <div className="flex min-w-0 items-center gap-1.5">
+                  {activeCollection && (
+                    <span className="text-lg leading-none" aria-hidden="true">
+                      {getCollectionEmoji(activeCollection)}
+                    </span>
+                  )}
+                  <h1 className="truncate font-serif text-xl font-semibold text-ink">
+                    {activeCollection ? activeCollection.name : "全部單字"}
+                  </h1>
+                </div>
+              </div>
+
+              <div className="flex shrink-0 items-center gap-1.5">
                 {activeCollection && (
-                  <span
-                    className={`h-2.5 w-2.5 rounded-full ${TONE_DOT[activeCollection.tone]}`}
-                  />
+                  <button
+                    type="button"
+                    onClick={() => setEditingStyle((v) => !v)}
+                    className={`inline-flex items-center gap-1 rounded-full border px-2.5 py-1 text-[11px] font-medium transition-colors ${
+                      editingStyle
+                        ? "border-ink bg-ink text-paper-card"
+                        : "border-paper-border bg-paper-card text-ink-muted hover:text-ink"
+                    }`}
+                  >
+                    <Palette className="h-3 w-3" />
+                    樣式
+                  </button>
                 )}
-                <h1 className="font-serif text-xl font-semibold text-ink">
-                  {activeCollection ? activeCollection.name : "全部單字"}
-                </h1>
+                {activeCollection && activeCollection.id !== DEFAULT_COLLECTION_ID ? (
+                  <button
+                    type="button"
+                    onClick={() => handleDeleteCollection(activeCollection.id)}
+                    className="inline-flex items-center gap-1 rounded-full border border-terracotta/25 bg-terracotta-soft/60 px-2.5 py-1 text-[11px] font-medium text-terracotta-dark hover:bg-terracotta-soft"
+                    title="刪除集合（裡面的單字會保留在預設卡片盒）"
+                  >
+                    <Trash2 className="h-3 w-3" />
+                    刪除
+                  </button>
+                ) : (
+                  <span className="rounded-2xl border border-paper-border bg-paper-card px-2.5 py-1 font-mono text-xs font-semibold text-sage-dark">
+                    {wordsInSelectedCollection.length} 字
+                  </span>
+                )}
               </div>
             </div>
 
-            {activeCollection && activeCollection.id !== DEFAULT_COLLECTION_ID ? (
-              <button
-                type="button"
-                onClick={() => handleDeleteCollection(activeCollection.id)}
-                className="inline-flex items-center gap-1 rounded-full border border-terracotta/25 bg-terracotta-soft/60 px-2.5 py-1 text-[11px] font-medium text-terracotta-dark hover:bg-terracotta-soft"
-                title="刪除集合（裡面的單字會保留在預設卡片盒）"
-              >
-                <Trash2 className="h-3 w-3" />
-                刪除
-              </button>
-            ) : (
-              <span className="shrink-0 rounded-2xl border border-paper-border bg-paper-card px-2.5 py-1 font-mono text-xs font-semibold text-sage-dark">
-                {wordsInSelectedCollection.length} 字
-              </span>
+            {editingStyle && activeCollection && (
+              <div className="retro-card space-y-2.5 rounded-2xl p-3.5">
+                <div>
+                  <p className="mb-1.5 text-[11px] font-medium text-ink-muted">
+                    選擇 Emoji 圖示
+                  </p>
+                  <div className="flex flex-wrap gap-1.5">
+                    {EMOJI_CHOICES.map((em) => {
+                      const active = getCollectionEmoji(activeCollection) === em;
+                      return (
+                        <button
+                          key={em}
+                          type="button"
+                          onClick={() =>
+                            void handleUpdateCollectionStyle(activeCollection.id, {
+                              emoji: em,
+                            })
+                          }
+                          className={`flex h-8 w-8 items-center justify-center rounded-xl border text-base transition-all ${
+                            active
+                              ? "border-ink bg-paper-soft scale-105 shadow-sm"
+                              : "border-paper-border bg-paper hover:border-paper-border-strong"
+                          }`}
+                        >
+                          {em}
+                        </button>
+                      );
+                    })}
+                  </div>
+                </div>
+
+                <div>
+                  <p className="mb-1.5 text-[11px] font-medium text-ink-muted">
+                    標籤色
+                  </p>
+                  <div className="flex flex-wrap gap-1.5">
+                    {TONE_CHOICES.map((tc) => (
+                      <button
+                        key={tc.id}
+                        type="button"
+                        onClick={() =>
+                          void handleUpdateCollectionStyle(activeCollection.id, {
+                            tone: tc.id,
+                          })
+                        }
+                        className={`inline-flex items-center gap-1 rounded-full border px-2.5 py-1 text-[10px] transition-all ${
+                          activeCollection.tone === tc.id
+                            ? "border-ink bg-paper-soft font-semibold text-ink"
+                            : "border-paper-border bg-paper text-ink-muted"
+                        }`}
+                      >
+                        <span className={`h-2.5 w-2.5 rounded-full ${TONE_DOT[tc.id]}`} />
+                        {tc.label}
+                      </button>
+                    ))}
+                  </div>
+                </div>
+              </div>
             )}
           </header>
         )
@@ -473,23 +607,44 @@ export default function VocabPage() {
                       建立
                     </button>
                   </div>
-                  <div className="flex flex-wrap items-center gap-2">
-                    <span className="text-[11px] text-ink-muted">標籤色：</span>
-                    {TONE_CHOICES.map((tc) => (
-                      <button
-                        key={tc.id}
-                        type="button"
-                        onClick={() => setNewColTone(tc.id)}
-                        className={`inline-flex items-center gap-1 rounded-full border px-2 py-0.5 text-[10px] transition-all ${
-                          newColTone === tc.id
-                            ? "border-ink bg-paper-soft font-semibold text-ink"
-                            : "border-paper-border bg-paper text-ink-muted"
-                        }`}
-                      >
-                        <span className={`h-2 w-2 rounded-full ${TONE_DOT[tc.id]}`} />
-                        {tc.label}
-                      </button>
-                    ))}
+                  <div>
+                    <p className="mb-1.5 text-[11px] text-ink-muted">圖示 Emoji：</p>
+                    <div className="flex flex-wrap gap-1.5">
+                      {EMOJI_CHOICES.map((em) => (
+                        <button
+                          key={em}
+                          type="button"
+                          onClick={() => setNewColEmoji(em)}
+                          className={`flex h-8 w-8 items-center justify-center rounded-xl border text-base transition-all ${
+                            newColEmoji === em
+                              ? "border-ink bg-paper-soft scale-105 shadow-sm"
+                              : "border-paper-border bg-paper hover:border-paper-border-strong"
+                          }`}
+                        >
+                          {em}
+                        </button>
+                      ))}
+                    </div>
+                  </div>
+                  <div>
+                    <p className="mb-1.5 text-[11px] text-ink-muted">標籤色：</p>
+                    <div className="flex flex-wrap items-center gap-1.5">
+                      {TONE_CHOICES.map((tc) => (
+                        <button
+                          key={tc.id}
+                          type="button"
+                          onClick={() => setNewColTone(tc.id)}
+                          className={`inline-flex items-center gap-1 rounded-full border px-2 py-0.5 text-[10px] transition-all ${
+                            newColTone === tc.id
+                              ? "border-ink bg-paper-soft font-semibold text-ink"
+                              : "border-paper-border bg-paper text-ink-muted"
+                          }`}
+                        >
+                          <span className={`h-2 w-2 rounded-full ${TONE_DOT[tc.id]}`} />
+                          {tc.label}
+                        </button>
+                      ))}
+                    </div>
                   </div>
                 </form>
               )}
@@ -542,11 +697,10 @@ export default function VocabPage() {
                     >
                       <div className="flex items-center justify-between gap-2">
                         <span
-                          className={`flex h-9 w-9 items-center justify-center rounded-xl border ${TONE_PILL[col.tone]}`}
+                          className={`flex h-9 w-9 items-center justify-center rounded-xl border text-lg leading-none ${TONE_PILL[col.tone]}`}
+                          aria-hidden="true"
                         >
-                          <span
-                            className={`h-3 w-3 rounded-full ${TONE_DOT[col.tone]}`}
-                          />
+                          {getCollectionEmoji(col)}
                         </span>
                         <span className="rounded-full border border-paper-border bg-paper-soft px-2 py-0.5 font-mono text-[10px] font-semibold text-ink-muted">
                           {boxWords.length} 字
@@ -726,7 +880,7 @@ export default function VocabPage() {
                         >
                           {collections.map((c) => (
                             <option key={c.id} value={c.id}>
-                              {c.name}
+                              {getCollectionEmoji(c)} {c.name}
                             </option>
                           ))}
                         </select>

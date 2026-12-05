@@ -65,7 +65,7 @@ export function DailyNativeLineCard({
     const cols = await getAllCollections();
     let targetCol = cols.find((c) => c.name === "道地口語");
     if (!targetCol) {
-      targetCol = await createCollection("道地口語", "ochre");
+      targetCol = await createCollection("道地口語", "ochre", "💬");
     }
     const cleanWord = expr.line.replace(/[.!?…]+$/, "").trim();
     await saveWord({
