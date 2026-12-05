@@ -8,7 +8,6 @@ import {
   ArrowRight,
   Atom,
   Briefcase,
-  Cat,
   CheckCircle2,
   Clock,
   Coins,
@@ -20,12 +19,10 @@ import {
   Music,
   Play,
   Rocket,
-  Search,
   Sparkles,
   Trash2,
   Trophy,
   Tv,
-  X,
 } from "lucide-react";
 import { CURATED_LESSONS, TOPICS, getYoutubeThumbnail } from "@/data/lessons";
 import {
@@ -114,7 +111,6 @@ function HomeContent() {
   // null = Newsstand Topic Selection Landing Page; value = Topic Feed View
   const [activeTopic, setActiveTopic] = useState<LessonCategory | "ALL" | null>(null);
   const [selectedLevel, setSelectedLevel] = useState<"ALL" | CefrLevel>("ALL");
-  const [searchQuery, setSearchQuery] = useState("");
   const [customLessons, setCustomLessons] = useState<Lesson[]>([]);
   const [progressList, setProgressList] = useState<PracticeProgress[]>([]);
   const [savedWordCount, setSavedWordCount] = useState(0);
@@ -174,28 +170,16 @@ function HomeContent() {
   );
 
   const levelCountsInTopic = useMemo(() => {
-    const q = searchQuery.trim().toLowerCase();
     const counts: Record<string, number> = { ALL: 0, B1: 0, B2: 0, C1: 0, C2: 0 };
     allLessons.forEach((l) => {
       if (activeTopic && activeTopic !== "ALL" && l.category !== activeTopic) {
-        return;
-      }
-      if (
-        q &&
-        !(
-          l.title.toLowerCase().includes(q) ||
-          l.subtitleZh.toLowerCase().includes(q) ||
-          l.channel.toLowerCase().includes(q) ||
-          (l.tags ?? []).some((t) => t.toLowerCase().includes(q))
-        )
-      ) {
         return;
       }
       counts.ALL += 1;
       counts[l.level] = (counts[l.level] ?? 0) + 1;
     });
     return counts;
-  }, [allLessons, activeTopic, searchQuery]);
+  }, [allLessons, activeTopic]);
 
   const progressByLesson = useMemo(() => {
     const map = new Map<string, number>();
@@ -205,11 +189,9 @@ function HomeContent() {
     return map;
   }, [progressList]);
 
-  const isSearching = searchQuery.trim().length > 0;
-  const showingFeed = activeTopic !== null || isSearching;
+  const showingFeed = activeTopic !== null;
 
   const filteredLessons = useMemo(() => {
-    const q = searchQuery.trim().toLowerCase();
     return allLessons.filter((l) => {
       if (activeTopic && activeTopic !== "ALL" && l.category !== activeTopic) {
         return false;
@@ -217,15 +199,9 @@ function HomeContent() {
       if (selectedLevel !== "ALL" && l.level !== selectedLevel) {
         return false;
       }
-      if (!q) return true;
-      return (
-        l.title.toLowerCase().includes(q) ||
-        l.subtitleZh.toLowerCase().includes(q) ||
-        l.channel.toLowerCase().includes(q) ||
-        (l.tags ?? []).some((t) => t.toLowerCase().includes(q))
-      );
+      return true;
     });
-  }, [allLessons, activeTopic, selectedLevel, searchQuery]);
+  }, [allLessons, activeTopic, selectedLevel]);
 
   const activeTopicMeta = useMemo(
     () => TOPICS.find((t) => t.id === activeTopic) ?? null,
@@ -241,7 +217,6 @@ function HomeContent() {
   const handleResetToTopics = () => {
     setActiveTopic(null);
     setSelectedLevel("ALL");
-    setSearchQuery("");
     window.scrollTo({ top: 0, behavior: "smooth" });
   };
 
@@ -348,28 +323,6 @@ function HomeContent() {
           </div>
         </form>
       )}
-
-      {/* Search Bar */}
-      <div className="relative mb-4">
-        <Search className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-ink-subtle" />
-        <input
-          type="search"
-          value={searchQuery}
-          onChange={(e) => setSearchQuery(e.target.value)}
-          placeholder="搜尋主題、劇名或關鍵字（如 Sherlock、BBC、黑洞、策略）"
-          className="w-full rounded-2xl border border-paper-border bg-paper-card py-2.5 pl-10 pr-9 text-xs text-ink placeholder:text-ink-subtle focus:border-sage focus:outline-none"
-        />
-        {searchQuery && (
-          <button
-            type="button"
-            onClick={() => setSearchQuery("")}
-            className="absolute right-3 top-1/2 -translate-y-1/2 text-ink-subtle hover:text-ink"
-            aria-label="清除搜尋"
-          >
-            <X className="h-3.5 w-3.5" />
-          </button>
-        )}
-      </div>
 
       {/* ================================================================= */}
       {/* VIEW 1: NEWSSTAND TOPIC SELECTION LANDING PAGE                    */}
@@ -621,7 +574,7 @@ function HomeContent() {
           </div>
 
           {/* Current Topic Editorial Banner */}
-          {activeTopicMeta && !isSearching && (
+          {activeTopicMeta && (
             <div className="mb-3 flex items-center justify-between rounded-2xl border border-paper-border bg-paper-soft/70 px-3.5 py-2.5">
               <div>
                 <p className="font-mono text-[10px] uppercase tracking-widest text-ink-subtle">
