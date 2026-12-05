@@ -73,10 +73,12 @@ function mergeArticleMetas(
       });
     }
   }
-  return Array.from(map.values()).sort(
-    (a, b) =>
-      new Date(b.publishedAt).getTime() - new Date(a.publishedAt).getTime()
-  );
+  return Array.from(map.values()).sort((a, b) => {
+    // Primary sort: newest added edition date first; tie-breaker: publishedAt newest first
+    const dateCmp = b.date.localeCompare(a.date);
+    if (dateCmp !== 0) return dateCmp;
+    return new Date(b.publishedAt).getTime() - new Date(a.publishedAt).getTime();
+  });
 }
 
 function getTodayTaipei(): string {
@@ -175,12 +177,31 @@ export default function NewsstandPage() {
   }, [articles]);
 
   const filtered = useMemo(() => {
-    if (filter === "ALL") return articles;
-    return articles.filter((a) => a.category === filter);
-  }, [articles, filter]);
+    const base =
+      filter === "ALL"
+        ? articles
+        : articles.filter((a) => a.category === filter);
+    return [...base].sort((a, b) => {
+      const aRead = readIds.has(a.id) ? 1 : 0;
+      const bRead = readIds.has(b.id) ? 1 : 0;
+      if (aRead !== bRead) return aRead - bRead;
+      const dateCmp = b.date.localeCompare(a.date);
+      if (dateCmp !== 0) return dateCmp;
+      return new Date(b.publishedAt).getTime() - new Date(a.publishedAt).getTime();
+    });
+  }, [articles, filter, readIds]);
 
-  const leadArticle = filtered[0] ?? null;
-  const restArticles = filtered.slice(1);
+  const unreadArticles = useMemo(
+    () => filtered.filter((a) => !readIds.has(a.id)),
+    [filtered, readIds]
+  );
+  const readArticles = useMemo(
+    () => filtered.filter((a) => readIds.has(a.id)),
+    [filtered, readIds]
+  );
+
+  const leadArticle = unreadArticles[0] ?? null;
+  const restUnreadArticles = unreadArticles.slice(1);
 
   return (
     <main className="min-h-dvh px-4 pt-5 pb-28">
@@ -242,7 +263,7 @@ export default function NewsstandPage() {
         <div className="retro-card rounded-3xl p-10 text-center font-mono text-xs text-ink-muted">
           正在展開今日 BBC 報紙...
         </div>
-      ) : !leadArticle ? (
+      ) : filtered.length === 0 ? (
         <div className="retro-card rounded-3xl p-8 text-center">
           <Newspaper className="mx-auto h-8 w-8 text-ink-subtle" />
           <p className="mt-3 font-serif text-base font-semibold text-ink">
@@ -254,7 +275,8 @@ export default function NewsstandPage() {
         </div>
       ) : (
         <div className="space-y-4">
-          {/* Lead Front-Page Story */}
+          {/* Lead Front-Page Story (newest unread article) */}
+          {leadArticle && (
           <Link
             href={`/news/${leadArticle.id}`}
             className="retro-card group block overflow-hidden rounded-3xl transition-transform active:translate-y-[1px]"
@@ -337,88 +359,155 @@ export default function NewsstandPage() {
               </div>
             </div>
           </Link>
+          )}
 
-          {/* Remaining Articles */}
-          {restArticles.length > 0 && (
-            <section className="space-y-3" aria-label="更多 BBC 報導">
+          {/* Remaining Unread Articles (sorted by newest added time) */}
+          {restUnreadArticles.length > 0 && (
+            <section className="space-y-3" aria-label="未讀 BBC 報導">
               <div className="flex items-center justify-between px-1">
                 <span className="font-mono text-[10px] font-semibold uppercase tracking-wider text-ink-subtle">
-                  RECENT EDITIONS · 近期精選
+                  UNREAD · 待閱讀
                 </span>
                 <span className="font-mono text-[10px] text-ink-subtle">
-                  共 {filtered.length} 篇
+                  未讀 {unreadArticles.length} 篇
                 </span>
               </div>
 
-              {restArticles.map((art) => {
-                const isRead = readIds.has(art.id);
-                return (
-                  <Link
-                    key={art.id}
-                    href={`/news/${art.id}`}
-                    className="retro-card group flex gap-3 overflow-hidden rounded-2xl p-3.5 transition-all hover:border-paper-border-strong active:translate-y-[1px]"
-                  >
-                    {art.imageUrl && (
-                      <div className="h-24 w-24 shrink-0 overflow-hidden rounded-xl bg-paper-soft">
-                        {/* eslint-disable-next-line @next/next/no-img-element */}
-                        <img
-                          src={art.imageUrl}
-                          alt={art.titleEn}
-                          className="h-full w-full object-cover sepia-[0.1] transition-transform duration-300 group-hover:scale-105"
-                        />
-                      </div>
-                    )}
-
-                    <div className="flex min-w-0 flex-1 flex-col justify-between">
-                      <div>
-                        <div className="mb-1 flex items-center justify-between gap-1.5">
-                          <span
-                            className={`inline-flex items-center gap-1 rounded px-1.5 py-0.5 font-mono text-[9px] font-semibold ${
-                              art.category === "World"
-                                ? "bg-terracotta-soft text-terracotta-dark"
-                                : art.category === "Tech"
-                                ? "bg-slate-soft text-slate-retro"
-                                : "bg-ochre-soft text-[#8B6824]"
-                            }`}
-                          >
-                            {art.category === "World"
-                              ? "國際"
-                              : art.category === "Tech"
-                              ? "科技"
-                              : "藝文"}
-                          </span>
-                          <span className="font-mono text-[10px] text-ink-subtle">
-                            {formatDateLabel(art.date, todayStr)}
-                          </span>
-                        </div>
-
-                        <h3 className="line-clamp-2 font-serif text-sm font-semibold leading-snug text-ink">
-                          {art.titleEn}
-                        </h3>
-                        <p className="mt-0.5 line-clamp-1 text-xs text-ink-muted">
-                          {art.titleZh}
-                        </p>
-                      </div>
-
-                      <div className="mt-1.5 flex items-center justify-between font-mono text-[10px] text-ink-subtle">
-                        <span>
-                          {art.readMinutes} min · {art.wordCount} 字
-                        </span>
-                        {isRead ? (
-                          <span className="inline-flex items-center gap-0.5 font-semibold text-sage-dark">
-                            <CheckCircle2 className="h-3 w-3" />
-                            已讀
-                          </span>
-                        ) : (
-                          <span className="text-terracotta-dark group-hover:underline">
-                            閱讀 →
-                          </span>
-                        )}
-                      </div>
+              {restUnreadArticles.map((art) => (
+                <Link
+                  key={art.id}
+                  href={`/news/${art.id}`}
+                  className="retro-card group flex gap-3 overflow-hidden rounded-2xl p-3.5 transition-all hover:border-paper-border-strong active:translate-y-[1px]"
+                >
+                  {art.imageUrl && (
+                    <div className="h-24 w-24 shrink-0 overflow-hidden rounded-xl bg-paper-soft">
+                      {/* eslint-disable-next-line @next/next/no-img-element */}
+                      <img
+                        src={art.imageUrl}
+                        alt={art.titleEn}
+                        className="h-full w-full object-cover sepia-[0.1] transition-transform duration-300 group-hover:scale-105"
+                      />
                     </div>
-                  </Link>
-                );
-              })}
+                  )}
+
+                  <div className="flex min-w-0 flex-1 flex-col justify-between">
+                    <div>
+                      <div className="mb-1 flex items-center justify-between gap-1.5">
+                        <span
+                          className={`inline-flex items-center gap-1 rounded px-1.5 py-0.5 font-mono text-[9px] font-semibold ${
+                            art.category === "World"
+                              ? "bg-terracotta-soft text-terracotta-dark"
+                              : art.category === "Tech"
+                              ? "bg-slate-soft text-slate-retro"
+                              : "bg-ochre-soft text-[#8B6824]"
+                          }`}
+                        >
+                          {art.category === "World"
+                            ? "國際"
+                            : art.category === "Tech"
+                            ? "科技"
+                            : "藝文"}
+                        </span>
+                        <span className="font-mono text-[10px] text-ink-subtle">
+                          {formatDateLabel(art.date, todayStr)}
+                        </span>
+                      </div>
+
+                      <h3 className="line-clamp-2 font-serif text-sm font-semibold leading-snug text-ink">
+                        {art.titleEn}
+                      </h3>
+                      <p className="mt-0.5 line-clamp-1 text-xs text-ink-muted">
+                        {art.titleZh}
+                      </p>
+                    </div>
+
+                    <div className="mt-1.5 flex items-center justify-between font-mono text-[10px] text-ink-subtle">
+                      <span>
+                        {art.readMinutes} min · {art.wordCount} 字
+                      </span>
+                      <span className="text-terracotta-dark group-hover:underline">
+                        閱讀 →
+                      </span>
+                    </div>
+                  </div>
+                </Link>
+              ))}
+            </section>
+          )}
+
+          {/* Already Read Articles (moved neatly to the bottom, newest first) */}
+          {readArticles.length > 0 && (
+            <section className="space-y-3 pt-2" aria-label="已閱讀報導">
+              <div className="flex items-center justify-between border-t border-paper-border/80 px-1 pt-3">
+                <span className="inline-flex items-center gap-1 font-mono text-[10px] font-semibold uppercase tracking-wider text-sage-dark">
+                  <CheckCircle2 className="h-3 w-3" />
+                  READ ARCHIVE · 已閱讀
+                </span>
+                <span className="font-mono text-[10px] text-ink-subtle">
+                  {readArticles.length} 篇
+                </span>
+              </div>
+
+              {readArticles.map((art) => (
+                <Link
+                  key={art.id}
+                  href={`/news/${art.id}`}
+                  className="retro-card group flex gap-3 overflow-hidden rounded-2xl p-3.5 opacity-75 transition-all hover:opacity-100 active:translate-y-[1px]"
+                >
+                  {art.imageUrl && (
+                    <div className="h-24 w-24 shrink-0 overflow-hidden rounded-xl bg-paper-soft">
+                      {/* eslint-disable-next-line @next/next/no-img-element */}
+                      <img
+                        src={art.imageUrl}
+                        alt={art.titleEn}
+                        className="h-full w-full object-cover sepia-[0.15] transition-transform duration-300 group-hover:scale-105"
+                      />
+                    </div>
+                  )}
+
+                  <div className="flex min-w-0 flex-1 flex-col justify-between">
+                    <div>
+                      <div className="mb-1 flex items-center justify-between gap-1.5">
+                        <span
+                          className={`inline-flex items-center gap-1 rounded px-1.5 py-0.5 font-mono text-[9px] font-semibold ${
+                            art.category === "World"
+                              ? "bg-terracotta-soft text-terracotta-dark"
+                              : art.category === "Tech"
+                              ? "bg-slate-soft text-slate-retro"
+                              : "bg-ochre-soft text-[#8B6824]"
+                          }`}
+                        >
+                          {art.category === "World"
+                            ? "國際"
+                            : art.category === "Tech"
+                            ? "科技"
+                            : "藝文"}
+                        </span>
+                        <span className="font-mono text-[10px] text-ink-subtle">
+                          {formatDateLabel(art.date, todayStr)}
+                        </span>
+                      </div>
+
+                      <h3 className="line-clamp-2 font-serif text-sm font-semibold leading-snug text-ink">
+                        {art.titleEn}
+                      </h3>
+                      <p className="mt-0.5 line-clamp-1 text-xs text-ink-muted">
+                        {art.titleZh}
+                      </p>
+                    </div>
+
+                    <div className="mt-1.5 flex items-center justify-between font-mono text-[10px] text-ink-subtle">
+                      <span>
+                        {art.readMinutes} min · {art.wordCount} 字
+                      </span>
+                      <span className="inline-flex items-center gap-0.5 font-semibold text-sage-dark">
+                        <CheckCircle2 className="h-3 w-3" />
+                        已讀
+                      </span>
+                    </div>
+                  </div>
+                </Link>
+              ))}
             </section>
           )}
         </div>

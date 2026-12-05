@@ -393,9 +393,13 @@ async function main() {
     }
   }
 
-  // Merge, sort newest first, keep latest MAX_STORED_ARTICLES
+  // Merge, sort by newest added date first then publishedAt, keep latest MAX_STORED_ARTICLES
   const merged = [...added, ...existingIndex]
-    .sort((a, b) => new Date(b.publishedAt).getTime() - new Date(a.publishedAt).getTime())
+    .sort((a, b) => {
+      const dateCmp = String(b.date || "").localeCompare(String(a.date || ""));
+      if (dateCmp !== 0) return dateCmp;
+      return new Date(b.publishedAt).getTime() - new Date(a.publishedAt).getTime();
+    })
     .slice(0, MAX_STORED_ARTICLES);
 
   fs.writeFileSync(INDEX_PATH, JSON.stringify(merged, null, 2));
