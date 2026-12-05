@@ -287,7 +287,7 @@ export default function VocabPage() {
           <div>
             <div className="mb-1 inline-flex items-center gap-1.5 rounded-full border border-paper-border bg-paper-card px-2.5 py-0.5 font-mono text-[10px] uppercase tracking-widest text-ink-muted">
               <BookmarkCheck className="h-3 w-3 text-sage" />
-              VOCAB DECK · 單字本
+              VOCAB DECK
             </div>
             <h1 className="font-serif text-2xl font-semibold text-ink">單字卡片盒</h1>
           </div>
