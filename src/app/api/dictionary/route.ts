@@ -53,10 +53,13 @@ function normalizePos(raw: string): string {
   ) {
     return s;
   }
-  if (s.startsWith("v")) return "v.";
-  if (s.startsWith("n")) return "n.";
+  if (s.startsWith("ph.")) return "phrase";
+  if (s.startsWith("vt") || s.startsWith("vi") || s.startsWith("v.") || s.startsWith("v[")) return "v.";
+  if (s.startsWith("n.") || s.startsWith("n[")) return "n.";
   if (s.startsWith("adj")) return "adj.";
   if (s.startsWith("adv")) return "adv.";
+  if (s.startsWith("v")) return "v.";
+  if (s.startsWith("n")) return "n.";
   return s;
 }
 
@@ -271,10 +274,84 @@ async function batchTranslateEnToZhTw(
   }
 }
 
+function isValidHeadwordMatch(returnedHw: string, query: string): boolean {
+  const hw = returnedHw.toLowerCase().trim();
+  const q = query.toLowerCase().trim();
+  if (!hw || !q) return false;
+  if (hw === q) return true;
+  // Allow valid English inflection -> lemma match (e.g. "smuggled" -> "smuggle", "grilling" -> "grill")
+  if (q.startsWith(hw.slice(0, Math.max(3, hw.length - 1))) && Math.abs(q.length - hw.length) <= 4) {
+    return true;
+  }
+  return false;
+}
+
+/**
+ * Fetch authentic Taiwan Traditional Chinese (繁體中文) multi-POS meanings from
+ * Yahoo Taiwan Dictionary (`tw.dictionary.search.yahoo.com`), verifying the
+ * returned headword strictly matches the queried word or its lemma.
+ */
+async function fetchYahooTwDict(
+  query: string,
+  signal: AbortSignal
+): Promise<Array<{ pos: string; terms: string[] }> | null> {
+  try {
+    const url = `https://tw.dictionary.search.yahoo.com/search?p=${encodeURIComponent(
+      query
+    )}`;
+    const res = await fetch(url, {
+      signal,
+      headers: {
+        "User-Agent":
+          "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36",
+        "Accept-Language": "zh-TW,zh;q=0.9,en;q=0.8",
+      },
+      next: { revalidate: 86400 },
+    });
+    if (!res.ok) return null;
+    const html = await res.text();
+
+    // Verify headword matches our query (prevents any redirect/fuzzy mismatch)
+    const hwMatch = html.match(/class="fz-24 fw-500 c-black lh-24"[^>]*>([\s\S]*?)<\/span>/);
+    const returnedHw = hwMatch ? stripHtmlTags(hwMatch[1]) : "";
+    if (!isValidHeadwordMatch(returnedHw, query)) {
+      return null;
+    }
+
+    const pairRe =
+      /class="pos_button[^"]*"[^>]*>([\s\S]*?)<\/div>\s*<div class="fz-16 fl-l dictionaryExplanation"[^>]*>([\s\S]*?)<\/div>/g;
+    const groups: Array<{ pos: string; terms: string[] }> = [];
+    let m: RegExpExecArray | null;
+    while ((m = pairRe.exec(html)) !== null) {
+      const pos = normalizePos(stripHtmlTags(m[1]));
+      const rawExp = stripHtmlTags(m[2]);
+      if (!rawExp) continue;
+      const terms = rawExp
+        .split(/[;；,，]+/)
+        .map((t) => t.trim())
+        .filter(Boolean);
+      if (terms.length === 0) continue;
+      const existing = groups.find((g) => g.pos === pos);
+      if (existing) {
+        for (const t of terms) {
+          if (!existing.terms.includes(t)) existing.terms.push(t);
+        }
+      } else {
+        groups.push({ pos, terms });
+      }
+    }
+
+    return groups.length > 0 ? groups : null;
+  } catch {
+    return null;
+  }
+}
+
 /**
  * Check if a candidate English definition is near-duplicate of an already collected sense.
  */
 function isNearDuplicateSense(existingEn: string[], candidate: string): boolean {
+  const STOP = new Set(["that", "this", "which", "from", "with", "into", "about", "being", "having"]);
   const norm = (s: string) =>
     s
       .toLowerCase()
@@ -282,7 +359,9 @@ function isNearDuplicateSense(existingEn: string[], candidate: string): boolean 
       .replace(/\s+/g, " ")
       .trim();
   const cNorm = norm(candidate);
-  const cTokens = new Set(cNorm.split(" ").filter((t) => t.length > 3));
+  const cTokens = new Set(
+    cNorm.split(" ").filter((t) => t.length > 3 && !STOP.has(t))
+  );
 
   for (const e of existingEn) {
     const eNorm = norm(e);
@@ -293,7 +372,9 @@ function isNearDuplicateSense(existingEn: string[], candidate: string): boolean 
       if (allCovered) return true;
     }
     if (cTokens.size >= 3) {
-      const eTokens = new Set(eNorm.split(" ").filter((t) => t.length > 3));
+      const eTokens = new Set(
+        eNorm.split(" ").filter((t) => t.length > 3 && !STOP.has(t))
+      );
       let overlap = 0;
       cTokens.forEach((t) => {
         if (eTokens.has(t)) overlap++;
@@ -335,7 +416,8 @@ export async function GET(request: NextRequest) {
   const timer = setTimeout(() => controller.abort(), 6500);
 
   try {
-    const [googleResult, freeDictResult, contextZh] = await Promise.all([
+    const [yahooGroups, googleResult, freeDictResult, contextZh] = await Promise.all([
+      fetchYahooTwDict(lookupQuery, controller.signal),
       fetchGoogleRich(lookupQuery, true, controller.signal),
       !isPhraseQuery
         ? fetchFreeDictionary(query, controller.signal)
@@ -345,7 +427,8 @@ export async function GET(request: NextRequest) {
         : Promise.resolve(""),
     ]);
 
-    // Build per-POS sense collections combining Oxford (Google `dt=md`) + Wiktionary (`freedictionaryapi.com`)
+    // Build per-POS sense collections combining Yahoo TW (authoritative zh-TW figurative meanings)
+    // + Oxford (Google `dt=md`) + Wiktionary (`freedictionaryapi.com`)
     const rawPosSenses = new Map<
       string,
       {
@@ -362,6 +445,16 @@ export async function GET(request: NextRequest) {
       }
       return b;
     };
+
+    // 0. Native Taiwan Traditional Chinese meanings from Yahoo Dictionary (e.g. bruising adj. "激烈的、令人受到傷害的")
+    if (yahooGroups) {
+      for (const g of yahooGroups) {
+        const bucket = getBucket(g.pos);
+        for (const t of g.terms) {
+          if (!bucket.zhTerms.includes(t)) bucket.zhTerms.push(t);
+        }
+      }
+    }
 
     // 1. Oxford senses from Google `dt=md` (clean, high-frequency learner senses first!)
     if (googleResult) {
@@ -511,7 +604,7 @@ export async function GET(request: NextRequest) {
       const top = meanings[0];
       pos = top.pos || pos;
       const summarizeGroup = (g: PosMeaningGroup) => {
-        if (g.zhTerms.length > 0) return g.zhTerms.slice(0, 2).join("、");
+        if (g.zhTerms.length > 0) return g.zhTerms.slice(0, 4).join("、");
         if (g.senses && g.senses.length > 0) {
           return g.senses
             .map((s) => s.zh)
@@ -551,7 +644,7 @@ export async function GET(request: NextRequest) {
       example: firstWithEx?.example || "",
       detectedPhrase,
       isPhrase: isPhraseQuery || Boolean(curatedPhrase),
-      online: Boolean(googleResult || freeDictResult || curatedPhrase),
+      online: Boolean(yahooGroups || googleResult || freeDictResult || curatedPhrase),
     });
   } catch {
     clearTimeout(timer);
