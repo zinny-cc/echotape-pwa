@@ -446,7 +446,7 @@ export default function VocabPage() {
             )}
           </section>
 
-          {/* Learning & Quiz Dock (scoped to current collection!) */}
+          {/* Learning & Quiz Action Buttons */}
           {wordsInSelectedCollection.length > 0 && (
             <section
               className="mb-4 grid grid-cols-2 gap-2.5"
@@ -455,49 +455,19 @@ export default function VocabPage() {
               <button
                 type="button"
                 onClick={() => setStudyMode("flashcards")}
-                className="retro-card group flex flex-col justify-between rounded-3xl p-4 text-left transition-all hover:border-sage"
+                className="retro-pill flex items-center justify-center gap-2 rounded-2xl bg-sage py-3 text-sm font-semibold text-paper-card transition-colors hover:bg-sage-dark"
               >
-                <div className="flex items-center justify-between gap-2">
-                  <span className="flex h-10 w-10 items-center justify-center rounded-2xl border border-sage/30 bg-sage-soft text-sage-dark transition-colors group-hover:bg-sage group-hover:text-paper-card">
-                    <Layers className="h-5 w-5" />
-                  </span>
-                  <span className="rounded-full bg-sage-soft px-2 py-0.5 font-mono text-[10px] font-semibold text-sage-dark">
-                    {wordsInSelectedCollection.length} 卡
-                  </span>
-                </div>
-                <div className="mt-3">
-                  <h2 className="font-serif text-base font-semibold text-ink">
-                    單字卡學習
-                  </h2>
-                  <p className="mt-0.5 text-[11px] leading-snug text-ink-muted">
-                    翻卡記憶 · Memorized / Learn Later
-                  </p>
-                </div>
+                <Layers className="h-4 w-4" />
+                學習
               </button>
 
               <button
                 type="button"
                 onClick={() => setStudyMode("quiz")}
-                className="retro-card group flex flex-col justify-between rounded-3xl p-4 text-left transition-all hover:border-terracotta"
+                className="retro-pill flex items-center justify-center gap-2 rounded-2xl bg-terracotta py-3 text-sm font-semibold text-paper-card transition-colors hover:bg-terracotta-dark"
               >
-                <div className="flex items-center justify-between gap-2">
-                  <span className="flex h-10 w-10 items-center justify-center rounded-2xl border border-terracotta/25 bg-terracotta-soft text-terracotta transition-colors group-hover:bg-terracotta group-hover:text-paper-card">
-                    <GraduationCap className="h-5 w-5" />
-                  </span>
-                  <span className="rounded-full bg-terracotta-soft px-2 py-0.5 font-mono text-[10px] font-semibold text-terracotta-dark">
-                    3 模式
-                  </span>
-                </div>
-                <div className="mt-3">
-                  <h2 className="font-serif text-base font-semibold text-ink">
-                    隨堂測驗
-                  </h2>
-                  <p className="mt-0.5 text-[11px] leading-snug text-ink-muted">
-                    {activeCollection
-                      ? `測驗「${activeCollection.name}」`
-                      : "拼寫 · 聽音 · 看英選中"}
-                  </p>
-                </div>
+                <GraduationCap className="h-4 w-4" />
+                測驗
               </button>
             </section>
           )}
