@@ -1,16 +1,25 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import {
   Bookmark,
   BookmarkCheck,
   FolderPlus,
   Plus,
+  RotateCcw,
+  Sparkles,
   Trash2,
   Volume2,
   X,
 } from "lucide-react";
 import { DEFAULT_COLLECTION_ID } from "@/lib/db";
+import {
+  detectPhraseAroundWord,
+  inferContextPos,
+  lookupCuratedPhrase,
+  tokenizeSentenceWords,
+  type DetectedPhraseMatch,
+} from "@/lib/phrases";
 import { speakNaturalEnglish } from "@/lib/speech";
 import type {
   CollectionTone,
@@ -35,13 +44,25 @@ interface WordSheetProps {
   onCreateCollection: (name: string, tone: CollectionTone) => Promise<VocabCollection>;
 }
 
+interface PosMeaningGroup {
+  pos: string;
+  zhTerms: string[];
+  enDefinitions?: string[];
+  example?: string;
+}
+
 interface LookupData {
   word: string;
+  surfaceQuery?: string;
   ipa: string;
   pos: string;
   zh: string;
+  contextPosHint?: string;
+  contextZh?: string;
+  meanings: PosMeaningGroup[];
   enDefinition?: string;
   example: string;
+  isPhrase?: boolean;
 }
 
 const NEW_TONES: CollectionTone[] = ["terracotta", "slate", "ochre", "sage"];
@@ -72,17 +93,17 @@ function lookupOfflineWord(
   if (w.endsWith("s") && w.length > 2) candidates.push(w.slice(0, -1));
   if (w.endsWith("ied") && w.length > 4) candidates.push(w.slice(0, -3) + "y");
   if (w.endsWith("ed") && w.length > 3) {
-    candidates.push(w.slice(0, -1)); // smuggled -> smuggle
-    candidates.push(w.slice(0, -2)); // convicted -> convict
+    candidates.push(w.slice(0, -1));
+    candidates.push(w.slice(0, -2));
     if (w.length > 4 && w[w.length - 3] === w[w.length - 4]) {
-      candidates.push(w.slice(0, -3)); // stopped -> stop
+      candidates.push(w.slice(0, -3));
     }
   }
   if (w.endsWith("ing") && w.length > 4) {
-    candidates.push(w.slice(0, -3)); // grilling -> grill
-    candidates.push(w.slice(0, -3) + "e"); // smuggling -> smuggle
+    candidates.push(w.slice(0, -3));
+    candidates.push(w.slice(0, -3) + "e");
     if (w.length > 5 && w[w.length - 4] === w[w.length - 5]) {
-      candidates.push(w.slice(0, -4)); // running -> run
+      candidates.push(w.slice(0, -4));
     }
   }
   for (const c of candidates) {
@@ -102,6 +123,11 @@ export function WordSheet({
   onRemoveWord,
   onCreateCollection,
 }: WordSheetProps) {
+  // Interactive phrase selection state inside the context sentence
+  const [activeQuery, setActiveQuery] = useState<string>("");
+  const [rangeStart, setRangeStart] = useState<number>(-1);
+  const [rangeEnd, setRangeEnd] = useState<number>(-1);
+
   const [data, setData] = useState<LookupData | null>(null);
   const [loading, setLoading] = useState(false);
   const [pickedCollectionId, setPickedCollectionId] = useState<string>(
@@ -110,9 +136,40 @@ export function WordSheet({
   const [creatingNew, setCreatingNew] = useState(false);
   const [newColName, setNewColName] = useState("");
   const [savedNotice, setSavedNotice] = useState<string | null>(null);
+  const [justSavedIds, setJustSavedIds] = useState<Set<string>>(new Set());
 
+  // Compute sentence tokens & focused ribbon window around the tapped word
+  const ribbon = useMemo(() => {
+    if (!selectedWord?.contextSentence) {
+      return { words: [] as string[], winStart: 0, tappedLocalIdx: -1 };
+    }
+    const allWords = tokenizeSentenceWords(selectedWord.contextSentence);
+    const targetLower = selectedWord.word.replace(/[’‘]/g, "'").toLowerCase().trim();
+    const globalIdx = allWords.findIndex((w) => w.toLowerCase() === targetLower);
+    if (globalIdx === -1) {
+      return { words: allWords.slice(0, 10), winStart: 0, tappedLocalIdx: -1 };
+    }
+    const winStart = Math.max(0, globalIdx - 3);
+    const winEnd = Math.min(allWords.length, globalIdx + 6);
+    return {
+      words: allWords.slice(winStart, winEnd),
+      winStart,
+      tappedLocalIdx: globalIdx - winStart,
+    };
+  }, [selectedWord]);
+
+  // Detect any curated idiom / separable phrasal verb (e.g. "rein them in" -> "rein in") immediately!
+  const detectedPhrase: DetectedPhraseMatch | null = useMemo(() => {
+    if (!selectedWord) return null;
+    return detectPhraseAroundWord(selectedWord.contextSentence, selectedWord.word);
+  }, [selectedWord]);
+
+  // Reset activeQuery & phrase range whenever a new word is tapped
   useEffect(() => {
     if (!selectedWord) {
+      setActiveQuery("");
+      setRangeStart(-1);
+      setRangeEnd(-1);
       setData(null);
       setCreatingNew(false);
       setNewColName("");
@@ -124,14 +181,55 @@ export function WordSheet({
       existingSavedWord?.collectionId || DEFAULT_COLLECTION_ID
     );
     setSavedNotice(null);
+    setCreatingNew(false);
+    setNewColName("");
 
-    if (selectedWord.curatedNote) {
+    // If the tapped word is part of a clear curated phrasal verb/idiom (like "rein them in"),
+    // show the single word OR auto-select? Let's start on the tapped word when there's a curatedNote,
+    // and AUTO-SELECT the detected phrasal verb when tapping into an idiom like "rein them in" so
+    // the learner immediately sees the true contextual phrase meaning (with 1-tap toggle back to single word)!
+    if (!selectedWord.curatedNote && detectedPhrase) {
+      setActiveQuery(detectedPhrase.surface);
+      const localStart = detectedPhrase.startWordIdx - ribbon.winStart;
+      const localEnd = detectedPhrase.endWordIdx - ribbon.winStart;
+      if (localStart >= 0 && localEnd < ribbon.words.length) {
+        setRangeStart(localStart);
+        setRangeEnd(localEnd);
+      } else {
+        setRangeStart(ribbon.tappedLocalIdx);
+        setRangeEnd(ribbon.tappedLocalIdx);
+      }
+    } else {
+      setActiveQuery(selectedWord.word);
+      setRangeStart(ribbon.tappedLocalIdx);
+      setRangeEnd(ribbon.tappedLocalIdx);
+    }
+  }, [selectedWord, detectedPhrase, ribbon.winStart, ribbon.words.length, ribbon.tappedLocalIdx, existingSavedWord?.collectionId]);
+
+  // Resolve lookup whenever activeQuery changes (supports single word OR multi-word phrase!)
+  useEffect(() => {
+    if (!selectedWord || !activeQuery) return;
+
+    const queryClean = activeQuery.trim();
+    const isInitialWord =
+      queryClean.toLowerCase() === selectedWord.word.toLowerCase();
+
+    // If viewing the original word and it has a curated lesson note
+    if (isInitialWord && selectedWord.curatedNote) {
       setData({
         word: selectedWord.curatedNote.word,
         ipa: selectedWord.curatedNote.ipa ?? "",
         pos: selectedWord.curatedNote.pos,
         zh: selectedWord.curatedNote.zh,
+        meanings: [
+          {
+            pos: selectedWord.curatedNote.pos,
+            zhTerms: [selectedWord.curatedNote.zh],
+            example: selectedWord.curatedNote.example,
+          },
+        ],
         example: selectedWord.curatedNote.example ?? "",
+        isPhrase: selectedWord.curatedNote.word.includes(" "),
       });
       setLoading(false);
       return;
@@ -140,52 +238,96 @@ export function WordSheet({
     let cancelled = false;
     setLoading(true);
 
-    const resolveWord = async () => {
-      // 1. Instant offline Traditional Chinese lookup (< 5ms, works even offline/localhost)
-      const dict = await loadOfflineDict();
-      const offlineZh = lookupOfflineWord(dict, selectedWord.word);
+    const resolveQuery = async () => {
+      const curatedPhrase = lookupCuratedPhrase(queryClean);
+      const isPhrase = queryClean.includes(" ") || Boolean(curatedPhrase);
+      const contextPosHint = !isPhrase
+        ? inferContextPos(selectedWord.contextSentence, queryClean) ?? undefined
+        : undefined;
 
-      if (!cancelled && offlineZh) {
+      // 1. Instant local result: curated phrase bank OR offline single-word dict (< 5ms)
+      let instantZh = curatedPhrase?.zh ?? null;
+      if (!instantZh && !isPhrase) {
+        const dict = await loadOfflineDict();
+        instantZh = lookupOfflineWord(dict, queryClean);
+      }
+
+      if (!cancelled && instantZh) {
         setData({
-          word: selectedWord.word,
+          word: curatedPhrase ? curatedPhrase.phrase : queryClean,
+          surfaceQuery: queryClean,
           ipa: "",
-          pos: "word",
-          zh: offlineZh,
+          pos: curatedPhrase?.pos || contextPosHint || (isPhrase ? "phrase" : "word"),
+          zh: instantZh,
+          contextPosHint,
+          meanings: [
+            {
+              pos: curatedPhrase?.pos || contextPosHint || (isPhrase ? "phrase" : "word"),
+              zhTerms: [instantZh],
+            },
+          ],
           example: "",
+          isPhrase,
         });
         setLoading(false);
       }
 
-      // 2. Background online enrichment for IPA, part-of-speech, example, or unseen custom words
+      // 2. Rich online lookup (multi-POS meanings, context POS ranking, IPA, examples, phrase translation)
       try {
-        const res = await fetch(
-          `/api/dictionary?word=${encodeURIComponent(selectedWord.word)}`
-        );
+        const params = new URLSearchParams({
+          word: queryClean,
+          context: selectedWord.contextSentence.slice(0, 260),
+        });
+        const res = await fetch(`/api/dictionary?${params.toString()}`);
         if (!res.ok) throw new Error("lookup failed");
-        const json = (await res.json()) as Partial<LookupData> & { online?: boolean };
+        const json = (await res.json()) as Partial<LookupData> & {
+          online?: boolean;
+        };
         if (cancelled) return;
 
+        const apiMeanings = Array.isArray(json.meanings) ? json.meanings : [];
         const bestZh =
+          curatedPhrase?.zh ||
           (json.zh && json.zh.trim()) ||
-          offlineZh ||
+          instantZh ||
           "暫無釋義，仍可直接收藏並搭配原句複習。";
 
+        // Merge curated phrase meaning at top if present alongside online phrase breakdown
+        const mergedMeanings: PosMeaningGroup[] = curatedPhrase
+          ? [
+              { pos: curatedPhrase.pos, zhTerms: [curatedPhrase.zh] },
+              ...apiMeanings.filter((m) => m.zhTerms.length > 0 || (m.enDefinitions?.length ?? 0) > 0),
+            ]
+          : apiMeanings.length > 0
+          ? apiMeanings
+          : instantZh
+          ? [{ pos: json.pos || contextPosHint || "word", zhTerms: [instantZh] }]
+          : [];
+
         setData({
-          word: json.word || selectedWord.word,
+          word: curatedPhrase ? curatedPhrase.phrase : json.word || queryClean,
+          surfaceQuery: queryClean,
           ipa: json.ipa || "",
-          pos: json.pos || "word",
+          pos: curatedPhrase?.pos || json.pos || contextPosHint || (isPhrase ? "phrase" : "word"),
           zh: bestZh,
+          contextPosHint: json.contextPosHint || contextPosHint,
+          contextZh: json.contextZh || "",
+          meanings: mergedMeanings,
           enDefinition: json.enDefinition || "",
           example: json.example || "",
+          isPhrase: isPhrase || Boolean(json.isPhrase),
         });
       } catch {
-        if (!cancelled && !offlineZh) {
+        if (!cancelled && !instantZh) {
           setData({
-            word: selectedWord.word,
+            word: queryClean,
+            surfaceQuery: queryClean,
             ipa: "",
-            pos: "word",
-            zh: "目前無法連線外部字典，仍可直接收藏此單字至離線單字本。",
+            pos: isPhrase ? "phrase" : "word",
+            zh: "目前無法連線外部字典，仍可直接收藏至離線單字本。",
+            meanings: [],
             example: "",
+            isPhrase,
           });
         }
       } finally {
@@ -193,29 +335,88 @@ export function WordSheet({
       }
     };
 
-    resolveWord();
-
+    void resolveQuery();
     return () => {
       cancelled = true;
     };
-  }, [selectedWord, existingSavedWord]);
+  }, [selectedWord, activeQuery]);
 
   if (!selectedWord) return null;
 
-  const isSaved = Boolean(existingSavedWord);
-  const currentSavedColId = existingSavedWord?.collectionId || DEFAULT_COLLECTION_ID;
-  const collectionChanged = isSaved && pickedCollectionId !== currentSavedColId;
+  const displayHeadword = data?.word || activeQuery || selectedWord.word;
+  const activeSaveId = displayHeadword.toLowerCase();
+  const matchesParentSaved =
+    existingSavedWord && existingSavedWord.id.toLowerCase() === activeSaveId;
+  const isSaved = Boolean(matchesParentSaved || justSavedIds.has(activeSaveId));
+  const currentSavedColId = matchesParentSaved
+    ? existingSavedWord.collectionId || DEFAULT_COLLECTION_ID
+    : DEFAULT_COLLECTION_ID;
+  const collectionChanged =
+    Boolean(matchesParentSaved) && pickedCollectionId !== currentSavedColId;
+
+  const isViewingPhrase = activeQuery.includes(" ");
+
+  const handleTapRibbonWord = (idx: number) => {
+    setSavedNotice(null);
+    if (rangeStart === -1 || rangeEnd === -1) {
+      setRangeStart(idx);
+      setRangeEnd(idx);
+      setActiveQuery(ribbon.words[idx]);
+      return;
+    }
+
+    // Clicking inside an already-expanded range resets to that single word
+    if (idx >= rangeStart && idx <= rangeEnd && rangeEnd > rangeStart) {
+      setRangeStart(idx);
+      setRangeEnd(idx);
+      setActiveQuery(ribbon.words[idx]);
+      return;
+    }
+
+    // Expand range smoothly (cap at 6 words so phrase stays crisp)
+    const nextStart = Math.min(rangeStart, idx);
+    const nextEnd = Math.max(rangeEnd, idx);
+    if (nextEnd - nextStart + 1 > 6) {
+      setRangeStart(idx);
+      setRangeEnd(idx);
+      setActiveQuery(ribbon.words[idx]);
+    } else {
+      setRangeStart(nextStart);
+      setRangeEnd(nextEnd);
+      setActiveQuery(ribbon.words.slice(nextStart, nextEnd + 1).join(" "));
+    }
+  };
+
+  const handleResetToSingleWord = () => {
+    setSavedNotice(null);
+    setActiveQuery(selectedWord.word);
+    setRangeStart(ribbon.tappedLocalIdx);
+    setRangeEnd(ribbon.tappedLocalIdx);
+  };
+
+  const handleSwitchToDetectedPhrase = () => {
+    if (!detectedPhrase) return;
+    setSavedNotice(null);
+    setActiveQuery(detectedPhrase.surface);
+    const localStart = detectedPhrase.startWordIdx - ribbon.winStart;
+    const localEnd = detectedPhrase.endWordIdx - ribbon.winStart;
+    if (localStart >= 0 && localEnd < ribbon.words.length) {
+      setRangeStart(localStart);
+      setRangeEnd(localEnd);
+    }
+  };
 
   const speak = (text: string) => {
-    void speakNaturalEnglish(text, { rate: 1.0 });
+    void speakNaturalEnglish(text, { rate: 0.96 });
   };
 
   const buildWordPayload = (collectionId: string): SavedWord => {
     const entry = data ?? {
-      word: selectedWord.word,
+      word: displayHeadword,
       ipa: "",
-      pos: "word",
-      zh: "跟讀收藏單字",
+      pos: isViewingPhrase ? "phrase" : "word",
+      zh: "跟讀收藏",
+      meanings: [],
       example: "",
     };
     return {
@@ -229,18 +430,21 @@ export function WordSheet({
       lessonId,
       lessonTitle,
       collectionId,
-      savedAt: existingSavedWord?.savedAt ?? Date.now(),
-      mastered: existingSavedWord?.mastered ?? false,
+      savedAt: matchesParentSaved ? existingSavedWord.savedAt : Date.now(),
+      mastered: matchesParentSaved ? existingSavedWord.mastered : false,
     };
   };
 
   const handleSaveOrMove = async () => {
     const payload = buildWordPayload(pickedCollectionId);
     await onSaveWord(payload);
+    setJustSavedIds((prev) => new Set(prev).add(payload.id));
     const colName =
       collections.find((c) => c.id === pickedCollectionId)?.name ?? "預設卡片盒";
     setSavedNotice(
-      collectionChanged ? `已移至「${colName}」` : `已收錄於「${colName}」`
+      collectionChanged
+        ? `已移至「${colName}」`
+        : `已將「${payload.word}」收錄於「${colName}」`
     );
   };
 
@@ -264,42 +468,53 @@ export function WordSheet({
       onClick={onClose}
       role="dialog"
       aria-modal="true"
-      aria-label="單字解釋與收藏集合"
+      aria-label="語境單字與片語字典"
     >
       <div
-        className="w-full max-w-md rounded-t-3xl border-t border-x border-paper-border bg-paper-card px-5 pt-4 pb-safe shadow-2xl"
+        className="flex max-h-[86dvh] w-full max-w-md flex-col rounded-t-3xl border-x border-t border-paper-border bg-paper-card px-5 pt-3.5 pb-safe shadow-2xl"
         onClick={(e) => e.stopPropagation()}
       >
-        <div className="mx-auto mb-3 h-1 w-10 rounded-full bg-paper-border-strong/60" />
+        <div className="mx-auto mb-2.5 h-1 w-10 shrink-0 rounded-full bg-paper-border-strong/60" />
 
-        <div className="flex items-start justify-between gap-3">
-          <div>
+        {/* Top Headword Row */}
+        <div className="flex shrink-0 items-start justify-between gap-3">
+          <div className="min-w-0">
             <div className="flex flex-wrap items-baseline gap-2">
-              <h3 className="font-serif text-2xl font-semibold text-ink">
-                {data?.word || selectedWord.word}
+              <h3 className="font-serif text-2xl font-semibold leading-tight text-ink">
+                {displayHeadword}
               </h3>
               {data?.ipa && (
-                <span className="font-mono text-xs text-ink-subtle">{data.ipa}</span>
+                <span className="font-mono text-xs text-ink-subtle">
+                  {data.ipa}
+                </span>
               )}
               {data?.pos && data.pos !== "word" && (
-                <span className="rounded-md bg-ochre-soft px-2 py-0.5 font-mono text-[10px] font-medium text-[#8B6824]">
+                <span className="rounded-md bg-ochre-soft px-2 py-0.5 font-mono text-[10px] font-semibold text-[#8B6824]">
                   {data.pos}
                 </span>
               )}
             </div>
-            {selectedWord.curatedNote && (
+
+            {data?.surfaceQuery &&
+              data.surfaceQuery.toLowerCase() !== displayHeadword.toLowerCase() && (
+                <p className="mt-0.5 font-mono text-[11px] text-sage-dark">
+                  文中用法：“{data.surfaceQuery}”
+                </p>
+              )}
+
+            {selectedWord.curatedNote && !isViewingPhrase && (
               <p className="mt-0.5 font-mono text-[10px] uppercase tracking-wider text-sage-dark">
                 ★ 本課精選道地用法
               </p>
             )}
           </div>
 
-          <div className="flex items-center gap-1.5">
+          <div className="flex shrink-0 items-center gap-1.5">
             <button
               type="button"
-              onClick={() => speak(data?.word || selectedWord.word)}
+              onClick={() => speak(data?.surfaceQuery || displayHeadword)}
               className="retro-pill flex h-9 w-9 items-center justify-center rounded-xl bg-slate-soft text-slate-retro"
-              aria-label="唸出單字發音"
+              aria-label="唸出單字或片語發音"
             >
               <Volume2 className="h-4 w-4" />
             </button>
@@ -314,145 +529,271 @@ export function WordSheet({
           </div>
         </div>
 
-        <div className="mt-3 min-h-[64px]">
-          {loading ? (
-            <p className="animate-pulse font-mono text-xs text-ink-subtle">
-              查詢繁中釋義與音標中...
-            </p>
-          ) : (
-            <>
-              <p className="text-[15px] font-medium leading-relaxed text-ink">
-                {data?.zh}
-              </p>
-              {data?.enDefinition && (
-                <p className="mt-1 text-xs leading-relaxed text-ink-muted">
-                  {data.enDefinition}
+        {/* Scrollable Middle Content */}
+        <div className="mt-2.5 flex-1 space-y-3 overflow-y-auto pr-0.5">
+          {/* Auto-detected Phrase Banner (e.g. "rein them in" -> "rein in") */}
+          {detectedPhrase && (
+            <div className="flex items-center justify-between gap-2 rounded-2xl border border-terracotta/30 bg-terracotta-soft/65 px-3 py-2">
+              <div className="min-w-0">
+                <p className="inline-flex items-center gap-1 font-mono text-[10px] font-semibold text-terracotta-dark">
+                  <Sparkles className="h-3 w-3 shrink-0" />
+                  自動偵測本句片語：{detectedPhrase.canonical}
                 </p>
-              )}
-              {data?.example && (
-                <div className="mt-2 rounded-xl border border-paper-border/80 bg-paper px-3 py-2">
-                  <span className="font-mono text-[10px] uppercase tracking-wider text-ink-subtle">
-                    EXAMPLE
-                  </span>
-                  <p className="mt-0.5 text-xs leading-relaxed text-ink-muted">
-                    {data.example}
-                  </p>
-                </div>
-              )}
-            </>
-          )}
-        </div>
-
-        {/* Collection Picker */}
-        <div className="mt-3.5 rounded-2xl border border-paper-border/80 bg-paper p-3">
-          <div className="mb-2 flex items-center justify-between">
-            <span className="font-mono text-[10px] font-semibold uppercase tracking-wider text-ink-muted">
-              放入單字集合
-            </span>
-            <button
-              type="button"
-              onClick={() => setCreatingNew((v) => !v)}
-              className="inline-flex items-center gap-1 text-[11px] font-medium text-terracotta-dark hover:underline"
-            >
-              <FolderPlus className="h-3.5 w-3.5" />
-              {creatingNew ? "取消新增" : "新建集合"}
-            </button>
-          </div>
-
-          {creatingNew && (
-            <form onSubmit={handleCreateAndSelect} className="mb-2.5 flex gap-1.5">
-              <input
-                type="text"
-                autoFocus
-                value={newColName}
-                onChange={(e) => setNewColName(e.target.value)}
-                placeholder="輸入新集合名稱（如：商務、美劇）"
-                className="min-w-0 flex-1 rounded-xl border border-paper-border bg-paper-card px-3 py-1.5 text-xs text-ink placeholder:text-ink-subtle focus:border-sage focus:outline-none"
-              />
-              <button
-                type="submit"
-                disabled={!newColName.trim()}
-                className="retro-pill inline-flex items-center gap-1 rounded-xl bg-terracotta px-3 py-1.5 text-xs font-semibold text-paper-card disabled:opacity-45"
-              >
-                <Plus className="h-3.5 w-3.5" />
-                建立
-              </button>
-            </form>
-          )}
-
-          <div className="no-scrollbar flex flex-wrap gap-1.5">
-            {collections.map((col) => {
-              const active = pickedCollectionId === col.id;
-              return (
+                <p className="mt-0.5 truncate text-xs text-ink">
+                  “{detectedPhrase.surface}” → {detectedPhrase.zh}
+                </p>
+              </div>
+              {activeQuery.toLowerCase() === detectedPhrase.surface.toLowerCase() ? (
                 <button
-                  key={col.id}
                   type="button"
-                  onClick={() => {
-                    setPickedCollectionId(col.id);
-                    setSavedNotice(null);
-                  }}
-                  className={`rounded-full px-3 py-1 text-xs font-medium transition-colors ${
-                    active
-                      ? "border border-ink bg-ink text-paper-card"
-                      : "border border-paper-border bg-paper-card text-ink-muted hover:text-ink"
-                  }`}
+                  onClick={handleResetToSingleWord}
+                  className="shrink-0 rounded-xl border border-paper-border bg-paper-card px-2.5 py-1 text-[10px] font-semibold text-ink-muted hover:text-ink"
                 >
-                  {col.name}
+                  只查「{selectedWord.word}」
                 </button>
-              );
-            })}
+              ) : (
+                <button
+                  type="button"
+                  onClick={handleSwitchToDetectedPhrase}
+                  className="shrink-0 rounded-xl bg-terracotta px-2.5 py-1 text-[10px] font-semibold text-paper-card"
+                >
+                  查片語 →
+                </button>
+              )}
+            </div>
+          )}
+
+          {/* Interactive Tap-to-Extend Phrase Ribbon */}
+          {ribbon.words.length > 1 && (
+            <div className="rounded-2xl border border-paper-border/80 bg-paper px-3 py-2">
+              <div className="mb-1.5 flex items-center justify-between gap-2">
+                <span className="font-mono text-[10px] font-semibold text-ink-muted">
+                  點相鄰字延伸選取片語（可直接收藏整組片語）
+                </span>
+                {isViewingPhrase && (
+                  <button
+                    type="button"
+                    onClick={handleResetToSingleWord}
+                    className="inline-flex shrink-0 items-center gap-0.5 font-mono text-[10px] font-semibold text-sage-dark hover:underline"
+                  >
+                    <RotateCcw className="h-2.5 w-2.5" />
+                    重設單字
+                  </button>
+                )}
+              </div>
+              <div className="flex flex-wrap gap-1">
+                {ribbon.words.map((w, idx) => {
+                  const inRange =
+                    rangeStart !== -1 && idx >= rangeStart && idx <= rangeEnd;
+                  return (
+                    <button
+                      key={`${w}-${idx}`}
+                      type="button"
+                      onClick={() => handleTapRibbonWord(idx)}
+                      className={`rounded-lg px-2 py-0.5 font-serif text-xs transition-colors ${
+                        inRange
+                          ? "bg-sage font-semibold text-paper-card shadow-sm"
+                          : "border border-paper-border bg-paper-card text-ink-muted hover:border-sage/50 hover:text-ink"
+                      }`}
+                    >
+                      {w}
+                    </button>
+                  );
+                })}
+              </div>
+            </div>
+          )}
+
+          {/* Multi-POS Meanings & Contextual Definitions */}
+          <div className="min-h-[64px]">
+            {loading ? (
+              <p className="animate-pulse font-mono text-xs text-ink-subtle">
+                查詢完整詞性、片語釋義與例句中...
+              </p>
+            ) : (
+              <div className="space-y-2.5">
+                {data?.contextPosHint && !data.isPhrase && (
+                  <div className="inline-flex items-center gap-1 rounded-full border border-sage/30 bg-sage-soft px-2.5 py-0.5 font-mono text-[10px] font-semibold text-sage-dark">
+                    依本句語境優先顯示：{data.contextPosHint}
+                  </div>
+                )}
+
+                {data?.meanings && data.meanings.length > 0 ? (
+                  <div className="space-y-2">
+                    {data.meanings.map((group, idx) => (
+                      <div
+                        key={`${group.pos}-${idx}`}
+                        className={`rounded-2xl border px-3 py-2.5 ${
+                          idx === 0
+                            ? "border-sage/35 bg-sage-soft/30"
+                            : "border-paper-border/75 bg-paper/70"
+                        }`}
+                      >
+                        <div className="flex items-start gap-2">
+                          <span className="mt-0.5 shrink-0 rounded-md bg-ochre-soft px-1.5 py-0.5 font-mono text-[10px] font-semibold text-[#8B6824]">
+                            {group.pos}
+                          </span>
+                          <div className="min-w-0 flex-1">
+                            {group.zhTerms.length > 0 && (
+                              <p className="text-sm font-semibold leading-snug text-ink">
+                                {group.zhTerms.join("、")}
+                              </p>
+                            )}
+                            {group.enDefinitions && group.enDefinitions.length > 0 && (
+                              <ul className="mt-1 space-y-0.5 text-[11px] leading-relaxed text-ink-muted">
+                                {group.enDefinitions.map((def, di) => (
+                                  <li key={di}>• {def}</li>
+                                ))}
+                              </ul>
+                            )}
+                            {group.example && (
+                              <p className="mt-1.5 border-l-2 border-paper-border-strong pl-2 text-[11px] italic leading-relaxed text-ink-muted">
+                                “{group.example}”
+                              </p>
+                            )}
+                          </div>
+                        </div>
+                      </div>
+                    ))}
+                  </div>
+                ) : (
+                  <p className="text-[15px] font-medium leading-relaxed text-ink">
+                    {data?.zh}
+                  </p>
+                )}
+
+                {data?.contextZh && (
+                  <div className="rounded-xl border border-paper-border/70 bg-paper px-3 py-2">
+                    <span className="font-mono text-[9px] uppercase tracking-wider text-ink-subtle">
+                      原句對照參考
+                    </span>
+                    <p className="mt-0.5 text-xs leading-relaxed text-ink-muted">
+                      {data.contextZh}
+                    </p>
+                  </div>
+                )}
+              </div>
+            )}
+          </div>
+
+          {/* Collection Picker */}
+          <div className="rounded-2xl border border-paper-border/80 bg-paper p-3">
+            <div className="mb-2 flex items-center justify-between">
+              <span className="font-mono text-[10px] font-semibold uppercase tracking-wider text-ink-muted">
+                放入單字集合
+              </span>
+              <button
+                type="button"
+                onClick={() => setCreatingNew((v) => !v)}
+                className="inline-flex items-center gap-1 text-[11px] font-medium text-terracotta-dark hover:underline"
+              >
+                <FolderPlus className="h-3.5 w-3.5" />
+                {creatingNew ? "取消新增" : "新建集合"}
+              </button>
+            </div>
+
+            {creatingNew && (
+              <form onSubmit={handleCreateAndSelect} className="mb-2.5 flex gap-1.5">
+                <input
+                  type="text"
+                  autoFocus
+                  value={newColName}
+                  onChange={(e) => setNewColName(e.target.value)}
+                  placeholder="輸入新集合名稱（如：慣用語片語、BBC新聞）"
+                  className="min-w-0 flex-1 rounded-xl border border-paper-border bg-paper-card px-3 py-1.5 text-xs text-ink placeholder:text-ink-subtle focus:border-sage focus:outline-none"
+                />
+                <button
+                  type="submit"
+                  disabled={!newColName.trim()}
+                  className="retro-pill inline-flex items-center gap-1 rounded-xl bg-terracotta px-3 py-1.5 text-xs font-semibold text-paper-card disabled:opacity-45"
+                >
+                  <Plus className="h-3.5 w-3.5" />
+                  建立
+                </button>
+              </form>
+            )}
+
+            <div className="no-scrollbar flex flex-wrap gap-1.5">
+              {collections.map((col) => {
+                const active = pickedCollectionId === col.id;
+                return (
+                  <button
+                    key={col.id}
+                    type="button"
+                    onClick={() => {
+                      setPickedCollectionId(col.id);
+                      setSavedNotice(null);
+                    }}
+                    className={`rounded-full px-3 py-1 text-xs font-medium transition-colors ${
+                      active
+                        ? "border border-ink bg-ink text-paper-card"
+                        : "border border-paper-border bg-paper-card text-ink-muted hover:text-ink"
+                    }`}
+                  >
+                    {col.name}
+                  </button>
+                );
+              })}
+            </div>
           </div>
         </div>
 
-        {savedNotice && (
-          <p className="mt-2 text-center font-mono text-[11px] font-medium text-sage-dark">
-            ✓ {savedNotice}
-          </p>
-        )}
+        {/* Sticky Bottom Save Bar */}
+        <div className="shrink-0 pt-2.5 pb-2">
+          {savedNotice && (
+            <p className="mb-2 text-center font-mono text-[11px] font-medium text-sage-dark">
+              ✓ {savedNotice}
+            </p>
+          )}
 
-        {/* Action Buttons */}
-        <div className="mt-3 mb-2 flex gap-2">
-          <button
-            type="button"
-            onClick={handleSaveOrMove}
-            className={`retro-pill flex flex-1 items-center justify-center gap-2 rounded-2xl py-3 text-sm font-semibold transition-colors ${
-              isSaved && !collectionChanged
-                ? "border-sage/30 bg-sage-soft text-sage-dark"
-                : "bg-sage text-paper-card hover:bg-sage-dark"
-            }`}
-          >
-            {isSaved && !collectionChanged ? (
-              <>
-                <BookmarkCheck className="h-4 w-4" />
-                已收錄於「{selectedColName}」
-              </>
-            ) : collectionChanged ? (
-              <>
-                <BookmarkCheck className="h-4 w-4" />
-                改存至「{selectedColName}」
-              </>
-            ) : (
-              <>
-                <Bookmark className="h-4 w-4" />
-                收藏至「{selectedColName}」
-              </>
-            )}
-          </button>
-
-          {isSaved && existingSavedWord && (
+          <div className="flex gap-2">
             <button
               type="button"
-              onClick={async () => {
-                await onRemoveWord(existingSavedWord.id);
-                setSavedNotice(null);
-              }}
-              className="retro-pill flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-terracotta-soft text-terracotta-dark"
-              aria-label="從單字本移除"
-              title="從單字本移除"
+              onClick={handleSaveOrMove}
+              className={`retro-pill flex flex-1 items-center justify-center gap-2 rounded-2xl py-3 text-sm font-semibold transition-colors ${
+                isSaved && !collectionChanged
+                  ? "border-sage/30 bg-sage-soft text-sage-dark"
+                  : "bg-sage text-paper-card hover:bg-sage-dark"
+              }`}
             >
-              <Trash2 className="h-4 w-4" />
+              {isSaved && !collectionChanged ? (
+                <>
+                  <BookmarkCheck className="h-4 w-4" />
+                  已收錄「{displayHeadword}」
+                </>
+              ) : collectionChanged ? (
+                <>
+                  <BookmarkCheck className="h-4 w-4" />
+                  改存至「{selectedColName}」
+                </>
+              ) : (
+                <>
+                  <Bookmark className="h-4 w-4" />
+                  收藏{isViewingPhrase ? "片語" : ""}「{displayHeadword}」
+                </>
+              )}
             </button>
-          )}
+
+            {matchesParentSaved && existingSavedWord && (
+              <button
+                type="button"
+                onClick={async () => {
+                  await onRemoveWord(existingSavedWord.id);
+                  setJustSavedIds((prev) => {
+                    const next = new Set(prev);
+                    next.delete(existingSavedWord.id.toLowerCase());
+                    return next;
+                  });
+                  setSavedNotice(null);
+                }}
+                className="retro-pill flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-terracotta-soft text-terracotta-dark"
+                aria-label="從單字本移除"
+                title="從單字本移除"
+              >
+                <Trash2 className="h-4 w-4" />
+              </button>
+            )}
+          </div>
         </div>
       </div>
     </div>
