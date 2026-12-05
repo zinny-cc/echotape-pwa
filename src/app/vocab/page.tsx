@@ -302,8 +302,9 @@ export default function VocabPage() {
         />
       ) : studyMode === "quiz" ? (
         <VocabQuiz
-          words={wordsInSelectedCollection}
-          scopeLabel={activeCollection ? activeCollection.name : "全部集合"}
+          words={words}
+          collections={collections}
+          initialCollectionId={selectedCollectionId}
           onExit={() => setStudyMode("list")}
           onMarkMasteredBatch={handleMarkMasteredBatch}
           onPetStateChange={refreshPetAlert}

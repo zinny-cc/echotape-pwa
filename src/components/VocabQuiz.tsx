@@ -17,6 +17,7 @@ import {
   Volume2,
   XCircle,
 } from "lucide-react";
+import { DEFAULT_COLLECTION_ID } from "@/lib/db";
 import { OFFLINE_QUIZ_DISTRACTORS } from "@/data/lessons";
 import { DAILY_WORD_GOAL, recordDailyWordLearned } from "@/lib/pets";
 import {
@@ -26,13 +27,14 @@ import {
   stopSpeaking,
   type AccentPreference,
 } from "@/lib/speech";
-import type { SavedWord } from "@/lib/types";
+import type { SavedWord, VocabCollection } from "@/lib/types";
 
 export type QuizMode = "zh-to-spell" | "audio-to-zh" | "en-to-zh";
 
 interface VocabQuizProps {
   words: SavedWord[];
-  scopeLabel?: string;
+  collections?: VocabCollection[];
+  initialCollectionId?: string;
   onExit: () => void;
   onMarkMasteredBatch: (ids: string[]) => Promise<void>;
   onPetStateChange?: () => void;
@@ -157,32 +159,11 @@ function sanitizeZhForQuiz(
 
 const MODE_OPTIONS: Array<{
   id: QuizMode;
-  num: string;
   title: string;
-  subtitle: string;
-  badge: string;
 }> = [
-  {
-    id: "zh-to-spell",
-    num: "01",
-    title: "看中文拼出英文",
-    subtitle: "檢視中文釋義與詞性，手動拼寫出正確英文單字（支援提示）",
-    badge: "SPELLING",
-  },
-  {
-    id: "audio-to-zh",
-    num: "02",
-    title: "聽音選出中文意思",
-    subtitle: "純聽英文發音（支援 0.75x 慢速重播），從四個選項選出對應中文",
-    badge: "LISTENING",
-  },
-  {
-    id: "en-to-zh",
-    num: "03",
-    title: "看英文選出中文意思",
-    subtitle: "快速辨識英文單字與音標，強化閱讀反應與字義連結",
-    badge: "READING",
-  },
+  { id: "zh-to-spell", title: "看中拼英" },
+  { id: "audio-to-zh", title: "聽音選中" },
+  { id: "en-to-zh", title: "看英選中" },
 ];
 
 function shuffle<T>(arr: T[]): T[] {
@@ -210,14 +191,25 @@ function buildSpellingMask(word: string): string {
 
 export function VocabQuiz({
   words,
-  scopeLabel,
+  collections = [],
+  initialCollectionId = "ALL",
   onExit,
   onMarkMasteredBatch,
   onPetStateChange,
 }: VocabQuizProps) {
   const [phase, setPhase] = useState<"setup" | "playing" | "summary">("setup");
-  const [mode, setMode] = useState<QuizMode>("zh-to-spell");
+  const [selectedCollectionId, setSelectedCollectionId] =
+    useState<string>(initialCollectionId);
+  const [mode, setMode] = useState<QuizMode>("en-to-zh");
   const [accent, setAccent] = useState<AccentPreference>("us");
+
+  const scopedWords = useMemo(() => {
+    if (selectedCollectionId === "ALL") return words;
+    return words.filter(
+      (w) => (w.collectionId || DEFAULT_COLLECTION_ID) === selectedCollectionId
+    );
+  }, [words, selectedCollectionId]);
+
   const [onlyUnmastered, setOnlyUnmastered] = useState(
     () => words.some((w) => !w.mastered)
   );
@@ -252,17 +244,26 @@ export function VocabQuiz({
   const inputRef = useRef<HTMLInputElement | null>(null);
   const fallbackPool = useMemo(() => buildFallbackZhPool(), []);
 
+  const countsByCollection = useMemo(() => {
+    const counts: Record<string, number> = { ALL: words.length };
+    for (const w of words) {
+      const cid = w.collectionId || DEFAULT_COLLECTION_ID;
+      counts[cid] = (counts[cid] || 0) + 1;
+    }
+    return counts;
+  }, [words]);
+
   const unmasteredCount = useMemo(
-    () => words.filter((w) => !w.mastered).length,
-    [words]
+    () => scopedWords.filter((w) => !w.mastered).length,
+    [scopedWords]
   );
 
   const eligibleWords = useMemo(() => {
     if (onlyUnmastered && unmasteredCount > 0) {
-      return words.filter((w) => !w.mastered);
+      return scopedWords.filter((w) => !w.mastered);
     }
-    return words;
-  }, [words, onlyUnmastered, unmasteredCount]);
+    return scopedWords;
+  }, [scopedWords, onlyUnmastered, unmasteredCount]);
 
   const speak = useCallback(
     (text: string, rate = 1.0) => {
@@ -421,166 +422,161 @@ export function VocabQuiz({
   // ======================== PHASE 1: SETUP ========================
   if (phase === "setup") {
     return (
-      <section className="space-y-4" aria-label="單字測驗模式選擇">
-        <div className="flex items-center justify-between">
+      <section className="space-y-4" aria-label="單字測驗設定">
+        {/* Compact Top Bar */}
+        <div className="flex items-center justify-between gap-2">
           <button
             type="button"
             onClick={onExit}
             className="retro-pill inline-flex items-center gap-1.5 rounded-full bg-paper-card px-3 py-1.5 text-xs font-medium text-ink"
           >
             <ArrowLeft className="h-3.5 w-3.5" />
-            返回單字列表
+            返回
           </button>
-          <span className="font-mono text-[11px] text-ink-subtle">
-            OFFLINE QUIZ DECK
-          </span>
-        </div>
 
-        <div className="retro-card rounded-3xl p-4">
-          <div className="flex items-center justify-between gap-2">
-            <p className="font-mono text-[10px] uppercase tracking-widest text-sage-dark">
-              VOCABULARY DRILL · 離線測驗
-            </p>
-            {scopeLabel && (
-              <span className="rounded-full bg-paper-soft px-2.5 py-0.5 text-[10px] font-medium text-ink-muted border border-paper-border">
-                範圍：{scopeLabel}
-              </span>
-            )}
-          </div>
-          <h2 className="mt-0.5 font-serif text-xl font-semibold text-ink">
-            選擇測驗方式
-          </h2>
-          <p className="mt-1 text-xs text-ink-muted">
-            所有題庫與發音都在本機離線運作，每次最多抽出 10 題隨機測驗。
-          </p>
-
-          {/* Scope Toggle */}
-          <div className="mt-3.5 grid grid-cols-2 gap-2">
+          <div className="inline-flex rounded-full border border-paper-border bg-paper-card p-0.5 font-mono text-[10px]">
             <button
               type="button"
-              onClick={() => setOnlyUnmastered(true)}
-              disabled={unmasteredCount === 0}
-              className={`rounded-xl border py-2 text-xs font-medium transition-colors disabled:opacity-45 ${
-                onlyUnmastered && unmasteredCount > 0
-                  ? "border-sage bg-sage-soft text-sage-dark"
-                  : "border-paper-border bg-paper text-ink-muted"
+              onClick={() => handleAccentChange("us")}
+              className={`rounded-full px-2.5 py-0.5 font-semibold transition-colors ${
+                accent === "us"
+                  ? "bg-ink text-paper-card"
+                  : "text-ink-muted hover:text-ink"
               }`}
             >
-              僅測複習中 ({unmasteredCount})
+              US
             </button>
             <button
               type="button"
-              onClick={() => setOnlyUnmastered(false)}
-              className={`rounded-xl border py-2 text-xs font-medium transition-colors ${
-                !onlyUnmastered || unmasteredCount === 0
-                  ? "border-sage bg-sage-soft text-sage-dark"
-                  : "border-paper-border bg-paper text-ink-muted"
+              onClick={() => handleAccentChange("uk")}
+              className={`rounded-full px-2.5 py-0.5 font-semibold transition-colors ${
+                accent === "uk"
+                  ? "bg-ink text-paper-card"
+                  : "text-ink-muted hover:text-ink"
               }`}
             >
-              全部收藏 ({words.length})
+              UK
             </button>
           </div>
-
-          {/* Voice Accent Toggle */}
-          <div className="mt-2.5 flex items-center justify-between rounded-xl border border-paper-border/80 bg-paper px-3 py-2">
-            <span className="text-[11px] font-medium text-ink-muted">
-              發音口音（真人／自然語音）
-            </span>
-            <div className="inline-flex rounded-lg border border-paper-border bg-paper-card p-0.5 font-mono text-[11px]">
-              <button
-                type="button"
-                onClick={() => handleAccentChange("us")}
-                className={`rounded-md px-2.5 py-0.5 font-semibold transition-colors ${
-                  accent === "us"
-                    ? "bg-ink text-paper-card"
-                    : "text-ink-muted hover:text-ink"
-                }`}
-              >
-                US 美音
-              </button>
-              <button
-                type="button"
-                onClick={() => handleAccentChange("uk")}
-                className={`rounded-md px-2.5 py-0.5 font-semibold transition-colors ${
-                  accent === "uk"
-                    ? "bg-ink text-paper-card"
-                    : "text-ink-muted hover:text-ink"
-                }`}
-              >
-                UK 英音
-              </button>
-            </div>
-          </div>
         </div>
 
-        {/* 3 Quiz Mode Cards */}
-        <div className="space-y-2.5">
-          {MODE_OPTIONS.map((item) => {
-            const active = mode === item.id;
-            return (
-              <button
-                key={item.id}
-                type="button"
-                onClick={() => setMode(item.id)}
-                className={`w-full rounded-2xl border p-4 text-left transition-all ${
-                  active
-                    ? "border-ink bg-paper-card shadow-[0_3px_0_0_#C5BBA6]"
-                    : "border-paper-border bg-paper-card/75 hover:border-paper-border-strong"
-                }`}
-              >
-                <div className="flex items-start justify-between gap-3">
-                  <div className="flex items-start gap-3">
-                    <span
-                      className={`mt-0.5 flex h-9 w-9 shrink-0 items-center justify-center rounded-xl border ${
-                        active
-                          ? "border-sage bg-sage text-paper-card"
-                          : "border-paper-border bg-paper-soft text-ink-muted"
-                      }`}
-                    >
-                      {item.id === "zh-to-spell" ? (
-                        <Keyboard className="h-4 w-4" />
-                      ) : item.id === "audio-to-zh" ? (
-                        <Headphones className="h-4 w-4" />
-                      ) : (
-                        <BookOpen className="h-4 w-4" />
-                      )}
-                    </span>
-                    <div>
-                      <div className="flex items-center gap-2">
-                        <span className="font-mono text-[10px] font-semibold text-ink-subtle">
-                          MODE {item.num} · {item.badge}
-                        </span>
-                      </div>
-                      <h3 className="mt-0.5 font-serif text-base font-semibold text-ink">
-                        {item.title}
-                      </h3>
-                      <p className="mt-0.5 text-xs leading-relaxed text-ink-muted">
-                        {item.subtitle}
-                      </p>
-                    </div>
-                  </div>
-                  <span
-                    className={`mt-1 h-4 w-4 shrink-0 rounded-full border-2 ${
-                      active
-                        ? "border-sage bg-sage ring-2 ring-sage-soft"
-                        : "border-paper-border-strong bg-paper"
-                    }`}
-                  />
-                </div>
-              </button>
-            );
-          })}
-        </div>
-
+        {/* Elevated Primary Start Button */}
         <button
           type="button"
           onClick={() => startSession(eligibleWords, mode)}
           disabled={eligibleWords.length === 0}
-          className="retro-pill flex w-full items-center justify-center gap-2 rounded-2xl bg-terracotta py-3.5 text-sm font-semibold text-paper-card hover:bg-terracotta-dark disabled:opacity-50"
+          className="retro-pill flex w-full items-center justify-center gap-2 rounded-2xl bg-terracotta py-3.5 text-sm font-semibold text-paper-card hover:bg-terracotta-dark disabled:opacity-45"
         >
           <Sparkles className="h-4 w-4" />
-          開始測驗（共 {Math.min(10, eligibleWords.length)} 題）
+          開始測驗（{Math.min(10, eligibleWords.length)} 題）
         </button>
+
+        {/* Collection Picker */}
+        {collections.length > 0 && (
+          <div className="space-y-2">
+            <p className="font-mono text-[10px] font-semibold uppercase tracking-wider text-ink-subtle">
+              單字集合
+            </p>
+            <div className="flex flex-wrap gap-2">
+              <button
+                type="button"
+                onClick={() => setSelectedCollectionId("ALL")}
+                className={`inline-flex items-center gap-1.5 rounded-full px-3.5 py-1.5 text-xs font-medium transition-all ${
+                  selectedCollectionId === "ALL"
+                    ? "border border-ink bg-ink text-paper-card"
+                    : "border border-paper-border bg-paper-card text-ink-muted hover:text-ink"
+                }`}
+              >
+                <span>全部集合</span>
+                <span className="font-mono text-[10px] opacity-80">
+                  {countsByCollection.ALL ?? 0}
+                </span>
+              </button>
+              {collections.map((col) => {
+                const active = selectedCollectionId === col.id;
+                const count = countsByCollection[col.id] ?? 0;
+                return (
+                  <button
+                    key={col.id}
+                    type="button"
+                    disabled={count === 0}
+                    onClick={() => setSelectedCollectionId(col.id)}
+                    className={`inline-flex items-center gap-1.5 rounded-full px-3.5 py-1.5 text-xs font-medium transition-all disabled:opacity-40 ${
+                      active
+                        ? "border border-ink bg-ink text-paper-card"
+                        : "border border-paper-border bg-paper-card text-ink-muted hover:text-ink"
+                    }`}
+                  >
+                    <span>{col.name}</span>
+                    <span className="font-mono text-[10px] opacity-80">
+                      {count}
+                    </span>
+                  </button>
+                );
+              })}
+            </div>
+          </div>
+        )}
+
+        {/* Compact 3-Mode Buttons */}
+        <div className="space-y-2">
+          <p className="font-mono text-[10px] font-semibold uppercase tracking-wider text-ink-subtle">
+            測驗模式
+          </p>
+          <div className="grid grid-cols-3 gap-2">
+            {MODE_OPTIONS.map((item) => {
+              const active = mode === item.id;
+              return (
+                <button
+                  key={item.id}
+                  type="button"
+                  onClick={() => setMode(item.id)}
+                  className={`flex flex-col items-center justify-center gap-1.5 rounded-2xl border py-3.5 text-xs font-semibold transition-all ${
+                    active
+                      ? "border-sage bg-sage-soft text-sage-dark shadow-[0_2px_0_0_#A6B8AC]"
+                      : "border-paper-border bg-paper-card text-ink-muted hover:text-ink"
+                  }`}
+                >
+                  {item.id === "zh-to-spell" ? (
+                    <Keyboard className="h-4 w-4" />
+                  ) : item.id === "audio-to-zh" ? (
+                    <Headphones className="h-4 w-4" />
+                  ) : (
+                    <BookOpen className="h-4 w-4" />
+                  )}
+                  <span>{item.title}</span>
+                </button>
+              );
+            })}
+          </div>
+        </div>
+
+        {/* Compact Scope Toggle */}
+        <div className="grid grid-cols-2 gap-2">
+          <button
+            type="button"
+            onClick={() => setOnlyUnmastered(true)}
+            disabled={unmasteredCount === 0}
+            className={`rounded-2xl border py-2.5 text-xs font-medium transition-colors disabled:opacity-40 ${
+              onlyUnmastered && unmasteredCount > 0
+                ? "border-sage bg-sage-soft text-sage-dark"
+                : "border-paper-border bg-paper-card text-ink-muted"
+            }`}
+          >
+            複習中 ({unmasteredCount})
+          </button>
+          <button
+            type="button"
+            onClick={() => setOnlyUnmastered(false)}
+            className={`rounded-2xl border py-2.5 text-xs font-medium transition-colors ${
+              !onlyUnmastered || unmasteredCount === 0
+                ? "border-sage bg-sage-soft text-sage-dark"
+                : "border-paper-border bg-paper-card text-ink-muted"
+            }`}
+          >
+            全部 ({scopedWords.length})
+          </button>
+        </div>
       </section>
     );
   }
