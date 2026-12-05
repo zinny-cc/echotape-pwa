@@ -460,17 +460,6 @@ export function VocabQuiz({
           </div>
         </div>
 
-        {/* Elevated Primary Start Button */}
-        <button
-          type="button"
-          onClick={() => startSession(eligibleWords, mode)}
-          disabled={eligibleWords.length === 0}
-          className="retro-pill flex w-full items-center justify-center gap-2 rounded-2xl bg-terracotta py-3.5 text-sm font-semibold text-paper-card hover:bg-terracotta-dark disabled:opacity-45"
-        >
-          <Sparkles className="h-4 w-4" />
-          開始測驗（{Math.min(10, eligibleWords.length)} 題）
-        </button>
-
         {/* Collection Picker */}
         {collections.length > 0 && (
           <div className="space-y-2">
@@ -577,6 +566,17 @@ export function VocabQuiz({
             全部 ({scopedWords.length})
           </button>
         </div>
+
+        {/* Primary Start Button */}
+        <button
+          type="button"
+          onClick={() => startSession(eligibleWords, mode)}
+          disabled={eligibleWords.length === 0}
+          className="retro-pill flex w-full items-center justify-center gap-2 rounded-2xl bg-terracotta py-3.5 text-sm font-semibold text-paper-card hover:bg-terracotta-dark disabled:opacity-45"
+        >
+          <Sparkles className="h-4 w-4" />
+          開始測驗（{Math.min(10, eligibleWords.length)} 題）
+        </button>
       </section>
     );
   }
