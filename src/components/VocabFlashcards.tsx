@@ -390,7 +390,7 @@ export function VocabFlashcards({
           <div className="mt-4 grid grid-cols-2 gap-2.5">
             <div className="rounded-2xl border border-sage/30 bg-sage-soft/55 p-3">
               <p className="font-mono text-[10px] font-semibold uppercase text-sage-dark">
-                記得了 · RIGHT
+                MEMORIZED · RIGHT
               </p>
               <p className="mt-1 font-serif text-2xl font-semibold text-sage-dark">
                 {knownHistory.length}
@@ -580,7 +580,7 @@ export function VocabFlashcards({
           </span>
           <span className="inline-flex items-center gap-1 font-semibold text-sage-dark">
             <Check className="h-3 w-3" />
-            記得 {knownHistory.length}
+            Memorized {knownHistory.length}
           </span>
         </div>
         <div className="h-1.5 w-full overflow-hidden rounded-full border border-paper-border bg-paper-soft">
@@ -642,7 +642,7 @@ export function VocabFlashcards({
               : "transform 230ms cubic-bezier(0.22, 1, 0.36, 1), opacity 210ms ease-out",
           }}
         >
-          {/* Swipe Stamp: Right = 記得了 */}
+          {/* Swipe Stamp: Right = Memorized */}
           {rightStampOpacity > 0.02 && (
             <div
               className="pointer-events-none absolute top-5 left-5 z-20 rounded-xl border-2 border-sage bg-sage-soft/95 px-3 py-1 font-mono text-sm font-bold tracking-wider text-sage-dark shadow-sm"
@@ -651,7 +651,7 @@ export function VocabFlashcards({
                 transform: "rotate(-10deg)",
               }}
             >
-              ✓ 記得了
+              ✓ MEMORIZED
             </div>
           )}
 
@@ -738,13 +738,10 @@ export function VocabFlashcards({
                 </button>
               </div>
 
-              <div className="flex flex-col items-center gap-1.5 border-t border-paper-border/70 pt-3">
+              <div className="flex flex-col items-center border-t border-paper-border/70 pt-3">
                 <span className="inline-flex items-center gap-1.5 font-mono text-[11px] font-medium text-sage-dark">
                   <Sparkles className="h-3.5 w-3.5" />
                   點一下卡片翻面看中文解釋與例句
-                </span>
-                <span className="font-mono text-[10px] text-ink-subtle">
-                  ← 左滑 Learn Later · 右滑 記得了 →
                 </span>
               </div>
             </div>
@@ -863,7 +860,7 @@ export function VocabFlashcards({
 
               {/* Back Bottom Hint */}
               <div className="shrink-0 border-t border-paper-border/70 pt-2 text-center font-mono text-[10px] text-ink-subtle">
-                再點一下翻回正面 · 左滑 Learn Later · 右滑 記得了
+                再點一下翻回正面
               </div>
             </div>
           </div>
@@ -897,7 +894,7 @@ export function VocabFlashcards({
           className="retro-pill flex items-center justify-center gap-1.5 rounded-2xl bg-sage py-3 text-xs font-semibold text-paper-card hover:bg-sage-dark"
         >
           <Check className="h-4 w-4" />
-          記得了
+          Memorized
         </button>
       </div>
 

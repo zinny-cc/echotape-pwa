@@ -486,7 +486,7 @@ export default function VocabPage() {
                     單字卡學習
                   </h2>
                   <p className="mt-0.5 text-[11px] leading-snug text-ink-muted">
-                    點卡翻面 · 右滑記得 / 左滑重學
+                    翻卡記憶 · Memorized / Learn Later
                   </p>
                 </div>
               </button>
