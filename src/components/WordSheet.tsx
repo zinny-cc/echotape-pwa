@@ -49,6 +49,12 @@ interface PosMeaningGroup {
   zhTerms: string[];
   enDefinitions?: string[];
   example?: string;
+  exampleZh?: string;
+}
+
+interface RelatedPhraseItem {
+  phrase: string;
+  zh: string;
 }
 
 interface LookupData {
@@ -60,6 +66,7 @@ interface LookupData {
   contextPosHint?: string;
   contextZh?: string;
   meanings: PosMeaningGroup[];
+  relatedPhrases?: RelatedPhraseItem[];
   enDefinition?: string;
   example: string;
   isPhrase?: boolean;
@@ -313,6 +320,7 @@ export function WordSheet({
           contextPosHint: json.contextPosHint || contextPosHint,
           contextZh: json.contextZh || "",
           meanings: mergedMeanings,
+          relatedPhrases: Array.isArray(json.relatedPhrases) ? json.relatedPhrases : [],
           enDefinition: json.enDefinition || "",
           example: json.example || "",
           isPhrase: isPhrase || Boolean(json.isPhrase),
@@ -634,22 +642,38 @@ export function WordSheet({
                             {group.pos}
                           </span>
                           <div className="min-w-0 flex-1">
-                            {group.zhTerms.length > 0 && (
+                            {group.zhTerms.length === 1 ? (
                               <p className="text-sm font-semibold leading-snug text-ink">
-                                {group.zhTerms.join("、")}
+                                {group.zhTerms[0]}
                               </p>
-                            )}
+                            ) : group.zhTerms.length > 1 ? (
+                              <ol className="space-y-1 text-sm font-semibold leading-snug text-ink">
+                                {group.zhTerms.map((term, ti) => (
+                                  <li key={ti} className="flex items-start gap-1.5">
+                                    <span className="mt-0.5 shrink-0 font-mono text-[10px] font-medium text-ink-subtle">
+                                      {ti + 1}.
+                                    </span>
+                                    <span>{term}</span>
+                                  </li>
+                                ))}
+                              </ol>
+                            ) : null}
                             {group.enDefinitions && group.enDefinitions.length > 0 && (
-                              <ul className="mt-1 space-y-0.5 text-[11px] leading-relaxed text-ink-muted">
+                              <ul className="mt-1.5 space-y-0.5 text-[11px] leading-relaxed text-ink-muted">
                                 {group.enDefinitions.map((def, di) => (
                                   <li key={di}>• {def}</li>
                                 ))}
                               </ul>
                             )}
                             {group.example && (
-                              <p className="mt-1.5 border-l-2 border-paper-border-strong pl-2 text-[11px] italic leading-relaxed text-ink-muted">
-                                “{group.example}”
-                              </p>
+                              <div className="mt-1.5 border-l-2 border-paper-border-strong pl-2 text-[11px] leading-relaxed text-ink-muted">
+                                <p className="italic">“{group.example}”</p>
+                                {group.exampleZh && (
+                                  <p className="mt-0.5 text-[11px] not-italic text-ink-subtle">
+                                    {group.exampleZh}
+                                  </p>
+                                )}
+                              </div>
                             )}
                           </div>
                         </div>
@@ -660,6 +684,36 @@ export function WordSheet({
                   <p className="text-[15px] font-medium leading-relaxed text-ink">
                     {data?.zh}
                   </p>
+                )}
+
+                {data?.relatedPhrases && data.relatedPhrases.length > 0 && !data.isPhrase && (
+                  <div className="rounded-2xl border border-paper-border/75 bg-paper px-3 py-2">
+                    <span className="font-mono text-[10px] font-semibold uppercase tracking-wider text-ink-muted">
+                      常見搭配片語（點擊直接查詢與收藏）
+                    </span>
+                    <div className="mt-1.5 flex flex-wrap gap-1.5">
+                      {data.relatedPhrases.map((rp) => (
+                        <button
+                          key={rp.phrase}
+                          type="button"
+                          onClick={() => {
+                            setSavedNotice(null);
+                            setRangeStart(-1);
+                            setRangeEnd(-1);
+                            setActiveQuery(rp.phrase);
+                          }}
+                          className="inline-flex items-center gap-1.5 rounded-xl border border-paper-border bg-paper-card px-2.5 py-1 text-left text-xs transition-colors hover:border-sage hover:bg-sage-soft/40"
+                        >
+                          <span className="font-serif font-semibold text-ink">
+                            {rp.phrase}
+                          </span>
+                          <span className="max-w-[140px] truncate text-[11px] text-ink-muted">
+                            {rp.zh}
+                          </span>
+                        </button>
+                      ))}
+                    </div>
+                  </div>
                 )}
 
                 {data?.contextZh && (

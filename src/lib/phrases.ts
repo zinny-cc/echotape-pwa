@@ -457,21 +457,42 @@ export function inferContextPos(
   const SUBJECT_PRONOUNS = new Set(["i", "you", "we", "they", "he", "she", "it"]);
   const DETERMINERS = new Set([
     "the", "a", "an", "this", "that", "these", "those",
-    "my", "your", "his", "her", "its", "our", "their", "some", "any", "every", "each", "no",
+    "my", "your", "his", "her", "its", "our", "their", "some", "any", "every", "each", "no", "another",
   ]);
-  const ADJ_MODIFIERS = new Set(["very", "so", "quite", "rather", "extremely", "too", "more", "most", "less"]);
+  const PREPOSITIONS = new Set([
+    "in", "on", "at", "for", "with", "during", "after", "before", "amid", "amidst",
+    "into", "through", "under", "over", "after", "despite", "following", "against", "of", "from", "by",
+  ]);
+  const ADJ_MODIFIERS = new Set(["very", "so", "quite", "rather", "extremely", "too", "more", "most", "less", "deeply", "highly"]);
+  const NON_NOUN_NEXT = new Set([
+    "of", "in", "on", "at", "to", "for", "with", "from", "by", "into", "over", "under", "about", "after", "before",
+    "is", "are", "was", "were", "be", "been", "being", "has", "have", "had", "will", "would", "can", "could", "should", "may", "might",
+    "that", "which", "who", "whom", "whose", "where", "when", "while", "as", "and", "or", "but", "if", "because", "than",
+  ]);
+  const LOOKS_ADJECTIVAL =
+    /(ing|ed|ive|ous|ful|less|al|ic|able|ible|ant|ent|ary|ory)$/.test(target) &&
+    target.length >= 4;
 
   if (MODALS_AND_AUX.has(prev)) return "v.";
-  if (BE_VERBS.has(prev) && (target.endsWith("ed") || target.endsWith("ing"))) return "v.";
-  if (SUBJECT_PRONOUNS.has(prev) && next && !DETERMINERS.has(prev)) return "v.";
-  if (DETERMINERS.has(prev)) {
-    // "the [word] [noun]" -> could be adj, otherwise noun
-    if (next && /^(of|in|on|at|to|for|with|from|by|is|are|was|were|has|have|that|which|who|and|or)$/.test(next)) {
-      return "n.";
+  if (BE_VERBS.has(prev)) {
+    if (target.endsWith("ed") || target.endsWith("ing")) {
+      // Passive/progressive verb when followed by preposition/object or sentence end (e.g. "were smuggled into")
+      if (!next || NON_NOUN_NEXT.has(next)) return "v.";
+      return "v.";
     }
-    return "n.";
+    if (LOOKS_ADJECTIVAL) return "adj.";
   }
   if (ADJ_MODIFIERS.has(prev)) return "adj.";
+  if (SUBJECT_PRONOUNS.has(prev) && next && !DETERMINERS.has(prev)) return "v.";
+
+  // "in bruising Senate hearing", "a bruising battle", "the telling clue" -> adj. before a noun!
+  if ((DETERMINERS.has(prev) || PREPOSITIONS.has(prev)) && next && !NON_NOUN_NEXT.has(next)) {
+    if (LOOKS_ADJECTIVAL) return "adj.";
+  }
+
+  if (DETERMINERS.has(prev)) {
+    return "n.";
+  }
   if (target.endsWith("ly") && target.length > 4) return "adv.";
   return null;
 }
