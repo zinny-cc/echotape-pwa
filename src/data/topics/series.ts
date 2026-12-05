@@ -230,44 +230,6 @@ export const SERIES_LESSONS: Lesson[] = [
     "segmentCount": 16
   },
   {
-    "id": "modern-family-restaurant",
-    "title": "Modern Family — First Time at a Vietnamese Restaurant",
-    "subtitleZh": "摩登家庭爆笑餐廳日常：一家人點河粉、與服務生互動的自然生活口語",
-    "channel": "Modern Family · Season 4",
-    "youtubeId": "ajb-YbY3-rw",
-    "level": "B1",
-    "category": "Series",
-    "durationSec": 180,
-    "accent": "US",
-    "tapeNumber": "SERIES · B1-02",
-    "tags": [
-      "餐廳用餐",
-      "家庭對話",
-      "日常口語"
-    ],
-    "segments": [],
-    "segmentCount": 49
-  },
-  {
-    "id": "the-office-time-prank",
-    "title": "The Office — The 5 PM Time Prank",
-    "subtitleZh": "辦公室瘋雲日常：同事偷調時鐘提早下班，輕鬆學會職場敘事與口語轉折",
-    "channel": "The Office · Season 5",
-    "youtubeId": "b1RoMfysruQ",
-    "level": "B2",
-    "category": "Series",
-    "durationSec": 123,
-    "accent": "US",
-    "tapeNumber": "SERIES · B2-01",
-    "tags": [
-      "辦公室",
-      "職場日常",
-      "敘事口語"
-    ],
-    "segments": [],
-    "segmentCount": 28
-  },
-  {
     "id": "b99-not-involved-b2",
     "title": "Brooklyn Nine-Nine — Favourite Quotes & Fast Banter",
     "subtitleZh": "荒唐分局精選名場面：快節奏美式喜劇吐槽與自然口語連讀（真實對軌字幕）",
@@ -285,25 +247,6 @@ export const SERIES_LESSONS: Lesson[] = [
     ],
     "segments": [],
     "segmentCount": 151
-  },
-  {
-    "id": "sherlock-deduction-c1",
-    "title": "Sherlock — Rapid-Fire Deduction Scene",
-    "subtitleZh": "新世紀福爾摩斯高階挑戰：超快語速英式推理獨白，磨練密集連音與邏輯銜接",
-    "channel": "BBC · Sherlock",
-    "youtubeId": "Ho6t683GazQ",
-    "level": "C1",
-    "category": "Series",
-    "durationSec": 162,
-    "accent": "UK",
-    "tapeNumber": "SERIES · C1-01",
-    "tags": [
-      "極速英音",
-      "高階推理",
-      "密集連音"
-    ],
-    "segments": [],
-    "segmentCount": 60
   },
   {
     "id": "suits-harvey-negotiation-c1",
