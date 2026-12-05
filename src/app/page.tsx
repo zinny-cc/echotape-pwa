@@ -385,36 +385,47 @@ function HomeContent() {
             }}
           />
 
-          {/* Compact Cat House Strip */}
-          {petState && (
-            <Link
-              href="/pets"
-              className="retro-card flex items-center justify-between gap-2 rounded-2xl px-3.5 py-2.5 transition-colors hover:border-paper-border-strong"
-            >
-              <div className="flex items-center gap-2 text-xs text-ink">
-                <span className="relative flex h-7 w-7 items-center justify-center rounded-xl border border-terracotta/25 bg-terracotta-soft text-terracotta">
-                  <Cat className="h-4 w-4" />
-                  {petAlert && (
-                    <span className="absolute -right-0.5 -top-0.5 h-2.5 w-2.5 rounded-full border border-paper-card bg-terracotta" />
-                  )}
-                </span>
-                <div>
-                  <p className="text-xs font-semibold text-ink">
-                    CC狗窩 · Verdi 與 牛肝菌
-                  </p>
-                  <p className="text-[10px] text-ink-muted">
-                    {petAlert
-                      ? "有貓咪肚子餓到快生氣囉！快去餵罐頭"
-                      : `今日單字任務 ${petState.daily.learnedWordIds.length}/5 字`}
-                  </p>
-                </div>
-              </div>
-              <span className="inline-flex shrink-0 items-center gap-1 rounded-full border border-ochre/35 bg-ochre-soft px-2.5 py-1 font-mono text-[11px] font-bold text-[#8B6824]">
-                <Coins className="h-3.5 w-3.5 text-ochre" />
-                {petState.ccCoins} CC
+          {/* Special Tactile Button: 前往 CC狗窩 */}
+          <Link
+            href="/pets"
+            className="group relative flex items-center justify-between gap-3 overflow-hidden rounded-2xl border-2 border-terracotta/40 bg-gradient-to-r from-[#F5E7DC] via-[#F7EFE0] to-[#EAF1EA] px-4 py-3 shadow-[0_3.5px_0_0_#C7A98E] transition-all hover:border-terracotta/65 active:translate-y-[2px] active:shadow-[0_1.5px_0_0_#C7A98E]"
+          >
+            <div className="flex items-center gap-3">
+              <span className="relative flex h-9 w-9 shrink-0 items-center justify-center rounded-xl border border-paper-border bg-paper-card p-1 shadow-sm">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  src="/icons/icon-192.svg?v=6"
+                  alt="Verdi"
+                  className="h-full w-full rounded-md"
+                />
+                {petAlert && (
+                  <span className="absolute -right-1 -top-1 h-3 w-3 rounded-full border-2 border-paper-card bg-terracotta animate-pulse" />
+                )}
               </span>
-            </Link>
-          )}
+              <div className="flex items-center gap-2">
+                <span className="font-serif text-base font-bold tracking-wide text-ink">
+                  前往「CC狗窩」
+                </span>
+                {petAlert && (
+                  <span className="rounded-full bg-terracotta px-2 py-0.5 font-mono text-[9px] font-bold text-paper-card">
+                    肚子餓
+                  </span>
+                )}
+              </div>
+            </div>
+
+            <div className="flex shrink-0 items-center gap-2">
+              {petState && (
+                <span className="inline-flex items-center gap-1 rounded-full border border-ochre/40 bg-paper-card/90 px-2.5 py-1 font-mono text-[11px] font-bold text-[#8B6824]">
+                  <Coins className="h-3.5 w-3.5 text-ochre" />
+                  {petState.ccCoins} CC
+                </span>
+              )}
+              <span className="flex h-7 w-7 items-center justify-center rounded-full bg-terracotta text-paper-card transition-transform group-hover:translate-x-0.5">
+                <ArrowRight className="h-3.5 w-3.5" />
+              </span>
+            </div>
+          </Link>
 
           {/* 8-Topic Newsstand Grid */}
           <section aria-label="影片主題分類">
