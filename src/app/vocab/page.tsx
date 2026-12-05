@@ -3,6 +3,8 @@
 import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import {
+  ArrowLeft,
+  ArrowRight,
   BookmarkCheck,
   Check,
   Folder,
@@ -139,7 +141,8 @@ const STARTER_SAMPLE_WORDS: Omit<SavedWord, "savedAt">[] = [
 export default function VocabPage() {
   const [words, setWords] = useState<SavedWord[]>([]);
   const [collections, setCollections] = useState<VocabCollection[]>([]);
-  const [selectedCollectionId, setSelectedCollectionId] = useState<string>("ALL");
+  // null = Card-Box Home Grid; "ALL" or collectionId = Opened Card Box word list
+  const [openedBoxId, setOpenedBoxId] = useState<string | null>(null);
   const [creatingCol, setCreatingCol] = useState(false);
   const [newColName, setNewColName] = useState("");
   const [newColTone, setNewColTone] = useState<CollectionTone>("terracotta");
@@ -172,21 +175,22 @@ export default function VocabPage() {
     return map;
   }, [collections]);
 
-  const countsByCollection = useMemo(() => {
-    const counts: Record<string, number> = { ALL: words.length };
-    words.forEach((w) => {
-      const cid = w.collectionId || DEFAULT_COLLECTION_ID;
-      counts[cid] = (counts[cid] ?? 0) + 1;
+  const wordsMatchingTab = useMemo(() => {
+    return words.filter((item) => {
+      if (tab === "learning" && item.mastered) return false;
+      if (tab === "mastered" && !item.mastered) return false;
+      return true;
     });
-    return counts;
-  }, [words]);
+  }, [words, tab]);
+
+  const activeScopeId = openedBoxId ?? "ALL";
 
   const wordsInSelectedCollection = useMemo(() => {
-    if (selectedCollectionId === "ALL") return words;
+    if (activeScopeId === "ALL") return words;
     return words.filter(
-      (w) => (w.collectionId || DEFAULT_COLLECTION_ID) === selectedCollectionId
+      (w) => (w.collectionId || DEFAULT_COLLECTION_ID) === activeScopeId
     );
-  }, [words, selectedCollectionId]);
+  }, [words, activeScopeId]);
 
   const filteredWords = useMemo(() => {
     return wordsInSelectedCollection.filter((item) => {
@@ -197,9 +201,7 @@ export default function VocabPage() {
   }, [wordsInSelectedCollection, tab]);
 
   const activeCollection =
-    selectedCollectionId === "ALL"
-      ? null
-      : collectionMap.get(selectedCollectionId) ?? null;
+    activeScopeId === "ALL" ? null : collectionMap.get(activeScopeId) ?? null;
 
   const speakWord = (text: string) => {
     void speakNaturalEnglish(text, { rate: 1.0 });
@@ -211,7 +213,6 @@ export default function VocabPage() {
     if (!trimmed) return;
     const created = await createCollection(trimmed, newColTone);
     setCollections((prev) => [...prev, created]);
-    setSelectedCollectionId(created.id);
     setNewColName("");
     setCreatingCol(false);
   };
@@ -225,7 +226,7 @@ export default function VocabPage() {
     ]);
     setWords(refreshedWords);
     setCollections(refreshedCols);
-    setSelectedCollectionId("ALL");
+    setOpenedBoxId(null);
   };
 
   const handleMoveWord = async (wordId: string, nextCollectionId: string) => {
@@ -267,7 +268,7 @@ export default function VocabPage() {
   const handleSeedStarterWords = async () => {
     const now = Date.now();
     const targetColId =
-      selectedCollectionId === "ALL" ? DEFAULT_COLLECTION_ID : selectedCollectionId;
+      activeScopeId === "ALL" ? DEFAULT_COLLECTION_ID : activeScopeId;
     for (let i = 0; i < STARTER_SAMPLE_WORDS.length; i++) {
       await saveWord({
         ...STARTER_SAMPLE_WORDS[i],
@@ -283,18 +284,59 @@ export default function VocabPage() {
   return (
     <main className="min-h-dvh px-4 pt-5 pb-28">
       {studyMode === "list" && (
-        <header className="mb-4 flex items-start justify-between gap-2">
-          <div>
-            <div className="mb-1 inline-flex items-center gap-1.5 rounded-full border border-paper-border bg-paper-card px-2.5 py-0.5 font-mono text-[10px] uppercase tracking-widest text-ink-muted">
-              <BookmarkCheck className="h-3 w-3 text-sage" />
-              VOCAB DECK
+        openedBoxId === null ? (
+          <header className="mb-4 flex items-start justify-between gap-2">
+            <div>
+              <div className="mb-1 inline-flex items-center gap-1.5 rounded-full border border-paper-border bg-paper-card px-2.5 py-0.5 font-mono text-[10px] uppercase tracking-widest text-ink-muted">
+                <BookmarkCheck className="h-3 w-3 text-sage" />
+                VOCAB DECK
+              </div>
+              <h1 className="font-serif text-2xl font-semibold text-ink">單字卡片盒</h1>
             </div>
-            <h1 className="font-serif text-2xl font-semibold text-ink">單字卡片盒</h1>
-          </div>
-          <span className="shrink-0 rounded-2xl border border-paper-border bg-paper-card px-3 py-1 font-mono text-xs font-semibold text-sage-dark">
-            {words.length} 字
-          </span>
-        </header>
+            <span className="shrink-0 rounded-2xl border border-paper-border bg-paper-card px-3 py-1 font-mono text-xs font-semibold text-sage-dark">
+              {words.length} 字
+            </span>
+          </header>
+        ) : (
+          <header className="mb-4 flex items-center justify-between gap-2">
+            <div className="flex items-center gap-2.5">
+              <button
+                type="button"
+                onClick={() => setOpenedBoxId(null)}
+                className="retro-pill inline-flex items-center gap-1 rounded-full bg-paper-card px-3 py-1.5 text-xs font-medium text-ink"
+              >
+                <ArrowLeft className="h-3.5 w-3.5" />
+                卡片盒
+              </button>
+              <div className="flex items-center gap-1.5">
+                {activeCollection && (
+                  <span
+                    className={`h-2.5 w-2.5 rounded-full ${TONE_DOT[activeCollection.tone]}`}
+                  />
+                )}
+                <h1 className="font-serif text-xl font-semibold text-ink">
+                  {activeCollection ? activeCollection.name : "全部單字"}
+                </h1>
+              </div>
+            </div>
+
+            {activeCollection && activeCollection.id !== DEFAULT_COLLECTION_ID ? (
+              <button
+                type="button"
+                onClick={() => handleDeleteCollection(activeCollection.id)}
+                className="inline-flex items-center gap-1 rounded-full border border-terracotta/25 bg-terracotta-soft/60 px-2.5 py-1 text-[11px] font-medium text-terracotta-dark hover:bg-terracotta-soft"
+                title="刪除集合（裡面的單字會保留在預設卡片盒）"
+              >
+                <Trash2 className="h-3 w-3" />
+                刪除
+              </button>
+            ) : (
+              <span className="shrink-0 rounded-2xl border border-paper-border bg-paper-card px-2.5 py-1 font-mono text-xs font-semibold text-sage-dark">
+                {wordsInSelectedCollection.length} 字
+              </span>
+            )}
+          </header>
+        )
       )}
 
       {studyMode === "flashcards" ? (
@@ -310,149 +352,13 @@ export default function VocabPage() {
         <VocabQuiz
           words={words}
           collections={collections}
-          initialCollectionId={selectedCollectionId}
+          initialCollectionId={activeScopeId}
           onExit={() => setStudyMode("list")}
           onMarkMasteredBatch={handleMarkMasteredBatch}
           onPetStateChange={refreshPetAlert}
         />
       ) : (
         <>
-          {/* Collection Folder Strip */}
-          <section className="mb-4" aria-label="單字集合切換">
-            <div className="mb-2 flex items-center justify-between">
-              <span className="font-mono text-[10px] font-semibold uppercase tracking-wider text-ink-subtle">
-                COLLECTIONS · 單字集合 ({collections.length})
-              </span>
-              <button
-                type="button"
-                onClick={() => setCreatingCol((v) => !v)}
-                className="inline-flex items-center gap-1 rounded-full bg-paper-card border border-paper-border px-2.5 py-1 text-[11px] font-medium text-terracotta-dark hover:border-terracotta/40"
-              >
-                {creatingCol ? (
-                  <>
-                    <X className="h-3 w-3" />
-                    取消
-                  </>
-                ) : (
-                  <>
-                    <FolderPlus className="h-3 w-3" />
-                    新建集合
-                  </>
-                )}
-              </button>
-            </div>
-
-            {/* Inline Create Collection Form */}
-            {creatingCol && (
-              <form
-                onSubmit={handleCreateCollection}
-                className="retro-card mb-3 space-y-2.5 rounded-2xl p-3.5"
-              >
-                <div className="flex gap-2">
-                  <input
-                    type="text"
-                    autoFocus
-                    value={newColName}
-                    onChange={(e) => setNewColName(e.target.value)}
-                    placeholder="集合名稱（如：商務會議、旅遊口語、C2 高階）"
-                    className="min-w-0 flex-1 rounded-xl border border-paper-border bg-paper px-3 py-2 text-xs text-ink placeholder:text-ink-subtle focus:border-sage focus:outline-none"
-                  />
-                  <button
-                    type="submit"
-                    disabled={!newColName.trim()}
-                    className="retro-pill inline-flex shrink-0 items-center gap-1 rounded-xl bg-sage px-3.5 py-2 text-xs font-semibold text-paper-card disabled:opacity-45"
-                  >
-                    <Plus className="h-3.5 w-3.5" />
-                    建立
-                  </button>
-                </div>
-                <div className="flex items-center gap-2">
-                  <span className="text-[11px] text-ink-muted">標籤色：</span>
-                  {TONE_CHOICES.map((tc) => (
-                    <button
-                      key={tc.id}
-                      type="button"
-                      onClick={() => setNewColTone(tc.id)}
-                      className={`inline-flex items-center gap-1 rounded-full border px-2 py-0.5 text-[10px] transition-all ${
-                        newColTone === tc.id
-                          ? "border-ink bg-paper-soft font-semibold text-ink"
-                          : "border-paper-border bg-paper text-ink-muted"
-                      }`}
-                    >
-                      <span className={`h-2 w-2 rounded-full ${TONE_DOT[tc.id]}`} />
-                      {tc.label}
-                    </button>
-                  ))}
-                </div>
-              </form>
-            )}
-
-            {/* Collection Filter Pills */}
-            <div className="no-scrollbar flex gap-2 overflow-x-auto pb-1">
-              <button
-                type="button"
-                onClick={() => setSelectedCollectionId("ALL")}
-                className={`inline-flex shrink-0 items-center gap-1.5 rounded-full px-3.5 py-1.5 text-xs font-medium transition-all ${
-                  selectedCollectionId === "ALL"
-                    ? "border border-ink bg-ink text-paper-card shadow-[0_1.5px_0_0_#A69D8B]"
-                    : "border border-paper-border bg-paper-card text-ink-muted hover:text-ink"
-                }`}
-              >
-                <Folder className="h-3.5 w-3.5" />
-                <span>全部集合</span>
-                <span className="font-mono text-[10px] opacity-80">
-                  {countsByCollection.ALL ?? 0}
-                </span>
-              </button>
-
-              {collections.map((col) => {
-                const active = selectedCollectionId === col.id;
-                const count = countsByCollection[col.id] ?? 0;
-                return (
-                  <button
-                    key={col.id}
-                    type="button"
-                    onClick={() => setSelectedCollectionId(col.id)}
-                    className={`inline-flex shrink-0 items-center gap-1.5 rounded-full px-3.5 py-1.5 text-xs font-medium transition-all ${
-                      active
-                        ? "border border-ink bg-ink text-paper-card shadow-[0_1.5px_0_0_#A69D8B]"
-                        : "border border-paper-border bg-paper-card text-ink-muted hover:text-ink"
-                    }`}
-                  >
-                    <span
-                      className={`h-2 w-2 rounded-full ${
-                        active ? "bg-paper-card" : TONE_DOT[col.tone]
-                      }`}
-                    />
-                    <span>{col.name}</span>
-                    <span className="font-mono text-[10px] opacity-80">{count}</span>
-                  </button>
-                );
-              })}
-            </div>
-
-            {/* Active Custom Collection Action Strip */}
-            {activeCollection && activeCollection.id !== DEFAULT_COLLECTION_ID && (
-              <div className="mt-2 flex items-center justify-between rounded-xl border border-paper-border/80 bg-paper-soft/75 px-3 py-2 text-[11px] text-ink-muted">
-                <span className="inline-flex items-center gap-1.5">
-                  <span
-                    className={`h-2 w-2 rounded-full ${TONE_DOT[activeCollection.tone]}`}
-                  />
-                  目前檢視集合：<strong className="text-ink">{activeCollection.name}</strong>
-                </span>
-                <button
-                  type="button"
-                  onClick={() => handleDeleteCollection(activeCollection.id)}
-                  className="inline-flex items-center gap-1 text-terracotta-dark hover:underline"
-                  title="刪除集合（裡面的單字會安全保留在預設卡片盒）"
-                >
-                  <Trash2 className="h-3 w-3" />
-                  刪除集合
-                </button>
-              </div>
-            )}
-          </section>
-
           {/* Learning & Quiz Action Buttons */}
           {wordsInSelectedCollection.length > 0 && (
             <section
@@ -515,9 +421,182 @@ export default function VocabPage() {
             </div>
           </div>
 
-          {/* Word Cards */}
           {loading ? (
             <div className="py-12 text-center text-xs text-ink-muted">讀取卡片盒中...</div>
+          ) : openedBoxId === null ? (
+            /* ==================== LEVEL 1: CARD-BOX FOLDER GRID ==================== */
+            <section className="space-y-3" aria-label="單字卡片盒分類">
+              <div className="flex items-center justify-between">
+                <span className="font-mono text-[10px] font-semibold uppercase tracking-wider text-ink-subtle">
+                  CARD BOXES · 卡片盒 ({collections.length + 1})
+                </span>
+                <button
+                  type="button"
+                  onClick={() => setCreatingCol((v) => !v)}
+                  className="inline-flex items-center gap-1 rounded-full border border-paper-border bg-paper-card px-2.5 py-1 text-[11px] font-medium text-terracotta-dark hover:border-terracotta/40"
+                >
+                  {creatingCol ? (
+                    <>
+                      <X className="h-3 w-3" />
+                      取消
+                    </>
+                  ) : (
+                    <>
+                      <FolderPlus className="h-3 w-3" />
+                      新建集合
+                    </>
+                  )}
+                </button>
+              </div>
+
+              {/* Inline Create Collection Form */}
+              {creatingCol && (
+                <form
+                  onSubmit={handleCreateCollection}
+                  className="retro-card space-y-2.5 rounded-2xl p-3.5"
+                >
+                  <div className="flex gap-2">
+                    <input
+                      type="text"
+                      autoFocus
+                      value={newColName}
+                      onChange={(e) => setNewColName(e.target.value)}
+                      placeholder="集合名稱（如：商務會議、旅遊口語、BBC新聞）"
+                      className="min-w-0 flex-1 rounded-xl border border-paper-border bg-paper px-3 py-2 text-xs text-ink placeholder:text-ink-subtle focus:border-sage focus:outline-none"
+                    />
+                    <button
+                      type="submit"
+                      disabled={!newColName.trim()}
+                      className="retro-pill inline-flex shrink-0 items-center gap-1 rounded-xl bg-sage px-3.5 py-2 text-xs font-semibold text-paper-card disabled:opacity-45"
+                    >
+                      <Plus className="h-3.5 w-3.5" />
+                      建立
+                    </button>
+                  </div>
+                  <div className="flex flex-wrap items-center gap-2">
+                    <span className="text-[11px] text-ink-muted">標籤色：</span>
+                    {TONE_CHOICES.map((tc) => (
+                      <button
+                        key={tc.id}
+                        type="button"
+                        onClick={() => setNewColTone(tc.id)}
+                        className={`inline-flex items-center gap-1 rounded-full border px-2 py-0.5 text-[10px] transition-all ${
+                          newColTone === tc.id
+                            ? "border-ink bg-paper-soft font-semibold text-ink"
+                            : "border-paper-border bg-paper text-ink-muted"
+                        }`}
+                      >
+                        <span className={`h-2 w-2 rounded-full ${TONE_DOT[tc.id]}`} />
+                        {tc.label}
+                      </button>
+                    ))}
+                  </div>
+                </form>
+              )}
+
+              {/* 2-Column Retro Index Card-Box Grid (ALL + Each Collection) */}
+              <div className="grid grid-cols-2 gap-3">
+                {/* "全部" Card Box */}
+                <button
+                  type="button"
+                  onClick={() => setOpenedBoxId("ALL")}
+                  className="retro-card group flex min-h-[126px] flex-col justify-between rounded-3xl p-4 text-left transition-all hover:border-ink active:translate-y-[1px]"
+                >
+                  <div className="flex items-center justify-between gap-2">
+                    <span className="flex h-9 w-9 items-center justify-center rounded-xl border border-paper-border bg-ink text-paper-card">
+                      <Folder className="h-4 w-4" />
+                    </span>
+                    <span className="rounded-full border border-paper-border bg-paper-soft px-2 py-0.5 font-mono text-[10px] font-semibold text-ink">
+                      {wordsMatchingTab.length} 字
+                    </span>
+                  </div>
+                  <div className="mt-3">
+                    <div className="flex items-center justify-between gap-1">
+                      <h2 className="font-serif text-base font-semibold text-ink">
+                        全部
+                      </h2>
+                      <ArrowRight className="h-3.5 w-3.5 text-ink-subtle transition-transform group-hover:translate-x-0.5 group-hover:text-ink" />
+                    </div>
+                    <p className="mt-1 line-clamp-1 font-serif text-[11px] text-ink-muted">
+                      {wordsMatchingTab.length > 0
+                        ? wordsMatchingTab
+                            .slice(0, 3)
+                            .map((w) => w.word)
+                            .join(" · ")
+                        : "目前沒有符合的單字"}
+                    </p>
+                  </div>
+                </button>
+
+                {/* Individual Collection Card Boxes */}
+                {collections.map((col) => {
+                  const boxWords = wordsMatchingTab.filter(
+                    (w) => (w.collectionId || DEFAULT_COLLECTION_ID) === col.id
+                  );
+                  return (
+                    <button
+                      key={col.id}
+                      type="button"
+                      onClick={() => setOpenedBoxId(col.id)}
+                      className="retro-card group flex min-h-[126px] flex-col justify-between rounded-3xl p-4 text-left transition-all hover:border-paper-border-strong active:translate-y-[1px]"
+                    >
+                      <div className="flex items-center justify-between gap-2">
+                        <span
+                          className={`flex h-9 w-9 items-center justify-center rounded-xl border ${TONE_PILL[col.tone]}`}
+                        >
+                          <span
+                            className={`h-3 w-3 rounded-full ${TONE_DOT[col.tone]}`}
+                          />
+                        </span>
+                        <span className="rounded-full border border-paper-border bg-paper-soft px-2 py-0.5 font-mono text-[10px] font-semibold text-ink-muted">
+                          {boxWords.length} 字
+                        </span>
+                      </div>
+                      <div className="mt-3">
+                        <div className="flex items-center justify-between gap-1">
+                          <h2 className="truncate font-serif text-base font-semibold text-ink">
+                            {col.name}
+                          </h2>
+                          <ArrowRight className="h-3.5 w-3.5 shrink-0 text-ink-subtle transition-transform group-hover:translate-x-0.5 group-hover:text-ink" />
+                        </div>
+                        <p className="mt-1 line-clamp-1 font-serif text-[11px] text-ink-muted">
+                          {boxWords.length > 0
+                            ? boxWords
+                                .slice(0, 3)
+                                .map((w) => w.word)
+                                .join(" · ")
+                            : "目前沒有單字"}
+                        </p>
+                      </div>
+                    </button>
+                  );
+                })}
+              </div>
+
+              {words.length === 0 && (
+                <div className="retro-card mt-2 rounded-3xl p-6 text-center">
+                  <p className="font-serif text-sm font-semibold text-ink">
+                    還沒有收藏任何單字
+                  </p>
+                  <div className="mt-3 flex flex-col gap-2">
+                    <button
+                      type="button"
+                      onClick={handleSeedStarterWords}
+                      className="retro-pill inline-flex items-center justify-center gap-1.5 rounded-2xl bg-terracotta px-4 py-2.5 text-xs font-semibold text-paper-card"
+                    >
+                      <Sparkles className="h-3.5 w-3.5" />
+                      匯入 6 個示範單字並開始學習
+                    </button>
+                    <Link
+                      href="/"
+                      className="retro-pill inline-flex items-center justify-center rounded-2xl bg-paper-soft px-4 py-2.5 text-xs font-semibold text-ink"
+                    >
+                      去探索磁帶收藏單字 →
+                    </Link>
+                  </div>
+                </div>
+              )}
+            </section>
           ) : filteredWords.length === 0 ? (
             <div className="retro-card rounded-3xl p-7 text-center">
               <BookmarkCheck className="mx-auto h-8 w-8 text-sage/70" />
