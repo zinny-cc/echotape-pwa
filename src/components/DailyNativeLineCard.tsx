@@ -198,12 +198,12 @@ export function DailyNativeLineCard({
               {isSaved ? (
                 <>
                   <BookmarkCheck className="h-3.5 w-3.5" />
-                  已收藏
+                  已存「道地口語」
                 </>
               ) : (
                 <>
                   <Bookmark className="h-3.5 w-3.5" />
-                  收藏
+                  收藏至道地口語
                 </>
               )}
             </button>

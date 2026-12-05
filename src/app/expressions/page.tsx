@@ -799,12 +799,12 @@ export default function ExpressionsPage() {
                         {savedVocabIds.has(currentSaveId) ? (
                           <>
                             <BookmarkCheck className="h-3.5 w-3.5" />
-                            已收進單字本
+                            已存「道地口語」
                           </>
                         ) : (
                           <>
                             <Bookmark className="h-3.5 w-3.5" />
-                            收到單字本
+                            存至「道地口語」
                           </>
                         )}
                       </button>
