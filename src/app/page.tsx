@@ -366,15 +366,20 @@ function HomeContent() {
                   <span className="absolute -right-1 -top-1 h-3 w-3 rounded-full border-2 border-paper-card bg-terracotta animate-pulse" />
                 )}
               </span>
-              <div className="flex items-center gap-2">
-                <span className="font-serif text-base font-bold tracking-wide text-ink">
-                  前往「CC狗窩」
+              <div className="flex flex-col leading-tight">
+                <span className="font-mono text-[11px] font-semibold tracking-wider text-terracotta-dark">
+                  前往
                 </span>
-                {petAlert && (
-                  <span className="rounded-full bg-terracotta px-2 py-0.5 font-mono text-[9px] font-bold text-paper-card">
-                    肚子餓
+                <div className="flex items-center gap-1.5">
+                  <span className="font-serif text-base font-bold tracking-wide text-ink">
+                    「CC狗窩」
                   </span>
-                )}
+                  {petAlert && (
+                    <span className="rounded-full bg-terracotta px-2 py-0.5 font-mono text-[9px] font-bold text-paper-card">
+                      肚子餓
+                    </span>
+                  )}
+                </div>
               </div>
             </div>
 
