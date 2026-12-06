@@ -1,5 +1,35 @@
 [
   {
+    "id": "bbc-tech-cwm25d75l8gro",
+    "category": "Tech",
+    "date": "2026-12-06",
+    "publishedAt": "2026-12-06T00:37:46.000Z",
+    "titleEn": "Hits, misses and hidden gems - the games that made 2026",
+    "titleZh": "大獲好評、不盡如人意與隱藏版佳作：2026 年的遊戲",
+    "summaryEn": "These are the games that caught our attention, and what they told us about the wider video game industry.",
+    "summaryZh": "這些遊戲引起了我們的注意，並讓我們瞭解了更廣泛的電玩遊戲產業。",
+    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/a84f/live/d9165b10-ee63-11f1-aca5-a54ec43fd11f.jpg",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro",
+    "readMinutes": 2,
+    "wordCount": 286,
+    "paragraphCount": 14
+  },
+  {
+    "id": "bbc-world-cv8e0507432jo",
+    "category": "World",
+    "date": "2026-12-06",
+    "publishedAt": "2026-12-05T21:48:29.000Z",
+    "titleEn": "US military executes Fort Hood attacker by firing squad",
+    "titleZh": "美國軍方以行刑隊槍決胡德堡襲擊者",
+    "summaryEn": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
+    "summaryZh": "這起處決是美國軍方自 1961 年以來的首次處決，也是一場歷時多年的法律訴訟的主題。",
+    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/02a6/live/12b78e20-f008-11f1-8975-399a36592ce4.jpg",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/cv8e0507432jo",
+    "readMinutes": 2,
+    "wordCount": 328,
+    "paragraphCount": 14
+  },
+  {
     "id": "bbc-tech-c6wy48yv4xw7o",
     "category": "Tech",
     "date": "2026-12-05",
@@ -117,6 +147,21 @@
     "sourceUrl": "https://www.bbc.co.uk/news/articles/c90k6deryjrpo",
     "readMinutes": 2,
     "wordCount": 345,
+    "paragraphCount": 14
+  },
+  {
+    "id": "bbc-culture-cqqnkze7xzwo",
+    "category": "Culture",
+    "date": "2026-12-02",
+    "publishedAt": "2026-12-01T18:32:36.000Z",
+    "titleEn": "Sir Michael Caine: Extraordinary life of an icon of British cinema",
+    "titleZh": "麥可·肯恩爵士：英國電影偶像的非凡人生",
+    "summaryEn": "Oscar-winning elder statesman of British cinema who made more than 100 films.",
+    "summaryZh": "這位英國電影界的資深巨擘曾榮獲奧斯卡獎，並參與了超過 100 部電影的製作。",
+    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/7c95/live/9860dc30-ee13-11f1-a9a8-412f2227814f.jpg",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/cqqnkze7xzwo",
+    "readMinutes": 2,
+    "wordCount": 367,
     "paragraphCount": 14
   }
 ]
