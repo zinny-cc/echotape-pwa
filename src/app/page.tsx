@@ -12,7 +12,6 @@ import {
   Clock,
   Coins,
   Film,
-  Flame,
   Globe2,
   KeyRound,
   Lightbulb,
@@ -159,15 +158,6 @@ function HomeContent() {
     });
     return counts;
   }, [allLessons]);
-
-  const c2Spotlights = useMemo(
-    () =>
-      allLessons
-        .filter((l) => l.level === "C2")
-        .filter((_, idx) => idx % 2 === 0)
-        .slice(0, 6),
-    [allLessons]
-  );
 
   const seriesShows = useMemo(() => {
     const map = new Map<string, number>();
@@ -456,61 +446,6 @@ function HomeContent() {
                       <ArrowRight className="h-3.5 w-3.5 text-ink-subtle transition-transform group-hover:translate-x-0.5 group-hover:text-ink" />
                     </div>
                   </button>
-                );
-              })}
-            </div>
-          </section>
-
-          {/* C2 Mastery Challenge Spotlight */}
-          <section aria-label="C2 頂尖母語挑戰精選">
-            <div className="mb-2.5 flex items-center justify-between">
-              <div className="flex items-center gap-1.5">
-                <Flame className="h-4 w-4 text-terracotta" />
-                <h2 className="font-serif text-base font-semibold text-ink">
-                  C2 頂尖母語挑戰
-                </h2>
-              </div>
-              <button
-                type="button"
-                onClick={() => handleOpenTopic("ALL", "C2")}
-                className="font-mono text-[11px] text-terracotta-dark hover:underline"
-              >
-                全部 C2 (16) →
-              </button>
-            </div>
-
-            <div className="no-scrollbar flex gap-3 overflow-x-auto pb-2">
-              {c2Spotlights.map((lesson) => {
-                const topicObj = TOPICS.find((t) => t.id === lesson.category);
-                return (
-                  <Link
-                    key={lesson.id}
-                    href={`/lesson/${lesson.id}`}
-                    className="retro-card w-[235px] shrink-0 overflow-hidden rounded-2xl transition-transform active:translate-y-[1px]"
-                  >
-                    <div className="relative aspect-[16/9] w-full overflow-hidden bg-paper-soft">
-                      {/* eslint-disable-next-line @next/next/no-img-element */}
-                      <img
-                        src={getYoutubeThumbnail(lesson.youtubeId)}
-                        alt={lesson.title}
-                        className="h-full w-full object-cover sepia-[0.12]"
-                      />
-                      <span className="absolute left-2 top-2 rounded-md border border-terracotta/40 bg-paper-card/95 px-1.5 py-0.5 font-mono text-[10px] font-bold text-terracotta-dark">
-                        C2 · {topicObj?.labelZh ?? lesson.category}
-                      </span>
-                      <span className="absolute bottom-2 right-2 flex h-8 w-8 items-center justify-center rounded-full bg-terracotta text-paper-card shadow">
-                        <Play className="ml-0.5 h-3.5 w-3.5 fill-current" />
-                      </span>
-                    </div>
-                    <div className="p-3">
-                      <p className="truncate font-mono text-[10px] text-sage-dark">
-                        {lesson.channel}
-                      </p>
-                      <h3 className="mt-0.5 line-clamp-2 font-serif text-sm font-semibold leading-snug text-ink">
-                        {lesson.title}
-                      </h3>
-                    </div>
-                  </Link>
                 );
               })}
             </div>
