@@ -34,6 +34,7 @@ import type { CollectionTone, SavedWord, VocabCollection } from "@/lib/types";
 import { hasAnyUrgentCat, loadPetState } from "@/lib/pets";
 import { speakNaturalEnglish } from "@/lib/speech";
 import { BottomNav } from "@/components/BottomNav";
+import { QuickAddWordModal } from "@/components/QuickAddWordModal";
 import { VocabFlashcards } from "@/components/VocabFlashcards";
 import { VocabQuiz } from "@/components/VocabQuiz";
 
@@ -242,6 +243,7 @@ export default function VocabPage() {
   const [tab, setTab] = useState<FilterTab>("all");
   const [loading, setLoading] = useState(true);
   const [studyMode, setStudyMode] = useState<"list" | "flashcards" | "quiz">("list");
+  const [quickAddOpen, setQuickAddOpen] = useState(false);
   const [petAlert, setPetAlert] = useState(false);
 
   const refreshPetAlert = () => {
@@ -376,6 +378,21 @@ export default function VocabPage() {
     setWords((prev) => prev.filter((w) => w.id !== id));
   };
 
+  const handleQuickSaveWord = async (word: SavedWord) => {
+    await saveWord(word);
+    const refreshed = await getAllSavedWords();
+    setWords(refreshed);
+  };
+
+  const handleQuickCreateCollection = async (
+    name: string,
+    tone: CollectionTone
+  ): Promise<VocabCollection> => {
+    const created = await createCollection(name, tone, "📌");
+    setCollections((prev) => [...prev, created]);
+    return created;
+  };
+
   const handleSeedStarterWords = async () => {
     const now = Date.now();
     const targetColId =
@@ -404,9 +421,19 @@ export default function VocabPage() {
               </div>
               <h1 className="font-serif text-2xl font-semibold text-ink">單字卡片盒</h1>
             </div>
-            <span className="shrink-0 rounded-2xl border border-paper-border bg-paper-card px-3 py-1 font-mono text-xs font-semibold text-sage-dark">
-              {words.length} 字
-            </span>
+            <div className="flex shrink-0 items-center gap-2">
+              <button
+                type="button"
+                onClick={() => setQuickAddOpen(true)}
+                className="retro-pill inline-flex items-center gap-1 rounded-2xl bg-terracotta px-3 py-1.5 text-xs font-semibold text-paper-card transition-colors hover:bg-terracotta-dark"
+              >
+                <Plus className="h-3.5 w-3.5" />
+                新增單字
+              </button>
+              <span className="rounded-2xl border border-paper-border bg-paper-card px-2.5 py-1.5 font-mono text-xs font-semibold text-sage-dark">
+                {words.length} 字
+              </span>
+            </div>
           </header>
         ) : (
           <header className="mb-4 space-y-2.5">
@@ -649,6 +676,20 @@ export default function VocabPage() {
                 測驗
               </button>
             </section>
+          )}
+
+          {/* Quick Add Word bar inside an opened card-box */}
+          {openedBoxId !== null && (
+            <button
+              type="button"
+              onClick={() => setQuickAddOpen(true)}
+              className="mb-3.5 flex w-full items-center justify-center gap-1.5 rounded-2xl border border-dashed border-sage/55 bg-sage-soft/35 py-2.5 text-xs font-semibold text-sage-dark transition-colors hover:border-sage hover:bg-sage-soft/60"
+            >
+              <Plus className="h-3.5 w-3.5" />
+              {activeCollection
+                ? `新增單字到「${activeCollection.name}」`
+                : "隨手新增單字"}
+            </button>
           )}
 
           {/* Mastery Filter */}
@@ -1058,6 +1099,16 @@ export default function VocabPage() {
           )}
         </>
       )}
+
+      <QuickAddWordModal
+        open={quickAddOpen}
+        collections={collections}
+        defaultCollectionId={activeCollection ? activeCollection.id : collections[0]?.id ?? ""}
+        existingWords={words}
+        onClose={() => setQuickAddOpen(false)}
+        onSaveWord={handleQuickSaveWord}
+        onCreateCollection={handleQuickCreateCollection}
+      />
 
       <BottomNav savedCount={words.length} petAlert={petAlert} />
     </main>
