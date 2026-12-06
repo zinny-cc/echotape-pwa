@@ -5,7 +5,7 @@
     "date": "2026-12-06",
     "publishedAt": "2026-12-06T00:37:46.000Z",
     "titleEn": "Hits, misses and hidden gems - the games that made 2026",
-    "titleZh": "大獲好評、不盡如人意與隱藏版佳作：2026 年的遊戲",
+    "titleZh": "大受歡迎、不盡如人意與隱藏版佳作：2026 年的遊戲",
     "summaryEn": "These are the games that caught our attention, and what they told us about the wider video game industry.",
     "summaryZh": "這些遊戲引起了我們的注意，並讓我們瞭解了更廣泛的電玩遊戲產業。",
     "imageUrl": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/a84f/live/d9165b10-ee63-11f1-aca5-a54ec43fd11f.jpg",
@@ -60,6 +60,21 @@
     "paragraphCount": 14
   },
   {
+    "id": "bbc-culture-c6gr8814lzxeo",
+    "category": "Culture",
+    "date": "2026-12-05",
+    "publishedAt": "2026-12-05T01:00:02.000Z",
+    "titleEn": "15 pop culture moments that defined 2026 - from Bad Bunny to Brooklyn Beckham",
+    "titleZh": "15 個定義 2026 年的流行文化時刻：從 Bad Bunny 到布魯克林·貝克漢 (Brooklyn Beckham)",
+    "summaryEn": "Taylor Swift, Wayne Rooney and Count Binface were among the other viral highlights from the last 12 months.",
+    "summaryZh": "泰勒絲 (Taylor Swift)、韋恩·魯尼 (Wayne Rooney) 和伯爵賓費斯 (Count Binface) 是過去 12 個月來其他爆紅話題人物。",
+    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/6f3d/live/8cea8c90-e434-11f1-99a1-253766e7ad8b.png",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/c6gr8814lzxeo",
+    "readMinutes": 3,
+    "wordCount": 424,
+    "paragraphCount": 14
+  },
+  {
     "id": "bbc-tech-cqgm340l8x41o",
     "category": "Tech",
     "date": "2026-12-05",
@@ -87,6 +102,21 @@
     "sourceUrl": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo",
     "readMinutes": 2,
     "wordCount": 360,
+    "paragraphCount": 14
+  },
+  {
+    "id": "bbc-culture-crx20wvxpkk0o",
+    "category": "Culture",
+    "date": "2026-12-04",
+    "publishedAt": "2026-12-04T12:37:44.000Z",
+    "titleEn": "Designer Sir Paul Smith pledges estate to foundation",
+    "titleZh": "設計師 Paul Smith 爵士承諾將遺產捐贈給基金會",
+    "summaryEn": "Smith, who launched his long career from a tiny shop in Nottingham, has long supported new talent.",
+    "summaryZh": "史密斯從諾丁罕的一家小店開始了他的漫長職業生涯，長期以來一直支持新秀人才。",
+    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/9e67/live/4e610cb0-efdd-11f1-a14b-41252eb5a417.jpg",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/crx20wvxpkk0o",
+    "readMinutes": 2,
+    "wordCount": 352,
     "paragraphCount": 14
   },
   {

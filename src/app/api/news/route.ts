@@ -21,7 +21,7 @@ const CULTURE_EXCLUDE_RE =
   /\b(?:licence fee|license fee|sexual assault|sexual predator|rape|convicted|sentenced|prison|jail|court|police|arrested|speeding|driving ban|inquest|weather presenter|newsreader|prime minister|pm says|parliament|levy|lawsuit|allegations|cs spray|victims|mp\b|mps\b|government|hospital|cancer|chemo|death aged)\b/i;
 
 const CULTURE_BOOST_RE =
-  /\b(?:film|movie|cinema|director|series|netflix|album|song|songs|track|music|musician|songwriter|singer|concert|tour|band|grammy|oscar|oscars|bafta|cannes|eurovision|theatre|theater|broadway|west end|exhibition|museum|gallery|painting|artist|artists|book|novel|author|adaptation|festival|fashion|design|anime|soundtrack|box office|megastar|pop star|drama|cast|starring|release|premiere|award|awards)\b/gi;
+  /\b(?:pop culture|culture|cultural|film|films|movie|movies|cinema|director|series|netflix|disney|hollywood|album|albums|song|songs|track|music|musician|songwriter|singer|concert|concerts|tour|band|grammy|grammys|oscar|oscars|bafta|cannes|emmy|emmys|eurovision|theatre|theater|broadway|west end|musical|exhibition|museum|gallery|painting|art|arts|artist|artists|book|books|novel|author|literature|adaptation|festival|fashion|design|designer|anime|soundtrack|box office|blockbuster|megastar|pop star|drama|comedy|comedian|actor|actress|cast|starring|release|premiere|award|awards|streaming|spotify|podcast|vinyl|charts|tv|television|documentary|legend|icon|stage|opera|ballet)\b/gi;
 
 // Lightweight in-memory cache so repeated opens don't re-hit BBC/Translate
 let memCache: {
@@ -115,16 +115,24 @@ function parseRssItems(xml: string): RssCandidate[] {
 }
 
 function rankCultureCandidates(items: RssCandidate[]): RssCandidate[] {
-  return items
-    .map((item, idx) => {
-      const hay = `${item.title} ${item.description}`;
-      if (CULTURE_EXCLUDE_RE.test(hay)) return null;
-      const matches = hay.match(CULTURE_BOOST_RE) || [];
-      return { item, score: matches.length * 3 - idx * 0.15, hits: matches.length };
-    })
-    .filter((entry): entry is NonNullable<typeof entry> => Boolean(entry && entry.hits > 0))
-    .sort((a, b) => b.score - a.score)
-    .map((entry) => entry.item);
+  const clean = items.filter((item) => {
+    const hay = `${item.title} ${item.description}`;
+    return !CULTURE_EXCLUDE_RE.test(hay);
+  });
+
+  const boosted = clean.filter((item) => {
+    const hay = `${item.title} ${item.description}`;
+    return (hay.match(CULTURE_BOOST_RE) || []).length > 0;
+  });
+
+  const pool = boosted.length > 0 ? boosted : clean;
+  // Sort by newest publication date first so fresh daily Culture stories always win
+  // (instead of an older story with repeated keywords blocking new ones!)
+  return [...pool].sort((a, b) => {
+    const ta = a.pubDate ? new Date(a.pubDate).getTime() : 0;
+    const tb = b.pubDate ? new Date(b.pubDate).getTime() : 0;
+    return (Number.isNaN(tb) ? 0 : tb) - (Number.isNaN(ta) ? 0 : ta);
+  });
 }
 
 function extractTextFromNextData(obj: unknown, acc: string[] = []): string[] {
