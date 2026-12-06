@@ -142,7 +142,7 @@ export default function NewsstandPage() {
 
     const cachedLive = loadCachedLiveArticles();
 
-    fetch("/news/index.json")
+    fetch("/news/index.json", { cache: "no-store" })
       .then((res) => (res.ok ? (res.json() as Promise<NewsArticleMeta[]>) : []))
       .catch(() => [] as NewsArticleMeta[])
       .then((staticData) => {
@@ -151,9 +151,11 @@ export default function NewsstandPage() {
         setArticles(combined);
         setLoading(false);
 
-        // If today's date isn't represented yet, automatically fetch today's fresh BBC World + Tech + Culture!
-        const hasToday = combined.some((a) => a.date === todayStr);
-        if (!hasToday) {
+        // If any of the 3 categories is missing today's edition, automatically fetch fresh BBC World + Tech + Culture!
+        const hasAllToday = (["World", "Tech", "Culture"] as const).every((cat) =>
+          combined.some((a) => a.category === cat && a.date === todayStr)
+        );
+        if (!hasAllToday) {
           void syncLiveToday(safeStatic, false);
         }
       });

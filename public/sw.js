@@ -1,5 +1,5 @@
-const CACHE_NAME = "meowtape-pwa-v7";
-const APP_SHELL = ["/", "/news", "/news/index.json", "/vocab", "/pets", "/manifest.webmanifest", "/dict-zh.json", "/icons/icon-192.svg"];
+const CACHE_NAME = "meowtape-pwa-v8";
+const APP_SHELL = ["/", "/news", "/vocab", "/pets", "/manifest.webmanifest", "/dict-zh.json", "/icons/icon-192.svg"];
 
 self.addEventListener("install", (event) => {
   event.waitUntil(
@@ -31,16 +31,25 @@ self.addEventListener("fetch", (event) => {
     return;
   }
 
-  // Network-first for navigation, fallback to cache so offline Vocab & Home work
-  if (request.mode === "navigate") {
+  // Network-first for navigation and dynamic news JSON so fresh daily BBC editions always appear immediately
+  if (
+    request.mode === "navigate" ||
+    (url.pathname.startsWith("/news/") && url.pathname.endsWith(".json"))
+  ) {
     event.respondWith(
       fetch(request)
         .then((response) => {
-          const clone = response.clone();
-          caches.open(CACHE_NAME).then((cache) => cache.put(request, clone));
+          if (response.ok) {
+            const clone = response.clone();
+            caches.open(CACHE_NAME).then((cache) => cache.put(request, clone));
+          }
           return response;
         })
-        .catch(() => caches.match(request).then((cached) => cached || caches.match("/")))
+        .catch(() =>
+          caches.match(request).then((cached) =>
+            cached || (request.mode === "navigate" ? caches.match("/") : undefined)
+          )
+        )
     );
     return;
   }
