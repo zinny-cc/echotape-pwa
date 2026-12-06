@@ -2,7 +2,7 @@
 
 import { Suspense, useEffect, useMemo, useState } from "react";
 import Link from "next/link";
-import { useRouter, useSearchParams } from "next/navigation";
+import { useSearchParams } from "next/navigation";
 import {
   ArrowLeft,
   ArrowRight,
@@ -30,7 +30,6 @@ import {
   getAllProgress,
   getAllSavedWords,
   getCustomLessons,
-  saveCustomLesson,
 } from "@/lib/db";
 import { hasAnyUrgentCat, loadPetState } from "@/lib/pets";
 import type {
@@ -43,7 +42,6 @@ import type {
 } from "@/lib/types";
 import { BottomNav } from "@/components/BottomNav";
 import { DailyNativeLineCard } from "@/components/DailyNativeLineCard";
-import { ImportModal } from "@/components/ImportModal";
 
 const LEVELS: Array<{ id: "ALL" | CefrLevel; label: string }> = [
   { id: "ALL", label: "全部難度" },
@@ -111,7 +109,6 @@ function TopicIcon({
 }
 
 function HomeContent() {
-  const router = useRouter();
   const searchParams = useSearchParams();
 
   // null = Newsstand Topic Selection Landing Page; value = Topic Feed View
@@ -122,15 +119,11 @@ function HomeContent() {
   const [progressList, setProgressList] = useState<PracticeProgress[]>([]);
   const [savedWordCount, setSavedWordCount] = useState(0);
   const [petState, setPetState] = useState<PetGameState | null>(null);
-  const [importOpen, setImportOpen] = useState(false);
   const [apiKeyOpen, setApiKeyOpen] = useState(false);
   const [geminiKey, setGeminiKey] = useState("");
   const [keySavedToast, setKeySavedToast] = useState(false);
 
   useEffect(() => {
-    if (searchParams.get("import") === "1") {
-      setImportOpen(true);
-    }
     const topicParam = searchParams.get("topic") as LessonCategory | "ALL" | null;
     if (topicParam) {
       setActiveTopic(topicParam);
@@ -252,12 +245,6 @@ function HomeContent() {
     setSelectedShow("ALL");
     setSelectedLevel("ALL");
     window.scrollTo({ top: 0, behavior: "smooth" });
-  };
-
-  const handleImportLesson = async (lesson: Lesson) => {
-    await saveCustomLesson(lesson);
-    setCustomLessons((prev) => [lesson, ...prev]);
-    router.push(`/lesson/${lesson.id}`);
   };
 
   const handleDeleteCustom = async (e: React.MouseEvent, id: string) => {
@@ -528,25 +515,6 @@ function HomeContent() {
               })}
             </div>
           </section>
-
-          {/* Custom Imports Quick Bar (when present) */}
-          {customLessons.length > 0 && (
-            <button
-              type="button"
-              onClick={() => handleOpenTopic("Custom")}
-              className="retro-card flex w-full items-center justify-between rounded-2xl px-4 py-3 text-left"
-            >
-              <div>
-                <p className="font-mono text-[10px] uppercase tracking-wider text-ink-subtle">
-                  CUSTOM TAPES
-                </p>
-                <p className="text-sm font-semibold text-ink">
-                  我匯入的自訂磁帶（{customLessons.length} 卷）
-                </p>
-              </div>
-              <ArrowRight className="h-4 w-4 text-ink-muted" />
-            </button>
-          )}
         </div>
       ) : (
         /* ================================================================= */
@@ -831,15 +799,9 @@ function HomeContent() {
       )}
 
       <BottomNav
-        onOpenImport={() => setImportOpen(true)}
         onResetTopic={showingFeed ? handleResetToTopics : undefined}
         savedCount={savedWordCount}
         petAlert={petAlert}
-      />
-      <ImportModal
-        open={importOpen}
-        onClose={() => setImportOpen(false)}
-        onImported={handleImportLesson}
       />
     </main>
   );

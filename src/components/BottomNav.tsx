@@ -2,17 +2,15 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Bookmark, Cat, Disc3, Newspaper, PlusCircle } from "lucide-react";
+import { Bookmark, Cat, Disc3, Newspaper } from "lucide-react";
 
 interface BottomNavProps {
-  onOpenImport?: () => void;
   onResetTopic?: () => void;
   savedCount?: number;
   petAlert?: boolean;
 }
 
 export function BottomNav({
-  onOpenImport,
   onResetTopic,
   savedCount,
   petAlert,
@@ -28,7 +26,7 @@ export function BottomNav({
       aria-label="主導覽列"
       className="fixed bottom-0 left-1/2 z-40 w-full max-w-md -translate-x-1/2 border-t border-paper-border bg-paper-card/95 backdrop-blur-md pb-safe"
     >
-      <div className="grid grid-cols-5 items-center px-1.5 pt-2 pb-1">
+      <div className="grid grid-cols-4 items-center px-2 pt-2 pb-1">
         {isHome && onResetTopic ? (
           <button
             type="button"
@@ -85,39 +83,6 @@ export function BottomNav({
             閱讀報紙
           </span>
         </Link>
-
-        {onOpenImport ? (
-          <button
-            type="button"
-            onClick={onOpenImport}
-            className="flex flex-col items-center gap-1 rounded-xl py-1.5 text-ink-muted transition-colors hover:text-ink"
-          >
-            <span className="flex h-7 w-10 items-center justify-center rounded-full border border-paper-border bg-paper-soft">
-              <PlusCircle
-                className="h-[18px] w-[18px] text-terracotta"
-                strokeWidth={2}
-              />
-            </span>
-            <span className="whitespace-nowrap text-[10px] font-medium tracking-wide">
-              匯入影音
-            </span>
-          </button>
-        ) : (
-          <Link
-            href="/?import=1"
-            className="flex flex-col items-center gap-1 rounded-xl py-1.5 text-ink-muted transition-colors hover:text-ink"
-          >
-            <span className="flex h-7 w-10 items-center justify-center rounded-full border border-paper-border bg-paper-soft">
-              <PlusCircle
-                className="h-[18px] w-[18px] text-terracotta"
-                strokeWidth={2}
-              />
-            </span>
-            <span className="whitespace-nowrap text-[10px] font-medium tracking-wide">
-              匯入影音
-            </span>
-          </Link>
-        )}
 
         <Link
           href="/vocab"
