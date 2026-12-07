@@ -1,0 +1,86 @@
+{
+  "id": "bbc-tech-c54gn3mwgx8no",
+  "category": "Tech",
+  "date": "2026-12-07",
+  "publishedAt": "2026-12-07T00:28:13.000Z",
+  "titleEn": "India's chipmaking ambitions are taking off, but the real challenge is ahead",
+  "titleZh": "印度正積極發展晶片製造業，但真正的挑戰還在後頭。",
+  "summaryEn": "Despite a government push, catching up with Taiwan or South Korea will take time, say experts.",
+  "summaryZh": "專家表示，儘管政府大力推動，但要趕上臺灣或南韓仍需要時間。",
+  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/d4f3/live/9cb14f40-ef3f-11f1-8877-c55f6d31b950.jpg",
+  "sourceUrl": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no",
+  "readMinutes": 3,
+  "wordCount": 430,
+  "paragraphs": [
+    {
+      "id": "p-1",
+      "en": "India has attracted $20bn in investment in at least 12 semiconductor plants since 2021",
+      "zh": "自 2021 年以來，印度已吸引至少 12 座半導體工廠的投資，總額達 200 億美元。"
+    },
+    {
+      "id": "p-2",
+      "en": "India is attempting something few countries have successfully done: build a semiconductor industry almost from scratch.",
+      "zh": "印度正在嘗試一些鮮少有國家成功做到的事情：幾乎從零開始建立半導體產業。"
+    },
+    {
+      "id": "p-3",
+      "en": "After decades of failed attempts and policy drift, the government launched a $10bn (£7.9bn) semiconductor mission in 2021 to reduce reliance on imported chips and support its ambitions of becoming a global manufacturing hub. Five years on, chip plants are under construction, assembly units have begun production and billions of dollars in fresh investment is flowing into the sector.",
+      "zh": "經過數十年的失敗嘗試與政策搖擺不定，印度政府於 2021 年啟動了一項價值 100 億美元（79 億英鎊）的半導體計畫，旨在減少對進口晶片的依賴，並支持其成為全球製造中心的雄心壯志。五年後，晶片工廠正在興建中，組裝廠已開始生產，數十億美元的新投資正流入該產業。"
+    },
+    {
+      "id": "p-4",
+      "en": "Chips, also known as semiconductors, are the backbone of all modern electronics - from smartphones to tablets and cars to computers. The AI race has significantly increased demand for certain advanced varieties that provide language models like ChatGPT with the compute power to train and process tens of thousands of simultaneous queries.",
+      "zh": "晶片又稱為半導體，是所有現代電子產品的骨幹，從智慧型手機到平板電腦，從汽車到電腦，無所不包。人工智慧競賽大幅增加了對某些先進晶片類型的需求，這些晶片為 ChatGPT 等語言模型提供運算能力，以訓練和處理數以萬計的同時查詢。"
+    },
+    {
+      "id": "p-5",
+      "en": "South Korea or Taiwan spent decades building these industries. In fact, an AI-led chip frenzy recently sparked an economic boom here, pushing companies like Samsung, TSMC and SK Hynix to post record profits.",
+      "zh": "南韓或臺灣花了數十年時間發展這些產業。事實上，最近由人工智慧引領的晶片熱潮在此引發了經濟繁榮，促使三星、台積電和 SK 海力士等公司締造了創紀錄的獲利。"
+    },
+    {
+      "id": "p-6",
+      "en": "Meanwhile, India's chip-making industry was stymied by decades of neglect - until the government launched its mission five years ago, leading to rapid change.",
+      "zh": "與此同時，印度的晶片製造業因數十年的忽視而停滯不前，直到政府五年前啟動了這項計畫，才迎來了快速的變化。"
+    },
+    {
+      "id": "p-7",
+      "en": "The country's aspirations moved from \"policy intent to execution\", according to a recent report from Jefferies, a brokerage firm.",
+      "zh": "根據券商 Jefferies 最近的一份報告，該國的願景已從「政策意向」轉變為「執行」。"
+    },
+    {
+      "id": "p-8",
+      "en": "With $20bn in investments in at least 12 manufacturing facilities and large fiscal subsidies from the government, India has managed to get a chip fabrication plant off the ground.",
+      "zh": "印度透過對至少 12 座製造工廠的 200 億美元投資，以及政府的大筆財政補貼，成功啟動了一座晶片製造廠。"
+    },
+    {
+      "id": "p-9",
+      "en": "Constructed by the Tata Group in partnership with Taiwan's PSMC, the unit will manufacture mature chips spanning 28nm to 110nm, widely used in cars and industrial equipment. It is expected to come on stream by 2028.",
+      "zh": "該工廠由塔塔集團與台灣力晶科技合作建造，將生產 28 奈米至 110 奈米製程的成熟晶片，廣泛應用於汽車和工業設備。預計該工廠將於 2028 年投入營運。"
+    },
+    {
+      "id": "p-10",
+      "en": "Several assembly and testing units, run by companies like Micron, Kaynes and CG Power, have also begun commercial production. Funding momentum for local companies has gathered pace too.",
+      "zh": "由美光、Kaynes 和 CG Power 等公司經營的幾家組裝與測試廠也已開始商業生產。當地企業的融資動能也逐漸加快。"
+    },
+    {
+      "id": "p-11",
+      "en": "India accounts for 20% of the world's semiconductor design talent",
+      "zh": "印度擁有全球 20% 的半導體設計人才"
+    },
+    {
+      "id": "p-12",
+      "en": "On the back of these developments, Prime Minister Narendra Modi announced details of the second phase , external of the chip mission with a $13bn outlay in October - a 70% increase in rupee terms over the first phase.",
+      "zh": "在這些發展的基礎上，印度總理納倫德拉·莫迪 (Narendra Modi) 在 10 月份宣布了晶片計畫第二階段的詳情，該階段的支出為 130 億美元，以盧比計算，比第一階段增加了 70%。"
+    },
+    {
+      "id": "p-13",
+      "en": "This round expands India's focus beyond fabrication and assembly units to building capabilities across the complete ecosystem in order to capture a larger share of the value chain surrounding every chip.",
+      "zh": "本輪融資將印度的工作重點從製造和組裝工廠擴展到整個生態系統的能力建設，以期在每顆晶片的價值鏈中佔有更大的份額。"
+    },
+    {
+      "id": "p-14",
+      "en": "\"These are definitely strategically important steps in the right direction, especially for a country like India where domestic consumption of semi-conductors is expected to double to over $100bn by 2030,\" Manu Gopinath, the president of California-based UST, told the BBC.",
+      "zh": "加州 UST 公司總裁 Manu Gopinath 向 BBC 表示：「這些絕對是朝著正確方向邁進的具有戰略意義的重要一步，特別是對像印度這樣的國家來說。預計到 2030 年，印度的半導體國內消費將翻倍，超過 1,000 億美元。」"
+    }
+  ]
+}
