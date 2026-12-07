@@ -20,6 +20,7 @@ import {
   type DetectedPhraseMatch,
 } from "@/lib/phrases";
 import { speakNaturalEnglish } from "@/lib/speech";
+import { useSwipeToDismiss } from "@/lib/useSwipeToDismiss";
 import type {
   CollectionTone,
   SavedWord,
@@ -152,6 +153,7 @@ export function WordSheet({
   const [newColName, setNewColName] = useState("");
   const [savedNotice, setSavedNotice] = useState<string | null>(null);
   const [justSavedIds, setJustSavedIds] = useState<Set<string>>(new Set());
+  const swipe = useSwipeToDismiss(Boolean(selectedWord), onClose);
 
   // Compute sentence tokens & focused ribbon window around the tapped word
   const ribbon = useMemo(() => {
@@ -487,6 +489,7 @@ export function WordSheet({
   return (
     <div
       className="fixed inset-0 z-50 flex items-end justify-center bg-ink/30 backdrop-blur-[1.5px]"
+      style={swipe.backdropStyle}
       onClick={onClose}
       role="dialog"
       aria-modal="true"
@@ -494,12 +497,20 @@ export function WordSheet({
     >
       <div
         className="flex max-h-[86dvh] w-full max-w-md flex-col rounded-t-3xl border-x border-t border-paper-border bg-paper-card px-5 pt-3.5 pb-safe shadow-2xl"
+        style={swipe.sheetStyle}
         onClick={(e) => e.stopPropagation()}
+        {...swipe.sheetTouchProps}
       >
-        <div className="mx-auto mb-2.5 h-1 w-10 shrink-0 rounded-full bg-paper-border-strong/60" />
+        {/* Swipe-down Handle & Top Headword Area */}
+        <div
+          data-sheet-handle="true"
+          className="-mx-5 -mt-3.5 shrink-0 cursor-grab touch-none px-5 pt-3 active:cursor-grabbing"
+          {...swipe.handlePointerProps}
+        >
+          <div className="mx-auto mb-2.5 h-1.5 w-11 rounded-full bg-paper-border-strong/75" />
 
-        {/* Top Headword Row */}
-        <div className="flex shrink-0 items-start justify-between gap-3">
+          {/* Top Headword Row */}
+          <div className="flex items-start justify-between gap-3">
           <div className="min-w-0">
             <div className="flex flex-wrap items-baseline gap-2">
               <h3 className="font-serif text-2xl font-semibold leading-tight text-ink">
@@ -550,9 +561,13 @@ export function WordSheet({
             </button>
           </div>
         </div>
+        </div>
 
         {/* Scrollable Middle Content */}
-        <div className="mt-2.5 flex-1 space-y-3 overflow-y-auto pr-0.5">
+        <div
+          ref={swipe.scrollRef}
+          className="mt-2.5 flex-1 space-y-3 overflow-y-auto overscroll-contain pr-0.5"
+        >
           {/* Auto-detected Phrase Banner (e.g. "rein them in" -> "rein in") */}
           {detectedPhrase && (
             <div className="flex items-center justify-between gap-2 rounded-2xl border border-terracotta/30 bg-terracotta-soft/65 px-3 py-2">

@@ -13,6 +13,7 @@ import {
   X,
 } from "lucide-react";
 import { speakNaturalEnglish } from "@/lib/speech";
+import { useSwipeToDismiss } from "@/lib/useSwipeToDismiss";
 import type { CollectionTone, SavedWord, VocabCollection } from "@/lib/types";
 
 interface QuickAddWordModalProps {
@@ -83,6 +84,7 @@ export function QuickAddWordModal({
   const [newColName, setNewColName] = useState("");
 
   const wordInputRef = useRef<HTMLInputElement | null>(null);
+  const swipe = useSwipeToDismiss(open, onClose);
 
   useEffect(() => {
     if (!open) return;
@@ -232,6 +234,7 @@ export function QuickAddWordModal({
   return (
     <div
       className="fixed inset-0 z-50 flex items-end justify-center bg-ink/30 backdrop-blur-[1.5px]"
+      style={swipe.backdropStyle}
       onClick={onClose}
       role="dialog"
       aria-modal="true"
@@ -239,33 +242,45 @@ export function QuickAddWordModal({
     >
       <div
         className="flex max-h-[88dvh] w-full max-w-md flex-col rounded-t-3xl border-x border-t border-paper-border bg-paper-card px-5 pt-3.5 pb-safe shadow-2xl"
+        style={swipe.sheetStyle}
         onClick={(e) => e.stopPropagation()}
+        {...swipe.sheetTouchProps}
       >
-        <div className="mx-auto mb-2.5 h-1 w-10 shrink-0 rounded-full bg-paper-border-strong/60" />
+        {/* Swipe-down Handle & Header */}
+        <div
+          data-sheet-handle="true"
+          className="-mx-5 -mt-3.5 shrink-0 cursor-grab touch-none px-5 pt-3 active:cursor-grabbing"
+          {...swipe.handlePointerProps}
+        >
+          <div className="mx-auto mb-2.5 h-1.5 w-11 rounded-full bg-paper-border-strong/75" />
 
-        {/* Header */}
-        <div className="flex shrink-0 items-start justify-between gap-3">
-          <div>
-            <p className="inline-flex items-center gap-1 font-mono text-[10px] font-semibold uppercase tracking-widest text-sage-dark">
-              <Sparkles className="h-3 w-3" />
-              QUICK CAPTURE · 隨手記單字
-            </p>
-            <h2 className="mt-0.5 font-serif text-xl font-semibold text-ink">
-              新增單字到卡片盒
-            </h2>
+          {/* Header */}
+          <div className="flex items-start justify-between gap-3">
+            <div>
+              <p className="inline-flex items-center gap-1 font-mono text-[10px] font-semibold uppercase tracking-widest text-sage-dark">
+                <Sparkles className="h-3 w-3" />
+                QUICK CAPTURE · 隨手記單字
+              </p>
+              <h2 className="mt-0.5 font-serif text-xl font-semibold text-ink">
+                新增單字到卡片盒
+              </h2>
+            </div>
+            <button
+              type="button"
+              onClick={onClose}
+              className="flex h-9 w-9 items-center justify-center rounded-xl bg-paper-soft text-ink-muted hover:text-ink"
+              aria-label="關閉"
+            >
+              <X className="h-4 w-4" />
+            </button>
           </div>
-          <button
-            type="button"
-            onClick={onClose}
-            className="flex h-9 w-9 items-center justify-center rounded-xl bg-paper-soft text-ink-muted hover:text-ink"
-            aria-label="關閉"
-          >
-            <X className="h-4 w-4" />
-          </button>
         </div>
 
         {/* Scrollable Form Body */}
-        <div className="mt-3 flex-1 space-y-3 overflow-y-auto pr-0.5">
+        <div
+          ref={swipe.scrollRef}
+          className="mt-3 flex-1 space-y-3 overflow-y-auto overscroll-contain pr-0.5"
+        >
           {savedToast && (
             <div className="flex items-center justify-between gap-2 rounded-2xl border border-sage/35 bg-sage-soft/75 px-3 py-2 text-xs font-medium text-sage-dark">
               <span className="inline-flex items-center gap-1.5">
