@@ -7,8 +7,8 @@ interface SwipeToDismissResult {
   dragY: number;
   isDragging: boolean;
   isClosing: boolean;
-  backdropStyle: React.CSSProperties;
-  sheetStyle: React.CSSProperties;
+  backdropStyle?: React.CSSProperties;
+  sheetStyle?: React.CSSProperties;
   sheetTouchProps: {
     onTouchStart: (e: React.TouchEvent<HTMLDivElement>) => void;
     onTouchMove: (e: React.TouchEvent<HTMLDivElement>) => void;
@@ -25,12 +25,15 @@ interface SwipeToDismissResult {
 
 /**
  * Native iOS-style pull-down-to-dismiss gesture for mobile bottom sheets.
- * - Dragging down on the top handle/header always pulls the sheet down (touch & mouse).
- * - Dragging down on the scrollable body engages dismiss cleanly only when scrolled to the top (`scrollTop <= 1`).
+ * - Keeps inline styles completely undefined when idle (prevents WebKit/iOS Safari
+ *   fixed-layer + backdrop-filter compositing glitches).
+ * - Unconditionally resets drag/closing state whenever `isOpen` or `resetKey` changes
+ *   so the sheet can never get stuck invisible off-screen.
  */
 export function useSwipeToDismiss(
   isOpen: boolean,
-  onClose: () => void
+  onClose: () => void,
+  resetKey?: unknown
 ): SwipeToDismissResult {
   const scrollRef = useRef<HTMLDivElement>(null);
   const [dragY, setDragY] = useState(0);
@@ -56,20 +59,23 @@ export function useSwipeToDismiss(
   const closeTimerRef = useRef<number | null>(null);
 
   useEffect(() => {
-    if (!isOpen) {
-      setDragY(0);
-      setIsDragging(false);
-      setIsClosing(false);
-      touchStateRef.current = null;
-      mouseStateRef.current = null;
+    if (closeTimerRef.current) {
+      window.clearTimeout(closeTimerRef.current);
+      closeTimerRef.current = null;
     }
+    setDragY(0);
+    setIsDragging(false);
+    setIsClosing(false);
+    touchStateRef.current = null;
+    mouseStateRef.current = null;
+
     return () => {
       if (closeTimerRef.current) {
         window.clearTimeout(closeTimerRef.current);
         closeTimerRef.current = null;
       }
     };
-  }, [isOpen]);
+  }, [isOpen, resetKey]);
 
   const finishDrag = (dy: number, startTime: number) => {
     const elapsed = Math.max(1, Date.now() - startTime);
@@ -78,8 +84,11 @@ export function useSwipeToDismiss(
     if (dy > 82 || (dy > 34 && velocity > 0.4)) {
       setIsClosing(true);
       closeTimerRef.current = window.setTimeout(() => {
+        closeTimerRef.current = null;
+        setIsClosing(false);
+        setDragY(0);
         onClose();
-      }, 175);
+      }, 160);
     } else {
       setDragY(0);
     }
@@ -114,13 +123,11 @@ export function useSwipeToDismiss(
     const dy = touch.clientY - st.startY;
 
     if (!st.active) {
-      // If user scrolls upward or swipes horizontally, yield to native scroll
       if (dy < -6 || Math.abs(dx) > Math.abs(dy) + 6) {
         st.canDrag = false;
         return;
       }
       if (dy > 8 && dy > Math.abs(dx) * 1.1) {
-        // Re-verify scrollTop right before engaging dismiss
         const target = e.target as HTMLElement | null;
         const inHandle = Boolean(target?.closest("[data-sheet-handle='true']"));
         if (!inHandle && (scrollRef.current?.scrollTop ?? 0) > 1) {
@@ -179,29 +186,33 @@ export function useSwipeToDismiss(
     finishDrag(st.lastY, st.startTime);
   };
 
-  const fadeRatio = isClosing ? 0 : Math.max(0.15, 1 - dragY / 360);
+  const activeTransform = isDragging || isClosing || dragY > 0;
+  const fadeRatio = isClosing ? 0 : Math.max(0.2, 1 - dragY / 360);
 
   return {
     scrollRef,
     dragY,
     isDragging,
     isClosing,
-    backdropStyle: {
-      opacity: fadeRatio,
-      transition: isDragging ? "none" : "opacity 180ms ease-out",
-    },
-    sheetStyle: {
-      transform: isClosing
-        ? "translate3d(0, 100%, 0)"
-        : dragY > 0
-        ? `translate3d(0, ${dragY}px, 0)`
-        : "translate3d(0, 0, 0)",
-      transition: isDragging
-        ? "none"
-        : isClosing
-        ? "transform 175ms ease-in"
-        : "transform 220ms cubic-bezier(0.22, 1, 0.36, 1)",
-    },
+    backdropStyle: activeTransform
+      ? {
+          opacity: fadeRatio,
+          transition: isDragging ? "none" : "opacity 160ms ease-out",
+        }
+      : undefined,
+    sheetStyle: isClosing
+      ? {
+          transform: "translateY(100%)",
+          transition: "transform 160ms ease-in",
+        }
+      : dragY > 0
+      ? {
+          transform: `translateY(${dragY}px)`,
+          transition: isDragging
+            ? "none"
+            : "transform 200ms cubic-bezier(0.22, 1, 0.36, 1)",
+        }
+      : undefined,
     sheetTouchProps: {
       onTouchStart,
       onTouchMove,

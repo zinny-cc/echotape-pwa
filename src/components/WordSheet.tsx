@@ -153,7 +153,7 @@ export function WordSheet({
   const [newColName, setNewColName] = useState("");
   const [savedNotice, setSavedNotice] = useState<string | null>(null);
   const [justSavedIds, setJustSavedIds] = useState<Set<string>>(new Set());
-  const swipe = useSwipeToDismiss(Boolean(selectedWord), onClose);
+  const swipe = useSwipeToDismiss(Boolean(selectedWord), onClose, selectedWord);
 
   // Compute sentence tokens & focused ribbon window around the tapped word
   const ribbon = useMemo(() => {
