@@ -874,64 +874,25 @@ export function VocabQuiz({
         )}
       </div>
 
-      {/* 4 Multiple Choice Options for audio-to-zh & en-to-zh */}
-      {(mode === "audio-to-zh" || mode === "en-to-zh") && (
-        <div className="space-y-2.5">
-          {options.map((opt, idx) => {
-            const isCorrectOption = opt === correctOptionZh;
-            const isPicked = selectedChoice === opt;
-            let stateClass =
-              "border-paper-border bg-paper-card text-ink hover:border-paper-border-strong";
-
-            if (answered) {
-              if (isCorrectOption) {
-                stateClass =
-                  "border-sage bg-sage-soft text-sage-dark font-semibold";
-              } else if (isPicked) {
-                stateClass =
-                  "border-terracotta bg-terracotta-soft text-terracotta-dark";
-              } else {
-                stateClass = "border-paper-border/60 bg-paper-card/50 text-ink-subtle opacity-65";
-              }
-            }
-
-            return (
-              <button
-                key={`${opt}-${idx}`}
-                type="button"
-                disabled={answered}
-                onClick={() => handleSelectChoice(opt)}
-                className={`retro-pill flex w-full items-center gap-3 rounded-2xl px-4 py-3.5 text-left text-sm transition-all ${stateClass}`}
-              >
-                <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-lg border border-current/25 font-mono text-[11px] font-semibold">
-                  {String.fromCharCode(65 + idx)}
-                </span>
-                <span className="leading-snug">{opt}</span>
-              </button>
-            );
-          })}
-        </div>
-      )}
-
-      {/* Feedback Banner & Next Button */}
+      {/* Feedback Banner & Next Button (placed right above options so mobile users never need to scroll) */}
       {answered && (
         <div
-          className={`rounded-2xl border p-4 ${
+          className={`rounded-2xl border p-3.5 ${
             isCorrect
               ? "border-sage/40 bg-sage-soft/75"
               : "border-terracotta/40 bg-terracotta-soft/75"
           }`}
         >
           <div className="flex items-start justify-between gap-2">
-            <div>
+            <div className="min-w-0">
               <p
-                className={`flex items-center gap-1.5 text-sm font-semibold ${
+                className={`flex flex-wrap items-center gap-1.5 text-sm font-semibold ${
                   isCorrect ? "text-sage-dark" : "text-terracotta-dark"
                 }`}
               >
                 {isCorrect ? (
                   <>
-                    <CheckCircle2 className="h-4 w-4" />
+                    <CheckCircle2 className="h-4 w-4 shrink-0" />
                     答對了！
                     <span className="rounded-full bg-paper-card/85 px-2 py-0.5 font-mono text-[10px] font-semibold text-sage-dark">
                       已標記為已熟記
@@ -939,13 +900,13 @@ export function VocabQuiz({
                   </>
                 ) : (
                   <>
-                    <XCircle className="h-4 w-4" />
+                    <XCircle className="h-4 w-4 shrink-0" />
                     正確答案：{word.word}
                   </>
                 )}
               </p>
               <p className="mt-1 text-xs text-ink">{correctOptionZh}</p>
-              {word.contextSentence && (
+              {mode !== "en-to-zh" && word.contextSentence && (
                 <p className="mt-1.5 text-[11px] italic text-ink-muted">
                   “{word.contextSentence}”
                 </p>
@@ -986,6 +947,45 @@ export function VocabQuiz({
             {currentIdx + 1 >= questions.length ? "查看測驗成績" : "下一題"}
             <ArrowRight className="h-3.5 w-3.5" />
           </button>
+        </div>
+      )}
+
+      {/* 4 Multiple Choice Options for audio-to-zh & en-to-zh */}
+      {(mode === "audio-to-zh" || mode === "en-to-zh") && (
+        <div className="space-y-2.5">
+          {options.map((opt, idx) => {
+            const isCorrectOption = opt === correctOptionZh;
+            const isPicked = selectedChoice === opt;
+            let stateClass =
+              "border-paper-border bg-paper-card text-ink hover:border-paper-border-strong";
+
+            if (answered) {
+              if (isCorrectOption) {
+                stateClass =
+                  "border-sage bg-sage-soft text-sage-dark font-semibold";
+              } else if (isPicked) {
+                stateClass =
+                  "border-terracotta bg-terracotta-soft text-terracotta-dark";
+              } else {
+                stateClass = "border-paper-border/60 bg-paper-card/50 text-ink-subtle opacity-65";
+              }
+            }
+
+            return (
+              <button
+                key={`${opt}-${idx}`}
+                type="button"
+                disabled={answered}
+                onClick={() => handleSelectChoice(opt)}
+                className={`retro-pill flex w-full items-center gap-3 rounded-2xl px-4 py-3.5 text-left text-sm transition-all ${stateClass}`}
+              >
+                <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-lg border border-current/25 font-mono text-[11px] font-semibold">
+                  {String.fromCharCode(65 + idx)}
+                </span>
+                <span className="leading-snug">{opt}</span>
+              </button>
+            );
+          })}
         </div>
       )}
     </section>
