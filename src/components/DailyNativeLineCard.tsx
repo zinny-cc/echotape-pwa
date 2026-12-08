@@ -217,7 +217,7 @@ export function DailyNativeLineCard({
             href="/expressions"
             className="retro-pill inline-flex items-center gap-1 rounded-xl bg-terracotta px-3 py-1.5 text-[11px] font-semibold text-paper-card hover:bg-terracotta-dark"
           >
-            情境翻卡 ({NATIVE_EXPRESSIONS.length})
+            情境翻卡
             <ArrowRight className="h-3.5 w-3.5" />
           </Link>
         </div>
