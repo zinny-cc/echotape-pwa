@@ -283,7 +283,7 @@ function HomeContent() {
         <div>
           <div className="mb-1 inline-flex items-center gap-1.5 rounded-full border border-paper-border bg-paper-card px-2.5 py-0.5 font-mono text-[10px] uppercase tracking-widest text-ink-muted">
             <span className="h-1.5 w-1.5 rounded-full bg-sage" />
-            SHADOWING NEWSSTAND · {TOPICS.length} TOPICS
+            SHADOWING NEWSSTAND
           </div>
           <div className="flex items-center gap-2">
             {/* eslint-disable-next-line @next/next/no-img-element */}
