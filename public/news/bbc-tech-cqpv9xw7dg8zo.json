@@ -1,0 +1,86 @@
+{
+  "id": "bbc-tech-cqpv9xw7dg8zo",
+  "category": "Tech",
+  "date": "2026-12-08",
+  "publishedAt": "2026-12-07T23:31:46.000Z",
+  "titleEn": "Finding out about Huang's affair was 'not good', Nvidia's top lawyer says",
+  "titleZh": "Nvidia 的首席法務長表示，發現黃仁勳的婚外情「不是好事」。",
+  "summaryEn": "Nvidia's top lawyer Tim Teter was questioned before Congress last week about the Jensen Huang affair.",
+  "summaryZh": "上週，Nvidia 的首席法務長 Tim Teter 在國會接受質詢，議題圍繞著 Jensen Huang 事件。",
+  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/4f14/live/5b267c50-f28f-11f1-9020-0dbe44e8ab5c.jpg",
+  "sourceUrl": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo",
+  "readMinutes": 2,
+  "wordCount": 376,
+  "paragraphs": [
+    {
+      "id": "p-1",
+      "en": "Tim Teter is Nvidia's top lawyer and has become a crucial witness as lawmakers dig into the company's operations.",
+      "zh": "提姆·泰特 (Tim Teter) 是輝達的首席法務長，隨著立法者深入調查該公司的營運情況，他已成為關鍵證人。"
+    },
+    {
+      "id": "p-2",
+      "en": "Nvidia's top lawyer said he did not know about Jensen Huang's affair with an alleged Chinese spy until it was reported in the media, adding that finding out that way was \"not good\".",
+      "zh": "Nvidia 的首席法律顧問表示，直到媒體報導後，他才知道黃仁勳與一名疑似中國間諜的婚外情，並補充說，以這種方式得知此事「不太好」。"
+    },
+    {
+      "id": "p-3",
+      "en": "Tim Teter, who has worked for Nvidia for a decade, was questioned for several hours last week by a Congressional committee just one day after his boss, Huang, had done the same .",
+      "zh": "提姆·泰特 (Tim Teter) 在輝達 (Nvidia) 工作了十年，上週他被國會委員會審問了幾個小時，就在他的老闆黃仁勳 (Huang) 接受同樣審問的隔天。"
+    },
+    {
+      "id": "p-4",
+      "en": "Teter's testimony contradicted or weakened various parts of Huang's own appearance, including undermining his explanations and at times vague answers .",
+      "zh": "泰特的證詞與黃先生本人出庭作證的各部分內容相牴觸或削弱了其可信度，包括削弱了他的解釋，有時還削弱了他含糊不清的回答。"
+    },
+    {
+      "id": "p-5",
+      "en": "Teter detailed the secrecy of Huang's affairs, how he seemed to ignore some internal security measures, and what Nvidia knew about customers suspected of illegally sending AI chips to China.",
+      "zh": "泰特詳細說明了黃仁勳事務的保密性，他似乎如何忽視一些內部安全措施，以及輝達對涉嫌非法向中國運送 AI 晶片的客戶的瞭解。"
+    },
+    {
+      "id": "p-6",
+      "en": "Huang said in his own testimony that he did not tell anyone with Nvidia that he had had an intimate relationship with Alice Huang, who was an executive at Megaspeed.",
+      "zh": "黃仁勳在自己的證詞中表示，他沒有告訴輝達的任何人，他與 Megaspeed 的高階主管 Alice Huang 有過親密關係。"
+    },
+    {
+      "id": "p-7",
+      "en": "The company, based in Singapore, was buying billions of dollars worth of Nvidia's most advanced computer chips.",
+      "zh": "這家總部位於新加坡的公司正斥資數十億美元採購輝達 (Nvidia) 最先進的電腦晶片。"
+    },
+    {
+      "id": "p-8",
+      "en": "It is now suspected of diverting some of those chips to companies inside China, violating US export laws. Alice Huang is also suspected of sharing intelligence with the Chinese government.",
+      "zh": "目前，該公司涉嫌將部分晶片轉移至中國境內的公司，違反了美國出口法。Alice Huang 也涉嫌與中國政府分享情報。"
+    },
+    {
+      "id": "p-9",
+      "en": "In his testimony, Teter said he did not know of Jensen Huang's affair with Alice Huang until roughly the same time the rest of the world learned about it through the media.",
+      "zh": "Teter 在證詞中表示，他直到大約與外界透過媒體得知 Jensen Huang 與 Alice Huang 的婚外情時，才得知此事。"
+    },
+    {
+      "id": "p-10",
+      "en": "In the newly-published transcript, he said: \"I was driving to a meeting on the Friday of whenever that article came out, and... I had a communication with Jensen where he acknowledged it.",
+      "zh": "在最近發布的訪談紀錄中，他表示：「我正開車前往一場會議，就在那篇文章發布的星期五，然後……我與 Jensen 溝通過，他承認了這件事。"
+    },
+    {
+      "id": "p-11",
+      "en": "\"And so that's how I found out. If you look at the article, there's no statement from us. It says, 'Nvidia declined to comment.' Well, that's why. And that's how I learned.\"",
+      "zh": "「我就是這樣發現的。如果你看這篇文章，會發現裡面沒有我們的聲明。上面寫著：「Nvidia 拒絕評論。「嗯，那就是原因。我就是這麼知道的。」"
+    },
+    {
+      "id": "p-12",
+      "en": "Asked how he felt after finding out about the affair, Teter simply said: \"Not good.\"",
+      "zh": "當被問及在得知外遇一事後的感受時，泰特只簡單地說：「感覺很糟。」"
+    },
+    {
+      "id": "p-13",
+      "en": "In one brief exchange with lawmakers, Teter said Nvidia had a \"basic\" training program in place to help employees who may travel to China keep the company's work secure.",
+      "zh": "在與立法委員的簡短交流中，Teter 表示，Nvidia 制定了一項「基礎」培訓計畫，以協助可能前往中國的員工確保公司工作的安全。"
+    },
+    {
+      "id": "p-14",
+      "en": "A key part of that training was about bringing \"loaner\" devices, like smartphones and laptops, instead of those people used daily, Teter explained.",
+      "zh": "Teter 解釋道，該培訓的一個關鍵部分是讓受訓者攜帶「借用」的裝置，如智慧型手機和筆記型電腦，而不是他們日常使用的裝置。"
+    }
+  ]
+}
