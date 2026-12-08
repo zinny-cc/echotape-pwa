@@ -2,7 +2,7 @@
 
 import { Suspense, useEffect, useMemo, useState } from "react";
 import Link from "next/link";
-import { useSearchParams } from "next/navigation";
+import { useRouter, useSearchParams } from "next/navigation";
 import {
   ArrowLeft,
   ArrowRight,
@@ -17,6 +17,7 @@ import {
   Lightbulb,
   Music,
   Play,
+  Plus,
   Rocket,
   Sparkles,
   Trash2,
@@ -29,6 +30,7 @@ import {
   getAllProgress,
   getAllSavedWords,
   getCustomLessons,
+  saveCustomLesson,
 } from "@/lib/db";
 import { hasAnyUrgentCat, loadPetState } from "@/lib/pets";
 import type {
@@ -41,6 +43,7 @@ import type {
 } from "@/lib/types";
 import { BottomNav } from "@/components/BottomNav";
 import { DailyNativeLineCard } from "@/components/DailyNativeLineCard";
+import { ImportModal } from "@/components/ImportModal";
 
 const LEVELS: Array<{ id: "ALL" | CefrLevel; label: string }> = [
   { id: "ALL", label: "全部難度" },
@@ -108,6 +111,7 @@ function TopicIcon({
 }
 
 function HomeContent() {
+  const router = useRouter();
   const searchParams = useSearchParams();
 
   // null = Newsstand Topic Selection Landing Page; value = Topic Feed View
@@ -118,11 +122,15 @@ function HomeContent() {
   const [progressList, setProgressList] = useState<PracticeProgress[]>([]);
   const [savedWordCount, setSavedWordCount] = useState(0);
   const [petState, setPetState] = useState<PetGameState | null>(null);
+  const [importOpen, setImportOpen] = useState(false);
   const [apiKeyOpen, setApiKeyOpen] = useState(false);
   const [geminiKey, setGeminiKey] = useState("");
   const [keySavedToast, setKeySavedToast] = useState(false);
 
   useEffect(() => {
+    if (searchParams.get("import") === "1") {
+      setImportOpen(true);
+    }
     const topicParam = searchParams.get("topic") as LessonCategory | "ALL" | null;
     if (topicParam) {
       setActiveTopic(topicParam);
@@ -237,6 +245,12 @@ function HomeContent() {
     window.scrollTo({ top: 0, behavior: "smooth" });
   };
 
+  const handleImportLesson = async (lesson: Lesson) => {
+    await saveCustomLesson(lesson);
+    setCustomLessons((prev) => [lesson, ...prev]);
+    router.push(`/lesson/${lesson.id}`);
+  };
+
   const handleDeleteCustom = async (e: React.MouseEvent, id: string) => {
     e.preventDefault();
     e.stopPropagation();
@@ -287,19 +301,30 @@ function HomeContent() {
           </p>
         </div>
 
-        <button
-          type="button"
-          onClick={() => setApiKeyOpen((v) => !v)}
-          className={`retro-pill flex h-10 w-10 items-center justify-center rounded-2xl ${
-            geminiKey
-              ? "bg-sage-soft text-sage-dark"
-              : "bg-paper-card text-ink-muted hover:text-ink"
-          }`}
-          title="設定 Gemini API Key（啟用真實 AI 發音評分）"
-          aria-label="設定 Gemini API Key"
-        >
-          <KeyRound className="h-4 w-4" />
-        </button>
+        <div className="flex shrink-0 items-center gap-1.5">
+          <button
+            type="button"
+            onClick={() => setImportOpen(true)}
+            className="retro-pill inline-flex h-10 items-center gap-1 rounded-2xl border-terracotta/30 bg-terracotta-soft px-3 text-xs font-semibold text-terracotta-dark transition-colors hover:bg-terracotta hover:text-paper-card"
+            title="貼上 YouTube 連結匯入自己的跟讀影片"
+          >
+            <Plus className="h-3.5 w-3.5" />
+            匯入影片
+          </button>
+          <button
+            type="button"
+            onClick={() => setApiKeyOpen((v) => !v)}
+            className={`retro-pill flex h-10 w-10 items-center justify-center rounded-2xl ${
+              geminiKey
+                ? "bg-sage-soft text-sage-dark"
+                : "bg-paper-card text-ink-muted hover:text-ink"
+            }`}
+            title="設定 Gemini API Key（啟用真實 AI 發音評分）"
+            aria-label="設定 Gemini API Key"
+          >
+            <KeyRound className="h-4 w-4" />
+          </button>
+        </div>
       </header>
 
       {/* Collapsible Gemini API Key Settings Card */}
@@ -455,6 +480,25 @@ function HomeContent() {
               })}
             </div>
           </section>
+
+          {/* Custom Imported Tapes Quick Bar (when present) */}
+          {customLessons.length > 0 && (
+            <button
+              type="button"
+              onClick={() => handleOpenTopic("Custom")}
+              className="retro-card flex w-full items-center justify-between rounded-2xl px-4 py-3 text-left transition-colors hover:border-sage"
+            >
+              <div>
+                <p className="font-mono text-[10px] uppercase tracking-wider text-ink-subtle">
+                  CUSTOM TAPES
+                </p>
+                <p className="text-sm font-semibold text-ink">
+                  我匯入的自訂磁帶（{customLessons.length} 卷）
+                </p>
+              </div>
+              <ArrowRight className="h-4 w-4 text-ink-muted" />
+            </button>
+          )}
         </div>
       ) : (
         /* ================================================================= */
@@ -742,6 +786,11 @@ function HomeContent() {
         onResetTopic={showingFeed ? handleResetToTopics : undefined}
         savedCount={savedWordCount}
         petAlert={petAlert}
+      />
+      <ImportModal
+        open={importOpen}
+        onClose={() => setImportOpen(false)}
+        onImported={handleImportLesson}
       />
     </main>
   );
