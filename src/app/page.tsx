@@ -13,6 +13,7 @@ import {
   Coins,
   Film,
   Globe2,
+  HardDrive,
   KeyRound,
   Lightbulb,
   Music,
@@ -42,6 +43,7 @@ import type {
   TopicMeta,
 } from "@/lib/types";
 import { BottomNav } from "@/components/BottomNav";
+import { BackupModal } from "@/components/BackupModal";
 import { DailyNativeLineCard } from "@/components/DailyNativeLineCard";
 import { ImportModal } from "@/components/ImportModal";
 
@@ -123,6 +125,7 @@ function HomeContent() {
   const [savedWordCount, setSavedWordCount] = useState(0);
   const [petState, setPetState] = useState<PetGameState | null>(null);
   const [importOpen, setImportOpen] = useState(false);
+  const [backupOpen, setBackupOpen] = useState(false);
   const [apiKeyOpen, setApiKeyOpen] = useState(false);
   const [geminiKey, setGeminiKey] = useState("");
   const [keySavedToast, setKeySavedToast] = useState(false);
@@ -303,7 +306,7 @@ function HomeContent() {
             <button
               type="button"
               onClick={() => setImportOpen(true)}
-              className="retro-pill inline-flex h-10 items-center gap-1 rounded-2xl border-terracotta/30 bg-terracotta-soft px-3 text-xs font-semibold text-terracotta-dark transition-colors hover:bg-terracotta hover:text-paper-card"
+              className="retro-pill inline-flex h-9 items-center gap-1 rounded-2xl border-terracotta/30 bg-terracotta-soft px-2.5 text-xs font-semibold text-terracotta-dark transition-colors hover:bg-terracotta hover:text-paper-card sm:h-10 sm:px-3"
               title="貼上 YouTube 連結匯入自己的跟讀影片"
             >
               <Plus className="h-3.5 w-3.5" />
@@ -311,8 +314,17 @@ function HomeContent() {
             </button>
             <button
               type="button"
+              onClick={() => setBackupOpen(true)}
+              className="retro-pill flex h-9 w-9 items-center justify-center rounded-2xl bg-paper-card text-ink-muted hover:text-ink sm:h-10 sm:w-10"
+              title="備份或還原個人進度（CC 幣、貓咪、單字本）"
+              aria-label="備份或還原個人進度"
+            >
+              <HardDrive className="h-4 w-4" />
+            </button>
+            <button
+              type="button"
               onClick={() => setApiKeyOpen((v) => !v)}
-              className={`retro-pill flex h-10 w-10 items-center justify-center rounded-2xl ${
+              className={`retro-pill flex h-9 w-9 items-center justify-center rounded-2xl sm:h-10 sm:w-10 ${
                 geminiKey
                   ? "bg-sage-soft text-sage-dark"
                   : "bg-paper-card text-ink-muted hover:text-ink"
@@ -794,6 +806,7 @@ function HomeContent() {
         onClose={() => setImportOpen(false)}
         onImported={handleImportLesson}
       />
+      <BackupModal open={backupOpen} onClose={() => setBackupOpen(false)} />
     </main>
   );
 }

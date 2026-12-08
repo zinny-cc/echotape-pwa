@@ -7,6 +7,7 @@ import {
   CheckCircle2,
   Coins,
   Hand,
+  HardDrive,
   Heart,
   ShoppingBag,
   Sparkles,
@@ -30,6 +31,7 @@ import {
 } from "@/lib/pets";
 import type { CatId, CatMood, PetGameState } from "@/lib/types";
 import { BottomNav } from "@/components/BottomNav";
+import { BackupModal } from "@/components/BackupModal";
 import {
   PixelCatRoom,
   type FeedingCommand,
@@ -98,6 +100,7 @@ function MiniCanIcon({ can }: { can: CanItemMeta }) {
 export default function PetsPage() {
   const [petState, setPetState] = useState<PetGameState | null>(null);
   const [savedWordCount, setSavedWordCount] = useState(0);
+  const [backupOpen, setBackupOpen] = useState(false);
   const [now, setNow] = useState(() => Date.now());
   const [eatingCatId, setEatingCatId] = useState<CatId | null>(null);
   const [feedingCommand, setFeedingCommand] = useState<FeedingCommand | null>(
@@ -589,7 +592,35 @@ export default function PetsPage() {
         </div>
       </section>
 
+      {/* ==================== DEVICE BACKUP CARD ==================== */}
+      <section className="mt-5" aria-label="裝置進度備份與轉移">
+        <div className="retro-card flex items-center justify-between gap-3 rounded-2xl p-3.5">
+          <div className="flex min-w-0 items-center gap-3">
+            <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-sage/30 bg-sage-soft text-sage-dark">
+              <HardDrive className="h-4 w-4" />
+            </div>
+            <div className="min-w-0">
+              <h3 className="font-serif text-sm font-semibold text-ink">
+                備份與轉移個人紀錄
+              </h3>
+              <p className="mt-0.5 text-[11px] leading-snug text-ink-muted">
+                重加主畫面或換手機前，一鍵帶走 CC 幣、貓咪與單字本
+              </p>
+            </div>
+          </div>
+
+          <button
+            type="button"
+            onClick={() => setBackupOpen(true)}
+            className="retro-pill shrink-0 rounded-xl bg-sage-soft px-3 py-2 text-xs font-semibold text-sage-dark transition-colors hover:bg-sage hover:text-paper-card"
+          >
+            備份 / 還原
+          </button>
+        </div>
+      </section>
+
       <BottomNav savedCount={savedWordCount} petAlert={petAlert} />
+      <BackupModal open={backupOpen} onClose={() => setBackupOpen(false)} />
     </main>
   );
 }

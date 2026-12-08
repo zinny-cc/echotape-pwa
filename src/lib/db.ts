@@ -504,3 +504,147 @@ export async function saveStoredPetState(state: PetGameState): Promise<void> {
     // Keep in-memory state even if storage quota is restricted
   }
 }
+
+// ============================ FULL BACKUP / RESTORE ============================
+
+const LS_READ_NEWS_KEY = "meowtape_read_news_v1";
+const LS_MEMORIZED_EXPR_KEY = "meowtape_memorized_expr_v1";
+const LS_ACCENT_KEY = "echotape_voice_accent";
+
+export interface MeowTapeBackupV1 {
+  app: "meowtape";
+  version: 1;
+  exportedAt: string;
+  petState: PetGameState | null;
+  savedWords: SavedWord[];
+  collections: VocabCollection[];
+  defaultCollectionDeleted: boolean;
+  progress: PracticeProgress[];
+  customLessons: Lesson[];
+  readNewsIds: string[];
+  memorizedExprIds: string[];
+  voiceAccent: "us" | "uk";
+}
+
+export async function exportBackupSnapshot(): Promise<MeowTapeBackupV1> {
+  const [petState, savedWords, collections, progress, customLessons] =
+    await Promise.all([
+      getStoredPetState(),
+      getAllSavedWords(),
+      getAllCollections(),
+      getAllProgress(),
+      getCustomLessons(),
+    ]);
+
+  const readNewsIds = readLs<string[]>(LS_READ_NEWS_KEY, []);
+  const memorizedExprIds = readLs<string[]>(LS_MEMORIZED_EXPR_KEY, []);
+  let voiceAccent: "us" | "uk" = "us";
+  if (typeof window !== "undefined") {
+    try {
+      voiceAccent =
+        window.localStorage.getItem(LS_ACCENT_KEY) === "uk" ? "uk" : "us";
+    } catch {}
+  }
+
+  return {
+    app: "meowtape",
+    version: 1,
+    exportedAt: new Date().toISOString(),
+    petState: petState ?? null,
+    savedWords,
+    collections,
+    defaultCollectionDeleted: isDefaultCollectionDeleted(),
+    progress,
+    customLessons,
+    readNewsIds: Array.isArray(readNewsIds) ? readNewsIds : [],
+    memorizedExprIds: Array.isArray(memorizedExprIds) ? memorizedExprIds : [],
+    voiceAccent,
+  };
+}
+
+export async function restoreBackupSnapshot(
+  snapshot: MeowTapeBackupV1
+): Promise<void> {
+  if (typeof window === "undefined") return;
+
+  const words = Array.isArray(snapshot.savedWords) ? snapshot.savedWords : [];
+  const collections = Array.isArray(snapshot.collections)
+    ? snapshot.collections
+    : [];
+  const progress = Array.isArray(snapshot.progress) ? snapshot.progress : [];
+  const customLessons = Array.isArray(snapshot.customLessons)
+    ? snapshot.customLessons
+    : [];
+  const readNewsIds = Array.isArray(snapshot.readNewsIds)
+    ? snapshot.readNewsIds
+    : [];
+  const memorizedExprIds = Array.isArray(snapshot.memorizedExprIds)
+    ? snapshot.memorizedExprIds
+    : [];
+
+  setDefaultCollectionDeleted(Boolean(snapshot.defaultCollectionDeleted));
+
+  // Sync localStorage mirrors
+  writeLs(LS_WORDS_KEY, words);
+  writeLs(LS_COLLECTIONS_KEY, collections);
+  writeLs(LS_PROGRESS_KEY, progress);
+  writeLs(LS_CUSTOM_KEY, customLessons);
+  writeLs(LS_READ_NEWS_KEY, readNewsIds);
+  writeLs(LS_MEMORIZED_EXPR_KEY, memorizedExprIds);
+
+  try {
+    window.localStorage.setItem(
+      LS_ACCENT_KEY,
+      snapshot.voiceAccent === "uk" ? "uk" : "us"
+    );
+  } catch {}
+
+  if (snapshot.petState) {
+    await saveStoredPetState(snapshot.petState);
+  }
+
+  // Replace IndexedDB stores atomically so no stale records linger
+  const db = await getDb();
+  if (db) {
+    try {
+      const tx = db.transaction(
+        ["savedWords", "collections", "progress", "customLessons"],
+        "readwrite"
+      );
+      await tx.objectStore("savedWords").clear();
+      for (const w of words) {
+        if (w && typeof w.id === "string") {
+          await tx.objectStore("savedWords").put({
+            ...w,
+            id: w.id.toLowerCase(),
+          });
+        }
+      }
+
+      await tx.objectStore("collections").clear();
+      for (const c of collections) {
+        if (c && typeof c.id === "string") {
+          await tx.objectStore("collections").put(c);
+        }
+      }
+
+      await tx.objectStore("progress").clear();
+      for (const p of progress) {
+        if (p && typeof p.id === "string") {
+          await tx.objectStore("progress").put(p);
+        }
+      }
+
+      await tx.objectStore("customLessons").clear();
+      for (const l of customLessons) {
+        if (l && typeof l.id === "string") {
+          await tx.objectStore("customLessons").put(l);
+        }
+      }
+
+      await tx.done;
+    } catch {
+      // localStorage mirrors already restored above
+    }
+  }
+}
