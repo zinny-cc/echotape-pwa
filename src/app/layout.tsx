@@ -7,8 +7,13 @@ export const metadata: Metadata = {
   description:
     "清爽復古風格的英文跟讀 PWA：真實影音雙語字幕、點字翻譯、逐句錄音對比與 CC狗窩（Verdi＆牛肝菌）。",
   icons: {
-    icon: "/icons/icon-192.svg?v=6",
-    apple: "/icons/icon-192.svg?v=6",
+    icon: [
+      { url: "/icons/icon-192.png", sizes: "192x192", type: "image/png" },
+      { url: "/icons/icon-192.svg", type: "image/svg+xml" },
+    ],
+    apple: [
+      { url: "/icons/apple-touch-icon.png", sizes: "180x180", type: "image/png" },
+    ],
   },
   appleWebApp: {
     capable: true,
