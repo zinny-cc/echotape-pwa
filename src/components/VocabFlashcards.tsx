@@ -42,7 +42,9 @@ interface HistoryEntry {
   outcome: SwipeOutcome;
 }
 
-const SWIPE_THRESHOLD = 82;
+const SWIPE_THRESHOLD = 68;
+const FLICK_MIN_DX = 36;
+const FLICK_VELOCITY = 0.35; // px per ms
 
 function escapeRegExp(str: string): string {
   return str.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
@@ -115,9 +117,13 @@ export function VocabFlashcards({
     id: number;
     x: number;
     y: number;
+    lastDx: number;
+    lastDy: number;
+    startTime: number;
     moved: boolean;
     axisLocked: "h" | "v" | null;
   } | null>(null);
+  const cardStackRef = useRef<HTMLDivElement | null>(null);
   const isAnimatingRef = useRef(false);
   const coinToastTimerRef = useRef<number | null>(null);
 
@@ -281,16 +287,47 @@ export function VocabFlashcards({
     return () => window.removeEventListener("keydown", onKeyDown);
   }, [isFinished, commitSwipe, handleUndo, history.length]);
 
+  // Prevent iOS Safari / Android Chrome from hijacking horizontal card swipes
+  useEffect(() => {
+    const el = cardStackRef.current;
+    if (!el || isFinished) return;
+    const onTouchMove = (e: TouchEvent) => {
+      const st = pointerStartRef.current;
+      if (!st || e.touches.length !== 1) return;
+      const t = e.touches[0];
+      const dx = t.clientX - st.x;
+      const dy = t.clientY - st.y;
+      if (
+        st.axisLocked === "h" ||
+        (!st.axisLocked &&
+          Math.abs(dx) > 6 &&
+          Math.abs(dx) * 1.15 >= Math.abs(dy))
+      ) {
+        e.preventDefault();
+      }
+    };
+    el.addEventListener("touchmove", onTouchMove, { passive: false });
+    return () => el.removeEventListener("touchmove", onTouchMove);
+  }, [isFinished, currentIdx]);
+
   // Pointer drag handlers for silky touch + mouse swipe
   const handlePointerDown = (e: React.PointerEvent<HTMLDivElement>) => {
     if (isAnimatingRef.current) return;
+    if (e.pointerType === "mouse" && e.button !== 0) return;
     // Ignore pointer starts on interactive buttons (audio speaker, etc.)
     if ((e.target as HTMLElement).closest("button")) return;
-    e.currentTarget.setPointerCapture(e.pointerId);
+    if (e.pointerType !== "touch") {
+      try {
+        e.currentTarget.setPointerCapture(e.pointerId);
+      } catch {}
+    }
     pointerStartRef.current = {
       id: e.pointerId,
       x: e.clientX,
       y: e.clientY,
+      lastDx: 0,
+      lastDy: 0,
+      startTime: performance.now(),
       moved: false,
       axisLocked: null,
     };
@@ -303,28 +340,40 @@ export function VocabFlashcards({
     const dx = e.clientX - st.x;
     const dy = e.clientY - st.y;
 
-    if (!st.axisLocked && (Math.abs(dx) > 8 || Math.abs(dy) > 8)) {
-      st.axisLocked = Math.abs(dx) >= Math.abs(dy) ? "h" : "v";
+    if (!st.axisLocked && (Math.abs(dx) > 6 || Math.abs(dy) > 6)) {
+      st.axisLocked = Math.abs(dx) * 1.15 >= Math.abs(dy) ? "h" : "v";
     }
 
     if (st.axisLocked === "h") {
       st.moved = true;
+      st.lastDx = dx;
+      st.lastDy = dy;
       setDragX(dx);
-      setDragY(dy * 0.25);
+      setDragY(dy * 0.18);
     }
   };
 
-  const handlePointerUpOrCancel = (e: React.PointerEvent<HTMLDivElement>) => {
+  const releaseCaptureIfNeeded = (
+    el: HTMLDivElement,
+    pointerId: number
+  ) => {
+    try {
+      if (el.hasPointerCapture(pointerId)) {
+        el.releasePointerCapture(pointerId);
+      }
+    } catch {}
+  };
+
+  const handlePointerUp = (e: React.PointerEvent<HTMLDivElement>) => {
     const st = pointerStartRef.current;
     if (!st || st.id !== e.pointerId) return;
     pointerStartRef.current = null;
+    releaseCaptureIfNeeded(e.currentTarget, e.pointerId);
 
-    if (e.currentTarget.hasPointerCapture(e.pointerId)) {
-      e.currentTarget.releasePointerCapture(e.pointerId);
-    }
-
-    const finalDx = e.clientX - st.x;
-    const finalDy = e.clientY - st.y;
+    const isZeroedSynthetic =
+      e.clientX === 0 && e.clientY === 0 && st.moved;
+    const finalDx = isZeroedSynthetic ? st.lastDx : e.clientX - st.x;
+    const finalDy = isZeroedSynthetic ? st.lastDy : e.clientY - st.y;
 
     if (!st.moved && Math.abs(finalDx) < 10 && Math.abs(finalDy) < 10) {
       // Crisp tap -> flip card!
@@ -335,12 +384,42 @@ export function VocabFlashcards({
       return;
     }
 
-    if (st.axisLocked === "h" && finalDx > SWIPE_THRESHOLD) {
+    const elapsedMs = Math.max(16, performance.now() - st.startTime);
+    const velocity = finalDx / elapsedMs;
+
+    if (
+      st.axisLocked === "h" &&
+      (finalDx > SWIPE_THRESHOLD ||
+        (finalDx > FLICK_MIN_DX && velocity > FLICK_VELOCITY))
+    ) {
       commitSwipe("known");
-    } else if (st.axisLocked === "h" && finalDx < -SWIPE_THRESHOLD) {
+    } else if (
+      st.axisLocked === "h" &&
+      (finalDx < -SWIPE_THRESHOLD ||
+        (finalDx < -FLICK_MIN_DX && velocity < -FLICK_VELOCITY))
+    ) {
       commitSwipe("later");
     } else {
       // Snap smoothly back to center
+      setIsDragging(false);
+      setDragX(0);
+      setDragY(0);
+    }
+  };
+
+  // Never trust e.clientX on pointercancel (iOS Safari often reports 0, which
+  // turned right-swipes into negative finalDx -> false left-swipes!)
+  const handlePointerCancel = (e: React.PointerEvent<HTMLDivElement>) => {
+    const st = pointerStartRef.current;
+    if (!st || st.id !== e.pointerId) return;
+    pointerStartRef.current = null;
+    releaseCaptureIfNeeded(e.currentTarget, e.pointerId);
+
+    if (st.axisLocked === "h" && st.lastDx > SWIPE_THRESHOLD) {
+      commitSwipe("known");
+    } else if (st.axisLocked === "h" && st.lastDx < -SWIPE_THRESHOLD) {
+      commitSwipe("later");
+    } else {
       setIsDragging(false);
       setDragX(0);
       setDragY(0);
@@ -515,7 +594,7 @@ export function VocabFlashcards({
   const unmasteredCount = words.filter((w) => !w.mastered).length;
 
   return (
-    <section className="space-y-3.5" aria-label="單字卡滑動學習">
+    <section className="space-y-3.5 overflow-x-hidden" aria-label="單字卡滑動學習">
       {/* Top Bar */}
       <div className="flex items-center justify-between gap-2">
         <button
@@ -600,6 +679,7 @@ export function VocabFlashcards({
 
       {/* Interactive Swipeable 3D Card Stack */}
       <div
+        ref={cardStackRef}
         className="relative mx-auto h-[520px] w-full select-none sm:h-[560px]"
         style={{ perspective: "1200px" }}
       >
@@ -631,12 +711,13 @@ export function VocabFlashcards({
           key={currentCard.id}
           onPointerDown={handlePointerDown}
           onPointerMove={handlePointerMove}
-          onPointerUp={handlePointerUpOrCancel}
-          onPointerCancel={handlePointerUpOrCancel}
+          onPointerUp={handlePointerUp}
+          onPointerCancel={handlePointerCancel}
           className="absolute inset-0 cursor-grab touch-pan-y active:cursor-grabbing"
           style={{
             transform: `translate3d(${translateX}px, ${translateY}px, 0) rotate(${rotateDeg}deg)`,
             opacity: exitDir ? 0 : 1,
+            willChange: "transform",
             transition: isDragging
               ? "none"
               : "transform 230ms cubic-bezier(0.22, 1, 0.36, 1), opacity 210ms ease-out",

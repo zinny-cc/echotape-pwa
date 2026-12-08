@@ -375,6 +375,35 @@ export async function toggleWordMastered(id: string): Promise<SavedWord | null> 
   return updated;
 }
 
+export async function setWordMastered(
+  id: string,
+  mastered: boolean
+): Promise<SavedWord | null> {
+  const key = id.toLowerCase();
+  const all = await getAllSavedWords();
+  const existing = all.find((w) => w.id.toLowerCase() === key);
+  if (!existing) return null;
+  if (Boolean(existing.mastered) === mastered) return existing;
+  const updated: SavedWord = { ...existing, mastered };
+  await saveWord(updated);
+  return updated;
+}
+
+export async function setWordsMasteredBatch(
+  ids: string[],
+  mastered: boolean
+): Promise<SavedWord[]> {
+  const targetKeys = new Set(ids.map((id) => id.toLowerCase()));
+  if (targetKeys.size === 0) return getAllSavedWords();
+  const all = await getAllSavedWords();
+  for (const w of all) {
+    if (targetKeys.has(w.id.toLowerCase()) && Boolean(w.mastered) !== mastered) {
+      await saveWord({ ...w, mastered });
+    }
+  }
+  return getAllSavedWords();
+}
+
 // ============================ PROGRESS ============================
 
 export async function recordPracticeAttempt(

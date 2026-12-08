@@ -231,7 +231,6 @@ export function VocabQuiz({
   const [results, setResults] = useState<
     Array<{ word: SavedWord; correct: boolean; userAnswer: string }>
   >([]);
-  const [markedDone, setMarkedDone] = useState(false);
   const [sessionEarnedCoins, setSessionEarnedCoins] = useState(0);
   const [lastRewardInfo, setLastRewardInfo] = useState<{
     earned: number;
@@ -314,7 +313,6 @@ export function VocabQuiz({
     setAnswered(false);
     setIsCorrect(false);
     setResults([]);
-    setMarkedDone(false);
     setSessionEarnedCoins(0);
     setLastRewardInfo(null);
     setPhase("playing");
@@ -372,6 +370,7 @@ export function VocabQuiz({
       { word: currentQuestion.word, correct: ok, userAnswer: spellInput.trim() },
     ]);
     if (ok) {
+      void onMarkMasteredBatch([currentQuestion.word.id]);
       void trackCorrectWordReward(currentQuestion.word.id);
     }
     speak(currentQuestion.word.word, 0.92);
@@ -389,6 +388,7 @@ export function VocabQuiz({
       { word: currentQuestion.word, correct: ok, userAnswer: option },
     ]);
     if (ok) {
+      void onMarkMasteredBatch([currentQuestion.word.id]);
       void trackCorrectWordReward(currentQuestion.word.id);
     }
     if (mode === "en-to-zh") {
@@ -603,24 +603,17 @@ export function VocabQuiz({
               : "別灰心，多聽幾次發音並結合原句再練一輪吧！"}
           </p>
 
-          {correctWordIds.length > 0 && !markedDone && (
-            <button
-              type="button"
-              onClick={async () => {
-                await onMarkMasteredBatch(correctWordIds);
-                setMarkedDone(true);
-              }}
-              className="retro-pill mt-4 inline-flex items-center gap-1.5 rounded-full bg-sage-soft px-4 py-2 text-xs font-semibold text-sage-dark"
-            >
+          {correctWordIds.length > 0 ? (
+            <p className="mt-4 inline-flex items-center gap-1.5 rounded-full border border-sage/35 bg-sage-soft px-3.5 py-1.5 font-mono text-[11px] font-semibold text-sage-dark">
               <CheckCircle2 className="h-3.5 w-3.5" />
-              將本次答對的 {correctWordIds.length} 個單字標記為「已熟記」
-            </button>
-          )}
-          {markedDone && (
-            <p className="mt-3 font-mono text-xs font-medium text-sage-dark">
-              ✓ 已更新至離線單字本！
+              本次答對的 {correctWordIds.length} 個單字已自動標記為「已熟記」
             </p>
-          )}
+          ) : correctCount > 0 ? (
+            <p className="mt-4 inline-flex items-center gap-1.5 rounded-full border border-sage/35 bg-sage-soft px-3.5 py-1.5 font-mono text-[11px] font-semibold text-sage-dark">
+              <CheckCircle2 className="h-3.5 w-3.5" />
+              答對的單字皆已保持在「已熟記」清單
+            </p>
+          ) : null}
 
           {sessionEarnedCoins > 0 && (
             <div className="mt-4 flex flex-col items-center gap-2 rounded-2xl border border-ochre/40 bg-ochre-soft p-3 text-[#8B6824]">
@@ -655,6 +648,11 @@ export function VocabQuiz({
                   <span className="font-serif text-base font-semibold text-ink">
                     {r.word.word}
                   </span>
+                  {r.correct && (
+                    <span className="rounded-md bg-sage-soft px-1.5 py-0.5 font-mono text-[9px] font-semibold text-sage-dark">
+                      已熟記
+                    </span>
+                  )}
                   {r.word.ipa && (
                     <span className="font-mono text-[11px] text-ink-subtle">
                       {r.word.ipa}
@@ -935,6 +933,9 @@ export function VocabQuiz({
                   <>
                     <CheckCircle2 className="h-4 w-4" />
                     答對了！
+                    <span className="rounded-full bg-paper-card/85 px-2 py-0.5 font-mono text-[10px] font-semibold text-sage-dark">
+                      已標記為已熟記
+                    </span>
                   </>
                 ) : (
                   <>

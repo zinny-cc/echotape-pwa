@@ -49,7 +49,9 @@ import {
 import { BottomNav } from "@/components/BottomNav";
 
 const MEMORIZED_KEY = "meowtape_memorized_expr_v1";
-const SWIPE_THRESHOLD = 82;
+const SWIPE_THRESHOLD = 68;
+const FLICK_MIN_DX = 36;
+const FLICK_VELOCITY = 0.35;
 
 const PACK_BADGE: Record<string, string> = {
   terracotta: "bg-terracotta-soft text-terracotta-dark border-terracotta/25",
@@ -179,9 +181,13 @@ export default function ExpressionsPage() {
     id: number;
     x: number;
     y: number;
+    lastDx: number;
+    lastDy: number;
+    startTime: number;
     moved: boolean;
     axisLocked: "h" | "v" | null;
   } | null>(null);
+  const cardStackRef = useRef<HTMLDivElement | null>(null);
   const isAnimatingRef = useRef(false);
   const coinToastTimerRef = useRef<number | null>(null);
 
@@ -385,14 +391,44 @@ export default function ExpressionsPage() {
     setExitDir(null);
   }, [history]);
 
+  useEffect(() => {
+    const el = cardStackRef.current;
+    if (!el || isFinished || viewMode !== "cards") return;
+    const onTouchMove = (e: TouchEvent) => {
+      const st = pointerStartRef.current;
+      if (!st || e.touches.length !== 1) return;
+      const t = e.touches[0];
+      const dx = t.clientX - st.x;
+      const dy = t.clientY - st.y;
+      if (
+        st.axisLocked === "h" ||
+        (!st.axisLocked &&
+          Math.abs(dx) > 6 &&
+          Math.abs(dx) * 1.15 >= Math.abs(dy))
+      ) {
+        e.preventDefault();
+      }
+    };
+    el.addEventListener("touchmove", onTouchMove, { passive: false });
+    return () => el.removeEventListener("touchmove", onTouchMove);
+  }, [isFinished, viewMode, currentIdx, selectedPack]);
+
   const handlePointerDown = (e: React.PointerEvent<HTMLDivElement>) => {
     if (isAnimatingRef.current) return;
+    if (e.pointerType === "mouse" && e.button !== 0) return;
     if ((e.target as HTMLElement).closest("button")) return;
-    e.currentTarget.setPointerCapture(e.pointerId);
+    if (e.pointerType !== "touch") {
+      try {
+        e.currentTarget.setPointerCapture(e.pointerId);
+      } catch {}
+    }
     pointerStartRef.current = {
       id: e.pointerId,
       x: e.clientX,
       y: e.clientY,
+      lastDx: 0,
+      lastDy: 0,
+      startTime: performance.now(),
       moved: false,
       axisLocked: null,
     };
@@ -404,25 +440,39 @@ export default function ExpressionsPage() {
     if (!st || st.id !== e.pointerId) return;
     const dx = e.clientX - st.x;
     const dy = e.clientY - st.y;
-    if (!st.axisLocked && (Math.abs(dx) > 8 || Math.abs(dy) > 8)) {
-      st.axisLocked = Math.abs(dx) >= Math.abs(dy) ? "h" : "v";
+    if (!st.axisLocked && (Math.abs(dx) > 6 || Math.abs(dy) > 6)) {
+      st.axisLocked = Math.abs(dx) * 1.15 >= Math.abs(dy) ? "h" : "v";
     }
     if (st.axisLocked === "h") {
       st.moved = true;
+      st.lastDx = dx;
+      st.lastDy = dy;
       setDragX(dx);
-      setDragY(dy * 0.25);
+      setDragY(dy * 0.18);
     }
   };
 
-  const handlePointerUpOrCancel = (e: React.PointerEvent<HTMLDivElement>) => {
+  const releaseCaptureIfNeeded = (
+    el: HTMLDivElement,
+    pointerId: number
+  ) => {
+    try {
+      if (el.hasPointerCapture(pointerId)) {
+        el.releasePointerCapture(pointerId);
+      }
+    } catch {}
+  };
+
+  const handlePointerUp = (e: React.PointerEvent<HTMLDivElement>) => {
     const st = pointerStartRef.current;
     if (!st || st.id !== e.pointerId) return;
     pointerStartRef.current = null;
-    if (e.currentTarget.hasPointerCapture(e.pointerId)) {
-      e.currentTarget.releasePointerCapture(e.pointerId);
-    }
-    const finalDx = e.clientX - st.x;
-    const finalDy = e.clientY - st.y;
+    releaseCaptureIfNeeded(e.currentTarget, e.pointerId);
+
+    const isZeroedSynthetic =
+      e.clientX === 0 && e.clientY === 0 && st.moved;
+    const finalDx = isZeroedSynthetic ? st.lastDx : e.clientX - st.x;
+    const finalDy = isZeroedSynthetic ? st.lastDy : e.clientY - st.y;
 
     if (!st.moved && Math.abs(finalDx) < 10 && Math.abs(finalDy) < 10) {
       setIsDragging(false);
@@ -438,9 +488,37 @@ export default function ExpressionsPage() {
       return;
     }
 
-    if (st.axisLocked === "h" && finalDx > SWIPE_THRESHOLD) {
+    const elapsedMs = Math.max(16, performance.now() - st.startTime);
+    const velocity = finalDx / elapsedMs;
+
+    if (
+      st.axisLocked === "h" &&
+      (finalDx > SWIPE_THRESHOLD ||
+        (finalDx > FLICK_MIN_DX && velocity > FLICK_VELOCITY))
+    ) {
       commitSwipe("known");
-    } else if (st.axisLocked === "h" && finalDx < -SWIPE_THRESHOLD) {
+    } else if (
+      st.axisLocked === "h" &&
+      (finalDx < -SWIPE_THRESHOLD ||
+        (finalDx < -FLICK_MIN_DX && velocity < -FLICK_VELOCITY))
+    ) {
+      commitSwipe("later");
+    } else {
+      setIsDragging(false);
+      setDragX(0);
+      setDragY(0);
+    }
+  };
+
+  const handlePointerCancel = (e: React.PointerEvent<HTMLDivElement>) => {
+    const st = pointerStartRef.current;
+    if (!st || st.id !== e.pointerId) return;
+    pointerStartRef.current = null;
+    releaseCaptureIfNeeded(e.currentTarget, e.pointerId);
+
+    if (st.axisLocked === "h" && st.lastDx > SWIPE_THRESHOLD) {
+      commitSwipe("known");
+    } else if (st.axisLocked === "h" && st.lastDx < -SWIPE_THRESHOLD) {
       commitSwipe("later");
     } else {
       setIsDragging(false);
@@ -774,6 +852,7 @@ export default function ExpressionsPage() {
 
             {/* 3D Swipeable Card Stack */}
             <div
+              ref={cardStackRef}
               className="relative mx-auto h-[400px] w-full select-none"
               style={{ perspective: "1200px" }}
             >
@@ -794,12 +873,13 @@ export default function ExpressionsPage() {
                 key={currentCard.id}
                 onPointerDown={handlePointerDown}
                 onPointerMove={handlePointerMove}
-                onPointerUp={handlePointerUpOrCancel}
-                onPointerCancel={handlePointerUpOrCancel}
+                onPointerUp={handlePointerUp}
+                onPointerCancel={handlePointerCancel}
                 className="absolute inset-0 cursor-grab touch-pan-y active:cursor-grabbing"
                 style={{
                   transform: `translate3d(${translateX}px, ${translateY}px, 0) rotate(${rotateDeg}deg)`,
                   opacity: exitDir ? 0 : 1,
+                  willChange: "transform",
                   transition: isDragging
                     ? "none"
                     : "transform 230ms cubic-bezier(0.22, 1, 0.36, 1), opacity 210ms ease-out",

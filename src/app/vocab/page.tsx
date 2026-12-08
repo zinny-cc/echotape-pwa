@@ -27,6 +27,8 @@ import {
   getAllSavedWords,
   moveWordToCollection,
   saveWord,
+  setWordMastered,
+  setWordsMasteredBatch,
   toggleWordMastered,
   updateCollection,
 } from "@/lib/db";
@@ -355,21 +357,15 @@ export default function VocabPage() {
   };
 
   const handleSetWordMastered = async (id: string, mastered: boolean) => {
-    const existing = words.find((w) => w.id === id);
-    if (!existing || existing.mastered === mastered) return;
-    const updated = await toggleWordMastered(id);
+    const updated = await setWordMastered(id, mastered);
     if (!updated) return;
-    setWords((prev) => prev.map((w) => (w.id === id ? updated : w)));
+    setWords((prev) =>
+      prev.map((w) => (w.id.toLowerCase() === id.toLowerCase() ? updated : w))
+    );
   };
 
   const handleMarkMasteredBatch = async (ids: string[]) => {
-    for (const id of ids) {
-      const existing = words.find((w) => w.id === id);
-      if (existing && !existing.mastered) {
-        await toggleWordMastered(id);
-      }
-    }
-    const refreshed = await getAllSavedWords();
+    const refreshed = await setWordsMasteredBatch(ids, true);
     setWords(refreshed);
   };
 
