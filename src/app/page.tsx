@@ -279,52 +279,54 @@ function HomeContent() {
   return (
     <main className="min-h-dvh px-4 pt-5 pb-28">
       {/* Editorial Newsstand Masthead */}
-      <header className="mb-4 flex items-start justify-between">
-        <div>
-          <div className="mb-1 inline-flex items-center gap-1.5 rounded-full border border-paper-border bg-paper-card px-2.5 py-0.5 font-mono text-[10px] uppercase tracking-widest text-ink-muted">
-            <span className="h-1.5 w-1.5 rounded-full bg-sage" />
-            SHADOWING NEWSSTAND
+      <header className="mb-4">
+        <div className="flex items-start justify-between gap-2">
+          <div>
+            <div className="mb-1 inline-flex items-center gap-1.5 rounded-full border border-paper-border bg-paper-card px-2.5 py-0.5 font-mono text-[10px] uppercase tracking-widest text-ink-muted">
+              <span className="h-1.5 w-1.5 rounded-full bg-sage" />
+              SHADOWING NEWSSTAND
+            </div>
+            <div className="flex items-center gap-2">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src="/icons/icon-192.svg?v=6"
+                alt="MeowTape 像素貓咪 Logo"
+                className="h-7 w-7 shrink-0 rounded-lg shadow-[0_1.5px_0_0_#C8BEAA]"
+              />
+              <h1 className="font-serif text-[28px] font-semibold leading-tight tracking-tight text-ink">
+                MeowTape
+              </h1>
+            </div>
           </div>
-          <div className="flex items-center gap-2">
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img
-              src="/icons/icon-192.svg?v=6"
-              alt="MeowTape 像素貓咪 Logo"
-              className="h-7 w-7 shrink-0 rounded-lg shadow-[0_1.5px_0_0_#C8BEAA]"
-            />
-            <h1 className="font-serif text-[28px] font-semibold leading-tight tracking-tight text-ink">
-              MeowTape
-            </h1>
-          </div>
-          <p className="mt-0.5 text-xs text-ink-muted">
-            像翻閱雜誌報刊一樣，挑選你有興趣的主題練出高階口說
-          </p>
-        </div>
 
-        <div className="flex shrink-0 items-center gap-1.5">
-          <button
-            type="button"
-            onClick={() => setImportOpen(true)}
-            className="retro-pill inline-flex h-10 items-center gap-1 rounded-2xl border-terracotta/30 bg-terracotta-soft px-3 text-xs font-semibold text-terracotta-dark transition-colors hover:bg-terracotta hover:text-paper-card"
-            title="貼上 YouTube 連結匯入自己的跟讀影片"
-          >
-            <Plus className="h-3.5 w-3.5" />
-            匯入影片
-          </button>
-          <button
-            type="button"
-            onClick={() => setApiKeyOpen((v) => !v)}
-            className={`retro-pill flex h-10 w-10 items-center justify-center rounded-2xl ${
-              geminiKey
-                ? "bg-sage-soft text-sage-dark"
-                : "bg-paper-card text-ink-muted hover:text-ink"
-            }`}
-            title="設定 Gemini API Key（啟用真實 AI 發音評分）"
-            aria-label="設定 Gemini API Key"
-          >
-            <KeyRound className="h-4 w-4" />
-          </button>
+          <div className="flex shrink-0 items-center gap-1.5">
+            <button
+              type="button"
+              onClick={() => setImportOpen(true)}
+              className="retro-pill inline-flex h-10 items-center gap-1 rounded-2xl border-terracotta/30 bg-terracotta-soft px-3 text-xs font-semibold text-terracotta-dark transition-colors hover:bg-terracotta hover:text-paper-card"
+              title="貼上 YouTube 連結匯入自己的跟讀影片"
+            >
+              <Plus className="h-3.5 w-3.5" />
+              匯入影片
+            </button>
+            <button
+              type="button"
+              onClick={() => setApiKeyOpen((v) => !v)}
+              className={`retro-pill flex h-10 w-10 items-center justify-center rounded-2xl ${
+                geminiKey
+                  ? "bg-sage-soft text-sage-dark"
+                  : "bg-paper-card text-ink-muted hover:text-ink"
+              }`}
+              title="設定 Gemini API Key（啟用真實 AI 發音評分）"
+              aria-label="設定 Gemini API Key"
+            >
+              <KeyRound className="h-4 w-4" />
+            </button>
+          </div>
         </div>
+        <p className="mt-1 whitespace-nowrap text-xs text-ink-muted">
+          像翻閱雜誌報刊一樣，挑選你有興趣的主題練出高階口說
+        </p>
       </header>
 
       {/* Collapsible Gemini API Key Settings Card */}
