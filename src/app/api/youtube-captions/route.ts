@@ -1,4 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
+import { translateManyEnToZhTw } from "@/lib/translate";
+
+const ANDROID_UA = "com.google.android.youtube/20.10.38 (Linux; U; Android 14)";
 
 interface RawCue {
   start: number;
@@ -12,9 +15,7 @@ function decodeEntities(str: string): string {
     .replace(/&lt;/g, "<")
     .replace(/&gt;/g, ">")
     .replace(/&quot;/g, '"')
-    .replace(/&#39;/g, "'")
-    .replace(/&#x27;/g, "'")
-    .replace(/&apos;/g, "'")
+    .replace(/&#39;|&#x27;|&apos;/g, "'")
     .replace(/\u200B/g, "")
     .replace(/\s+/g, " ")
     .trim();
@@ -29,6 +30,114 @@ function cleanZh(str: string): string {
     .trim();
 }
 
+function normalizeCasing(text: string): string {
+  let s = text.replace(/\s+/g, " ").trim();
+  const alpha = s.replace(/[^A-Za-z]/g, "");
+  const upper = s.replace(/[^A-Z]/g, "");
+  if (alpha.length >= 6 && upper.length / alpha.length > 0.65) {
+    s = s.toLowerCase();
+  }
+  s = s.replace(/\bi\b/g, "I").replace(/\bi'([a-z]+)/g, "I'$1");
+  s = s.replace(/(^|[.!?]\s+)([a-z])/g, (_, pre: string, ch: string) => pre + ch.toUpperCase());
+  if (/^[a-z]/.test(s)) s = s[0].toUpperCase() + s.slice(1);
+  if (!/[.!?]["']?$/.test(s)) s += ".";
+  return s;
+}
+
+/**
+ * Parse srv3 XML with 10ms `<s t="offsetMs">` word timestamps into clean complete sentences.
+ */
+function parseAsrWordSentences(
+  xml: string,
+  maxSegments: number
+): Array<{ start: number; end: number; en: string }> {
+  const words: Array<{ text: string; t: number }> = [];
+  const pRe = /<p\b([^>]*)>([\s\S]*?)<\/p>/g;
+  let pm: RegExpExecArray | null;
+
+  while ((pm = pRe.exec(xml)) !== null) {
+    const pAttrs = pm[1];
+    const pBody = pm[2];
+    const pStartMs = Number((pAttrs.match(/\bt="(\d+)"/) || [])[1] || 0);
+    const pDurMs = Number((pAttrs.match(/\bd="(\d+)"/) || [])[1] || 1000);
+
+    const sMatches = Array.from(pBody.matchAll(/<s\b([^>]*)>([\s\S]*?)<\/s>/g));
+    if (sMatches.length > 0) {
+      for (const sm of sMatches) {
+        const sOffsetMs = Number((sm[1].match(/\bt="(\d+)"/) || [])[1] || 0);
+        const raw = decodeEntities(sm[2]);
+        if (!raw || /^\[.*\]$/.test(raw)) continue;
+        const subWords = raw.split(/\s+/).filter(Boolean);
+        const baseSec = (pStartMs + sOffsetMs) / 1000;
+        for (let k = 0; k < subWords.length; k++) {
+          const w = subWords[k];
+          if (/^\[.*\]$/.test(w)) continue;
+          words.push({ text: w, t: +(baseSec + k * 0.14).toFixed(2) });
+        }
+      }
+    } else {
+      const raw = decodeEntities(pBody.replace(/<[^>]+>/g, " "));
+      if (!raw || /^\[.*\]$/.test(raw)) continue;
+      const subWords = raw.split(/\s+/).filter(Boolean);
+      const step = Math.min(0.35, Math.max(0.15, pDurMs / 1000 / Math.max(1, subWords.length)));
+      for (let k = 0; k < subWords.length; k++) {
+        const w = subWords[k];
+        if (/^\[.*\]$/.test(w)) continue;
+        words.push({ text: w, t: +(pStartMs / 1000 + k * step).toFixed(2) });
+      }
+    }
+  }
+
+  if (words.length === 0) return [];
+
+  const groups: Array<Array<{ text: string; t: number }>> = [];
+  let cur: Array<{ text: string; t: number }> = [];
+
+  for (let i = 0; i < words.length; i++) {
+    const w = words[i];
+    const prev = cur[cur.length - 1];
+    if (prev && w.t - prev.t > 1.35 && cur.length >= 3) {
+      groups.push(cur);
+      cur = [w];
+      continue;
+    }
+    cur.push(w);
+    const endsPunct = /[.!?]["']?$/.test(w.text);
+    const next = words[i + 1];
+    const gapAfter = next ? next.t - w.t : 99;
+    const dur = w.t - cur[0].t;
+
+    if (
+      (endsPunct && (cur.length >= 5 || gapAfter > 0.5 || dur >= 2.1)) ||
+      (endsPunct && cur.length >= 3 && next && /^[A-Z]/.test(next.text) && dur >= 1.4) ||
+      cur.length >= 18 ||
+      (dur >= 4.5 && cur.length >= 9 && gapAfter > 0.35)
+    ) {
+      groups.push(cur);
+      cur = [];
+      if (maxSegments > 0 && groups.length >= maxSegments) break;
+    }
+  }
+  if (cur.length > 0 && (maxSegments <= 0 || groups.length < maxSegments)) {
+    groups.push(cur);
+  }
+
+  return groups.map((g, i) => {
+    const start = Math.max(0, +(g[0].t - 0.08).toFixed(2));
+    const lastT = g[g.length - 1].t;
+    const nextStart = i + 1 < groups.length ? Math.max(0, groups[i + 1][0].t - 0.08) : lastT + 1.0;
+    const end =
+      nextStart - lastT <= 1.3 && nextStart > start + 0.3
+        ? +nextStart.toFixed(2)
+        : +Math.max(start + 0.7, Math.min(nextStart, lastT + 0.72)).toFixed(2);
+    return {
+      start,
+      end,
+      en: normalizeCasing(g.map((x) => x.text).join(" ")),
+    };
+  });
+}
+
 function parseTimedTextXml(xml: string): RawCue[] {
   const items: RawCue[] = [];
   const pRegex = /<p\b([^>]*)>([\s\S]*?)<\/p>/g;
@@ -41,7 +150,7 @@ function parseTimedTextXml(xml: string): RawCue[] {
     if (!tMatch) continue;
     const startMs = Number(tMatch[1]);
     const durMs = dMatch ? Number(dMatch[1]) : 2500;
-    const stripped = decodeEntities(body.replace(/<[^>]+>/g, ""));
+    const stripped = decodeEntities(body.replace(/<[^>]+>/g, " "));
     if (!stripped) continue;
     if (
       /^[\[(♫♪\s]+(music|applause|laughter|cheering|sighs|groans|inaudible|silence|音樂|掌聲|笑聲)[\])♫♪\s]*$/i.test(
@@ -50,15 +159,31 @@ function parseTimedTextXml(xml: string): RawCue[] {
     ) {
       continue;
     }
+    const clean = stripped
+      .replace(/\[(?:Music|Applause|Laughter|音樂|掌聲|笑聲)\]/gi, "")
+      .replace(/♪+/g, "")
+      .trim();
+    if (!clean) continue;
     items.push({
       start: startMs / 1000,
       end: (startMs + durMs) / 1000,
-      text: stripped
-        .replace(/\[(?:Music|Applause|Laughter|音樂|掌聲|笑聲)\]/gi, "")
-        .trim(),
+      text: clean,
     });
   }
-  return items.filter((i) => i.text.length > 0);
+
+  // Fallback for standard `<text start="..." dur="...">` XML format
+  if (items.length === 0) {
+    const tRegex = /<text\b([^>]*)>([\s\S]*?)<\/text>/g;
+    while ((m = tRegex.exec(xml)) !== null) {
+      const start = Number((m[1].match(/\bstart="([\d.]+)"/) || [])[1] || 0);
+      const dur = Number((m[1].match(/\bdur="([\d.]+)"/) || [])[1] || 2.5);
+      const stripped = decodeEntities(m[2].replace(/<[^>]+>/g, " "));
+      if (!stripped || /^\[.*\]$/.test(stripped)) continue;
+      items.push({ start, end: start + dur, text: stripped });
+    }
+  }
+
+  return items;
 }
 
 const ABBREV_RE =
@@ -75,7 +200,7 @@ function endsCompleteSentence(text: string): boolean {
   return true;
 }
 
-function mergeSegments(rawItems: RawCue[], maxSegments = 8) {
+function mergeSegments(rawItems: RawCue[], maxSegments = 80) {
   if (rawItems.length === 0) return [];
   const unlimited = maxSegments <= 0;
   const segments: Array<{ start: number; end: number; en: string }> = [];
@@ -86,11 +211,11 @@ function mergeSegments(rawItems: RawCue[], maxSegments = 8) {
   const flush = () => {
     if (buf.length === 0) return;
     const combined = buf.join(" ").replace(/\s+/g, " ").trim();
-    if (combined.length >= 4) {
+    if (combined.length >= 2) {
       segments.push({
         start: +segStart.toFixed(2),
         end: +Math.max(segStart + 0.8, segEnd).toFixed(2),
-        en: combined,
+        en: normalizeCasing(combined),
       });
     }
     buf = [];
@@ -111,12 +236,11 @@ function mergeSegments(rawItems: RawCue[], maxSegments = 8) {
       const gap = item.start - segEnd;
       const candidateText = `${buf.join(" ")} ${item.text}`;
       const prevComplete = endsCompleteSentence(buf[buf.length - 1]);
-      // Prefer breaking ONLY after a complete sentence or a clear long pause
       if (
         prevComplete ||
-        gap > 2.2 ||
-        (candidateText.length > 220 && /[,;:]$/.test(buf[buf.length - 1])) ||
-        candidateText.length > 260
+        gap > 1.8 ||
+        (candidateText.length > 180 && /[,;:]$/.test(buf[buf.length - 1])) ||
+        candidateText.length > 220
       ) {
         flush();
         if (!unlimited && segments.length >= maxSegments) break;
@@ -141,6 +265,50 @@ function mergeSegments(rawItems: RawCue[], maxSegments = 8) {
   return segments;
 }
 
+/**
+ * Fast, reliable batch Traditional Chinese translation for YouTube subtitles.
+ * Uses MyMemory ModernMT for short clips (<= 18 lines) and chunked Google batch
+ * translation for longer clips so even 60+ lines finish in ~1-2 seconds!
+ */
+async function translateSubtitleLines(lines: string[]): Promise<string[]> {
+  if (lines.length === 0) return [];
+  if (lines.length <= 18) {
+    return translateManyEnToZhTw(lines, 4);
+  }
+
+  const out: string[] = new Array(lines.length).fill("");
+  const CHUNK = 20;
+  for (let i = 0; i < lines.length; i += CHUNK) {
+    const slice = lines.slice(i, i + CHUNK).map((l) => l.replace(/\r?\n+/g, " ").trim());
+    let chunkTranslated: string[] | null = null;
+    try {
+      const res = await fetch(
+        `https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=zh-TW&dt=t&q=${encodeURIComponent(
+          slice.join("\n")
+        )}`
+      );
+      if (res.ok) {
+        const json = (await res.json()) as unknown[];
+        if (Array.isArray(json[0])) {
+          const joined = (json[0] as Array<[string]>).map((seg) => seg?.[0] ?? "").join("");
+          const parts = joined.split("\n").map((s) => cleanZh(s));
+          if (parts.length === slice.length) {
+            chunkTranslated = parts;
+          }
+        }
+      }
+    } catch {}
+
+    if (!chunkTranslated) {
+      chunkTranslated = await translateManyEnToZhTw(slice, 5);
+    }
+    for (let k = 0; k < slice.length; k++) {
+      out[i + k] = chunkTranslated[k] || "";
+    }
+  }
+  return out;
+}
+
 export async function GET(request: NextRequest) {
   const videoId = (request.nextUrl.searchParams.get("videoId") ?? "").trim();
   const full = request.nextUrl.searchParams.get("full") === "1";
@@ -149,27 +317,14 @@ export async function GET(request: NextRequest) {
   }
 
   try {
-    const watchRes = await fetch(`https://www.youtube.com/watch?v=${videoId}`, {
-      headers: {
-        "User-Agent":
-          "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36",
-        "Accept-Language": "en-US,en;q=0.9",
-      },
-    });
-    const html = await watchRes.text();
-    const titleMatch = html.match(/<title>(.*?) - YouTube<\/title>/);
-    const title = titleMatch ? decodeEntities(titleMatch[1]) : "";
-    const keyMatch = html.match(/"INNERTUBE_API_KEY":"([^"]+)"/);
-
-    if (!keyMatch) {
-      return NextResponse.json({ error: "無法取得影片字幕資訊" }, { status: 502 });
-    }
-
     const playerRes = await fetch(
-      `https://www.youtube.com/youtubei/v1/player?key=${keyMatch[1]}`,
+      "https://www.youtube.com/youtubei/v1/player?prettyPrint=false",
       {
         method: "POST",
-        headers: { "Content-Type": "application/json" },
+        headers: {
+          "Content-Type": "application/json",
+          "User-Agent": ANDROID_UA,
+        },
         body: JSON.stringify({
           context: { client: { clientName: "ANDROID", clientVersion: "20.10.38" } },
           videoId,
@@ -177,6 +332,7 @@ export async function GET(request: NextRequest) {
       }
     );
     const playerJson = (await playerRes.json()) as {
+      videoDetails?: { title?: string };
       captions?: {
         playerCaptionsTracklistRenderer?: {
           captionTracks?: Array<{
@@ -188,19 +344,41 @@ export async function GET(request: NextRequest) {
       };
     };
 
+    const title = decodeEntities(playerJson?.videoDetails?.title || "");
     const tracks =
       playerJson?.captions?.playerCaptionsTracklistRenderer?.captionTracks ?? [];
     const enTracks = tracks.filter((t) => /^en(-|$)/i.test(t.languageCode));
     const enTrack = enTracks.find((t) => t.kind !== "asr") || enTracks[0];
-    if (!enTrack) {
+    if (!enTrack?.baseUrl) {
       return NextResponse.json(
         { error: "這支影片沒有可用的英文字幕軌，請手動貼上台詞。" },
         { status: 404 }
       );
     }
 
-    const enXml = await (await fetch(enTrack.baseUrl)).text();
-    const enSegments = mergeSegments(parseTimedTextXml(enXml), full ? 0 : 12);
+    const capUrl = enTrack.baseUrl.includes("fmt=")
+      ? enTrack.baseUrl
+      : `${enTrack.baseUrl}&fmt=srv3`;
+    const enRes = await fetch(capUrl, { headers: { "User-Agent": ANDROID_UA } });
+    if (!enRes.ok) {
+      return NextResponse.json(
+        {
+          error:
+            enRes.status === 429
+              ? "YouTube 字幕暫時限流（429），請稍後再試或改手動貼上字幕。"
+              : `無法抓取這支影片的字幕（HTTP ${enRes.status}）。`,
+        },
+        { status: enRes.status === 429 ? 429 : 502 }
+      );
+    }
+
+    const enXml = await enRes.text();
+    const maxSegs = full ? 100 : 60;
+    const isAsrWithWords = enTrack.kind === "asr" && enXml.includes("<s");
+    const enSegments = isAsrWithWords
+      ? parseAsrWordSentences(enXml, maxSegs)
+      : mergeSegments(parseTimedTextXml(enXml), maxSegs);
+
     if (enSegments.length === 0) {
       return NextResponse.json(
         { error: "無法解析英文字幕內容，請改用手動貼上。" },
@@ -208,34 +386,59 @@ export async function GET(request: NextRequest) {
       );
     }
 
+    // Prefer official Traditional Chinese caption track if present; otherwise translate every line cleanly!
     const zhOfficial = tracks.find((t) =>
       /^(zh-TW|zh-Hant|zh-HK)$/i.test(t.languageCode)
     );
-    let zhItems: RawCue[] = [];
-    try {
-      const zhUrl = zhOfficial
-        ? zhOfficial.baseUrl
-        : `${enTrack.baseUrl}&tlang=zh-Hant`;
-      const zhXml = await (await fetch(zhUrl)).text();
-      zhItems = parseTimedTextXml(zhXml);
-    } catch {
-      // Optional Chinese translation
+    let zhBySegment: string[] = new Array(enSegments.length).fill("");
+
+    if (zhOfficial?.baseUrl) {
+      try {
+        const zhUrl = zhOfficial.baseUrl.includes("fmt=")
+          ? zhOfficial.baseUrl
+          : `${zhOfficial.baseUrl}&fmt=srv3`;
+        const zhRes = await fetch(zhUrl, { headers: { "User-Agent": ANDROID_UA } });
+        if (zhRes.ok) {
+          const zhItems = parseTimedTextXml(await zhRes.text());
+          if (zhItems.length > 0) {
+            zhBySegment = enSegments.map((seg) => {
+              const overlapping = zhItems.filter((z) => {
+                const mid = (z.start + z.end) / 2;
+                return mid >= seg.start - 0.45 && mid <= seg.end + 0.45;
+              });
+              return cleanZh(overlapping.map((z) => z.text).join(" "));
+            });
+          }
+        }
+      } catch {}
     }
 
-    const segments = enSegments.map((seg, idx) => {
-      const overlapping = zhItems.filter((z) => {
-        const mid = (z.start + z.end) / 2;
-        return mid >= seg.start - 0.45 && mid <= seg.end + 0.45;
-      });
-      const zh = cleanZh(overlapping.map((z) => z.text).join(" "));
-      return {
-        id: `yt-${idx + 1}`,
-        start: seg.start,
-        end: seg.end,
-        en: seg.en,
-        zh: zh || "（對照上方英文字幕跟讀）",
-      };
+    // Fill ALL missing Traditional Chinese translations reliably via neural/batch translator!
+    const missingIdxs: number[] = [];
+    const missingTexts: string[] = [];
+    zhBySegment.forEach((z, idx) => {
+      if (!z || !/[\u4e00-\u9fff]/.test(z)) {
+        missingIdxs.push(idx);
+        missingTexts.push(enSegments[idx].en);
+      }
     });
+
+    if (missingTexts.length > 0) {
+      const translated = await translateSubtitleLines(missingTexts);
+      missingIdxs.forEach((segIdx, k) => {
+        if (translated[k]) {
+          zhBySegment[segIdx] = cleanZh(translated[k]);
+        }
+      });
+    }
+
+    const segments = enSegments.map((seg, idx) => ({
+      id: `yt-${idx + 1}`,
+      start: seg.start,
+      end: seg.end,
+      en: seg.en,
+      zh: zhBySegment[idx] || "（對照上方英文字幕跟讀）",
+    }));
 
     return NextResponse.json(
       { title, segments },

@@ -97,12 +97,27 @@ export function ImportModal({ open, onClose, onImported }: ImportModalProps) {
   const [title, setTitle] = useState("");
   const [level, setLevel] = useState<CefrLevel>("B2");
   const [category, setCategory] = useState<LessonCategory>("Series");
-  const [script, setScript] = useState(SAMPLE_SCRIPT);
+  const [script, setScript] = useState("");
   const [error, setError] = useState<string | null>(null);
   const [fetchingCaps, setFetchingCaps] = useState(false);
   const [saving, setSaving] = useState(false);
 
   if (!open) return null;
+
+  const fetchCaptionsForId = async (youtubeId: string) => {
+    const res = await fetch(
+      `/api/youtube-captions?videoId=${encodeURIComponent(youtubeId)}&full=1`
+    );
+    const data = (await res.json()) as {
+      title?: string;
+      segments?: TranscriptSegment[];
+      error?: string;
+    };
+    if (!res.ok || !data.segments || data.segments.length === 0) {
+      throw new Error(data.error || "這支影片無法自動抓取字幕，可手動貼上。");
+    }
+    return data;
+  };
 
   const handleAutoFetchCaptions = async () => {
     setError(null);
@@ -113,27 +128,18 @@ export function ImportModal({ open, onClose, onImported }: ImportModalProps) {
     }
     setFetchingCaps(true);
     try {
-      const res = await fetch(
-        `/api/youtube-captions?videoId=${encodeURIComponent(youtubeId)}`
-      );
-      const data = (await res.json()) as {
-        title?: string;
-        segments?: TranscriptSegment[];
-        error?: string;
-      };
-      if (!res.ok || !data.segments || data.segments.length === 0) {
-        setError(data.error || "這支影片無法自動抓取字幕，可手動貼上。");
-        return;
-      }
+      const data = await fetchCaptionsForId(youtubeId);
       if (!title.trim() && data.title) {
         setTitle(data.title);
       }
-      const formatted = data.segments
+      const formatted = data.segments!
         .map((s) => `${formatSec(s.start)}-${formatSec(s.end)} | ${s.en} | ${s.zh}`)
         .join("\n");
       setScript(formatted);
-    } catch {
-      setError("抓取字幕失敗，請確認網路連線。");
+    } catch (err) {
+      setError(
+        err instanceof Error ? err.message : "抓取字幕失敗，請確認網路連線。"
+      );
     } finally {
       setFetchingCaps(false);
     }
@@ -149,8 +155,30 @@ export function ImportModal({ open, onClose, onImported }: ImportModalProps) {
       return;
     }
 
-    const segments = parseScriptLines(script);
+    let finalTitle = title.trim();
+    let segments = parseScriptLines(script);
+
+    // 1-tap convenience: if user pasted a YouTube URL and clicked Save directly without
+    // clicking "自動抓字幕" first, automatically fetch full bilingual subtitles now!
     if (segments.length === 0) {
+      setSaving(true);
+      try {
+        const data = await fetchCaptionsForId(youtubeId);
+        segments = data.segments ?? [];
+        if (!finalTitle && data.title) finalTitle = data.title;
+      } catch (err) {
+        setSaving(false);
+        setError(
+          err instanceof Error
+            ? err.message
+            : "無法自動抓取字幕，請手動貼上台詞。"
+        );
+        return;
+      }
+    }
+
+    if (segments.length === 0) {
+      setSaving(false);
       setError("請至少貼上一句英文台詞。");
       return;
     }
@@ -158,7 +186,7 @@ export function ImportModal({ open, onClose, onImported }: ImportModalProps) {
     const durationSec = Math.max(15, Math.round(segments[segments.length - 1].end));
     const newLesson: Lesson = {
       id: `custom-${Date.now()}`,
-      title: title.trim() || "My Custom Shadowing Tape",
+      title: finalTitle || "My Custom Shadowing Tape",
       subtitleZh: "自訂匯入 YouTube 片段 · 儲存於本機 IndexedDB",
       channel: "Custom Import",
       youtubeId,
@@ -177,6 +205,7 @@ export function ImportModal({ open, onClose, onImported }: ImportModalProps) {
       await onImported(newLesson);
       setUrl("");
       setTitle("");
+      setScript("");
       onClose();
     } catch {
       setError("儲存失敗，請稍後再試。");
@@ -297,7 +326,8 @@ export function ImportModal({ open, onClose, onImported }: ImportModalProps) {
               rows={4}
               value={script}
               onChange={(e) => setScript(e.target.value)}
-              className="w-full rounded-xl border border-paper-border bg-paper p-3 font-mono text-xs leading-relaxed text-ink focus:border-sage focus:outline-none"
+              placeholder="免手打！貼完連結按「自動抓字幕」，或留空直接點下方「加入主題磁帶櫃」自動抓取完整中英雙語字幕。"
+              className="w-full rounded-xl border border-paper-border bg-paper p-3 font-mono text-xs leading-relaxed text-ink placeholder:font-sans placeholder:text-ink-subtle focus:border-sage focus:outline-none"
             />
           </div>
 
@@ -309,10 +339,10 @@ export function ImportModal({ open, onClose, onImported }: ImportModalProps) {
 
           <button
             type="submit"
-            disabled={saving}
+            disabled={saving || fetchingCaps}
             className="retro-pill w-full rounded-xl bg-sage py-3 text-sm font-semibold text-paper-card hover:bg-sage-dark disabled:opacity-60"
           >
-            {saving ? "寫入磁帶中..." : "加入主題磁帶櫃"}
+            {saving ? "自動抓雙語字幕並寫入中..." : "加入主題磁帶櫃"}
           </button>
         </form>
       </div>
