@@ -1,0 +1,86 @@
+{
+  "id": "bbc-tech-c8lydp7pgr76o",
+  "category": "Tech",
+  "date": "2026-12-09",
+  "publishedAt": "2026-12-09T00:33:11.000Z",
+  "titleEn": "Australian retail giant suffers second day of chaos after suspected cyber-attack",
+  "titleZh": "澳洲零售巨頭在疑似遭受網路攻擊後，連續第二天陷入混亂",
+  "summaryEn": "Days earlier, Woolworths' database containing customer details had also been breached.",
+  "summaryZh": "幾天前，Woolworths 存放客戶詳細資訊的資料庫也遭到入侵。",
+  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/68b8/live/2dd8f0a0-f363-11f1-b3e1-198a8e1c93b8.jpg",
+  "sourceUrl": "https://www.bbc.co.uk/news/articles/c8lydp7pgr76o",
+  "readMinutes": 2,
+  "wordCount": 329,
+  "paragraphs": [
+    {
+      "id": "p-1",
+      "en": "Woolworths is Australia's largest supermarket chain",
+      "zh": "Woolworths 是澳洲最大的連鎖超市"
+    },
+    {
+      "id": "p-2",
+      "en": "Woolworth's, Australia's biggest supermarket chain, has kept its online operations shut for a second day after detecting a potential cyber-attack.",
+      "zh": "澳洲最大的連鎖超市 Woolworth's 在偵測到潛在的網路攻擊後，已連續第二天關閉線上業務。"
+    },
+    {
+      "id": "p-3",
+      "en": "The retail giant said online orders would be refunded but that customers could continue to shop in its physical stores in Australia and New Zealand.",
+      "zh": "這家零售巨頭表示，線上訂單將獲得退款，但顧客仍可繼續在其位於澳洲和紐西蘭的實體商店購物。"
+    },
+    {
+      "id": "p-4",
+      "en": "The supermarket said on Tuesday it had made the \"difficult but necessary decision\" to shut its website after a \"criminal cyber-attack\".",
+      "zh": "該超市在週二表示，在經歷「犯罪網路攻擊」後，已做出「艱難但必要的決定」，關閉其網站。"
+    },
+    {
+      "id": "p-5",
+      "en": "The move came just days after the company admitted a database containing the information of 14 million customers had been breached. It is not yet clear whether the two incidents are related.",
+      "zh": "此舉發生在該公司承認包含 1,400 萬名客戶資訊的資料庫遭到入侵的幾天後。目前尚不清楚這兩起事件是否相關。"
+    },
+    {
+      "id": "p-6",
+      "en": "Tuesday's outage also affected the supermarket's Big W department store, its Milkrun delivery service and its Everyday Rewards card scheme.",
+      "zh": "週二的服務中斷也影響到該超市的 Big W 百貨公司、Milkrun 外送服務以及 Everyday Rewards 卡方案。"
+    },
+    {
+      "id": "p-7",
+      "en": "\"We have notified the Australian and New Zealand Governments,\" the company said in a statement, apologising to its customers.",
+      "zh": "該公司在一份聲明中表示：「我們已通知澳洲和紐西蘭政府」，並向顧客致歉。"
+    },
+    {
+      "id": "p-8",
+      "en": "\"We continue to work closely with the Australian Signals Directorate, National Office of Cyber Security, government agencies and external cyber experts as we rapidly investigate this attack.\"",
+      "zh": "「我們正與澳洲信號局、國家網路安全辦公室、政府機構及外部網路專家密切合作，以快速調查此網路攻擊事件。」"
+    },
+    {
+      "id": "p-9",
+      "en": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
+      "zh": "零售巨頭 Woolworths 和 Australia Post 疑似遭到網路攻擊"
+    },
+    {
+      "id": "p-10",
+      "en": "Local media reported that the disruption was also affecting Woolworths' internal systems, including its phone systems, email and stock management.",
+      "zh": "當地媒體報導，這起中斷事件也影響到 Woolworths 的內部系統，包括電話系統、電子郵件和庫存管理。"
+    },
+    {
+      "id": "p-11",
+      "en": "On Friday, Woolworths said hackers had accessed the data of up to 14 million customers, including names, addresses, dates of birth and emails. Three days later, the national broadcaster, ABC, reported that the data of 10 million customers had been put up for sale on the dark web.",
+      "zh": "週五，Woolworths 表示，駭客已存取多達 1,400 萬名顧客的資料，包括姓名、地址、出生日期和電子郵件。三天後，澳洲國家廣播公司 (ABC) 報導，有 1,000 萬名顧客的資料已在暗網上公開販售。"
+    },
+    {
+      "id": "p-12",
+      "en": "Home Affairs Minister Tony Burke said he had been in daily contact with CEO Amanda Bardwell since the hack, adding: \"Rapid developments in technology mean threat actors have powerful new tools.\"",
+      "zh": "澳洲內政部長東尼·伯克 (Tony Burke) 表示，自駭客攻擊事件發生以來，他每天都與執行長阿曼達·巴德威爾 (Amanda Bardwell) 保持聯絡，並補充道：「科技的快速發展意味著威脅行為者擁有強大的新工具。」"
+    },
+    {
+      "id": "p-13",
+      "en": "The decision to close online operations was a \"responsible step\", he said.",
+      "zh": "他表示，關閉線上業務的決定是一個「負責任的舉措」。"
+    },
+    {
+      "id": "p-14",
+      "en": "The hack is only one of the latest cyber-security incidents around the world in recent weeks, including in supermarkets in France, where hackers spoiled food worth millions of euros by turning up the temperatures in fridges and freezers.",
+      "zh": "這起駭客攻擊只是近幾週來全球發生的多起網路安全事件之一，其中也包括法國的超市，駭客將冰箱和冷凍庫的溫度調高，導致價值數百萬歐元的食品變質。"
+    }
+  ]
+}
