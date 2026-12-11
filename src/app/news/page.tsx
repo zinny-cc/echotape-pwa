@@ -20,13 +20,29 @@ import { BottomNav } from "@/components/BottomNav";
 
 const READ_STORAGE_KEY = "meowtape_read_news_v1";
 const LIVE_NEWS_CACHE_KEY = "meowtape_live_news_v2";
+const LIVE_SYNC_DATE_KEY = "meowtape_live_news_synced_date_v1";
+
+function hasValidZhArticle(a: NewsArticle): boolean {
+  if (!a || !/[\u4e00-\u9fff]/.test(a.titleZh || "")) return false;
+  if (!Array.isArray(a.paragraphs) || a.paragraphs.length === 0) return false;
+  const zhCount = a.paragraphs.filter(
+    (p) => /[\u4e00-\u9fff]/.test(p.zh || "") && !String(p.zh).includes("對照上方英文")
+  ).length;
+  return zhCount >= Math.ceil(a.paragraphs.length * 0.8);
+}
 
 function loadCachedLiveArticles(): NewsArticle[] {
   try {
     const raw = window.localStorage.getItem(LIVE_NEWS_CACHE_KEY);
     if (!raw) return [];
     const parsed = JSON.parse(raw) as NewsArticle[];
-    return Array.isArray(parsed) ? parsed : [];
+    if (!Array.isArray(parsed)) return [];
+    // Auto-purge any broken untranslated articles that may have been cached earlier
+    const valid = parsed.filter(hasValidZhArticle);
+    if (valid.length !== parsed.length) {
+      window.localStorage.setItem(LIVE_NEWS_CACHE_KEY, JSON.stringify(valid));
+    }
+    return valid;
   } catch {
     return [];
   }
@@ -37,13 +53,19 @@ function saveCachedLiveArticles(articles: NewsArticle[]) {
     const existing = loadCachedLiveArticles();
     const map = new Map<string, NewsArticle>();
     for (const a of existing) map.set(a.id, a);
-    for (const a of articles) map.set(a.id, a);
+    for (const a of articles) {
+      if (hasValidZhArticle(a)) {
+        map.set(a.id, a);
+      }
+    }
+    // Keep at most 6 recent live-synced articles (2 days) so local cache doesn't pile up stale editions
     const merged = Array.from(map.values())
       .sort(
         (a, b) =>
+          b.date.localeCompare(a.date) ||
           new Date(b.publishedAt).getTime() - new Date(a.publishedAt).getTime()
       )
-      .slice(0, 18);
+      .slice(0, 6);
     window.localStorage.setItem(LIVE_NEWS_CACHE_KEY, JSON.stringify(merged));
   } catch {}
 }
@@ -151,11 +173,20 @@ export default function NewsstandPage() {
         setArticles(combined);
         setLoading(false);
 
-        // If any of the 3 categories is missing today's edition, automatically fetch fresh BBC World + Tech + Culture!
+        // Only auto-sync live BBC fallback if today's static edition hasn't arrived yet
+        // AND we haven't already auto-synced today (prevents piling up extra articles on repeat visits)
         const hasAllToday = (["World", "Tech", "Culture"] as const).every((cat) =>
           combined.some((a) => a.category === cat && a.date === todayStr)
         );
-        if (!hasAllToday) {
+        let alreadySyncedToday = false;
+        try {
+          alreadySyncedToday =
+            window.localStorage.getItem(LIVE_SYNC_DATE_KEY) === todayStr;
+        } catch {}
+        if (!hasAllToday && !alreadySyncedToday) {
+          try {
+            window.localStorage.setItem(LIVE_SYNC_DATE_KEY, todayStr);
+          } catch {}
           void syncLiveToday(safeStatic, false);
         }
       });

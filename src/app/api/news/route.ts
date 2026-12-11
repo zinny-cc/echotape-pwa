@@ -1,5 +1,5 @@
 import { NextRequest, NextResponse } from "next/server";
-import { translateManyEnToZhTw } from "@/lib/translate";
+import { hasChineseChars, translateManyEnToZhTw } from "@/lib/translate";
 import type { NewsArticle, NewsCategory } from "@/lib/types";
 
 const FEEDS: Array<{ category: NewsCategory; url: string }> = [
@@ -249,15 +249,25 @@ async function fetchLatestForFeed(feed: {
         .split(/\s+/)
         .filter(Boolean).length;
 
+      const validParaZhCount = paragraphsZh.filter((z) => hasChineseChars(z)).length;
+      if (
+        !hasChineseChars(titleZh) ||
+        validParaZhCount < Math.ceil(paragraphsEn.length * 0.8)
+      ) {
+        // Refuse to return untranslated English-only articles
+        return null;
+      }
+
       return {
         id: `bbc-${feed.category.toLowerCase()}-${item.slug}`,
         category: feed.category,
-        date: getTaipeiDateKey(validDate),
+        // Stamp today's Taipei edition date so /news doesn't infinitely re-trigger sync
+        date: getTaipeiDateKey(new Date()),
         publishedAt: validDate.toISOString(),
         titleEn: item.title,
-        titleZh: titleZh || item.title,
+        titleZh,
         summaryEn,
-        summaryZh: summaryZh || summaryEn,
+        summaryZh: hasChineseChars(summaryZh) ? summaryZh : summaryEn,
         imageUrl: item.imageUrl,
         sourceUrl: item.link,
         readMinutes: Math.max(2, Math.round(wordCount / 160)),
@@ -265,7 +275,9 @@ async function fetchLatestForFeed(feed: {
         paragraphs: paragraphsEn.map((en, idx) => ({
           id: `p-${idx + 1}`,
           en,
-          zh: paragraphsZh[idx] || "（對照上方英文段落閱讀）",
+          zh: hasChineseChars(paragraphsZh[idx])
+            ? paragraphsZh[idx]
+            : "（對照上方英文段落閱讀）",
         })),
       };
     }

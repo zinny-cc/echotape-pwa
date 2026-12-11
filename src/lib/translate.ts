@@ -1,9 +1,16 @@
 /**
- * High-accuracy English -> Traditional Chinese (zh-TW) sentence translator.
- * Primary: MyMemory Public API (ModernMT neural engine, zero API key required,
- * far better than raw Google Translate on news headlines, idioms & proper nouns).
- * Fallback: Google Translate (`translate.googleapis.com`) when >480 bytes or rate-limited.
+ * Reliable English -> Traditional Chinese (zh-TW) batch translator.
+ *
+ * Strategy (designed to avoid HTTP 429 rate-limits on datacenter IPs like Vercel & GitHub Actions):
+ * 1. Batched multi-q POST to `clients5.google.com/translate_a/t` (up to 8 texts per single request,
+ *    exact 1-to-1 JSON array output — cuts HTTP requests by ~8x!).
+ * 2. Batched POST to `translate.googleapis.com/translate_a/single` (`\n\n` joined chunks).
+ * 3. Per-item fallback to MyMemory (ModernMT neural engine) for entries <= 480 UTF-8 bytes.
+ * 4. Per-item fallback to `translate.googleapis.com` with retry backoff.
  */
+
+const USER_AGENT =
+  "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36";
 
 const MYMEMORY_CONTACT = "meowtape@users.noreply.github.com";
 
@@ -13,6 +20,87 @@ export function cleanZh(str: string): string {
     .replace(/([\u4e00-\u9fff，。！？、：；])\s+([\u4e00-\u9fff，。！？、：；])/g, "$1$2")
     .replace(/\s+/g, " ")
     .trim();
+}
+
+export function hasChineseChars(str: string | undefined | null): boolean {
+  return Boolean(str && /[\u4e00-\u9fff]/.test(str));
+}
+
+async function fetchClients5Batch(
+  texts: string[],
+  signal?: AbortSignal
+): Promise<string[] | null> {
+  if (texts.length === 0) return [];
+  try {
+    const params = new URLSearchParams();
+    for (const t of texts) {
+      params.append("q", t);
+    }
+    const res = await fetch(
+      "https://clients5.google.com/translate_a/t?client=dict-chrome-ex&sl=en&tl=zh-TW",
+      {
+        method: "POST",
+        signal,
+        headers: {
+          "Content-Type": "application/x-www-form-urlencoded;charset=UTF-8",
+          "User-Agent": USER_AGENT,
+        },
+        body: params,
+      }
+    );
+    if (!res.ok) return null;
+    const data = (await res.json()) as unknown;
+    if (Array.isArray(data) && data.length === texts.length) {
+      const mapped = data.map((item) => {
+        if (typeof item === "string") return cleanZh(item);
+        if (Array.isArray(item) && typeof item[0] === "string") {
+          return cleanZh(item[0]);
+        }
+        return "";
+      });
+      if (mapped.some((s) => hasChineseChars(s))) {
+        return mapped;
+      }
+    }
+    return null;
+  } catch {
+    return null;
+  }
+}
+
+async function fetchGooglePostBatch(
+  texts: string[],
+  signal?: AbortSignal
+): Promise<string[] | null> {
+  if (texts.length === 0) return [];
+  try {
+    const joined = texts.map((t) => t.replace(/\n+/g, " ").trim()).join("\n\n");
+    const res = await fetch(
+      "https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=zh-TW&dt=t",
+      {
+        method: "POST",
+        signal,
+        headers: {
+          "Content-Type": "application/x-www-form-urlencoded;charset=UTF-8",
+          "User-Agent": USER_AGENT,
+        },
+        body: new URLSearchParams({ q: joined }),
+      }
+    );
+    if (!res.ok) return null;
+    const json = (await res.json()) as unknown[];
+    if (!Array.isArray(json[0])) return null;
+    const full = (json[0] as Array<[string]>)
+      .map((seg) => seg?.[0] ?? "")
+      .join("");
+    const parts = full.split(/\n{2,}/).map(cleanZh);
+    if (parts.length === texts.length && parts.some((s) => hasChineseChars(s))) {
+      return parts;
+    }
+    return null;
+  } catch {
+    return null;
+  }
 }
 
 async function fetchMyMemorySingle(
@@ -28,7 +116,7 @@ async function fetchMyMemorySingle(
     )}&langpair=en|zh-TW&de=${encodeURIComponent(MYMEMORY_CONTACT)}`;
     const res = await fetch(url, {
       signal,
-      next: { revalidate: 86400 },
+      headers: { "User-Agent": USER_AGENT },
     });
     if (!res.ok) return null;
     const data = (await res.json()) as {
@@ -41,7 +129,7 @@ async function fetchMyMemorySingle(
     if (
       !translated ||
       /MYMEMORY WARNING|QUERY LENGTH LIMIT|INVALID LANGUAGE/i.test(translated) ||
-      !/[\u4e00-\u9fff]/.test(translated)
+      !hasChineseChars(translated)
     ) {
       return null;
     }
@@ -61,7 +149,7 @@ async function fetchGoogleSingle(
     )}`;
     const res = await fetch(url, {
       signal,
-      next: { revalidate: 86400 },
+      headers: { "User-Agent": USER_AGENT },
     });
     if (!res.ok) return "";
     const json = (await res.json()) as unknown[];
@@ -85,27 +173,72 @@ export async function translateEnToZhTw(
   const neural = await fetchMyMemorySingle(trimmed, signal);
   if (neural) return neural;
 
-  return fetchGoogleSingle(trimmed, signal);
+  const single = await fetchGoogleSingle(trimmed, signal);
+  if (hasChineseChars(single)) return single;
+
+  const batchFallback = await fetchClients5Batch([trimmed], signal);
+  return batchFallback?.[0] ?? single;
 }
 
 export async function translateManyEnToZhTw(
   texts: string[],
-  concurrency = 4
+  concurrency = 3
 ): Promise<string[]> {
   const results = new Array<string>(texts.length).fill("");
-  let nextIdx = 0;
+  const cleaned = texts.map((t) => String(t || "").trim());
 
-  async function worker() {
-    while (nextIdx < texts.length) {
-      const idx = nextIdx++;
-      results[idx] = await translateEnToZhTw(texts[idx]);
+  // Build chunks of up to 8 items (~1800 chars max) to minimize HTTP calls
+  const chunks: number[][] = [];
+  let current: number[] = [];
+  let currentChars = 0;
+  for (let i = 0; i < cleaned.length; i++) {
+    if (!cleaned[i]) continue;
+    const len = cleaned[i].length;
+    if (current.length >= 8 || (current.length > 0 && currentChars + len > 1800)) {
+      chunks.push(current);
+      current = [];
+      currentChars = 0;
+    }
+    current.push(i);
+    currentChars += len;
+  }
+  if (current.length > 0) chunks.push(current);
+
+  for (const idxs of chunks) {
+    const slice = idxs.map((i) => cleaned[i]);
+    let translated = await fetchClients5Batch(slice);
+    if (!translated) {
+      translated = await fetchGooglePostBatch(slice);
+    }
+    if (translated) {
+      for (let k = 0; k < idxs.length; k++) {
+        if (hasChineseChars(translated[k])) {
+          results[idxs[k]] = translated[k];
+        }
+      }
     }
   }
 
-  const workers = Array.from(
-    { length: Math.min(concurrency, Math.max(1, texts.length)) },
-    () => worker()
-  );
-  await Promise.all(workers);
+  // Fill any remaining missing items via single-item fallback (MyMemory -> Google)
+  const missingIdxs = cleaned
+    .map((t, i) => (t && !hasChineseChars(results[i]) ? i : -1))
+    .filter((i) => i >= 0);
+
+  if (missingIdxs.length > 0) {
+    let cursor = 0;
+    async function worker() {
+      while (cursor < missingIdxs.length) {
+        const idx = missingIdxs[cursor++];
+        results[idx] = await translateEnToZhTw(cleaned[idx]);
+      }
+    }
+    await Promise.all(
+      Array.from(
+        { length: Math.min(concurrency, missingIdxs.length) },
+        () => worker()
+      )
+    );
+  }
+
   return results;
 }

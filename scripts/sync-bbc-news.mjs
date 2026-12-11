@@ -224,17 +224,99 @@ function extractOgImage(html) {
   return m ? decodeHtml(m[1]) : undefined;
 }
 
+function hasChineseChars(str) {
+  return Boolean(str && /[\u4e00-\u9fff]/.test(str));
+}
+
+function isArticleMissingChinese(art) {
+  if (!art) return true;
+  if (!hasChineseChars(art.titleZh)) return true;
+  const paras = Array.isArray(art.paragraphs) ? art.paragraphs : [];
+  if (paras.length === 0) return false;
+  const validZhCount = paras.filter(
+    (p) => hasChineseChars(p.zh) && !String(p.zh).includes("對照上方英文")
+  ).length;
+  return validZhCount < Math.ceil(paras.length * 0.8);
+}
+
+async function fetchClients5Batch(texts) {
+  if (texts.length === 0) return [];
+  for (let attempt = 0; attempt < 2; attempt++) {
+    try {
+      const params = new URLSearchParams();
+      for (const t of texts) params.append("q", t);
+      const res = await fetch(
+        "https://clients5.google.com/translate_a/t?client=dict-chrome-ex&sl=en&tl=zh-TW",
+        {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/x-www-form-urlencoded;charset=UTF-8",
+            "User-Agent": USER_AGENT,
+          },
+          body: params,
+        }
+      );
+      if (res.ok) {
+        const data = await res.json();
+        if (Array.isArray(data) && data.length === texts.length) {
+          const mapped = data.map((item) => {
+            if (typeof item === "string") return cleanZh(item);
+            if (Array.isArray(item) && typeof item[0] === "string") {
+              return cleanZh(item[0]);
+            }
+            return "";
+          });
+          if (mapped.some((s) => hasChineseChars(s))) return mapped;
+        }
+      }
+    } catch {}
+    await new Promise((r) => setTimeout(r, 600 * (attempt + 1)));
+  }
+  return null;
+}
+
+async function fetchGooglePostBatch(texts) {
+  if (texts.length === 0) return [];
+  for (let attempt = 0; attempt < 2; attempt++) {
+    try {
+      const joined = texts.map((t) => String(t).replace(/\n+/g, " ").trim()).join("\n\n");
+      const res = await fetch(
+        "https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=zh-TW&dt=t",
+        {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/x-www-form-urlencoded;charset=UTF-8",
+            "User-Agent": USER_AGENT,
+          },
+          body: new URLSearchParams({ q: joined }),
+        }
+      );
+      if (res.ok) {
+        const data = await res.json();
+        const full = (data?.[0] || []).map((x) => x?.[0] ?? "").join("");
+        const parts = full.split(/\n{2,}/).map(cleanZh);
+        if (parts.length === texts.length && parts.some((s) => hasChineseChars(s))) {
+          return parts;
+        }
+      }
+    } catch {}
+    await new Promise((r) => setTimeout(r, 600 * (attempt + 1)));
+  }
+  return null;
+}
+
 async function translateSingleZh(text) {
   const trimmed = String(text || "").trim();
   if (!trimmed) return "";
 
-  // Primary: MyMemory (ModernMT neural engine, zero API key, much better on headlines/idioms)
+  // Primary single fallback: MyMemory (ModernMT neural engine, <= 480 UTF-8 bytes)
   if (Buffer.byteLength(trimmed, "utf8") <= 480) {
     try {
       const res = await fetch(
         `https://api.mymemory.translated.net/get?q=${encodeURIComponent(
           trimmed
-        )}&langpair=en|zh-TW&de=meowtape%40users.noreply.github.com`
+        )}&langpair=en|zh-TW&de=meowtape%40users.noreply.github.com`,
+        { headers: { "User-Agent": USER_AGENT } }
       );
       if (res.ok) {
         const data = await res.json();
@@ -244,7 +326,7 @@ async function translateSingleZh(text) {
           data?.responseStatus === 200 &&
           t &&
           !/MYMEMORY WARNING|QUERY LENGTH LIMIT|INVALID LANGUAGE/i.test(t) &&
-          /[\u4e00-\u9fff]/.test(t)
+          hasChineseChars(t)
         ) {
           return cleanZh(t);
         }
@@ -252,28 +334,66 @@ async function translateSingleZh(text) {
     } catch {}
   }
 
-  // Fallback: Google Translate
+  // Fallback: Google Translate single GET with User-Agent & backoff
   for (let attempt = 0; attempt < 3; attempt++) {
     try {
       const res = await fetch(
-        `https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=zh-TW&dt=t&q=${encodeURIComponent(trimmed)}`
+        `https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=zh-TW&dt=t&q=${encodeURIComponent(trimmed)}`,
+        { headers: { "User-Agent": USER_AGENT } }
       );
       if (res.ok) {
         const data = await res.json();
-        const out = cleanZh((data[0] || []).map((x) => x[0]).join(""));
-        if (out) return out;
+        const out = cleanZh((data?.[0] || []).map((x) => x?.[0] ?? "").join(""));
+        if (hasChineseChars(out)) return out;
       }
     } catch {}
-    await new Promise((r) => setTimeout(r, 350 * (attempt + 1)));
+    await new Promise((r) => setTimeout(r, 500 * (attempt + 1)));
   }
   return "";
 }
 
 async function translateManyZh(texts) {
-  const out = [];
-  for (const t of texts) {
-    out.push(await translateSingleZh(t));
-    await new Promise((r) => setTimeout(r, 120));
+  const cleaned = texts.map((t) => String(t || "").trim());
+  const out = new Array(cleaned.length).fill("");
+
+  // Batch up to 8 paragraphs (~1800 chars) per request to avoid HTTP 429 on CI runners
+  const chunks = [];
+  let cur = [];
+  let curChars = 0;
+  for (let i = 0; i < cleaned.length; i++) {
+    if (!cleaned[i]) continue;
+    if (cur.length >= 8 || (cur.length > 0 && curChars + cleaned[i].length > 1800)) {
+      chunks.push(cur);
+      cur = [];
+      curChars = 0;
+    }
+    cur.push(i);
+    curChars += cleaned[i].length;
+  }
+  if (cur.length > 0) chunks.push(cur);
+
+  for (const idxs of chunks) {
+    const slice = idxs.map((i) => cleaned[i]);
+    let translated = await fetchClients5Batch(slice);
+    if (!translated) {
+      translated = await fetchGooglePostBatch(slice);
+    }
+    if (translated) {
+      for (let k = 0; k < idxs.length; k++) {
+        if (hasChineseChars(translated[k])) {
+          out[idxs[k]] = translated[k];
+        }
+      }
+    }
+    await new Promise((r) => setTimeout(r, 250));
+  }
+
+  // Repair any still-empty lines individually
+  for (let i = 0; i < cleaned.length; i++) {
+    if (cleaned[i] && !hasChineseChars(out[i])) {
+      out[i] = await translateSingleZh(cleaned[i]);
+      await new Promise((r) => setTimeout(r, 200));
+    }
   }
   return out;
 }
@@ -281,8 +401,10 @@ async function translateManyZh(texts) {
 async function main() {
   const perCategory = getArgInt("--per-category", 1);
   const dictOnly = process.argv.includes("--dict-only");
+  const repairOnly = process.argv.includes("--repair-only");
   const categoryArg = process.argv.find((a) => a.startsWith("--category="));
   const onlyCategory = categoryArg ? categoryArg.split("=")[1]?.trim().toLowerCase() : "";
+  const editionDateStr = getTaipeiDateKey(new Date());
   fs.mkdirSync(NEWS_DIR, { recursive: true });
 
   let existingIndex = [];
@@ -293,16 +415,73 @@ async function main() {
       existingIndex = [];
     }
   }
+
+  // Step 0: Auto-repair any existing stored articles that lost Chinese translations
+  let repairedCount = 0;
+  for (let idx = 0; idx < existingIndex.length; idx++) {
+    const meta = existingIndex[idx];
+    const artPath = path.join(NEWS_DIR, `${meta.id}.json`);
+    if (!fs.existsSync(artPath)) continue;
+    try {
+      const full = JSON.parse(fs.readFileSync(artPath, "utf8"));
+      if (!isArticleMissingChinese(full)) continue;
+      console.log(`Repairing missing Chinese translations for ${meta.id}...`);
+      const parasEn = (full.paragraphs || []).map((p) => p.en);
+      const [titleZh, summaryZh, ...paragraphsZh] = await translateManyZh([
+        full.titleEn,
+        full.summaryEn || parasEn[0] || "",
+        ...parasEn,
+      ]);
+      const repaired = {
+        ...full,
+        titleZh: hasChineseChars(titleZh) ? titleZh : full.titleZh,
+        summaryZh: hasChineseChars(summaryZh) ? summaryZh : full.summaryZh,
+        paragraphs: (full.paragraphs || []).map((p, pi) => ({
+          ...p,
+          zh: hasChineseChars(paragraphsZh[pi]) ? paragraphsZh[pi] : p.zh,
+        })),
+      };
+      if (!isArticleMissingChinese(repaired)) {
+        fs.writeFileSync(artPath, JSON.stringify(repaired, null, 2));
+        existingIndex[idx] = {
+          ...meta,
+          titleZh: repaired.titleZh,
+          summaryZh: repaired.summaryZh,
+        };
+        repairedCount++;
+        console.log(`Repaired [${meta.category}] ${meta.id}: ${repaired.titleZh}`);
+      } else {
+        console.warn(`Still unable to repair ${meta.id} (translation API unavailable).`);
+      }
+    } catch (err) {
+      console.warn(`Error repairing ${meta.id}:`, err.message);
+    }
+  }
+
   const existingIds = new Set(existingIndex.map((a) => a.id));
   const added = [];
 
-  const targetFeeds = dictOnly
-    ? []
-    : onlyCategory
-    ? FEEDS.filter((f) => f.category.toLowerCase() === onlyCategory)
-    : FEEDS;
+  const targetFeeds =
+    dictOnly || repairOnly
+      ? []
+      : onlyCategory
+      ? FEEDS.filter((f) => f.category.toLowerCase() === onlyCategory)
+      : FEEDS;
 
   for (const feed of targetFeeds) {
+    // When running normal daily sync (--per-category=1), guarantee at most 1 edition per category per Taipei day
+    if (
+      perCategory === 1 &&
+      existingIndex.some(
+        (a) => a.category === feed.category && a.date === editionDateStr
+      )
+    ) {
+      console.log(
+        `Skipping BBC ${feed.category}: already have ${editionDateStr} edition.`
+      );
+      continue;
+    }
+
     console.log(`Fetching BBC ${feed.category} RSS...`);
     let rssXml = "";
     try {
@@ -350,7 +529,6 @@ async function main() {
         const validDate = Number.isNaN(publishedDate.getTime())
           ? new Date()
           : publishedDate;
-        const dateStr = getTaipeiDateKey(validDate);
         const imageUrl = item.imageUrl || extractOgImage(html);
         const summaryEn = item.description || paragraphsEn[0];
 
@@ -363,7 +541,9 @@ async function main() {
         const paragraphs = paragraphsEn.map((en, idx) => ({
           id: `p-${idx + 1}`,
           en,
-          zh: paragraphsZh[idx] || "（對照上方英文段落閱讀）",
+          zh: hasChineseChars(paragraphsZh[idx])
+            ? paragraphsZh[idx]
+            : "（對照上方英文段落閱讀）",
         }));
 
         const wordCount = paragraphsEn
@@ -376,18 +556,27 @@ async function main() {
         const fullArticle = {
           id,
           category: feed.category,
-          date: dateStr,
+          // Always stamp today's Taipei edition date so daily issues stay 1 per category per day
+          date: editionDateStr,
           publishedAt: validDate.toISOString(),
           titleEn: item.title,
-          titleZh: titleZh || item.title,
+          titleZh: hasChineseChars(titleZh) ? titleZh : item.title,
           summaryEn,
-          summaryZh: summaryZh || summaryEn,
+          summaryZh: hasChineseChars(summaryZh) ? summaryZh : summaryEn,
           imageUrl,
           sourceUrl: item.link,
           readMinutes,
           wordCount,
           paragraphs,
         };
+
+        // Never commit an untranslated English-only article into public/news/
+        if (isArticleMissingChinese(fullArticle)) {
+          console.warn(
+            `Skip [${feed.category}] ${id}: Chinese translation failed; refusing to commit untranslated article.`
+          );
+          break;
+        }
 
         fs.writeFileSync(
           path.join(NEWS_DIR, `${id}.json`),
@@ -492,7 +681,7 @@ async function main() {
   }
 
   console.log(
-    `BBC Sync complete! Added ${added.length} new article(s); total stored: ${merged.length}.`
+    `BBC Sync complete! Added ${added.length} new article(s), repaired ${repairedCount} article(s); total stored: ${merged.length}.`
   );
 }
 
