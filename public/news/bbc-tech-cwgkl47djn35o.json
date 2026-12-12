@@ -1,0 +1,86 @@
+{
+  "id": "bbc-tech-cwgkl47djn35o",
+  "category": "Tech",
+  "date": "2026-12-12",
+  "publishedAt": "2026-12-12T00:28:04.000Z",
+  "titleEn": "Ryanair reports data breach, affecting half a million passengers",
+  "titleZh": "瑞安航空 (Ryanair) 報告資料外洩事件，影響 50 萬名乘客",
+  "summaryEn": "UK sales platform Gumtree also reported a \"cyber-security incident\" affecting private customer information.",
+  "summaryZh": "英國銷售平台 Gumtree 也報告了一起影響私人客戶資訊的「網路安全事件」。",
+  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/3f13/live/83464970-8414-11f1-b3ec-1d7f0502d196.png",
+  "sourceUrl": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o",
+  "readMinutes": 2,
+  "wordCount": 292,
+  "paragraphs": [
+    {
+      "id": "p-1",
+      "en": "Ryanair, Gumtree, and Wizz Air have become the latest companies to report that customer data has been compromised in a cyber-security incident.",
+      "zh": "瑞安航空 (Ryanair)、Gumtree 和威茲航空 (Wizz Air) 是最近幾家報告客戶資料因網路安全事件而遭到洩露的公司。"
+    },
+    {
+      "id": "p-2",
+      "en": "The low-cost Irish airline Ryanair said on Friday that a data breach at third-party payment service APEXX had affected the personal information of up to half a million passengers, but no payment information had been accessed, it said.",
+      "zh": "愛爾蘭廉價航空公司瑞安航空 (Ryanair) 週五表示，第三方支付服務公司 APEXX 的資料外洩事件影響了多達 50 萬名乘客的個人資訊，但該公司表示，沒有付款資訊遭到存取。"
+    },
+    {
+      "id": "p-3",
+      "en": "UK sales platform Gumtree also reported a \"cyber-security incident\" on Friday affecting private customer information.",
+      "zh": "英國銷售平台 Gumtree 也於週五通報一起「網路安全事件」，該事件影響到私人客戶的資訊。"
+    },
+    {
+      "id": "p-4",
+      "en": "The breaches follow multiple similar problems, including several days of disruption at the Department for Work and Pensions last month, and a string of other events in the UK and worldwide since.",
+      "zh": "這些資料外洩事件發生之前，已有多起類似問題，包括上個月英國工作與退休金部 (Department for Work and Pensions) 連續數日的服務中斷，以及自此之後在英國和全球各地發生的一系列其他事件。"
+    },
+    {
+      "id": "p-5",
+      "en": "This week alone Woolworths in Australia and Australia Post experienced cyber-attacks affecting millions of customers.",
+      "zh": "光是本週，澳洲的 Woolworths 和 Australia Post 就遭遇了影響數百萬名客戶的網路攻擊。"
+    },
+    {
+      "id": "p-6",
+      "en": "Changi airport in Singapore said the personal data of about 1.7 million passengers had been stolen.",
+      "zh": "新加坡樟宜機場表示，約有 170 萬名旅客的個人資料遭竊。"
+    },
+    {
+      "id": "p-7",
+      "en": "Hungarian low-cost airline Wizz Air has confirmed several customer accounts were affected in a security incident on Thursday.",
+      "zh": "匈牙利廉價航空公司 Wizz Air 已證實，有幾位客戶的帳戶在週四的資安事件中受到影響。"
+    },
+    {
+      "id": "p-8",
+      "en": "Food manufacturer Nestle also confirmed on Thursday that hackers had accessed some of its data, including information about staff and customers.",
+      "zh": "食品製造商雀巢 (Nestle) 也在週四證實，駭客已存取其部分資料，包括員工和客戶的資訊。"
+    },
+    {
+      "id": "p-9",
+      "en": "In the UK there have been data breaches at the investment platform Hargreaves Lansdow and, builders merchant Travis Perkins. On Thursday some customers of Tesco's Whoosh service were told a third-party delivery partner had experienced a data breach affecting personal information but not payment details or passwords.",
+      "zh": "在英國，投資平台 Hargreaves Lansdow 和建材商 Travis Perkins 都曾發生過資料外洩事件。週四，Tesco 的 Whoosh 服務的一些客戶被告知，一家第三方配送合作夥伴發生了資料外洩事件，影響到個人資訊，但未影響到付款資訊或密碼。"
+    },
+    {
+      "id": "p-10",
+      "en": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
+      "zh": "零售巨頭 Woolworths 和 Australia Post 疑似遭到網路攻擊"
+    },
+    {
+      "id": "p-11",
+      "en": "Data of 1.7 million passengers stolen in Singapore Changi airport hack",
+      "zh": "新加坡樟宜機場遭駭，170 萬名旅客的資料遭竊"
+    },
+    {
+      "id": "p-12",
+      "en": "Builders merchant Travis Perkins hit by cyber-attack",
+      "zh": "建材商 Travis Perkins 遭受網路攻擊"
+    },
+    {
+      "id": "p-13",
+      "en": "NI numbers and account information stolen in Hargreaves Lansdown cyber-attack",
+      "zh": "Hargreaves Lansdown 網路攻擊事件導致國民保險號碼 (NI Number) 和帳戶資訊遭竊"
+    },
+    {
+      "id": "p-14",
+      "en": "On Friday Ryanair said the incident had taken place within the third-party payment platform, APEXX, and it had put a halt to the processing of payments \"pending a full resolution\".",
+      "zh": "瑞安航空 (Ryanair) 在週五表示，該事件發生在第三方支付平台 APEXX 上，且該公司已暫停處理款項，「以待問題完全解決」。"
+    }
+  ]
+}
