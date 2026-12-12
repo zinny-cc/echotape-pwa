@@ -396,6 +396,79 @@ export default function PetsPage() {
         )}
       </section>
 
+      {/* Pantry: Owned Cans with Target Cat Selector (directly below cat status so eating animation stays in view!) */}
+      <section className="mb-4" aria-label="我的罐頭櫃">
+        <div className="mb-2 flex items-center justify-between">
+          <div className="flex items-center gap-1.5">
+            <Utensils className="h-4 w-4 text-sage-dark" />
+            <h2 className="font-serif text-base font-semibold text-ink">
+              我的罐頭櫃
+            </h2>
+          </div>
+          <span className="font-mono text-[11px] text-ink-subtle">
+            庫存 {totalOwnedCans} 罐
+          </span>
+        </div>
+
+        {ownedCans.length === 0 ? (
+          <div className="retro-card rounded-2xl border-dashed px-4 py-3 text-center">
+            <p className="text-xs font-medium text-ink">罐頭櫃目前空空的</p>
+            <p className="mt-0.5 text-[11px] text-ink-muted">
+              到下方「復古罐頭小舖」買罐頭，就能直接在這邊開罐看牠們跑去碗架吃飯！
+            </p>
+          </div>
+        ) : (
+          <div className="space-y-2">
+            {ownedCans.map((can) => {
+              const qty = petState?.cans[can.id] ?? 0;
+              return (
+                <div
+                  key={can.id}
+                  className="retro-card flex flex-col gap-2.5 rounded-2xl p-3"
+                >
+                  <div className="flex items-center gap-2.5">
+                    <MiniCanIcon can={can} />
+                    <div className="min-w-0">
+                      <div className="flex items-center gap-2">
+                        <h3 className="font-serif text-sm font-semibold text-ink">
+                          {can.name}
+                        </h3>
+                        <span className="rounded-full bg-sage-soft px-2 py-0.5 font-mono text-[10px] font-bold text-sage-dark">
+                          ×{qty}
+                        </span>
+                      </div>
+                      <p className="mt-0.5 text-[11px] text-ink-muted">
+                        開心翻肚 {can.happyHours} 小時 · 親密度 +
+                        {can.affectionGain}
+                      </p>
+                    </div>
+                  </div>
+
+                  <div className="grid grid-cols-2 gap-2">
+                    <button
+                      type="button"
+                      disabled={eatingCatId !== null}
+                      onClick={() => handleFeedCat("verdi", can)}
+                      className="retro-pill rounded-xl bg-sage py-2 text-xs font-semibold text-paper-card hover:bg-sage-dark disabled:opacity-50"
+                    >
+                      餵 Verdi（三花）
+                    </button>
+                    <button
+                      type="button"
+                      disabled={eatingCatId !== null}
+                      onClick={() => handleFeedCat("porcini", can)}
+                      className="retro-pill rounded-xl bg-terracotta py-2 text-xs font-semibold text-paper-card hover:bg-terracotta-dark disabled:opacity-50"
+                    >
+                      餵 牛肝菌（橘貓）
+                    </button>
+                  </div>
+                </div>
+              );
+            })}
+          </div>
+        )}
+      </section>
+
       {/* Daily 5-Word Learning Mission Card */}
       <section
         className="retro-card mb-4 rounded-3xl p-4"
@@ -457,79 +530,6 @@ export default function PetsPage() {
             </Link>
           </div>
         </div>
-      </section>
-
-      {/* Pantry: Owned Cans with Target Cat Selector */}
-      <section className="mb-5" aria-label="我的罐頭櫃">
-        <div className="mb-2.5 flex items-center justify-between">
-          <div className="flex items-center gap-1.5">
-            <Utensils className="h-4 w-4 text-sage-dark" />
-            <h2 className="font-serif text-lg font-semibold text-ink">
-              我的罐頭櫃
-            </h2>
-          </div>
-          <span className="font-mono text-[11px] text-ink-subtle">
-            庫存 {totalOwnedCans} 罐
-          </span>
-        </div>
-
-        {ownedCans.length === 0 ? (
-          <div className="retro-card rounded-2xl border-dashed p-4 text-center">
-            <p className="text-xs font-medium text-ink">罐頭櫃目前空空的</p>
-            <p className="mt-1 text-[11px] text-ink-muted">
-              到下方「復古罐頭小舖」買罐頭，開罐時對應的貓咪會親自跑去木頭雙碗架吃飯喔！
-            </p>
-          </div>
-        ) : (
-          <div className="space-y-2.5">
-            {ownedCans.map((can) => {
-              const qty = petState?.cans[can.id] ?? 0;
-              return (
-                <div
-                  key={can.id}
-                  className="retro-card flex flex-col gap-3 rounded-2xl p-3.5"
-                >
-                  <div className="flex items-center gap-3">
-                    <MiniCanIcon can={can} />
-                    <div>
-                      <div className="flex items-center gap-2">
-                        <h3 className="font-serif text-sm font-semibold text-ink">
-                          {can.name}
-                        </h3>
-                        <span className="rounded-full bg-sage-soft px-2 py-0.5 font-mono text-[10px] font-bold text-sage-dark">
-                          ×{qty}
-                        </span>
-                      </div>
-                      <p className="mt-0.5 text-[11px] text-ink-muted">
-                        開心翻肚 {can.happyHours} 小時 · 親密度 +
-                        {can.affectionGain}
-                      </p>
-                    </div>
-                  </div>
-
-                  <div className="grid grid-cols-2 gap-2">
-                    <button
-                      type="button"
-                      disabled={eatingCatId !== null}
-                      onClick={() => handleFeedCat("verdi", can)}
-                      className="retro-pill rounded-xl bg-sage py-2 text-xs font-semibold text-paper-card hover:bg-sage-dark disabled:opacity-50"
-                    >
-                      餵 Verdi（三花）
-                    </button>
-                    <button
-                      type="button"
-                      disabled={eatingCatId !== null}
-                      onClick={() => handleFeedCat("porcini", can)}
-                      className="retro-pill rounded-xl bg-terracotta py-2 text-xs font-semibold text-paper-card hover:bg-terracotta-dark disabled:opacity-50"
-                    >
-                      餵 牛肝菌（橘貓）
-                    </button>
-                  </div>
-                </div>
-              );
-            })}
-          </div>
-        )}
       </section>
 
       {/* Retro Can Shop */}
