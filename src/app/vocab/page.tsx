@@ -644,6 +644,7 @@ export default function VocabPage() {
           initialCollectionId={activeScopeId}
           onExit={() => setStudyMode("list")}
           onMarkMasteredBatch={handleMarkMasteredBatch}
+          onSetWordMastered={handleSetWordMastered}
           onPetStateChange={refreshPetAlert}
         />
       ) : (

@@ -36,6 +36,7 @@ interface VocabQuizProps {
   initialCollectionId?: string;
   onExit: () => void;
   onMarkMasteredBatch: (ids: string[]) => Promise<void>;
+  onSetWordMastered?: (id: string, mastered: boolean) => Promise<void>;
   onPetStateChange?: () => void;
 }
 
@@ -194,6 +195,7 @@ export function VocabQuiz({
   initialCollectionId = "ALL",
   onExit,
   onMarkMasteredBatch,
+  onSetWordMastered,
   onPetStateChange,
 }: VocabQuizProps) {
   const [phase, setPhase] = useState<"setup" | "playing" | "summary">("setup");
@@ -370,8 +372,14 @@ export function VocabQuiz({
       { word: currentQuestion.word, correct: ok, userAnswer: spellInput.trim() },
     ]);
     if (ok) {
-      void onMarkMasteredBatch([currentQuestion.word.id]);
+      if (onSetWordMastered) {
+        void onSetWordMastered(currentQuestion.word.id, true);
+      } else {
+        void onMarkMasteredBatch([currentQuestion.word.id]);
+      }
       void trackCorrectWordReward(currentQuestion.word.id);
+    } else if (currentQuestion.word.mastered) {
+      void onSetWordMastered?.(currentQuestion.word.id, false);
     }
     speak(currentQuestion.word.word, 0.92);
   };
@@ -388,8 +396,14 @@ export function VocabQuiz({
       { word: currentQuestion.word, correct: ok, userAnswer: option },
     ]);
     if (ok) {
-      void onMarkMasteredBatch([currentQuestion.word.id]);
+      if (onSetWordMastered) {
+        void onSetWordMastered(currentQuestion.word.id, true);
+      } else {
+        void onMarkMasteredBatch([currentQuestion.word.id]);
+      }
       void trackCorrectWordReward(currentQuestion.word.id);
+    } else if (currentQuestion.word.mastered) {
+      void onSetWordMastered?.(currentQuestion.word.id, false);
     }
     if (mode === "en-to-zh") {
       speak(currentQuestion.word.word, 0.92);
@@ -411,9 +425,14 @@ export function VocabQuiz({
   };
 
   const correctCount = results.filter((r) => r.correct).length;
-  const missedWords = results.filter((r) => !r.correct).map((r) => r.word);
+  const missedWords = results
+    .filter((r) => !r.correct)
+    .map((r) => ({ ...r.word, mastered: false }));
   const correctWordIds = results
     .filter((r) => r.correct && !r.word.mastered)
+    .map((r) => r.word.id);
+  const demotedWordIds = results
+    .filter((r) => !r.correct && r.word.mastered)
     .map((r) => r.word.id);
 
   // ======================== PHASE 1: SETUP ========================
@@ -603,17 +622,26 @@ export function VocabQuiz({
               : "別灰心，多聽幾次發音並結合原句再練一輪吧！"}
           </p>
 
-          {correctWordIds.length > 0 ? (
-            <p className="mt-4 inline-flex items-center gap-1.5 rounded-full border border-sage/35 bg-sage-soft px-3.5 py-1.5 font-mono text-[11px] font-semibold text-sage-dark">
-              <CheckCircle2 className="h-3.5 w-3.5" />
-              本次答對的 {correctWordIds.length} 個單字已自動標記為「已熟記」
-            </p>
-          ) : correctCount > 0 ? (
-            <p className="mt-4 inline-flex items-center gap-1.5 rounded-full border border-sage/35 bg-sage-soft px-3.5 py-1.5 font-mono text-[11px] font-semibold text-sage-dark">
-              <CheckCircle2 className="h-3.5 w-3.5" />
-              答對的單字皆已保持在「已熟記」清單
-            </p>
-          ) : null}
+          <div className="mt-4 flex flex-col items-center gap-1.5">
+            {correctWordIds.length > 0 ? (
+              <p className="inline-flex items-center gap-1.5 rounded-full border border-sage/35 bg-sage-soft px-3.5 py-1.5 font-mono text-[11px] font-semibold text-sage-dark">
+                <CheckCircle2 className="h-3.5 w-3.5" />
+                本次答對的 {correctWordIds.length} 個單字已自動標記為「已熟記」
+              </p>
+            ) : correctCount > 0 ? (
+              <p className="inline-flex items-center gap-1.5 rounded-full border border-sage/35 bg-sage-soft px-3.5 py-1.5 font-mono text-[11px] font-semibold text-sage-dark">
+                <CheckCircle2 className="h-3.5 w-3.5" />
+                答對的單字皆已保持在「已熟記」清單
+              </p>
+            ) : null}
+
+            {demotedWordIds.length > 0 && (
+              <p className="inline-flex items-center gap-1.5 rounded-full border border-terracotta/35 bg-terracotta-soft px-3.5 py-1.5 font-mono text-[11px] font-semibold text-terracotta-dark">
+                <RotateCcw className="h-3.5 w-3.5" />
+                答錯的 {demotedWordIds.length} 個已熟記單字已改回「複習中」
+              </p>
+            )}
+          </div>
 
           {sessionEarnedCoins > 0 && (
             <div className="mt-4 flex flex-col items-center gap-2 rounded-2xl border border-ochre/40 bg-ochre-soft p-3 text-[#8B6824]">
@@ -648,11 +676,15 @@ export function VocabQuiz({
                   <span className="font-serif text-base font-semibold text-ink">
                     {r.word.word}
                   </span>
-                  {r.correct && (
+                  {r.correct ? (
                     <span className="rounded-md bg-sage-soft px-1.5 py-0.5 font-mono text-[9px] font-semibold text-sage-dark">
                       已熟記
                     </span>
-                  )}
+                  ) : r.word.mastered ? (
+                    <span className="rounded-md bg-terracotta-soft px-1.5 py-0.5 font-mono text-[9px] font-semibold text-terracotta-dark">
+                      改回複習中
+                    </span>
+                  ) : null}
                   {r.word.ipa && (
                     <span className="font-mono text-[11px] text-ink-subtle">
                       {r.word.ipa}
@@ -902,6 +934,11 @@ export function VocabQuiz({
                   <>
                     <XCircle className="h-4 w-4 shrink-0" />
                     正確答案：{word.word}
+                    {word.mastered && (
+                      <span className="rounded-full bg-paper-card/85 px-2 py-0.5 font-mono text-[10px] font-semibold text-terracotta-dark">
+                        已改回複習中
+                      </span>
+                    )}
                   </>
                 )}
               </p>
