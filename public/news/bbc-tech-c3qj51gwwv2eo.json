@@ -1,0 +1,86 @@
+{
+  "id": "bbc-tech-c3qj51gwwv2eo",
+  "category": "Tech",
+  "date": "2026-12-13",
+  "publishedAt": "2026-12-11T21:49:15.000Z",
+  "titleEn": "Jensen Huang was unsure if he had security clearance. How is that possible?",
+  "titleZh": "黃仁勳不確定自己是否有安全許可。這怎麼可能？",
+  "summaryEn": "The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues.",
+  "summaryZh": "這位英偉達老闆向美國立法者提供的證詞引發了人們對其處理國家安全問題的方式的更多質疑。",
+  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/b237/live/5c87dfe0-f4e6-11f1-8195-9b194497d3ab.jpg",
+  "sourceUrl": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo",
+  "readMinutes": 2,
+  "wordCount": 288,
+  "paragraphs": [
+    {
+      "id": "p-1",
+      "en": "Nvidia CEO Jensen Huang has put the ocmpany at the center of major US national security concerns",
+      "zh": "英偉達執行長黃仁勳將該公司置於美國主要國家安全疑慮的中心"
+    },
+    {
+      "id": "p-2",
+      "en": "Nvidia's Jensen Huang this week admitted and apologised for his \"poor judgement about security\" during his latest round of questioning before US lawmakers.",
+      "zh": "英偉達的黃仁勳本週在美國立法者的最新一輪質詢中承認並為自己的「安全判斷失誤」道歉。"
+    },
+    {
+      "id": "p-3",
+      "en": "Poor judgment may be an understatement.",
+      "zh": "判斷力不佳可能是一種輕描淡寫的說法。"
+    },
+    {
+      "id": "p-4",
+      "en": "Huang's extramarital affair with a tech executive, now suspected of working as a spy, has not only thrown his company, Nvidia, into turmoil, it has potentially given China access to computer technology that the US considers crucial to national security.",
+      "zh": "黃與一名被懷疑從事間諜活動的科技高管的婚外情不僅讓他的公司英偉達陷入混亂，還可能讓中國獲得美國認為對國家安全至關重要的電腦技術。"
+    },
+    {
+      "id": "p-5",
+      "en": "The billionaire left his cell phone and computer in the presence of his mistress. He kept the relationship secret from everyone, including the US government.",
+      "zh": "這位億萬富翁把他的手機和電腦留在了情婦面前。他對包括美國政府在內的所有人都保密了這段關係。"
+    },
+    {
+      "id": "p-6",
+      "en": "All the while, US attorneys have now claimed, that Nvidia's powerful computer chips were making their way illegally into China .",
+      "zh": "與此同時，美國律師現在聲稱，英偉達強大的電腦晶片正在非法進入中國。"
+    },
+    {
+      "id": "p-7",
+      "en": "Huang has repeatedly said he was unsure if and when he had security clearance, and that the government never told him that his mistress was a spy.",
+      "zh": "黃一再表示，他不確定自己是否以及何時獲得安全許可，政府從未告訴他他的情婦是間諜。"
+    },
+    {
+      "id": "p-8",
+      "en": "That has only raised more questions among both Democratic and Republican lawmakers about the billionaire's influence, power and appreciation for US security.",
+      "zh": "這只會在民主黨和共和黨立法者中引發更多關於這位億萬富翁的影響力、權力和對美國安全的重視的問題。"
+    },
+    {
+      "id": "p-9",
+      "en": "How could someone deemed so important to the US have known and done so little about protecting information that the government thought vital?",
+      "zh": "一個對美國如此重要的人怎麼可能對保護政府認為至關重要的資訊知之甚少，而且做得如此之少？"
+    },
+    {
+      "id": "p-10",
+      "en": "Huang's answers to questions from lawmakers have left security and intelligence experts puzzled.",
+      "zh": "黃對議員提問的回答讓安全和情報專家感到困惑。"
+    },
+    {
+      "id": "p-11",
+      "en": "Security clearances are often granted to executives and employees of companies that do work touching on matters of national security, such as defence contracts, or where access to government sites or programmes is needed.",
+      "zh": "安全許可通常授予從事涉及國家安全事務（例如國防合約）或需要訪問政府網站或專案的公司的高階主管和員工。"
+    },
+    {
+      "id": "p-12",
+      "en": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
+      "zh": "儘管黃仁勳發誓要徹底改革英偉達的晶片銷售，但他的證詞激怒了美國立法者"
+    },
+    {
+      "id": "p-13",
+      "en": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+      "zh": "因涉嫌中國間諜醜聞，英偉達將黃仁勳的薪水削減至 1 美元，並警告可能面臨罰款"
+    },
+    {
+      "id": "p-14",
+      "en": "How Nvidia became a money-making machine worth trillions",
+      "zh": "英偉達如何成為價值數兆美元的賺錢機器"
+    }
+  ]
+}
