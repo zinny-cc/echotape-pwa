@@ -35,6 +35,8 @@ interface DictLookupResponse {
   online?: boolean;
 }
 
+const LAST_COLLECTION_KEY = "meowtape_last_collection_v1";
+
 const POS_OPTIONS = ["word", "n.", "v.", "adj.", "adv.", "phrase"] as const;
 
 const NEW_TONES: CollectionTone[] = [
@@ -88,11 +90,18 @@ export function QuickAddWordModal({
 
   useEffect(() => {
     if (!open) return;
+    let fallbackId = collections[0]?.id ?? "";
+    try {
+      const last = window.localStorage.getItem(LAST_COLLECTION_KEY);
+      if (last && collections.some((c) => c.id === last)) {
+        fallbackId = last;
+      }
+    } catch {}
     const validDefault =
       defaultCollectionId &&
       collections.some((c) => c.id === defaultCollectionId)
         ? defaultCollectionId
-        : collections[0]?.id ?? "";
+        : fallbackId;
     setPickedColId(validDefault);
     setWordInput("");
     setIpa("");
@@ -224,6 +233,9 @@ export function QuickAddWordModal({
     const tone = NEW_TONES[collections.length % NEW_TONES.length];
     const created = await onCreateCollection(cleaned, tone);
     setPickedColId(created.id);
+    try {
+      window.localStorage.setItem(LAST_COLLECTION_KEY, created.id);
+    } catch {}
     setNewColName("");
     setCreatingCol(false);
   };
@@ -475,7 +487,12 @@ export function QuickAddWordModal({
                     <button
                       key={col.id}
                       type="button"
-                      onClick={() => setPickedColId(col.id)}
+                      onClick={() => {
+                        setPickedColId(col.id);
+                        try {
+                          window.localStorage.setItem(LAST_COLLECTION_KEY, col.id);
+                        } catch {}
+                      }}
                       className={`inline-flex items-center gap-1 rounded-full px-3 py-1 text-xs font-medium transition-colors ${
                         active
                           ? "border border-ink bg-ink text-paper-card"

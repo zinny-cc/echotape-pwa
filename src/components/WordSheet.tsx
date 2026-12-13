@@ -72,6 +72,35 @@ interface LookupData {
   isPhrase?: boolean;
 }
 
+const LAST_COLLECTION_KEY = "meowtape_last_collection_v1";
+
+function getCollectionEmoji(col: VocabCollection): string {
+  if (col.emoji) return col.emoji;
+  if (col.id === "default") return "📚";
+  if (col.name.includes("口語")) return "💬";
+  if (col.name.includes("新聞") || col.name.includes("BBC")) return "📰";
+  return "📌";
+}
+
+function readLastCollectionId(collections: VocabCollection[]): string {
+  if (typeof window !== "undefined") {
+    try {
+      const saved = window.localStorage.getItem(LAST_COLLECTION_KEY);
+      if (saved && collections.some((c) => c.id === saved)) {
+        return saved;
+      }
+    } catch {}
+  }
+  return collections[0]?.id ?? "";
+}
+
+function writeLastCollectionId(id: string): void {
+  if (typeof window === "undefined") return;
+  try {
+    window.localStorage.setItem(LAST_COLLECTION_KEY, id);
+  } catch {}
+}
+
 const NEW_TONES: CollectionTone[] = [
   "terracotta",
   "slate",
@@ -194,7 +223,7 @@ export function WordSheet({
       return;
     }
 
-    const fallbackColId = collections[0]?.id ?? "";
+    const fallbackColId = readLastCollectionId(collections);
     const existingColValid =
       existingSavedWord?.collectionId &&
       collections.some((c) => c.id === existingSavedWord.collectionId);
@@ -461,6 +490,7 @@ export function WordSheet({
 
   const handleSaveOrMove = async () => {
     const payload = buildWordPayload(pickedCollectionId);
+    writeLastCollectionId(pickedCollectionId);
     await onSaveWord(payload);
     setJustSavedIds((prev) => new Set(prev).add(payload.id));
     const colName =
@@ -479,6 +509,7 @@ export function WordSheet({
     const tone = NEW_TONES[collections.length % NEW_TONES.length];
     const created = await onCreateCollection(cleaned, tone);
     setPickedCollectionId(created.id);
+    writeLastCollectionId(created.id);
     setNewColName("");
     setCreatingNew(false);
   };
@@ -741,10 +772,13 @@ export function WordSheet({
               </div>
             )}
           </div>
+        </div>
 
-          {/* Collection Picker */}
-          <div className="rounded-2xl border border-paper-border/80 bg-paper p-3">
-            <div className="mb-2 flex items-center justify-between">
+        {/* Sticky Bottom Collection Picker + Save Bar (always visible without scrolling!) */}
+        <div className="shrink-0 border-t border-paper-border/80 pt-2.5 pb-2">
+          {/* Compact Always-Visible Collection Selector */}
+          <div className="mb-2.5">
+            <div className="mb-1.5 flex items-center justify-between gap-2">
               <span className="font-mono text-[10px] font-semibold uppercase tracking-wider text-ink-muted">
                 放入單字集合
               </span>
@@ -753,20 +787,20 @@ export function WordSheet({
                 onClick={() => setCreatingNew((v) => !v)}
                 className="inline-flex items-center gap-1 text-[11px] font-medium text-terracotta-dark hover:underline"
               >
-                <FolderPlus className="h-3.5 w-3.5" />
-                {creatingNew ? "取消新增" : "新建集合"}
+                <FolderPlus className="h-3 w-3" />
+                {creatingNew ? "取消" : "+ 新建集合"}
               </button>
             </div>
 
             {creatingNew && (
-              <form onSubmit={handleCreateAndSelect} className="mb-2.5 flex gap-1.5">
+              <form onSubmit={handleCreateAndSelect} className="mb-2 flex gap-1.5">
                 <input
                   type="text"
                   autoFocus
                   value={newColName}
                   onChange={(e) => setNewColName(e.target.value)}
-                  placeholder="輸入新集合名稱（如：慣用語片語、BBC新聞）"
-                  className="min-w-0 flex-1 rounded-xl border border-paper-border bg-paper-card px-3 py-1.5 text-xs text-ink placeholder:text-ink-subtle focus:border-sage focus:outline-none"
+                  placeholder="新集合名稱（如：BBC新聞、慣用語）"
+                  className="min-w-0 flex-1 rounded-xl border border-paper-border bg-paper px-3 py-1.5 text-xs text-ink placeholder:text-ink-subtle focus:border-sage focus:outline-none"
                 />
                 <button
                   type="submit"
@@ -779,33 +813,38 @@ export function WordSheet({
               </form>
             )}
 
-            <div className="no-scrollbar flex flex-wrap gap-1.5">
-              {collections.map((col) => {
-                const active = pickedCollectionId === col.id;
-                return (
-                  <button
-                    key={col.id}
-                    type="button"
-                    onClick={() => {
-                      setPickedCollectionId(col.id);
-                      setSavedNotice(null);
-                    }}
-                    className={`rounded-full px-3 py-1 text-xs font-medium transition-colors ${
-                      active
-                        ? "border border-ink bg-ink text-paper-card"
-                        : "border border-paper-border bg-paper-card text-ink-muted hover:text-ink"
-                    }`}
-                  >
-                    {col.name}
-                  </button>
-                );
-              })}
+            <div className="no-scrollbar flex items-center gap-1.5 overflow-x-auto pb-0.5">
+              {collections.length === 0 ? (
+                <span className="shrink-0 rounded-full border border-ink bg-ink px-3 py-1 text-xs font-medium text-paper-card">
+                  全部單字
+                </span>
+              ) : (
+                collections.map((col) => {
+                  const active = pickedCollectionId === col.id;
+                  return (
+                    <button
+                      key={col.id}
+                      type="button"
+                      onClick={() => {
+                        setPickedCollectionId(col.id);
+                        writeLastCollectionId(col.id);
+                        setSavedNotice(null);
+                      }}
+                      className={`inline-flex shrink-0 items-center gap-1 rounded-full px-2.5 py-1 text-xs font-medium transition-colors ${
+                        active
+                          ? "border border-ink bg-ink text-paper-card"
+                          : "border border-paper-border bg-paper text-ink-muted hover:text-ink"
+                      }`}
+                    >
+                      <span aria-hidden="true">{getCollectionEmoji(col)}</span>
+                      <span>{col.name}</span>
+                    </button>
+                  );
+                })
+              )}
             </div>
           </div>
-        </div>
 
-        {/* Sticky Bottom Save Bar */}
-        <div className="shrink-0 pt-2.5 pb-2">
           {savedNotice && (
             <p className="mb-2 text-center font-mono text-[11px] font-medium text-sage-dark">
               ✓ {savedNotice}
@@ -816,7 +855,7 @@ export function WordSheet({
             <button
               type="button"
               onClick={handleSaveOrMove}
-              className={`retro-pill flex flex-1 items-center justify-center gap-2 rounded-2xl py-3 text-sm font-semibold transition-colors ${
+              className={`retro-pill flex flex-1 items-center justify-center gap-1.5 rounded-2xl px-3 py-3 text-sm font-semibold transition-colors ${
                 isSaved && !collectionChanged
                   ? "border-sage/30 bg-sage-soft text-sage-dark"
                   : "bg-sage text-paper-card hover:bg-sage-dark"
@@ -824,18 +863,22 @@ export function WordSheet({
             >
               {isSaved && !collectionChanged ? (
                 <>
-                  <BookmarkCheck className="h-4 w-4" />
-                  已收錄「{displayHeadword}」
+                  <BookmarkCheck className="h-4 w-4 shrink-0" />
+                  <span className="truncate">
+                    已收錄於「{selectedColName}」
+                  </span>
                 </>
               ) : collectionChanged ? (
                 <>
-                  <BookmarkCheck className="h-4 w-4" />
-                  改存至「{selectedColName}」
+                  <BookmarkCheck className="h-4 w-4 shrink-0" />
+                  <span className="truncate">改存至「{selectedColName}」</span>
                 </>
               ) : (
                 <>
-                  <Bookmark className="h-4 w-4" />
-                  收藏{isViewingPhrase ? "片語" : ""}「{displayHeadword}」
+                  <Bookmark className="h-4 w-4 shrink-0" />
+                  <span className="truncate">
+                    收藏至「{selectedColName}」
+                  </span>
                 </>
               )}
             </button>

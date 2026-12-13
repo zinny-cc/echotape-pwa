@@ -10,9 +10,12 @@ import {
   Check,
   Clock,
   Coins,
+  Folder,
+  FolderPlus,
   Layers,
   List,
   MessageCircle,
+  Plus,
   RotateCcw,
   RotateCw,
   Shuffle,
@@ -47,11 +50,24 @@ import {
   type AccentPreference,
 } from "@/lib/speech";
 import { BottomNav } from "@/components/BottomNav";
+import type { CollectionTone, VocabCollection } from "@/lib/types";
 
 const MEMORIZED_KEY = "meowtape_memorized_expr_v1";
+const LAST_COLLECTION_KEY = "meowtape_last_collection_v1";
 const SWIPE_THRESHOLD = 68;
 const FLICK_MIN_DX = 36;
 const FLICK_VELOCITY = 0.35;
+
+const NEW_COL_TONES: CollectionTone[] = [
+  "ochre",
+  "terracotta",
+  "sage",
+  "slate",
+  "plum",
+  "rose",
+  "olive",
+  "espresso",
+];
 
 const PACK_BADGE: Record<string, string> = {
   terracotta: "bg-terracotta-soft text-terracotta-dark border-terracotta/25",
@@ -161,7 +177,11 @@ export default function ExpressionsPage() {
   const [viewMode, setViewMode] = useState<"cards" | "list">("cards");
   const [accent, setAccent] = useState<AccentPreference>("us");
   const [memorizedIds, setMemorizedIds] = useState<Set<string>>(new Set());
-  const [savedVocabIds, setSavedVocabIds] = useState<Set<string>>(new Set());
+  const [savedColMap, setSavedColMap] = useState<Record<string, string>>({});
+  const [collections, setCollections] = useState<VocabCollection[]>([]);
+  const [targetColId, setTargetColId] = useState<string>("");
+  const [creatingCol, setCreatingCol] = useState(false);
+  const [newColName, setNewColName] = useState("");
   const [savedWordCount, setSavedWordCount] = useState(0);
   const [petAlert, setPetAlert] = useState(false);
 
@@ -195,10 +215,28 @@ export default function ExpressionsPage() {
     setAccent(getPreferredAccent());
     setMemorizedIds(loadMemorizedSet());
 
-    getAllSavedWords()
-      .then((list) => {
+    Promise.all([getAllSavedWords(), getAllCollections()])
+      .then(([list, cols]) => {
         setSavedWordCount(list.length);
-        setSavedVocabIds(new Set(list.map((w) => w.id.toLowerCase())));
+        const map: Record<string, string> = {};
+        for (const w of list) {
+          map[w.id.toLowerCase()] = w.collectionId ?? "";
+        }
+        setSavedColMap(map);
+        setCollections(cols);
+
+        let initialId = "";
+        try {
+          const last = window.localStorage.getItem(LAST_COLLECTION_KEY);
+          if (last && cols.some((c) => c.id === last)) {
+            initialId = last;
+          }
+        } catch {}
+        if (!initialId) {
+          const spoken = cols.find((c) => c.name === "道地口語");
+          initialId = spoken?.id ?? cols[0]?.id ?? "";
+        }
+        setTargetColId(initialId);
       })
       .catch(() => {});
 
@@ -265,18 +303,50 @@ export default function ExpressionsPage() {
     [accent]
   );
 
+  const targetColName =
+    collections.find((c) => c.id === targetColId)?.name ??
+    (collections.length === 0 ? "道地口語" : "全部單字");
+
+  const handleSelectTargetCol = (nextId: string) => {
+    setTargetColId(nextId);
+    try {
+      window.localStorage.setItem(LAST_COLLECTION_KEY, nextId);
+    } catch {}
+  };
+
+  const handleCreateCollection = async (e: React.FormEvent) => {
+    e.preventDefault();
+    const cleaned = newColName.trim();
+    if (!cleaned) return;
+    const tone = NEW_COL_TONES[collections.length % NEW_COL_TONES.length];
+    const created = await createCollection(cleaned, tone, "📌");
+    setCollections((prev) => [...prev, created]);
+    handleSelectTargetCol(created.id);
+    setNewColName("");
+    setCreatingCol(false);
+  };
+
   const handleSaveToVocab = async (expr: NativeExpression) => {
     const cleanWord = expr.line.replace(/[.!?…]+$/, "").trim();
     const saveId = cleanWord.toLowerCase();
-    if (savedVocabIds.has(saveId)) return;
+    const alreadyHad = Object.prototype.hasOwnProperty.call(savedColMap, saveId);
 
     const pack =
       EXPRESSION_PACKS.find((p) => p.id === expr.packId) ?? EXPRESSION_PACKS[0];
-    const cols = await getAllCollections();
-    let targetCol = cols.find((c) => c.name === "道地口語");
-    if (!targetCol) {
-      targetCol = await createCollection("道地口語", "ochre", "💬");
+    let resolvedColId = targetColId;
+    if (!resolvedColId) {
+      const cols = await getAllCollections();
+      let targetCol = cols.find((c) => c.name === "道地口語") ?? cols[0];
+      if (!targetCol) {
+        targetCol = await createCollection("道地口語", "ochre", "💬");
+        setCollections((prev) => [...prev, targetCol!]);
+      }
+      resolvedColId = targetCol.id;
+      handleSelectTargetCol(resolvedColId);
     }
+
+    if (alreadyHad && savedColMap[saveId] === resolvedColId) return;
+
     await saveWord({
       id: saveId,
       word: cleanWord,
@@ -286,12 +356,14 @@ export default function ExpressionsPage() {
       example: expr.nuanceZh,
       lessonId: `expr-${expr.id}`,
       lessonTitle: `影集口語 · ${pack.label}`,
-      collectionId: targetCol.id,
+      collectionId: resolvedColId,
       savedAt: Date.now(),
       mastered: false,
     });
-    setSavedVocabIds((prev) => new Set(prev).add(saveId));
-    setSavedWordCount((c) => c + 1);
+    setSavedColMap((prev) => ({ ...prev, [saveId]: resolvedColId }));
+    if (!alreadyHad) {
+      setSavedWordCount((c) => c + 1);
+    }
   };
 
   const currentCard = deck[currentIdx] ?? null;
@@ -416,7 +488,7 @@ export default function ExpressionsPage() {
   const handlePointerDown = (e: React.PointerEvent<HTMLDivElement>) => {
     if (isAnimatingRef.current) return;
     if (e.pointerType === "mouse" && e.button !== 0) return;
-    if ((e.target as HTMLElement).closest("button")) return;
+    if ((e.target as HTMLElement).closest("button, select, input")) return;
     if (e.pointerType !== "touch") {
       try {
         e.currentTarget.setPointerCapture(e.pointerId);
@@ -747,6 +819,62 @@ export default function ExpressionsPage() {
             </button>
           </div>
 
+          {/* Target Collection Selector Strip for Saving Expressions */}
+          <div className="mb-3 rounded-2xl border border-paper-border/80 bg-paper-card px-3 py-2">
+            <div className="flex items-center justify-between gap-2">
+              <div className="flex min-w-0 items-center gap-1.5">
+                <Folder className="h-3.5 w-3.5 shrink-0 text-ochre" />
+                <span className="shrink-0 text-[11px] font-medium text-ink-muted">
+                  收藏存入：
+                </span>
+                {collections.length > 0 ? (
+                  <select
+                    value={targetColId}
+                    onChange={(e) => handleSelectTargetCol(e.target.value)}
+                    aria-label="選擇收藏存入的單字集合"
+                    className="min-w-0 max-w-[160px] truncate rounded-lg border border-paper-border bg-paper px-2 py-0.5 text-xs font-semibold text-ink focus:border-sage focus:outline-none"
+                  >
+                    {collections.map((c) => (
+                      <option key={c.id} value={c.id}>
+                        {c.name}
+                      </option>
+                    ))}
+                  </select>
+                ) : (
+                  <span className="text-xs font-semibold text-ink">道地口語</span>
+                )}
+              </div>
+              <button
+                type="button"
+                onClick={() => setCreatingCol((v) => !v)}
+                className="inline-flex shrink-0 items-center gap-1 text-[11px] font-medium text-terracotta-dark hover:underline"
+              >
+                <FolderPlus className="h-3 w-3" />
+                {creatingCol ? "取消" : "+ 新建集合"}
+              </button>
+            </div>
+            {creatingCol && (
+              <form onSubmit={handleCreateCollection} className="mt-2 flex gap-1.5">
+                <input
+                  type="text"
+                  autoFocus
+                  value={newColName}
+                  onChange={(e) => setNewColName(e.target.value)}
+                  placeholder="輸入新集合名稱"
+                  className="min-w-0 flex-1 rounded-xl border border-paper-border bg-paper px-2.5 py-1 text-xs text-ink placeholder:text-ink-subtle focus:border-sage focus:outline-none"
+                />
+                <button
+                  type="submit"
+                  disabled={!newColName.trim()}
+                  className="retro-pill inline-flex items-center gap-0.5 rounded-xl bg-terracotta px-2.5 py-1 text-xs font-semibold text-paper-card disabled:opacity-45"
+                >
+                  <Plus className="h-3 w-3" />
+                  建立
+                </button>
+              </form>
+            )}
+          </div>
+
       {/* ======================== MODE 1: SCENARIO FLIP CARDS ======================== */}
       {viewMode === "cards" ? (
         isFinished ? (
@@ -1034,21 +1162,28 @@ export default function ExpressionsPage() {
                       <button
                         type="button"
                         onClick={() => void handleSaveToVocab(currentCard)}
-                        className={`inline-flex items-center gap-1 rounded-xl border px-2.5 py-1 text-[11px] font-semibold transition-colors ${
-                          savedVocabIds.has(currentSaveId)
+                        className={`inline-flex max-w-[180px] items-center gap-1 rounded-xl border px-2.5 py-1 text-[11px] font-semibold transition-colors ${
+                          Object.prototype.hasOwnProperty.call(savedColMap, currentSaveId) &&
+                          savedColMap[currentSaveId] === targetColId
                             ? "border-sage/35 bg-sage-soft text-sage-dark"
                             : "border-paper-border bg-paper text-ink hover:border-sage"
                         }`}
                       >
-                        {savedVocabIds.has(currentSaveId) ? (
+                        {Object.prototype.hasOwnProperty.call(savedColMap, currentSaveId) &&
+                        savedColMap[currentSaveId] === targetColId ? (
                           <>
-                            <BookmarkCheck className="h-3.5 w-3.5" />
-                            已存「道地口語」
+                            <BookmarkCheck className="h-3.5 w-3.5 shrink-0" />
+                            <span className="truncate">已存「{targetColName}」</span>
+                          </>
+                        ) : Object.prototype.hasOwnProperty.call(savedColMap, currentSaveId) ? (
+                          <>
+                            <Bookmark className="h-3.5 w-3.5 shrink-0" />
+                            <span className="truncate">改存「{targetColName}」</span>
                           </>
                         ) : (
                           <>
-                            <Bookmark className="h-3.5 w-3.5" />
-                            存至「道地口語」
+                            <Bookmark className="h-3.5 w-3.5 shrink-0" />
+                            <span className="truncate">存至「{targetColName}」</span>
                           </>
                         )}
                       </button>
@@ -1106,7 +1241,11 @@ export default function ExpressionsPage() {
               .replace(/[.!?…]+$/, "")
               .trim()
               .toLowerCase();
-            const isSaved = savedVocabIds.has(saveId);
+            const isSaved = Object.prototype.hasOwnProperty.call(
+              savedColMap,
+              saveId
+            );
+            const isSavedInTarget = isSaved && savedColMap[saveId] === targetColId;
             const isMem = memorizedIds.has(expr.id);
             return (
               <li key={expr.id} className="retro-card rounded-2xl p-4">
@@ -1147,13 +1286,26 @@ export default function ExpressionsPage() {
                       type="button"
                       onClick={() => void handleSaveToVocab(expr)}
                       className={`flex h-8 w-8 items-center justify-center rounded-xl border transition-colors ${
-                        isSaved
+                        isSavedInTarget
                           ? "border-sage/40 bg-sage-soft text-sage-dark"
                           : "border-paper-border bg-paper text-ink-muted hover:text-ink"
                       }`}
-                      aria-label="收藏到單字本"
+                      aria-label={
+                        isSavedInTarget
+                          ? `已存至「${targetColName}」`
+                          : isSaved
+                          ? `改存至「${targetColName}」`
+                          : `收藏至「${targetColName}」`
+                      }
+                      title={
+                        isSavedInTarget
+                          ? `已存至「${targetColName}」`
+                          : isSaved
+                          ? `改存至「${targetColName}」`
+                          : `收藏至「${targetColName}」`
+                      }
                     >
-                      {isSaved ? (
+                      {isSavedInTarget ? (
                         <BookmarkCheck className="h-4 w-4" />
                       ) : (
                         <Bookmark className="h-4 w-4" />
