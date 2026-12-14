@@ -15,7 +15,9 @@ interface ChatHistoryItem {
 }
 
 interface AiExplainRequest {
+  mode?: "explain" | "chat";
   term?: string;
+  message?: string;
   context?: string;
   followUp?: string;
   history?: ChatHistoryItem[];
@@ -223,15 +225,17 @@ async function callGeminiJson(
 export async function POST(request: NextRequest) {
   try {
     const body = (await request.json()) as AiExplainRequest;
+    const mode = body.mode === "chat" ? "chat" : "explain";
     const term = String(body.term ?? "").trim().slice(0, 140);
+    const chatMessage = String(body.message ?? "").trim().slice(0, 400);
     const context = String(body.context ?? "").trim().slice(0, 400);
     const followUp = String(body.followUp ?? "").trim().slice(0, 300);
-    const history = Array.isArray(body.history) ? body.history.slice(-6) : [];
+    const history = Array.isArray(body.history) ? body.history.slice(-8) : [];
     const clientApiKey = String(body.apiKey ?? "").trim();
 
-    if (!term) {
+    if (mode === "chat" ? !chatMessage : !term) {
       return NextResponse.json(
-        { error: "請先輸入想查詢的英文片語或單字。" },
+        { error: "請先輸入想查詢的英文片語、台詞或問題。" },
         { status: 400 }
       );
     }
@@ -256,6 +260,79 @@ export async function POST(request: NextRequest) {
           { status: 429 }
         );
       }
+    }
+
+    // ==================== STANDALONE AI CHAT ASSISTANT MODE ====================
+    if (mode === "chat") {
+      const transcript = history
+        .map((h) => `${h.role === "user" ? "學習者" : "老師"}：${h.text}`)
+        .join("\n");
+
+      const prompt = [
+        "你是親切、道地且非常熟悉美劇、電影與日常口語的英文片語助手（使用台灣繁體中文，語氣像好朋友兼口語老師）。",
+        "學習者可能會直接丟一個英文片語／單字、貼一段影集台詞問意思，或針對剛才的片語繼續追問語氣、職場能不能用、有沒有類似講法。",
+        transcript ? `先前的對話紀錄：\n${transcript}` : "",
+        `學習者最新訊息：${chatMessage}`,
+        "",
+        "請回傳嚴格合法的 JSON：",
+        "{",
+        '  "replyZh": string (自然、好讀的台灣繁體中文回覆，2-5 句：說明語氣、使用情境與重點；若是追問就直接清楚回答),',
+        '  "nuanceTag": string (若本則有解析英文片語/單字，給一個 4-10 字語氣標籤如「美劇口語 · 帶點吐槽」，純閒聊或追問可填 ""),',
+        '  "card": null 或 { (只要學習者是在問某個英文片語/單字/台詞重點，或請你整理/修改單字卡，就務必回傳此物件；若是純追問語氣且沒提到新片語則回傳 null)',
+        '    "word": string (精準好背的英文片語原型或單字，例如 "cut someone some slack" 或 "pull a fast one"),',
+        '    "ipa": string (單字或短片語可附美式 IPA，長片語可留空 ""),',
+        '    "pos": string (只能是 "phrase" | "phr. v." | "idiom" | "n." | "v." | "adj." | "adv." | "word" 其中之一),',
+        '    "zh": string (精簡準確的台灣繁體中文核心意思，1-2 個最貼切釋義用「、」隔開，最多 22 字，不要夾雜英文原字以免劇透測驗),',
+        '    "exampleEn": string (1 句自然道地的美劇風格英文例句),',
+        '    "exampleZh": string (上面英文例句的台灣繁體中文翻譯)',
+        "  }",
+        "}",
+      ]
+        .filter(Boolean)
+        .join("\n");
+
+      const gemini = await callGeminiJson(apiKey, prompt);
+      if (!gemini.ok) {
+        return NextResponse.json(
+          {
+            error: gemini.message,
+            invalidKey:
+              gemini.status === 400 ||
+              gemini.status === 401 ||
+              gemini.status === 403,
+          },
+          { status: gemini.status >= 400 && gemini.status < 500 ? gemini.status : 502 }
+        );
+      }
+
+      const parsed = JSON.parse(gemini.text) as {
+        replyZh?: string;
+        nuanceTag?: string;
+        card?: Partial<AiExtractedCard> | null;
+      };
+
+      let card: AiExtractedCard | null = null;
+      if (parsed.card && typeof parsed.card === "object" && parsed.card.word) {
+        const w = String(parsed.card.word).trim();
+        if (w) {
+          card = {
+            word: w,
+            ipa: String(parsed.card.ipa ?? "").trim(),
+            pos: normalizePos(parsed.card.pos, w),
+            zh: String(parsed.card.zh ?? "").trim(),
+            exampleEn: String(parsed.card.exampleEn ?? "").trim(),
+            exampleZh: String(parsed.card.exampleZh ?? "").trim(),
+          };
+        }
+      }
+
+      return NextResponse.json({
+        replyZh:
+          String(parsed.replyZh ?? "").trim() ||
+          "我幫你整理好了這個片語的重點，看看下方單字卡！",
+        nuanceTag: String(parsed.nuanceTag ?? "").trim(),
+        card,
+      });
     }
 
     // ==================== FOLLOW-UP QUESTION MODE ====================

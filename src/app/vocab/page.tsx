@@ -36,6 +36,7 @@ import type { CollectionTone, SavedWord, VocabCollection } from "@/lib/types";
 import { hasAnyUrgentCat, loadPetState } from "@/lib/pets";
 import { speakNaturalEnglish } from "@/lib/speech";
 import { BottomNav } from "@/components/BottomNav";
+import { AiPhraseAssistantModal } from "@/components/AiPhraseAssistantModal";
 import { QuickAddWordModal } from "@/components/QuickAddWordModal";
 import { VocabFlashcards } from "@/components/VocabFlashcards";
 import { VocabQuiz } from "@/components/VocabQuiz";
@@ -246,6 +247,7 @@ export default function VocabPage() {
   const [loading, setLoading] = useState(true);
   const [studyMode, setStudyMode] = useState<"list" | "flashcards" | "quiz">("list");
   const [quickAddOpen, setQuickAddOpen] = useState(false);
+  const [aiAssistantOpen, setAiAssistantOpen] = useState(false);
   const [petAlert, setPetAlert] = useState(false);
 
   const refreshPetAlert = () => {
@@ -417,16 +419,25 @@ export default function VocabPage() {
               </div>
               <h1 className="font-serif text-2xl font-semibold text-ink">單字卡片盒</h1>
             </div>
-            <div className="flex shrink-0 items-center gap-2">
+            <div className="flex shrink-0 items-center gap-1.5">
+              <button
+                type="button"
+                onClick={() => setAiAssistantOpen(true)}
+                className="retro-pill inline-flex items-center gap-1 rounded-2xl border-ochre/40 bg-ochre-soft px-2.5 py-1.5 text-xs font-semibold text-[#8B6824] transition-colors hover:bg-ochre hover:text-paper-card"
+                title="開啟獨立 AI 片語助手視窗"
+              >
+                <Sparkles className="h-3.5 w-3.5" />
+                AI 助手
+              </button>
               <button
                 type="button"
                 onClick={() => setQuickAddOpen(true)}
-                className="retro-pill inline-flex items-center gap-1 rounded-2xl bg-terracotta px-3 py-1.5 text-xs font-semibold text-paper-card transition-colors hover:bg-terracotta-dark"
+                className="retro-pill inline-flex items-center gap-1 rounded-2xl bg-terracotta px-2.5 py-1.5 text-xs font-semibold text-paper-card transition-colors hover:bg-terracotta-dark"
               >
                 <Plus className="h-3.5 w-3.5" />
-                新增單字
+                新增
               </button>
-              <span className="rounded-2xl border border-paper-border bg-paper-card px-2.5 py-1.5 font-mono text-xs font-semibold text-sage-dark">
+              <span className="rounded-2xl border border-paper-border bg-paper-card px-2 py-1.5 font-mono text-xs font-semibold text-sage-dark">
                 {words.length} 字
               </span>
             </div>
@@ -677,16 +688,26 @@ export default function VocabPage() {
 
           {/* Quick Add Word bar inside an opened card-box */}
           {openedBoxId !== null && (
-            <button
-              type="button"
-              onClick={() => setQuickAddOpen(true)}
-              className="mb-3.5 flex w-full items-center justify-center gap-1.5 rounded-2xl border border-dashed border-sage/55 bg-sage-soft/35 py-2.5 text-xs font-semibold text-sage-dark transition-colors hover:border-sage hover:bg-sage-soft/60"
-            >
-              <Plus className="h-3.5 w-3.5" />
-              {activeCollection
-                ? `新增單字到「${activeCollection.name}」`
-                : "隨手新增單字"}
-            </button>
+            <div className="mb-3.5 grid grid-cols-2 gap-2">
+              <button
+                type="button"
+                onClick={() => setQuickAddOpen(true)}
+                className="flex items-center justify-center gap-1.5 rounded-2xl border border-dashed border-sage/55 bg-sage-soft/35 py-2.5 text-xs font-semibold text-sage-dark transition-colors hover:border-sage hover:bg-sage-soft/60"
+              >
+                <Plus className="h-3.5 w-3.5" />
+                {activeCollection
+                  ? `新增到「${activeCollection.name}」`
+                  : "隨手新增單字"}
+              </button>
+              <button
+                type="button"
+                onClick={() => setAiAssistantOpen(true)}
+                className="flex items-center justify-center gap-1.5 rounded-2xl border border-dashed border-ochre/60 bg-ochre-soft/45 py-2.5 text-xs font-semibold text-[#8B6824] transition-colors hover:border-ochre hover:bg-ochre-soft/80"
+              >
+                <Sparkles className="h-3.5 w-3.5" />
+                AI 片語助手
+              </button>
+            </div>
           )}
 
           {/* Mastery Filter */}
@@ -1103,6 +1124,16 @@ export default function VocabPage() {
         defaultCollectionId={activeCollection ? activeCollection.id : collections[0]?.id ?? ""}
         existingWords={words}
         onClose={() => setQuickAddOpen(false)}
+        onSaveWord={handleQuickSaveWord}
+        onCreateCollection={handleQuickCreateCollection}
+      />
+
+      <AiPhraseAssistantModal
+        open={aiAssistantOpen}
+        collections={collections}
+        defaultCollectionId={activeCollection ? activeCollection.id : collections[0]?.id ?? ""}
+        existingWords={words}
+        onClose={() => setAiAssistantOpen(false)}
         onSaveWord={handleQuickSaveWord}
         onCreateCollection={handleQuickCreateCollection}
       />
