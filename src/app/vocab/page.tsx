@@ -464,7 +464,7 @@ export default function VocabPage() {
                       {getCollectionEmoji(activeCollection)}
                     </span>
                   )}
-                  <h1 className="truncate font-serif text-xl font-semibold text-ink">
+                  <h1 className="break-words font-serif text-lg font-semibold leading-snug text-ink sm:text-xl">
                     {activeCollection ? activeCollection.name : "全部單字"}
                   </h1>
                 </div>
@@ -906,11 +906,11 @@ export default function VocabPage() {
                         </span>
                       </div>
                       <div className="mt-3">
-                        <div className="flex items-center justify-between gap-1">
-                          <h2 className="truncate font-serif text-base font-semibold text-ink">
+                        <div className="flex items-start justify-between gap-1.5">
+                          <h2 className="break-words font-serif text-[15px] font-semibold leading-snug text-ink">
                             {col.name}
                           </h2>
-                          <ArrowRight className="h-3.5 w-3.5 shrink-0 text-ink-muted transition-transform group-hover:translate-x-0.5 group-hover:text-ink" />
+                          <ArrowRight className="mt-1 h-3.5 w-3.5 shrink-0 text-ink-muted transition-transform group-hover:translate-x-0.5 group-hover:text-ink" />
                         </div>
                         <p className="mt-1 line-clamp-1 font-serif text-[11px] text-ink-muted">
                           {boxWords.length > 0
