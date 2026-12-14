@@ -71,10 +71,16 @@ export async function POST(request: NextRequest) {
     const rawMime = audioFile.type || "audio/webm";
     const cleanMime = rawMime.split(";")[0].trim() || "audio/webm";
 
-    const model = process.env.GEMINI_MODEL || "gemini-2.5-flash";
-    const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(
-      model
-    )}:generateContent?key=${encodeURIComponent(apiKey)}`;
+    const modelsToTry = Array.from(
+      new Set(
+        [
+          process.env.GEMINI_MODEL?.trim(),
+          "gemini-3.5-flash-lite",
+          "gemini-3.8-flash",
+          "gemini-2.5-flash",
+        ].filter((m): m is string => Boolean(m))
+      )
+    );
 
     const targetWords = tokenizeWords(targetText);
     const prompt = [
@@ -96,31 +102,48 @@ export async function POST(request: NextRequest) {
       "If the audio is silent or unintelligible, score below 40 and mark words as missed.",
     ].join("\n");
 
-    const geminiRes = await fetch(endpoint, {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({
-        contents: [
-          {
-            parts: [
-              { text: prompt },
-              {
-                inline_data: {
-                  mime_type: cleanMime,
-                  data: base64Audio,
-                },
-              },
-            ],
-          },
-        ],
-        generationConfig: {
-          temperature: 0.2,
-          responseMimeType: "application/json",
+    let geminiRes: Response | null = null;
+    for (const model of modelsToTry) {
+      const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(
+        model
+      )}:generateContent?key=${encodeURIComponent(apiKey)}`;
+      const res = await fetch(endpoint, {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          "x-goog-api-key": apiKey,
         },
-      }),
-    });
+        body: JSON.stringify({
+          contents: [
+            {
+              parts: [
+                { text: prompt },
+                {
+                  inline_data: {
+                    mime_type: cleanMime,
+                    data: base64Audio,
+                  },
+                },
+              ],
+            },
+          ],
+          generationConfig: {
+            temperature: 0.2,
+            responseMimeType: "application/json",
+          },
+        }),
+      });
+      if (res.ok) {
+        geminiRes = res;
+        break;
+      }
+      if (res.status === 400 || res.status === 401 || res.status === 403) {
+        geminiRes = res;
+        break;
+      }
+    }
 
-    if (!geminiRes.ok) {
+    if (!geminiRes || !geminiRes.ok) {
       const fallback = buildDemoFeedback(targetText, durationMs);
       fallback.tipZh =
         "Gemini API 回應異常（請檢查 API Key 或網路），已先切換為本地示範評分。";

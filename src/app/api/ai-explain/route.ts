@@ -113,18 +113,24 @@ async function discoverFlashModels(apiKey: string): Promise<string[]> {
   }
 }
 
+// Cache the last working model in memory so we skip deprecated 404s on subsequent requests
+let cachedWorkingModel: string | null = null;
+
 async function callGeminiJson(
   apiKey: string,
   prompt: string
 ): Promise<{ ok: true; text: string } | { ok: false; status: number; message: string }> {
-  const configuredModel = process.env.GEMINI_MODEL || "gemini-2.5-flash";
+  const configuredModel = process.env.GEMINI_MODEL?.trim();
   const initialModels = Array.from(
-    new Set([
-      configuredModel,
-      "gemini-2.5-flash",
-      "gemini-2.5-flash-lite",
-      "gemini-2.0-flash",
-    ])
+    new Set(
+      [
+        configuredModel,
+        cachedWorkingModel,
+        "gemini-3.5-flash-lite",
+        "gemini-3.8-flash",
+        "gemini-2.5-flash",
+      ].filter((m): m is string => Boolean(m))
+    )
   );
 
   const tried = new Set<string>();
@@ -165,7 +171,10 @@ async function callGeminiJson(
           }>;
         };
         const text = data.candidates?.[0]?.content?.parts?.[0]?.text?.trim();
-        if (text) return { ok: true, text: extractJsonObject(text) };
+        if (text) {
+          cachedWorkingModel = model;
+          return { ok: true, text: extractJsonObject(text) };
+        }
         lastStatus = 502;
         lastMessage = "AI 沒有回傳內容，請再試一次。";
         continue;
@@ -191,13 +200,29 @@ async function callGeminiJson(
       }
       if (res.status === 429) {
         lastMessage = "Gemini 免費額度暫時達上限（HTTP 429），請過幾十秒再試。";
+        if (!discoveredAlready && queue.length === 0) {
+          discoveredAlready = true;
+          const liveModels = await discoverFlashModels(apiKey);
+          for (const m of liveModels) {
+            if (!tried.has(m)) queue.push(m);
+          }
+        }
         continue;
       }
       if (res.status === 503 || res.status === 500) {
-        lastMessage = `Gemini 伺服器暫時忙碌（HTTP ${res.status}），已嘗試切換模型仍忙碌，請稍候幾秒再試。`;
+        if (cachedWorkingModel === model) cachedWorkingModel = null;
+        lastMessage = `Gemini 伺服器暫時尖峰忙碌（HTTP ${res.status}），請過幾秒再點一次！`;
+        if (!discoveredAlready && queue.length === 0) {
+          discoveredAlready = true;
+          const liveModels = await discoverFlashModels(apiKey);
+          for (const m of liveModels) {
+            if (!tried.has(m)) queue.push(m);
+          }
+        }
         continue;
       }
       if (res.status === 404) {
+        if (cachedWorkingModel === model) cachedWorkingModel = null;
         lastMessage = `找不到可用模型（HTTP 404：${detail.slice(0, 80) || model}）`;
         if (!discoveredAlready && queue.length === 0) {
           discoveredAlready = true;
