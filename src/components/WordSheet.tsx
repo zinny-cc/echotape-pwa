@@ -776,31 +776,59 @@ export function WordSheet({
 
         {/* Sticky Bottom Collection Picker + Save Bar (always visible without scrolling!) */}
         <div className="shrink-0 border-t border-paper-border/80 pt-2.5 pb-2">
-          {/* Compact Always-Visible Collection Selector */}
-          <div className="mb-2.5">
-            <div className="mb-1.5 flex items-center justify-between gap-2">
-              <span className="font-mono text-[10px] font-semibold uppercase tracking-wider text-ink-muted">
-                放入單字集合
-              </span>
+          {/* Compact Always-Visible Dropdown Collection Selector */}
+          <div className="mb-2.5 rounded-2xl border border-paper-border/80 bg-paper px-3 py-2">
+            <div className="flex items-center justify-between gap-2">
+              <div className="flex min-w-0 flex-1 items-center gap-2">
+                <label
+                  htmlFor="wordsheet-collection-select"
+                  className="shrink-0 font-mono text-[10px] font-semibold uppercase tracking-wider text-ink-muted"
+                >
+                  放入集合
+                </label>
+                {collections.length === 0 ? (
+                  <span className="truncate text-xs font-semibold text-ink">
+                    全部單字
+                  </span>
+                ) : (
+                  <select
+                    id="wordsheet-collection-select"
+                    value={pickedCollectionId}
+                    onChange={(e) => {
+                      const nextId = e.target.value;
+                      setPickedCollectionId(nextId);
+                      writeLastCollectionId(nextId);
+                      setSavedNotice(null);
+                    }}
+                    className="min-w-0 flex-1 truncate rounded-xl border border-paper-border bg-paper-card px-2.5 py-1.5 text-xs font-semibold text-ink focus:border-sage focus:outline-none"
+                  >
+                    {collections.map((col) => (
+                      <option key={col.id} value={col.id}>
+                        {getCollectionEmoji(col)} {col.name}
+                      </option>
+                    ))}
+                  </select>
+                )}
+              </div>
               <button
                 type="button"
                 onClick={() => setCreatingNew((v) => !v)}
-                className="inline-flex items-center gap-1 text-[11px] font-medium text-terracotta-dark hover:underline"
+                className="inline-flex shrink-0 items-center gap-1 text-[11px] font-medium text-terracotta-dark hover:underline"
               >
                 <FolderPlus className="h-3 w-3" />
-                {creatingNew ? "取消" : "+ 新建集合"}
+                {creatingNew ? "取消" : "+ 新建"}
               </button>
             </div>
 
             {creatingNew && (
-              <form onSubmit={handleCreateAndSelect} className="mb-2 flex gap-1.5">
+              <form onSubmit={handleCreateAndSelect} className="mt-2 flex gap-1.5">
                 <input
                   type="text"
                   autoFocus
                   value={newColName}
                   onChange={(e) => setNewColName(e.target.value)}
                   placeholder="新集合名稱（如：BBC新聞、慣用語）"
-                  className="min-w-0 flex-1 rounded-xl border border-paper-border bg-paper px-3 py-1.5 text-xs text-ink placeholder:text-ink-subtle focus:border-sage focus:outline-none"
+                  className="min-w-0 flex-1 rounded-xl border border-paper-border bg-paper-card px-3 py-1.5 text-xs text-ink placeholder:text-ink-subtle focus:border-sage focus:outline-none"
                 />
                 <button
                   type="submit"
@@ -812,37 +840,6 @@ export function WordSheet({
                 </button>
               </form>
             )}
-
-            <div className="no-scrollbar flex items-center gap-1.5 overflow-x-auto pb-0.5">
-              {collections.length === 0 ? (
-                <span className="shrink-0 rounded-full border border-ink bg-ink px-3 py-1 text-xs font-medium text-paper-card">
-                  全部單字
-                </span>
-              ) : (
-                collections.map((col) => {
-                  const active = pickedCollectionId === col.id;
-                  return (
-                    <button
-                      key={col.id}
-                      type="button"
-                      onClick={() => {
-                        setPickedCollectionId(col.id);
-                        writeLastCollectionId(col.id);
-                        setSavedNotice(null);
-                      }}
-                      className={`inline-flex shrink-0 items-center gap-1 rounded-full px-2.5 py-1 text-xs font-medium transition-colors ${
-                        active
-                          ? "border border-ink bg-ink text-paper-card"
-                          : "border border-paper-border bg-paper text-ink-muted hover:text-ink"
-                      }`}
-                    >
-                      <span aria-hidden="true">{getCollectionEmoji(col)}</span>
-                      <span>{col.name}</span>
-                    </button>
-                  );
-                })
-              )}
-            </div>
           </div>
 
           {savedNotice && (

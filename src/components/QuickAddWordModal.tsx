@@ -846,24 +846,53 @@ export function QuickAddWordModal({
             </div>
           )}
 
-          {/* Step 4: Target Card-Box Picker */}
-          <div className="rounded-2xl border border-paper-border bg-paper px-3 py-2.5">
-            <div className="mb-2 flex items-center justify-between gap-2">
-              <span className="font-mono text-[10px] font-semibold uppercase tracking-wider text-ink-subtle">
-                放入卡片盒
-              </span>
+          {/* Step 4: Compact Dropdown Card-Box Picker */}
+          <div className="rounded-2xl border border-paper-border bg-paper px-3 py-2">
+            <div className="flex items-center justify-between gap-2">
+              <div className="flex min-w-0 flex-1 items-center gap-2">
+                <label
+                  htmlFor="quick-add-collection-select"
+                  className="shrink-0 font-mono text-[10px] font-semibold uppercase tracking-wider text-ink-subtle"
+                >
+                  放入卡片盒
+                </label>
+                {collections.length === 0 ? (
+                  <span className="truncate text-xs font-semibold text-ink">
+                    全部單字
+                  </span>
+                ) : (
+                  <select
+                    id="quick-add-collection-select"
+                    value={pickedColId}
+                    onChange={(e) => {
+                      const nextId = e.target.value;
+                      setPickedColId(nextId);
+                      try {
+                        window.localStorage.setItem(LAST_COLLECTION_KEY, nextId);
+                      } catch {}
+                    }}
+                    className="min-w-0 flex-1 truncate rounded-xl border border-paper-border bg-paper-card px-2.5 py-1.5 text-xs font-semibold text-ink focus:border-sage focus:outline-none"
+                  >
+                    {collections.map((col) => (
+                      <option key={col.id} value={col.id}>
+                        {getEmoji(col)} {col.name}
+                      </option>
+                    ))}
+                  </select>
+                )}
+              </div>
               <button
                 type="button"
                 onClick={() => setCreatingCol((v) => !v)}
-                className="inline-flex items-center gap-1 text-[11px] font-medium text-terracotta-dark hover:underline"
+                className="inline-flex shrink-0 items-center gap-1 text-[11px] font-medium text-terracotta-dark hover:underline"
               >
                 <FolderPlus className="h-3 w-3" />
-                {creatingCol ? "取消" : "+ 新建卡片盒"}
+                {creatingCol ? "取消" : "+ 新建"}
               </button>
             </div>
 
             {creatingCol && (
-              <form onSubmit={handleCreateCol} className="mb-2 flex gap-1.5">
+              <form onSubmit={handleCreateCol} className="mt-2 flex gap-1.5">
                 <input
                   type="text"
                   autoFocus
@@ -882,38 +911,6 @@ export function QuickAddWordModal({
                 </button>
               </form>
             )}
-
-            <div className="flex flex-wrap gap-1.5">
-              {collections.length === 0 ? (
-                <span className="rounded-full border border-ink bg-ink px-3 py-1 text-xs font-medium text-paper-card">
-                  全部單字
-                </span>
-              ) : (
-                collections.map((col) => {
-                  const active = pickedColId === col.id;
-                  return (
-                    <button
-                      key={col.id}
-                      type="button"
-                      onClick={() => {
-                        setPickedColId(col.id);
-                        try {
-                          window.localStorage.setItem(LAST_COLLECTION_KEY, col.id);
-                        } catch {}
-                      }}
-                      className={`inline-flex items-center gap-1 rounded-full px-3 py-1 text-xs font-medium transition-colors ${
-                        active
-                          ? "border border-ink bg-ink text-paper-card"
-                          : "border border-paper-border bg-paper-card text-ink-muted hover:text-ink"
-                      }`}
-                    >
-                      <span aria-hidden="true">{getEmoji(col)}</span>
-                      <span>{col.name}</span>
-                    </button>
-                  );
-                })
-              )}
-            </div>
           </div>
         </div>
 
