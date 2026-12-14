@@ -36,6 +36,10 @@ interface DictLookupResponse {
   pos?: string;
   zh?: string;
   example?: string;
+  meanings?: Array<{
+    example?: string;
+    senses?: Array<{ example?: string }>;
+  }>;
   online?: boolean;
 }
 
@@ -211,7 +215,15 @@ export function QuickAddWordModal({
       } else {
         setLookupHint("字典查不到這個片語，試試右邊的「✨ AI 片語解析」！");
       }
-      if (data.example) setExample(data.example);
+      const dictExample =
+        data.example?.trim() ||
+        data.meanings?.find((m) => m.example?.trim())?.example?.trim() ||
+        data.meanings
+          ?.flatMap((m) => m.senses ?? [])
+          .find((s) => s.example?.trim())
+          ?.example?.trim() ||
+        "";
+      if (dictExample) setExample(dictExample);
       return data;
     } catch {
       setLookupHint("目前離線或查無結果，可改用「✨ AI 片語解析」或直接手填釋義。");
@@ -377,10 +389,18 @@ export function QuickAddWordModal({
       if (!finalZh && lookupDoneFor !== normalizedWord) {
         const fetched = await runLookup(trimmedWord);
         if (fetched) {
+          const fetchedEx =
+            fetched.example?.trim() ||
+            fetched.meanings?.find((m) => m.example?.trim())?.example?.trim() ||
+            fetched.meanings
+              ?.flatMap((m) => m.senses ?? [])
+              .find((s) => s.example?.trim())
+              ?.example?.trim() ||
+            "";
           finalIpa = fetched.ipa?.trim() || finalIpa;
           finalPos = fetched.pos || finalPos;
           finalZh = fetched.zh?.trim() || finalZh;
-          finalExample = fetched.example?.trim() || finalExample;
+          finalExample = finalExample || fetchedEx;
         }
       }
 
@@ -826,25 +846,23 @@ export function QuickAddWordModal({
             )}
           </div>
 
-          {/* Step 3: Editable Example Sentence (shown when populated or after lookup) */}
-          {(example || aiResult) && (
-            <div className="space-y-1">
-              <label
-                htmlFor="quick-add-example-input"
-                className="block font-mono text-[10px] font-semibold uppercase tracking-wider text-ink-subtle"
-              >
-                卡片例句（自動擷取，可微調）
-              </label>
-              <textarea
-                id="quick-add-example-input"
-                rows={2}
-                value={example}
-                onChange={(e) => setExample(e.target.value)}
-                placeholder="輸入例句..."
-                className="w-full resize-none rounded-2xl border border-paper-border bg-paper px-3 py-2 text-xs leading-relaxed text-ink focus:border-sage focus:outline-none"
-              />
-            </div>
-          )}
+          {/* Step 3: Always-Visible Editable Example Sentence */}
+          <div className="space-y-1.5">
+            <label
+              htmlFor="quick-add-example-input"
+              className="block font-mono text-[10px] font-semibold uppercase tracking-wider text-ink-subtle"
+            >
+              例句（字典／AI 自動帶入，也可自己輸入）
+            </label>
+            <textarea
+              id="quick-add-example-input"
+              rows={2}
+              value={example}
+              onChange={(e) => setExample(e.target.value)}
+              placeholder="查字典或 AI 解析會自動帶入例句，也可以直接輸入自己的例句（選填）"
+              className="w-full resize-none rounded-2xl border border-paper-border bg-paper px-3.5 py-2 text-xs leading-relaxed text-ink placeholder:text-ink-subtle focus:border-sage focus:outline-none"
+            />
+          </div>
 
           {/* Step 4: Compact Dropdown Card-Box Picker */}
           <div className="rounded-2xl border border-paper-border bg-paper px-3 py-2">

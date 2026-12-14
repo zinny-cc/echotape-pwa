@@ -1087,6 +1087,19 @@ export default function VocabPage() {
                       </label>
                     </div>
 
+                    {item.example &&
+                      item.example.trim().toLowerCase() !==
+                        item.contextSentence?.trim().toLowerCase() && (
+                        <div className="mt-2.5 rounded-xl border border-paper-border/70 bg-paper/75 px-3 py-2">
+                          <p className="font-mono text-[10px] uppercase tracking-wider text-ink-subtle">
+                            例句
+                          </p>
+                          <p className="mt-0.5 text-xs italic leading-relaxed text-ink-muted">
+                            “{item.example}”
+                          </p>
+                        </div>
+                      )}
+
                     {item.contextSentence && (
                       <div className="mt-2.5 rounded-xl border border-paper-border/70 bg-paper px-3 py-2">
                         <p className="font-mono text-[10px] uppercase tracking-wider text-ink-subtle">
