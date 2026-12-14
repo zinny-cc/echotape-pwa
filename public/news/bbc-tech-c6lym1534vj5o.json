@@ -1,0 +1,86 @@
+{
+  "id": "bbc-tech-c6lym1534vj5o",
+  "category": "Tech",
+  "date": "2026-12-14",
+  "publishedAt": "2026-12-13T23:34:11.000Z",
+  "titleEn": "Should India's bank customers be worried about their money?",
+  "titleZh": "印度的銀行客戶應該擔心他們的錢嗎？",
+  "summaryEn": "Global attacks are fuelling customer fears, even as lenders strengthen safeguards.",
+  "summaryZh": "儘管貸款機構加強了保障措施，但全球性的攻擊仍在加劇客戶的恐懼。",
+  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/1a26/live/1515cf40-f483-11f1-aca7-67635249aad1.jpg",
+  "sourceUrl": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o",
+  "readMinutes": 3,
+  "wordCount": 422,
+  "paragraphs": [
+    {
+      "id": "p-1",
+      "en": "Governments worldwide are stepping up warnings over cyber-attacks, online scams and threats to critical infrastructure",
+      "zh": "世界各國政府正在加強對網路攻擊、網路詐騙和關鍵基礎設施威脅的警告"
+    },
+    {
+      "id": "p-2",
+      "en": "\"The news about cyber-threats and scams from around the world is worrying. I wonder how safe our money is in the banks,\" said Navin (name changed), a retired banker himself.",
+      "zh": "「來自世界各地的網路威脅和詐騙的消息令人擔憂。我想知道我們放在銀行的錢有多安全，」退休銀行家納文（化名）說。"
+    },
+    {
+      "id": "p-3",
+      "en": "While many of his peers opted to consolidate their banking with a single institution after retirement for convenience, Navin has retained accounts with several banks as a safeguard against unforeseen eventualities.",
+      "zh": "雖然許多同行為了方便起見，在退休後選擇將銀行業務合併到一家機構，但納文卻保留了多家銀行的帳戶，以防止發生不可預見的情況。"
+    },
+    {
+      "id": "p-4",
+      "en": "\"The realisation that cyber-threats to banks and digital scams are real is happening to people now…I wonder if our banking system is strong enough to withstand these risks,\" he said.",
+      "zh": "「人們現在意識到銀行面臨的網路威脅和數位詐騙是真實存在的……我想知道我們的銀行系統是否足夠強大來承受這些風險，」他說。"
+    },
+    {
+      "id": "p-5",
+      "en": "Last month, Indian government agencies, the Indian Cybercrime Coordination Centre (I4C) and the Indian Computer Emergency Response Team (CERT-In), warned banks, non-banking financial companies and fintech firms that artificial intelligence-powered attacks could target payment systems at machine speed by exploiting security gaps.",
+      "zh": "上個月，印度政府機構、印度網路犯罪協調中心 (I4C) 和印度電腦緊急應變小組 (CERT-In) 警告銀行、非銀行金融公司和金融科技公司，人工智慧驅動的攻擊可能會利用安全漏洞以機器速度針對支付系統。"
+    },
+    {
+      "id": "p-6",
+      "en": "They said fraudsters had, in some cases, used such weaknesses to make unauthorised transfers worth tens of millions of rupees through payment and loan-disbursement systems.",
+      "zh": "他們表示，在某些情況下，詐欺者利用這些弱點，透過支付和貸款支付系統進行價值數千萬盧比的未經授權的轉帳。"
+    },
+    {
+      "id": "p-7",
+      "en": "The European Banking Authority has cautioned that cyber-threats and frauds, along with banks' dependence on external service providers remain \"prominent operational risks\".",
+      "zh": "歐洲銀行管理局警告稱，網路威脅和詐欺以及銀行對外部服務提供者的依賴仍然是「突出的營運風險」。"
+    },
+    {
+      "id": "p-8",
+      "en": "UK's AI Minister Kanishka Narayan said recently that people should consider opening a second bank account as protection against AI-related disruption, days after Prime Minister Andy Burnham confirmed that the cyber attack on the Department for Work and Pensions (DWP) was AI enabled.",
+      "zh": "英國人工智慧部長卡尼什卡·納拉揚 (Kanishka Narayan) 最近表示，人們應該考慮開設第二個銀行帳戶，以防止與人工智慧相關的干擾。幾天前，英國首相安迪伯納姆 (Andy Burnham) 證實，針對工作和退休金部 (DWP) 的網路攻擊是由人工智慧支援的。"
+    },
+    {
+      "id": "p-9",
+      "en": "Earlier this month, Standard Chartered suspended online and mobile banking services in parts of Africa and Asia, including India, after detecting \"unusual but limited\" activity on its retail banking platforms.",
+      "zh": "本月早些時候，渣打銀行在發現其零售銀行平台上存在「異常但有限」的活動後，暫停了非洲和亞洲部分地區（包括印度）的線上和行動銀行服務。"
+    },
+    {
+      "id": "p-10",
+      "en": "While the bank did not describe the incident as a cyber-attack, the disruption fuelled concerns on social media about the resilience of banking systems.",
+      "zh": "儘管該銀行並未將這起事件描述為網路攻擊，但這次破壞引發了社群媒體對銀行體系彈性的擔憂。"
+    },
+    {
+      "id": "p-11",
+      "en": "In India, several banks and financial institutions have faced cyber-security incidents and allegations of data exposure in recent years, raising concerns about customer data security and fraud risks.",
+      "zh": "在印度，多家銀行和金融機構近年來面臨網路安全事件和資料外洩指控，引發了人們對客戶資料安全和詐欺風險的擔憂。"
+    },
+    {
+      "id": "p-12",
+      "en": "Recent cases involving non-banking financial companies (NBFCs) – institutions that provide loans and other financial services but do not operate as banks – have exposed vulnerabilities in digital payment systems, with fraudsters exploiting compromised platforms to carry out unauthorised transactions.",
+      "zh": "最近涉及非銀行金融公司（NBFC）（提供貸款和其他金融服務但不作為銀行運營的機構）的案件暴露了數位支付系統的漏洞，詐欺者利用受感染的平台進行未經授權的交易。"
+    },
+    {
+      "id": "p-13",
+      "en": "The incidents highlight the growing sophistication and organisation of cyber-enabled financial crime.",
+      "zh": "這些事件突顯了網路金融犯罪的複雜性和組織性日益增強。"
+    },
+    {
+      "id": "p-14",
+      "en": "At a press conference last week, the governor of India's central bank, the Reserve Bank of India, Sanjay Malhotra flagged cyber-security threats to banks and NBFCs and said that they are taking steps to strengthen their systems. \"We continuously engage with them…we are alert and we take action,\" he said.",
+      "zh": "在上週的新聞發布會上，印度央行行長桑傑·馬爾霍特拉（Sanjay Malhotra）指出了銀行和非銀行金融機構面臨的網路安全威脅，並表示他們正在採取措施加強其係統。 「我們不斷與他們接觸......我們保持警惕並採取行動，」他說。"
+    }
+  ]
+}
