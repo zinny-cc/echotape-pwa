@@ -257,9 +257,6 @@ export default function PetsPage() {
           <h1 className="font-serif text-2xl font-semibold text-ink">
             Verdi 與 牛肝菌
           </h1>
-          <p className="mt-0.5 text-xs text-ink-muted">
-            學單字或讀完 BBC 報導都能賺 CC 幣買罐頭餵貓咪
-          </p>
         </div>
 
         <div className="retro-pill flex shrink-0 items-center gap-1.5 rounded-2xl bg-ochre-soft px-3 py-2 text-[#8B6824]">
