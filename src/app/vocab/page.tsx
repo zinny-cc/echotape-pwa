@@ -486,14 +486,15 @@ export default function VocabPage() {
                           return next;
                         });
                       }}
-                      className={`inline-flex items-center gap-1 rounded-full border px-2.5 py-1 text-[11px] font-medium transition-colors ${
+                      className={`inline-flex h-8 w-8 items-center justify-center rounded-full border transition-colors ${
                         editingStyle
                           ? "border-ink bg-ink text-paper-card"
                           : "border-paper-border bg-paper-card text-ink-muted hover:text-ink"
                       }`}
+                      aria-label="編輯卡片盒"
+                      title="編輯卡片盒名稱、色系與圖示"
                     >
-                      <Pencil className="h-3 w-3" />
-                      編輯
+                      <Pencil className="h-3.5 w-3.5" />
                     </button>
                     <button
                       type="button"
@@ -501,15 +502,15 @@ export default function VocabPage() {
                         setEditingStyle(false);
                         setConfirmDelete((v) => !v);
                       }}
-                      className={`inline-flex items-center gap-1 rounded-full border px-2.5 py-1 text-[11px] font-medium transition-colors ${
+                      className={`inline-flex h-8 w-8 items-center justify-center rounded-full border transition-colors ${
                         confirmDelete
                           ? "border-terracotta bg-terracotta text-paper-card"
                           : "border-terracotta/25 bg-terracotta-soft/60 text-terracotta-dark hover:bg-terracotta-soft"
                       }`}
+                      aria-label="刪除卡片盒"
                       title="刪除卡片盒（裡面的單字會保留在「全部」裡）"
                     >
-                      <Trash2 className="h-3 w-3" />
-                      刪除
+                      <Trash2 className="h-3.5 w-3.5" />
                     </button>
                   </>
                 ) : (
