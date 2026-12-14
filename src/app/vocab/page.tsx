@@ -695,9 +695,7 @@ export default function VocabPage() {
                 className="flex items-center justify-center gap-1.5 rounded-2xl border border-dashed border-sage/55 bg-sage-soft/35 py-2.5 text-xs font-semibold text-sage-dark transition-colors hover:border-sage hover:bg-sage-soft/60"
               >
                 <Plus className="h-3.5 w-3.5" />
-                {activeCollection
-                  ? `新增到「${activeCollection.name}」`
-                  : "隨手新增單字"}
+                新增單字
               </button>
               <button
                 type="button"
