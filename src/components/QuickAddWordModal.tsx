@@ -632,8 +632,15 @@ export function QuickAddWordModal({
           )}
 
           {aiError && (
-            <div className="rounded-2xl border border-terracotta/35 bg-terracotta-soft/75 px-3.5 py-2.5 text-xs text-terracotta-dark">
-              {aiError}
+            <div className="flex items-start justify-between gap-2 rounded-2xl border border-terracotta/35 bg-terracotta-soft/75 px-3.5 py-2.5 text-xs text-terracotta-dark">
+              <span className="leading-relaxed">{aiError}</span>
+              <button
+                type="button"
+                onClick={() => setShowKeyPrompt((v) => !v)}
+                className="shrink-0 rounded-lg border border-terracotta/30 bg-paper-card/85 px-2 py-0.5 font-mono text-[10px] font-semibold text-terracotta-dark hover:bg-paper-card"
+              >
+                更換 Key
+              </button>
             </div>
           )}
 

@@ -65,20 +65,77 @@ function normalizePos(raw: unknown, word: string): string {
   return word.includes(" ") ? "phrase" : "word";
 }
 
+function extractJsonObject(raw: string): string {
+  const stripped = raw
+    .replace(/^```(?:json)?\s*/i, "")
+    .replace(/\s*```$/i, "")
+    .trim();
+  const start = stripped.indexOf("{");
+  const end = stripped.lastIndexOf("}");
+  if (start !== -1 && end > start) {
+    return stripped.slice(start, end + 1);
+  }
+  return stripped;
+}
+
+async function discoverFlashModels(apiKey: string): Promise<string[]> {
+  try {
+    const res = await fetch(
+      `https://generativelanguage.googleapis.com/v1beta/models?key=${encodeURIComponent(
+        apiKey
+      )}`
+    );
+    if (!res.ok) return [];
+    const data = (await res.json()) as {
+      models?: Array<{
+        name?: string;
+        supportedGenerationMethods?: string[];
+      }>;
+    };
+    const names = (data.models ?? [])
+      .filter(
+        (m) =>
+          typeof m.name === "string" &&
+          Array.isArray(m.supportedGenerationMethods) &&
+          m.supportedGenerationMethods.includes("generateContent")
+      )
+      .map((m) => m.name!.replace(/^models\//, ""))
+      .filter((n) => /^gemini-/i.test(n) && !/embedding|tts|image|audio|vision|aqa/i.test(n));
+
+    // Prefer flash / flash-lite models first (fastest & generous free tier)
+    const flash = names.filter((n) => /flash/i.test(n));
+    const others = names.filter((n) => !/flash/i.test(n));
+    return [...flash.reverse(), ...others.reverse()].slice(0, 4);
+  } catch {
+    return [];
+  }
+}
+
 async function callGeminiJson(
   apiKey: string,
   prompt: string
 ): Promise<{ ok: true; text: string } | { ok: false; status: number; message: string }> {
   const configuredModel = process.env.GEMINI_MODEL || "gemini-2.5-flash";
-  const modelsToTry =
-    configuredModel === "gemini-2.0-flash"
-      ? ["gemini-2.0-flash"]
-      : [configuredModel, "gemini-2.0-flash"];
+  const initialModels = Array.from(
+    new Set([
+      configuredModel,
+      "gemini-2.5-flash",
+      "gemini-2.5-flash-lite",
+      "gemini-2.0-flash",
+    ])
+  );
 
+  const tried = new Set<string>();
+  const queue = [...initialModels];
+  let discoveredAlready = false;
   let lastStatus = 500;
   let lastMessage = "Gemini API 暫時無法連線，請稍後再試。";
 
-  for (const model of modelsToTry) {
+  while (queue.length > 0) {
+    const model = queue.shift()!;
+    if (tried.has(model)) continue;
+    tried.add(model);
+
     const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(
       model
     )}:generateContent?key=${encodeURIComponent(apiKey)}`;
@@ -86,7 +143,10 @@ async function callGeminiJson(
     try {
       const res = await fetch(endpoint, {
         method: "POST",
-        headers: { "Content-Type": "application/json" },
+        headers: {
+          "Content-Type": "application/json",
+          "x-goog-api-key": apiKey,
+        },
         body: JSON.stringify({
           contents: [{ parts: [{ text: prompt }] }],
           generationConfig: {
@@ -103,31 +163,57 @@ async function callGeminiJson(
           }>;
         };
         const text = data.candidates?.[0]?.content?.parts?.[0]?.text?.trim();
-        if (text) return { ok: true, text };
+        if (text) return { ok: true, text: extractJsonObject(text) };
         lastStatus = 502;
         lastMessage = "AI 沒有回傳內容，請再試一次。";
         continue;
       }
 
       lastStatus = res.status;
+      let detail = "";
+      try {
+        const errJson = (await res.json()) as { error?: { message?: string } };
+        detail = errJson.error?.message?.trim() ?? "";
+      } catch {}
+
+      console.warn(`[ai-explain] model=${model} HTTP ${res.status}: ${detail}`);
+
       if (res.status === 400 || res.status === 401 || res.status === 403) {
         return {
           ok: false,
           status: res.status,
-          message: "Gemini API Key 無效或未啟用，請檢查金鑰是否複製完整。",
+          message: detail
+            ? `Gemini API Key 驗證失敗（HTTP ${res.status}）：${detail.slice(0, 120)}`
+            : "Gemini API Key 無效或未啟用，請檢查金鑰是否複製完整。",
         };
       }
       if (res.status === 429) {
-        lastMessage = "Gemini 免費額度暫時達上限（429），請過幾十秒再試。";
+        lastMessage = "Gemini 免費額度暫時達上限（HTTP 429），請過幾十秒再試。";
+        continue;
+      }
+      if (res.status === 503 || res.status === 500) {
+        lastMessage = `Gemini 伺服器暫時忙碌（HTTP ${res.status}），已嘗試切換模型仍忙碌，請稍候幾秒再試。`;
         continue;
       }
       if (res.status === 404) {
-        // Model name not available for this key; try fallback model
+        lastMessage = `找不到可用模型（HTTP 404：${detail.slice(0, 80) || model}）`;
+        if (!discoveredAlready && queue.length === 0) {
+          discoveredAlready = true;
+          const liveModels = await discoverFlashModels(apiKey);
+          for (const m of liveModels) {
+            if (!tried.has(m)) queue.push(m);
+          }
+        }
         continue;
       }
-    } catch {
+      lastMessage = detail
+        ? `Gemini 回應錯誤（HTTP ${res.status}）：${detail.slice(0, 100)}`
+        : `Gemini 回應異常（HTTP ${res.status}），請稍後再試。`;
+    } catch (err) {
       lastStatus = 502;
-      lastMessage = "無法連線到 Gemini 伺服器，請檢查網路狀態。";
+      const errMsg = err instanceof Error ? err.message : "";
+      console.warn(`[ai-explain] model=${model} fetch error:`, errMsg);
+      lastMessage = "無法連線到 Gemini 伺服器，請檢查網路或 VPN／代理設定。";
     }
   }
 
