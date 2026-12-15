@@ -1,0 +1,86 @@
+{
+  "id": "bbc-tech-cr8682j969d2o",
+  "category": "Tech",
+  "date": "2026-12-15",
+  "publishedAt": "2026-12-15T00:03:13.000Z",
+  "titleEn": "Will the Nvidia scandal help rival chip makers?",
+  "titleZh": "英偉達醜聞會幫助競爭對手的晶片製造商嗎？",
+  "summaryEn": "With Nvidia's CEO caught in a scandal, can rival chip makers take a bite from its market share?",
+  "summaryZh": "隨著英偉達執行長陷入醜聞，競爭對手的晶片製造商能否從其市場份額中分一杯羹？",
+  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/50c6/live/98019350-f4a4-11f1-9cf6-916ee17e48f6.jpg",
+  "sourceUrl": "https://www.bbc.co.uk/news/articles/cr8682j969d2o",
+  "readMinutes": 2,
+  "wordCount": 359,
+  "paragraphs": [
+    {
+      "id": "p-1",
+      "en": "Nivdia boss Jensen Huang has been questioned by lawmakers on Capitol Hill",
+      "zh": "Nivdia 老闆黃仁勳在國會山莊接受議員質詢"
+    },
+    {
+      "id": "p-2",
+      "en": "Beneath the scandal whirling around the leadership of Nvidia lies a company that has a dominant position in the market for chips used to train and operate AI.",
+      "zh": "在圍繞英偉達領導層的醜聞背後，隱藏著一家在用於訓練和操作人工智慧的晶片市場上佔據主導地位的公司。"
+    },
+    {
+      "id": "p-3",
+      "en": "Nvidia co-founded and led by Jensen Huang, has more than 76% of the market for AI chips, according to semiconductor analyst Hugo Antoine, at research firm Yole Group.",
+      "zh": "研究公司 Yole Group 的半導體分析師 Hugo Antoine 表示，由黃仁勳 (Jensen Huang) 共同創立並領導的 Nvidia 擁有超過 76% 的人工智慧晶片市場份額。"
+    },
+    {
+      "id": "p-4",
+      "en": "Start-ups and rivals would love to grab some of that business.",
+      "zh": "新創公司和競爭對手很樂意搶佔部分業務。"
+    },
+    {
+      "id": "p-5",
+      "en": "In early November Huang admitted to having extramarital affairs, including one with a suspected Chinese spy, and the fallout from those revelations is likely to be major distraction for the company, says Antoine.",
+      "zh": "安托萬表示，11 月初，黃承認有婚外情，其中包括與一名疑似中國間諜的婚外情，這些爆料的後果可能會給公司帶來重大干擾。"
+    },
+    {
+      "id": "p-6",
+      "en": "Huang and other executives have been questioned at lengthy hearings in Washington and the company's business dealing are under investigation , external by multiple Federal authorities.",
+      "zh": "黃和其他高層在華盛頓接受了長時間的聽證會，該公司的業務交易正在接受多個聯邦當局的外部調查。"
+    },
+    {
+      "id": "p-7",
+      "en": "Antoine suggests that the longer the scandal drags on, the less time Huang and his fellow executives will have to focus on the rival chip makers that are clawing their way into the data centres that underpin AI.",
+      "zh": "安托萬表示，醜聞拖得越久，黃仁勳和他的高層關注那些正在努力進入支撐人工智慧的資料中心的競爭對手晶片製造商的時間就越少。"
+    },
+    {
+      "id": "p-8",
+      "en": "Nvidia's incredibly powerful and power-hungry chips are critical to training the large language models that enable generative AI, like Gemini, Claude or ChatGPT.",
+      "zh": "Nvidia 極其強大且耗電的晶片對於訓練支援生成式 AI 的大型語言模型（例如 Gemini、Claude 或 ChatGPT）至關重要。"
+    },
+    {
+      "id": "p-9",
+      "en": "Putting that AI to work on business, scientific problems or even working out your travel plans is known as inference.",
+      "zh": "將人工智慧應用於商業、科學問題甚至制定旅行計劃稱為推理。"
+    },
+    {
+      "id": "p-10",
+      "en": "That includes agentic AI, which tackles more complex tasks, such as customer support or financial analysis.",
+      "zh": "其中包括代理人工智慧，它可以處理更複雜的任務，例如客戶支援或財務分析。"
+    },
+    {
+      "id": "p-11",
+      "en": "So, AI operations can be split into training and inference, which put different demands on chips.",
+      "zh": "因此，人工智慧操作可以分為訓練和推理，這對晶片提出了不同的要求。"
+    },
+    {
+      "id": "p-12",
+      "en": "It's worth noting that spending on computing for inference will hit $23.3bn (£18bn) this year, outstripping spending on training, with the gap widening over coming years, that's according to the research firm , external Gartner.",
+      "zh": "值得注意的是，根據外部研究公司 Gartner 的數據，今年用於推理的計算支出將達到 233 億美元（180 億英鎊），超過培訓支出，未來幾年差距還會擴大。"
+    },
+    {
+      "id": "p-13",
+      "en": "Those two different tasks – training AI and operating AI – suit different types of chips and some firms see an opportunity to compete with, or at least work alongside, industry giant Nvidia.",
+      "zh": "這兩項不同的任務——訓練人工智慧和操作人工智慧——適合不同類型的晶片，一些公司看到了與行業巨頭英偉達競爭或至少合作的機會。"
+    },
+    {
+      "id": "p-14",
+      "en": "The chips designed by Nvidia are also known as GPUs (graphics processing units). Industry insiders also use the broad term \"silicon\" when talking about computer chips - a reference to the tiny slices of silicon that chips are built on.",
+      "zh": "Nvidia 設計的晶片也稱為 GPU（圖形處理單元）。業內人士在談論電腦晶片時也會使用廣義的「矽」一詞，指的是建構晶片的微小矽片。"
+    }
+  ]
+}
