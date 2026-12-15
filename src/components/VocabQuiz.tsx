@@ -13,6 +13,7 @@ import {
   Headphones,
   Keyboard,
   RotateCcw,
+  Shuffle,
   Sparkles,
   Trophy,
   Volume2,
@@ -683,6 +684,48 @@ export function VocabQuiz({
           )}
         </div>
 
+        {/* Quick Actions right below summary card (no need to scroll past review list) */}
+        <div className="space-y-2">
+          <button
+            type="button"
+            disabled={eligibleWords.length === 0}
+            onClick={() => startSession(eligibleWords, mode)}
+            className="retro-pill flex w-full items-center justify-center gap-2 rounded-2xl bg-sage py-3.5 text-sm font-semibold text-paper-card hover:bg-sage-dark disabled:opacity-45"
+          >
+            <Shuffle className="h-4 w-4" />
+            再測一次（隨機 {Math.min(10, eligibleWords.length)} 題）
+          </button>
+
+          <div className="grid grid-cols-2 gap-2.5">
+            {missedWords.length > 0 ? (
+              <button
+                type="button"
+                onClick={() => startSession(missedWords, mode)}
+                className="retro-pill inline-flex items-center justify-center gap-1.5 rounded-2xl bg-terracotta py-2.5 text-xs font-semibold text-paper-card hover:bg-terracotta-dark"
+              >
+                <RotateCcw className="h-3.5 w-3.5" />
+                只重測錯題 ({missedWords.length})
+              </button>
+            ) : (
+              <button
+                type="button"
+                onClick={() => setPhase("setup")}
+                className="retro-pill inline-flex items-center justify-center gap-1.5 rounded-2xl bg-paper-card py-2.5 text-xs font-semibold text-ink"
+              >
+                <RotateCcw className="h-3.5 w-3.5" />
+                調整範圍 / 模式
+              </button>
+            )}
+            <button
+              type="button"
+              onClick={onExit}
+              className="retro-pill rounded-2xl bg-paper-card py-2.5 text-xs font-semibold text-ink"
+            >
+              回到單字卡片盒
+            </button>
+          </div>
+        </div>
+
         {/* Review List */}
         <div className="space-y-2">
           {results.map((r, idx) => (
@@ -729,35 +772,6 @@ export function VocabQuiz({
               </button>
             </div>
           ))}
-        </div>
-
-        <div className="grid grid-cols-2 gap-2.5">
-          {missedWords.length > 0 ? (
-            <button
-              type="button"
-              onClick={() => startSession(missedWords, mode)}
-              className="retro-pill inline-flex items-center justify-center gap-1.5 rounded-2xl bg-terracotta py-3 text-xs font-semibold text-paper-card"
-            >
-              <RotateCcw className="h-3.5 w-3.5" />
-              只重測錯題 ({missedWords.length})
-            </button>
-          ) : (
-            <button
-              type="button"
-              onClick={() => setPhase("setup")}
-              className="retro-pill inline-flex items-center justify-center gap-1.5 rounded-2xl bg-sage py-3 text-xs font-semibold text-paper-card"
-            >
-              <RotateCcw className="h-3.5 w-3.5" />
-              換個模式再測
-            </button>
-          )}
-          <button
-            type="button"
-            onClick={onExit}
-            className="retro-pill rounded-2xl bg-paper-card py-3 text-xs font-semibold text-ink"
-          >
-            回到單字卡片盒
-          </button>
         </div>
       </section>
     );
