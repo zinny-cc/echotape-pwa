@@ -14,7 +14,7 @@ export const DEFAULT_COLLECTION_ID = "default";
 
 export const DEFAULT_COLLECTION: VocabCollection = {
   id: DEFAULT_COLLECTION_ID,
-  name: "預設卡片盒",
+  name: "預設單字盒",
   tone: "sage",
   createdAt: 0,
 };
@@ -152,31 +152,85 @@ function getDb(): Promise<IDBPDatabase<EchoTapeDB> | null> {
 
 // ============================ COLLECTIONS ============================
 
+function sortCollections(cols: VocabCollection[]): VocabCollection[] {
+  return [...cols].sort((a, b) => {
+    const aHas = typeof a.order === "number" && Number.isFinite(a.order);
+    const bHas = typeof b.order === "number" && Number.isFinite(b.order);
+    if (aHas && bHas && a.order !== b.order) {
+      return a.order! - b.order!;
+    }
+    if (aHas !== bHas) {
+      return aHas ? -1 : 1;
+    }
+    if (a.id === DEFAULT_COLLECTION_ID && b.id !== DEFAULT_COLLECTION_ID) return -1;
+    if (b.id === DEFAULT_COLLECTION_ID && a.id !== DEFAULT_COLLECTION_ID) return 1;
+    return a.createdAt - b.createdAt;
+  });
+}
+
 export async function getAllCollections(): Promise<VocabCollection[]> {
   const lsCols = readLs<VocabCollection[]>(LS_COLLECTIONS_KEY, []);
   const db = await getDb();
-  let customCols: VocabCollection[] = lsCols;
+  let storedCols: VocabCollection[] = lsCols;
   if (db) {
     try {
       const idbCols = await db.getAllFromIndex("collections", "by-createdAt");
       const map = new Map<string, VocabCollection>();
-      for (const c of lsCols) map.set(c.id, c);
+      // Prefer localStorage copy when both exist so recent synchronous updates/reorders win
       for (const c of idbCols) map.set(c.id, c);
-      customCols = Array.from(map.values()).sort((a, b) => a.createdAt - b.createdAt);
-      writeLs(LS_COLLECTIONS_KEY, customCols);
+      for (const c of lsCols) map.set(c.id, c);
+      storedCols = Array.from(map.values());
+      writeLs(LS_COLLECTIONS_KEY, storedCols);
     } catch {}
   }
 
-  const filtered = customCols.filter((c) => c.id !== DEFAULT_COLLECTION_ID);
+  const filtered = storedCols.filter((c) => c.id !== DEFAULT_COLLECTION_ID);
   if (isDefaultCollectionDeleted()) {
-    return filtered;
+    return sortCollections(filtered);
   }
 
-  const savedDefault = customCols.find((c) => c.id === DEFAULT_COLLECTION_ID);
+  const savedDefault = storedCols.find((c) => c.id === DEFAULT_COLLECTION_ID);
   const defaultCol: VocabCollection = savedDefault
     ? { ...DEFAULT_COLLECTION, ...savedDefault, id: DEFAULT_COLLECTION_ID }
     : { ...DEFAULT_COLLECTION, emoji: "📚" };
-  return [defaultCol, ...filtered];
+  return sortCollections([defaultCol, ...filtered]);
+}
+
+export async function reorderCollections(
+  orderedIds: string[]
+): Promise<VocabCollection[]> {
+  const current = await getAllCollections();
+  const byId = new Map<string, VocabCollection>(current.map((c) => [c.id, c]));
+  const nextList: VocabCollection[] = [];
+  const seen = new Set<string>();
+
+  for (const id of orderedIds) {
+    const item = byId.get(id);
+    if (item && !seen.has(id)) {
+      seen.add(id);
+      nextList.push({ ...item, order: nextList.length });
+    }
+  }
+  for (const item of current) {
+    if (!seen.has(item.id)) {
+      nextList.push({ ...item, order: nextList.length });
+    }
+  }
+
+  writeLs(LS_COLLECTIONS_KEY, nextList);
+
+  const db = await getDb();
+  if (db) {
+    try {
+      const tx = db.transaction("collections", "readwrite");
+      for (const col of nextList) {
+        await tx.objectStore("collections").put(col);
+      }
+      await tx.done;
+    } catch {}
+  }
+
+  return nextList;
 }
 
 export async function createCollection(
@@ -188,11 +242,23 @@ export async function createCollection(
   if (!trimmed) {
     throw new Error("Collection name cannot be empty");
   }
+  const existing = await getAllCollections();
+  const hasManualOrder = existing.some(
+    (c) => typeof c.order === "number" && Number.isFinite(c.order)
+  );
+  const maxOrder = existing.reduce(
+    (max, c) =>
+      typeof c.order === "number" && Number.isFinite(c.order)
+        ? Math.max(max, c.order)
+        : max,
+    -1
+  );
   const col: VocabCollection = {
     id: `col-${Date.now()}-${Math.random().toString(36).slice(2, 6)}`,
     name: trimmed,
     tone,
     emoji: emoji || "📌",
+    order: hasManualOrder ? maxOrder + 1 : undefined,
     createdAt: Date.now(),
   };
 

@@ -784,7 +784,7 @@ export function WordSheet({
                   htmlFor="wordsheet-collection-select"
                   className="shrink-0 font-mono text-[10px] font-semibold uppercase tracking-wider text-ink-muted"
                 >
-                  放入集合
+                  放入單字盒
                 </label>
                 {collections.length === 0 ? (
                   <span className="truncate text-xs font-semibold text-ink">
@@ -827,7 +827,7 @@ export function WordSheet({
                   autoFocus
                   value={newColName}
                   onChange={(e) => setNewColName(e.target.value)}
-                  placeholder="新集合名稱（如：BBC新聞、慣用語）"
+                  placeholder="新單字盒名稱（如：BBC新聞、慣用語）"
                   className="min-w-0 flex-1 rounded-xl border border-paper-border bg-paper-card px-3 py-1.5 text-xs text-ink placeholder:text-ink-subtle focus:border-sage focus:outline-none"
                 />
                 <button

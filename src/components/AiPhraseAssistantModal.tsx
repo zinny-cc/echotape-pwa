@@ -420,7 +420,7 @@ export function AiPhraseAssistantModal({
                 <select
                   value={targetColId}
                   onChange={(e) => handleSelectTargetCol(e.target.value)}
-                  aria-label="選擇收錄的單字集合"
+                  aria-label="選擇收錄的單字盒"
                   className="min-w-0 max-w-[165px] truncate rounded-lg border border-paper-border bg-paper-card px-2 py-0.5 text-xs font-semibold text-ink focus:border-sage focus:outline-none"
                 >
                   {collections.map((c) => (
@@ -439,7 +439,7 @@ export function AiPhraseAssistantModal({
               className="inline-flex shrink-0 items-center gap-1 text-[11px] font-medium text-terracotta-dark hover:underline"
             >
               <FolderPlus className="h-3 w-3" />
-              {creatingCol ? "取消" : "+ 新集合"}
+              {creatingCol ? "取消" : "+ 新單字盒"}
             </button>
           </div>
 
@@ -450,7 +450,7 @@ export function AiPhraseAssistantModal({
                 autoFocus
                 value={newColName}
                 onChange={(e) => setNewColName(e.target.value)}
-                placeholder="輸入新卡片盒名稱（如：追劇片語）"
+                placeholder="輸入新單字盒名稱（如：追劇片語）"
                 className="min-w-0 flex-1 rounded-xl border border-paper-border bg-paper px-3 py-1.5 text-xs text-ink placeholder:text-ink-subtle focus:border-sage focus:outline-none"
               />
               <button

@@ -603,7 +603,7 @@ export function QuickAddWordModal({
 
             {existingMatch && (
               <p className="font-mono text-[11px] text-[#8B6824]">
-                ★ 單字本已有「{existingMatch.word}」，收錄將會更新它的解釋與所屬卡片盒。
+                ★ 單字本已有「{existingMatch.word}」，收錄將會更新它的解釋與所屬單字盒。
               </p>
             )}
           </form>
@@ -872,7 +872,7 @@ export function QuickAddWordModal({
                   htmlFor="quick-add-collection-select"
                   className="shrink-0 font-mono text-[10px] font-semibold uppercase tracking-wider text-ink-subtle"
                 >
-                  放入卡片盒
+                  放入單字盒
                 </label>
                 {collections.length === 0 ? (
                   <span className="truncate text-xs font-semibold text-ink">

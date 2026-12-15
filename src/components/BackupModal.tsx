@@ -85,7 +85,7 @@ function SummaryGrid({
           <span className="text-[10px] font-normal">個單字</span>
         </p>
         <p className="text-[10px] text-ink-subtle">
-          {summary.collectionCount} 個卡片盒
+          {summary.collectionCount} 個單字盒
         </p>
       </div>
 

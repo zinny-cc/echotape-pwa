@@ -527,12 +527,12 @@ export function VocabQuiz({
             selectedCollectionIds.includes(c.id)
           );
           const summaryTitle = isAllCollections
-            ? "全部集合"
+            ? "全部單字"
             : pickedCols.length === 1
             ? `${getCollectionEmoji(pickedCols[0])} ${pickedCols[0].name}`
             : `已選 ${pickedCols.length} 個單字盒`;
           const summarySub = isAllCollections
-            ? `包含所有卡片盒 · 共 ${scopedWords.length} 字`
+            ? `包含所有單字盒 · 共 ${scopedWords.length} 字`
             : pickedCols.length === 1
             ? `共 ${scopedWords.length} 字`
             : `${pickedCols.map((c) => c.name).join("、")} · 共 ${scopedWords.length} 字`;
@@ -666,7 +666,7 @@ export function VocabQuiz({
                 <div className="flex items-center justify-between gap-2">
                   <div>
                     <p className="font-mono text-[10px] font-semibold uppercase tracking-widest text-ink-subtle">
-                      QUIZ SCOPE · 多選卡片盒
+                      QUIZ SCOPE · 多選單字盒
                     </p>
                     <h2 className="mt-0.5 font-serif text-lg font-semibold text-ink">
                       選擇要測驗的單字盒
@@ -710,7 +710,7 @@ export function VocabQuiz({
                     </span>
                     <div className="min-w-0">
                       <p className="font-serif text-sm font-semibold text-ink">
-                        全部集合
+                        全部單字
                       </p>
                       <p className="text-[11px] text-ink-muted">
                         不限單字盒，從所有單字隨機抽題
@@ -791,8 +791,8 @@ export function VocabQuiz({
                   <Check className="h-4 w-4" />
                   套用範圍（
                   {isAllCollections
-                    ? "全部集合"
-                    : `已選 ${selectedCollectionIds.length} 盒`}
+                    ? "全部單字"
+                    : `已選 ${selectedCollectionIds.length} 個單字盒`}
                   {" · "}
                   {scopedWords.length} 字）
                 </button>
@@ -903,7 +903,7 @@ export function VocabQuiz({
               onClick={onExit}
               className="retro-pill rounded-2xl bg-paper-card py-2.5 text-xs font-semibold text-ink"
             >
-              回到單字卡片盒
+              回到單字本
             </button>
           </div>
         </div>

@@ -72,6 +72,7 @@ export interface VocabCollection {
   name: string;
   tone: CollectionTone;
   emoji?: string;
+  order?: number;
   createdAt: number;
 }
 

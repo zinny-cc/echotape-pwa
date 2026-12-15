@@ -1,15 +1,19 @@
 "use client";
 
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import {
   ArrowLeft,
   ArrowRight,
+  ArrowUpDown,
   BookmarkCheck,
   Check,
+  ChevronDown,
+  ChevronUp,
   Folder,
   FolderPlus,
   GraduationCap,
+  GripVertical,
   Layers,
   Pencil,
   Plus,
@@ -26,6 +30,7 @@ import {
   getAllCollections,
   getAllSavedWords,
   moveWordToCollection,
+  reorderCollections,
   saveWord,
   setWordMastered,
   setWordsMasteredBatch,
@@ -242,6 +247,11 @@ export default function VocabPage() {
   const [editColName, setEditColName] = useState("");
   const [nameSavedNotice, setNameSavedNotice] = useState(false);
   const [confirmDelete, setConfirmDelete] = useState(false);
+  const [reordering, setReordering] = useState(false);
+  const [draggingColId, setDraggingColId] = useState<string | null>(null);
+  const reorderRowRefs = useRef<Map<string, HTMLDivElement>>(new Map());
+  const collectionsRef = useRef<VocabCollection[]>([]);
+  collectionsRef.current = collections;
 
   const [tab, setTab] = useState<FilterTab>("all");
   const [loading, setLoading] = useState(true);
@@ -346,6 +356,77 @@ export default function VocabPage() {
     setOpenedBoxId(null);
   };
 
+  const handleMoveCollection = (fromIdx: number, toIdx: number) => {
+    if (
+      fromIdx === toIdx ||
+      fromIdx < 0 ||
+      toIdx < 0 ||
+      fromIdx >= collections.length ||
+      toIdx >= collections.length
+    ) {
+      return;
+    }
+    const next = [...collections];
+    const [moved] = next.splice(fromIdx, 1);
+    next.splice(toIdx, 0, moved);
+    setCollections(next);
+    void reorderCollections(next.map((c) => c.id));
+  };
+
+  const handleReorderDragStart = (
+    e: React.PointerEvent<HTMLDivElement>,
+    colId: string
+  ) => {
+    e.preventDefault();
+    try {
+      e.currentTarget.setPointerCapture(e.pointerId);
+    } catch {}
+    setDraggingColId(colId);
+  };
+
+  const handleReorderDragMove = (
+    e: React.PointerEvent<HTMLDivElement>,
+    colId: string
+  ) => {
+    if (draggingColId !== colId) return;
+    const list = collectionsRef.current;
+    const currentIndex = list.findIndex((c) => c.id === colId);
+    if (currentIndex === -1) return;
+
+    const pointerY = e.clientY;
+    for (let i = 0; i < list.length; i++) {
+      if (i === currentIndex) continue;
+      const rowEl = reorderRowRefs.current.get(list[i].id);
+      if (!rowEl) continue;
+      const rect = rowEl.getBoundingClientRect();
+      const midY = rect.top + rect.height / 2;
+      if (
+        (i < currentIndex && pointerY < midY) ||
+        (i > currentIndex && pointerY > midY)
+      ) {
+        const next = [...list];
+        const [moved] = next.splice(currentIndex, 1);
+        next.splice(i, 0, moved);
+        setCollections(next);
+        break;
+      }
+    }
+  };
+
+  const handleReorderDragEnd = (
+    e: React.PointerEvent<HTMLDivElement>,
+    colId: string
+  ) => {
+    if (draggingColId !== colId) return;
+    try {
+      if (e.currentTarget.hasPointerCapture(e.pointerId)) {
+        e.currentTarget.releasePointerCapture(e.pointerId);
+      }
+    } catch {}
+    setDraggingColId(null);
+    void reorderCollections(collectionsRef.current.map((c) => c.id));
+  };
+
   const handleMoveWord = async (wordId: string, nextCollectionId: string) => {
     const updated = await moveWordToCollection(wordId, nextCollectionId);
     if (!updated) return;
@@ -417,7 +498,7 @@ export default function VocabPage() {
                 <BookmarkCheck className="h-3 w-3 text-sage" />
                 VOCAB DECK
               </div>
-              <h1 className="font-serif text-2xl font-semibold text-ink">單字卡片盒</h1>
+              <h1 className="font-serif text-2xl font-semibold text-ink">單字本</h1>
             </div>
             <div className="flex shrink-0 items-center gap-1.5">
               <button
@@ -456,7 +537,7 @@ export default function VocabPage() {
                   className="retro-pill inline-flex shrink-0 items-center gap-1 rounded-full bg-paper-card px-3 py-1.5 text-xs font-medium text-ink"
                 >
                   <ArrowLeft className="h-3.5 w-3.5" />
-                  卡片盒
+                  單字盒
                 </button>
                 <div className="flex min-w-0 items-center gap-1.5">
                   {activeCollection && (
@@ -491,8 +572,8 @@ export default function VocabPage() {
                           ? "border-ink bg-ink text-paper-card"
                           : "border-paper-border bg-paper-card text-ink-muted hover:text-ink"
                       }`}
-                      aria-label="編輯卡片盒"
-                      title="編輯卡片盒名稱、色系與圖示"
+                      aria-label="編輯單字盒"
+                      title="編輯單字盒名稱、色系與圖示"
                     >
                       <Pencil className="h-3.5 w-3.5" />
                     </button>
@@ -507,8 +588,8 @@ export default function VocabPage() {
                           ? "border-terracotta bg-terracotta text-paper-card"
                           : "border-terracotta/25 bg-terracotta-soft/60 text-terracotta-dark hover:bg-terracotta-soft"
                       }`}
-                      aria-label="刪除卡片盒"
-                      title="刪除卡片盒（裡面的單字會保留在「全部」裡）"
+                      aria-label="刪除單字盒"
+                      title="刪除單字盒（裡面的單字會保留在「全部」裡）"
                     >
                       <Trash2 className="h-3.5 w-3.5" />
                     </button>
@@ -550,7 +631,7 @@ export default function VocabPage() {
                 <form onSubmit={handleRenameCollection} className="space-y-1.5">
                   <div className="flex items-center justify-between">
                     <p className="text-[11px] font-medium text-ink-muted">
-                      卡片盒名稱
+                      單字盒名稱
                     </p>
                     {nameSavedNotice && (
                       <span className="font-mono text-[10px] font-semibold text-sage-dark">
@@ -563,7 +644,7 @@ export default function VocabPage() {
                       type="text"
                       value={editColName}
                       onChange={(e) => setEditColName(e.target.value)}
-                      placeholder="輸入新的卡片盒名稱"
+                      placeholder="輸入新的單字盒名稱"
                       className="min-w-0 flex-1 rounded-xl border border-paper-border bg-paper px-3 py-1.5 text-xs text-ink placeholder:text-ink-subtle focus:border-sage focus:outline-none"
                     />
                     <button
@@ -643,7 +724,7 @@ export default function VocabPage() {
       {studyMode === "flashcards" ? (
         <VocabFlashcards
           words={wordsInSelectedCollection}
-          scopeLabel={activeCollection ? activeCollection.name : "全部集合"}
+          scopeLabel={activeCollection ? activeCollection.name : "全部單字"}
           onExit={() => setStudyMode("list")}
           onOpenQuiz={() => setStudyMode("quiz")}
           onSetWordMastered={handleSetWordMastered}
@@ -746,31 +827,61 @@ export default function VocabPage() {
           </div>
 
           {loading ? (
-            <div className="py-12 text-center text-xs text-ink-muted">讀取卡片盒中...</div>
+            <div className="py-12 text-center text-xs text-ink-muted">讀取單字盒中...</div>
           ) : openedBoxId === null ? (
             /* ==================== LEVEL 1: CARD-BOX FOLDER GRID ==================== */
-            <section className="space-y-3" aria-label="單字卡片盒分類">
-              <div className="flex items-center justify-between">
+            <section className="space-y-3" aria-label="單字盒分類">
+              <div className="flex items-center justify-between gap-2">
                 <span className="font-mono text-[10px] font-semibold uppercase tracking-wider text-ink-subtle">
-                  CARD BOXES · 卡片盒 ({collections.length + 1})
+                  WORD BOXES · 單字盒 ({collections.length + 1})
                 </span>
-                <button
-                  type="button"
-                  onClick={() => setCreatingCol((v) => !v)}
-                  className="inline-flex items-center gap-1 rounded-full border border-paper-border bg-paper-card px-2.5 py-1 text-[11px] font-medium text-terracotta-dark hover:border-terracotta/40"
-                >
-                  {creatingCol ? (
-                    <>
-                      <X className="h-3 w-3" />
-                      取消
-                    </>
-                  ) : (
-                    <>
-                      <FolderPlus className="h-3 w-3" />
-                      新建集合
-                    </>
+                <div className="flex items-center gap-1.5">
+                  {collections.length > 1 && (
+                    <button
+                      type="button"
+                      onClick={() => {
+                        setCreatingCol(false);
+                        setReordering((v) => !v);
+                      }}
+                      className={`inline-flex items-center gap-1 rounded-full border px-2.5 py-1 text-[11px] font-medium transition-colors ${
+                        reordering
+                          ? "border-sage bg-sage text-paper-card"
+                          : "border-paper-border bg-paper-card text-ink-muted hover:text-ink"
+                      }`}
+                    >
+                      {reordering ? (
+                        <>
+                          <Check className="h-3 w-3" />
+                          完成排序
+                        </>
+                      ) : (
+                        <>
+                          <ArrowUpDown className="h-3 w-3" />
+                          排序
+                        </>
+                      )}
+                    </button>
                   )}
-                </button>
+                  {!reordering && (
+                    <button
+                      type="button"
+                      onClick={() => setCreatingCol((v) => !v)}
+                      className="inline-flex items-center gap-1 rounded-full border border-paper-border bg-paper-card px-2.5 py-1 text-[11px] font-medium text-terracotta-dark hover:border-terracotta/40"
+                    >
+                      {creatingCol ? (
+                        <>
+                          <X className="h-3 w-3" />
+                          取消
+                        </>
+                      ) : (
+                        <>
+                          <FolderPlus className="h-3 w-3" />
+                          新建單字盒
+                        </>
+                      )}
+                    </button>
+                  )}
+                </div>
               </div>
 
               {/* Inline Create Collection Form */}
@@ -785,7 +896,7 @@ export default function VocabPage() {
                       autoFocus
                       value={newColName}
                       onChange={(e) => setNewColName(e.target.value)}
-                      placeholder="集合名稱（如：商務會議、旅遊口語、BBC新聞）"
+                      placeholder="單字盒名稱（如：商務會議、旅遊口語、BBC新聞）"
                       className="min-w-0 flex-1 rounded-xl border border-paper-border bg-paper px-3 py-2 text-xs text-ink placeholder:text-ink-subtle focus:border-sage focus:outline-none"
                     />
                     <button
@@ -839,8 +950,88 @@ export default function VocabPage() {
                 </form>
               )}
 
-              {/* 2-Column Retro Index Card-Box Grid (ALL + Each Collection) */}
-              <div className="grid grid-cols-2 gap-3">
+              {reordering ? (
+                /* ==================== REORDER MODE (DRAG OR TAP UP/DOWN) ==================== */
+                <div className="space-y-2">
+                  <p className="rounded-xl border border-sage/30 bg-sage-soft/50 px-3 py-2 text-[11px] text-sage-dark">
+                    按住左側 <strong>≡</strong> 上下拖曳，或直接點右側 <strong>↑ / ↓</strong> 調整順序（測驗與選單會同步更新）
+                  </p>
+                  {collections.map((col, idx) => {
+                    const boxWords = wordsMatchingTab.filter(
+                      (w) => (w.collectionId ?? "") === col.id
+                    );
+                    const style = TONE_CARD[col.tone] ?? TONE_CARD.sage;
+                    const isDragging = draggingColId === col.id;
+                    return (
+                      <div
+                        key={col.id}
+                        ref={(el) => {
+                          if (el) reorderRowRefs.current.set(col.id, el);
+                          else reorderRowRefs.current.delete(col.id);
+                        }}
+                        className={`flex items-center justify-between gap-2.5 rounded-2xl border px-3 py-2.5 transition-all ${
+                          style.card
+                        } ${
+                          isDragging
+                            ? "scale-[1.02] border-ink shadow-lg ring-2 ring-ink/15"
+                            : ""
+                        }`}
+                      >
+                        <div className="flex min-w-0 flex-1 items-center gap-2.5">
+                          <div
+                            onPointerDown={(e) => handleReorderDragStart(e, col.id)}
+                            onPointerMove={(e) => handleReorderDragMove(e, col.id)}
+                            onPointerUp={(e) => handleReorderDragEnd(e, col.id)}
+                            onPointerCancel={(e) => handleReorderDragEnd(e, col.id)}
+                            className="flex h-9 w-8 shrink-0 cursor-grab touch-none items-center justify-center rounded-xl text-ink-muted hover:bg-paper-card/70 hover:text-ink active:cursor-grabbing"
+                            aria-label={`拖曳調整 ${col.name} 順序`}
+                            title="按住上下拖曳"
+                          >
+                            <GripVertical className="h-4 w-4" />
+                          </div>
+                          <span
+                            className="flex h-8 w-8 shrink-0 items-center justify-center rounded-xl border border-paper-card/80 bg-paper-card/90 text-base leading-none"
+                            aria-hidden="true"
+                          >
+                            {getCollectionEmoji(col)}
+                          </span>
+                          <div className="min-w-0">
+                            <p className="break-words font-serif text-sm font-semibold leading-snug text-ink">
+                              {col.name}
+                            </p>
+                            <p className="font-mono text-[10px] text-ink-muted">
+                              {boxWords.length} 字
+                            </p>
+                          </div>
+                        </div>
+
+                        <div className="flex shrink-0 items-center gap-1">
+                          <button
+                            type="button"
+                            disabled={idx === 0}
+                            onClick={() => handleMoveCollection(idx, idx - 1)}
+                            className="flex h-8 w-8 items-center justify-center rounded-xl border border-paper-border bg-paper-card text-ink transition-colors hover:border-ink disabled:opacity-30"
+                            aria-label={`將 ${col.name} 往上移`}
+                          >
+                            <ChevronUp className="h-4 w-4" />
+                          </button>
+                          <button
+                            type="button"
+                            disabled={idx === collections.length - 1}
+                            onClick={() => handleMoveCollection(idx, idx + 1)}
+                            className="flex h-8 w-8 items-center justify-center rounded-xl border border-paper-border bg-paper-card text-ink transition-colors hover:border-ink disabled:opacity-30"
+                            aria-label={`將 ${col.name} 往下移`}
+                          >
+                            <ChevronDown className="h-4 w-4" />
+                          </button>
+                        </div>
+                      </div>
+                    );
+                  })}
+                </div>
+              ) : (
+                /* 2-Column Retro Index Card-Box Grid (ALL + Each Collection) */
+                <div className="grid grid-cols-2 gap-3">
                 {/* "全部" Card Box */}
                 <button
                   type="button"
@@ -923,7 +1114,8 @@ export default function VocabPage() {
                     </button>
                   );
                 })}
-              </div>
+                </div>
+              )}
 
               {words.length === 0 && (
                 <div className="retro-card mt-2 rounded-3xl p-6 text-center">
@@ -960,7 +1152,7 @@ export default function VocabPage() {
                   : "找不到符合條件的單字"}
               </h2>
               <p className="mt-1 text-xs leading-relaxed text-ink-muted">
-                在跟讀影片點擊單字時，可以直接選擇放入這個集合；或把其他集合的單字移動進來。
+                在跟讀影片或報紙點擊單字時，可以直接選擇放入這個單字盒；或把其他單字盒的字移動進來。
               </p>
               {words.length === 0 && (
                 <div className="mt-4 flex flex-col gap-2">
@@ -1069,7 +1261,7 @@ export default function VocabPage() {
                       <label className="inline-flex items-center gap-1.5">
                         <Folder className="h-3 w-3 text-ink-subtle" />
                         <select
-                          aria-label={`切換 ${item.word} 所屬集合`}
+                          aria-label={`切換 ${item.word} 所屬單字盒`}
                           value={col ? col.id : ""}
                           onChange={(e) => handleMoveWord(item.id, e.target.value)}
                           className={`rounded-full border px-2.5 py-0.5 text-[11px] font-medium focus:outline-none ${
