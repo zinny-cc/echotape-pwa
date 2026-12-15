@@ -693,7 +693,7 @@ export function VocabQuiz({
             className="retro-pill flex w-full items-center justify-center gap-2 rounded-2xl bg-sage py-3.5 text-sm font-semibold text-paper-card hover:bg-sage-dark disabled:opacity-45"
           >
             <Shuffle className="h-4 w-4" />
-            再測一次（隨機 {Math.min(10, eligibleWords.length)} 題）
+            再測一次
           </button>
 
           <div className="grid grid-cols-2 gap-2.5">
