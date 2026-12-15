@@ -8,8 +8,10 @@ import {
   BookOpen,
   Check,
   CheckCircle2,
+  ChevronDown,
   Coins,
   Eye,
+  Folder,
   Headphones,
   Keyboard,
   RotateCcw,
@@ -17,6 +19,7 @@ import {
   Sparkles,
   Trophy,
   Volume2,
+  X,
   XCircle,
 } from "lucide-react";
 import { OFFLINE_QUIZ_DISTRACTORS } from "@/data/lessons";
@@ -28,6 +31,7 @@ import {
   stopSpeaking,
   type AccentPreference,
 } from "@/lib/speech";
+import { useSwipeToDismiss } from "@/lib/useSwipeToDismiss";
 import type { SavedWord, VocabCollection } from "@/lib/types";
 
 export type QuizMode = "zh-to-spell" | "audio-to-zh" | "en-to-zh";
@@ -191,6 +195,14 @@ function buildSpellingMask(word: string): string {
   }`;
 }
 
+function getCollectionEmoji(col: VocabCollection): string {
+  if (col.emoji) return col.emoji;
+  if (col.id === "default") return "📚";
+  if (col.name.includes("口語")) return "💬";
+  if (col.name.includes("新聞") || col.name.includes("BBC")) return "📰";
+  return "📌";
+}
+
 export function VocabQuiz({
   words,
   collections = [],
@@ -205,8 +217,13 @@ export function VocabQuiz({
   const [selectedCollectionIds, setSelectedCollectionIds] = useState<string[]>(
     () => (initialCollectionId && initialCollectionId !== "ALL" ? [initialCollectionId] : [])
   );
+  const [boxPickerOpen, setBoxPickerOpen] = useState(false);
   const [mode, setMode] = useState<QuizMode>("en-to-zh");
   const [accent, setAccent] = useState<AccentPreference>("us");
+
+  const pickerSwipe = useSwipeToDismiss(boxPickerOpen, () =>
+    setBoxPickerOpen(false)
+  );
 
   const isAllCollections = selectedCollectionIds.length === 0;
 
@@ -263,6 +280,18 @@ export function VocabQuiz({
     for (const w of words) {
       const cid = w.collectionId ?? "";
       if (cid) counts[cid] = (counts[cid] || 0) + 1;
+    }
+    return counts;
+  }, [words]);
+
+  const unmasteredByCollection = useMemo(() => {
+    const counts: Record<string, number> = { ALL: 0 };
+    for (const w of words) {
+      if (!w.mastered) {
+        counts.ALL += 1;
+        const cid = w.collectionId ?? "";
+        if (cid) counts[cid] = (counts[cid] || 0) + 1;
+      }
     }
     return counts;
   }, [words]);
@@ -492,61 +521,53 @@ export function VocabQuiz({
           </div>
         </div>
 
-        {/* Multi-Select Collection Picker */}
-        {collections.length > 0 && (
-          <div className="space-y-2">
-            <div className="flex items-center justify-between gap-2">
+        {/* Collapsible Collection Picker Trigger -> Opens Spacious Bottom Sheet */}
+        {collections.length > 0 && (() => {
+          const pickedCols = collections.filter((c) =>
+            selectedCollectionIds.includes(c.id)
+          );
+          const summaryTitle = isAllCollections
+            ? "全部集合"
+            : pickedCols.length === 1
+            ? `${getCollectionEmoji(pickedCols[0])} ${pickedCols[0].name}`
+            : `已選 ${pickedCols.length} 個單字盒`;
+          const summarySub = isAllCollections
+            ? `包含所有卡片盒 · 共 ${scopedWords.length} 字`
+            : pickedCols.length === 1
+            ? `共 ${scopedWords.length} 字`
+            : `${pickedCols.map((c) => c.name).join("、")} · 共 ${scopedWords.length} 字`;
+
+          return (
+            <div className="space-y-1.5">
               <p className="font-mono text-[10px] font-semibold uppercase tracking-wider text-ink-subtle">
                 單字盒範圍（可複選）
               </p>
-              <span className="font-mono text-[10px] font-medium text-sage-dark">
-                {isAllCollections
-                  ? `全部集合 · ${scopedWords.length} 字`
-                  : `已選 ${selectedCollectionIds.length} 盒 · ${scopedWords.length} 字`}
-              </span>
-            </div>
-            <div className="flex flex-wrap gap-2">
               <button
                 type="button"
-                onClick={() => setSelectedCollectionIds([])}
-                className={`inline-flex items-center gap-1.5 rounded-full px-3.5 py-1.5 text-xs font-medium transition-all ${
-                  isAllCollections
-                    ? "border border-ink bg-ink text-paper-card"
-                    : "border border-paper-border bg-paper-card text-ink-muted hover:text-ink"
-                }`}
+                onClick={() => setBoxPickerOpen(true)}
+                className="retro-card flex min-h-[58px] w-full items-center justify-between gap-3 rounded-2xl px-4 py-3 text-left transition-colors hover:border-ink/50 active:scale-[0.99]"
               >
-                {isAllCollections && <Check className="h-3 w-3 shrink-0" />}
-                <span>全部集合</span>
-                <span className="font-mono text-[10px] opacity-80">
-                  {countsByCollection.ALL ?? 0}
+                <div className="flex min-w-0 items-center gap-3">
+                  <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl border border-paper-border bg-paper-soft text-ink">
+                    <Folder className="h-4 w-4" />
+                  </span>
+                  <div className="min-w-0">
+                    <p className="truncate font-serif text-sm font-semibold text-ink">
+                      {summaryTitle}
+                    </p>
+                    <p className="mt-0.5 truncate text-[11px] text-ink-muted">
+                      {summarySub}
+                    </p>
+                  </div>
+                </div>
+                <span className="inline-flex shrink-0 items-center gap-1 rounded-full border border-paper-border bg-paper-soft px-3 py-1.5 text-xs font-semibold text-ink">
+                  選擇
+                  <ChevronDown className="h-3.5 w-3.5" />
                 </span>
               </button>
-              {collections.map((col) => {
-                const active = selectedCollectionIds.includes(col.id);
-                const count = countsByCollection[col.id] ?? 0;
-                return (
-                  <button
-                    key={col.id}
-                    type="button"
-                    disabled={count === 0}
-                    onClick={() => toggleCollectionId(col.id)}
-                    className={`inline-flex items-center gap-1.5 rounded-full px-3.5 py-1.5 text-xs font-medium transition-all disabled:opacity-40 ${
-                      active
-                        ? "border border-ink bg-ink text-paper-card"
-                        : "border border-paper-border bg-paper-card text-ink-muted hover:text-ink"
-                    }`}
-                  >
-                    {active && <Check className="h-3 w-3 shrink-0" />}
-                    <span>{col.name}</span>
-                    <span className="font-mono text-[10px] opacity-80">
-                      {count}
-                    </span>
-                  </button>
-                );
-              })}
             </div>
-          </div>
-        )}
+          );
+        })()}
 
         {/* Compact 3-Mode Buttons */}
         <div className="space-y-2">
@@ -618,6 +639,167 @@ export function VocabQuiz({
           <Sparkles className="h-4 w-4" />
           開始測驗（{Math.min(10, eligibleWords.length)} 題）
         </button>
+
+        {/* Spacious Bottom-Sheet Multi-Select Card-Box Picker */}
+        {boxPickerOpen && (
+          <div
+            className="fixed inset-0 z-50 flex items-end justify-center bg-ink/35 backdrop-blur-[2px] sm:items-center sm:p-4"
+            style={pickerSwipe.backdropStyle}
+            onClick={() => setBoxPickerOpen(false)}
+            role="dialog"
+            aria-modal="true"
+            aria-label="選擇測驗單字盒"
+          >
+            <div
+              className="flex max-h-[82dvh] w-full max-w-md flex-col overflow-hidden rounded-t-3xl border border-paper-border bg-paper-card shadow-2xl sm:rounded-3xl"
+              style={pickerSwipe.sheetStyle}
+              onClick={(e) => e.stopPropagation()}
+              {...pickerSwipe.sheetTouchProps}
+            >
+              {/* Handle & Header */}
+              <div
+                data-sheet-handle="true"
+                className="shrink-0 cursor-grab touch-none border-b border-paper-border px-5 pt-2.5 pb-3.5 active:cursor-grabbing"
+                {...pickerSwipe.handlePointerProps}
+              >
+                <div className="mx-auto mb-2.5 h-1.5 w-11 rounded-full bg-paper-border-strong/75 sm:hidden" />
+                <div className="flex items-center justify-between gap-2">
+                  <div>
+                    <p className="font-mono text-[10px] font-semibold uppercase tracking-widest text-ink-subtle">
+                      QUIZ SCOPE · 多選卡片盒
+                    </p>
+                    <h2 className="mt-0.5 font-serif text-lg font-semibold text-ink">
+                      選擇要測驗的單字盒
+                    </h2>
+                  </div>
+                  <button
+                    type="button"
+                    onClick={() => setBoxPickerOpen(false)}
+                    className="flex h-9 w-9 items-center justify-center rounded-xl bg-paper-soft text-ink-muted hover:text-ink"
+                    aria-label="關閉視窗"
+                  >
+                    <X className="h-4 w-4" />
+                  </button>
+                </div>
+              </div>
+
+              {/* Full-Width Thumb-Friendly Checkbox List */}
+              <div
+                ref={pickerSwipe.scrollRef}
+                className="flex-1 space-y-2.5 overflow-y-auto overscroll-contain px-4 py-3.5"
+              >
+                {/* ALL Collections Row */}
+                <button
+                  type="button"
+                  onClick={() => setSelectedCollectionIds([])}
+                  className={`flex min-h-[54px] w-full items-center justify-between gap-3 rounded-2xl border px-4 py-3 text-left transition-all ${
+                    isAllCollections
+                      ? "border-ink bg-paper-soft shadow-sm"
+                      : "border-paper-border bg-paper-card hover:border-paper-border-strong"
+                  }`}
+                >
+                  <div className="flex min-w-0 items-center gap-3">
+                    <span
+                      className={`flex h-6 w-6 shrink-0 items-center justify-center rounded-lg border transition-colors ${
+                        isAllCollections
+                          ? "border-ink bg-ink text-paper-card"
+                          : "border-paper-border-strong bg-paper text-transparent"
+                      }`}
+                    >
+                      <Check className="h-3.5 w-3.5" />
+                    </span>
+                    <div className="min-w-0">
+                      <p className="font-serif text-sm font-semibold text-ink">
+                        全部集合
+                      </p>
+                      <p className="text-[11px] text-ink-muted">
+                        不限單字盒，從所有單字隨機抽題
+                      </p>
+                    </div>
+                  </div>
+                  <div className="shrink-0 text-right font-mono">
+                    <p className="text-xs font-bold text-ink">
+                      {countsByCollection.ALL ?? 0} 字
+                    </p>
+                    <p className="text-[10px] text-sage-dark">
+                      複習中 {unmasteredByCollection.ALL ?? 0}
+                    </p>
+                  </div>
+                </button>
+
+                <div className="flex items-center gap-2 pt-1 font-mono text-[10px] uppercase tracking-wider text-ink-subtle">
+                  <span className="h-px flex-1 bg-paper-border" />
+                  或勾選指定單字盒（可複選）
+                  <span className="h-px flex-1 bg-paper-border" />
+                </div>
+
+                {/* Individual Card Box Rows */}
+                {collections.map((col) => {
+                  const active = selectedCollectionIds.includes(col.id);
+                  const count = countsByCollection[col.id] ?? 0;
+                  const unmastered = unmasteredByCollection[col.id] ?? 0;
+                  return (
+                    <button
+                      key={col.id}
+                      type="button"
+                      disabled={count === 0}
+                      onClick={() => toggleCollectionId(col.id)}
+                      className={`flex min-h-[54px] w-full items-center justify-between gap-3 rounded-2xl border px-4 py-3 text-left transition-all disabled:opacity-40 ${
+                        active
+                          ? "border-ink bg-sage-soft/55 shadow-sm"
+                          : "border-paper-border bg-paper-card hover:border-paper-border-strong"
+                      }`}
+                    >
+                      <div className="flex min-w-0 items-center gap-3">
+                        <span
+                          className={`flex h-6 w-6 shrink-0 items-center justify-center rounded-lg border transition-colors ${
+                            active
+                              ? "border-sage bg-sage text-paper-card"
+                              : "border-paper-border-strong bg-paper text-transparent"
+                          }`}
+                        >
+                          <Check className="h-3.5 w-3.5" />
+                        </span>
+                        <span className="shrink-0 text-lg leading-none" aria-hidden="true">
+                          {getCollectionEmoji(col)}
+                        </span>
+                        <span className="break-words font-serif text-sm font-semibold leading-snug text-ink">
+                          {col.name}
+                        </span>
+                      </div>
+
+                      <div className="shrink-0 text-right font-mono">
+                        <p className="text-xs font-bold text-ink">{count} 字</p>
+                        {count > 0 && (
+                          <p className="text-[10px] text-ink-muted">
+                            複習中 {unmastered}
+                          </p>
+                        )}
+                      </div>
+                    </button>
+                  );
+                })}
+              </div>
+
+              {/* Sticky Bottom Confirm Bar */}
+              <div className="shrink-0 border-t border-paper-border bg-paper-card px-4 py-3 pb-safe">
+                <button
+                  type="button"
+                  onClick={() => setBoxPickerOpen(false)}
+                  className="retro-pill flex w-full items-center justify-center gap-2 rounded-2xl bg-sage py-3.5 text-sm font-semibold text-paper-card hover:bg-sage-dark"
+                >
+                  <Check className="h-4 w-4" />
+                  套用範圍（
+                  {isAllCollections
+                    ? "全部集合"
+                    : `已選 ${selectedCollectionIds.length} 盒`}
+                  {" · "}
+                  {scopedWords.length} 字）
+                </button>
+              </div>
+            </div>
+          </div>
+        )}
       </section>
     );
   }
