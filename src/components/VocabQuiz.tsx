@@ -6,6 +6,7 @@ import {
   ArrowLeft,
   ArrowRight,
   BookOpen,
+  Check,
   CheckCircle2,
   Coins,
   Eye,
@@ -199,15 +200,29 @@ export function VocabQuiz({
   onPetStateChange,
 }: VocabQuizProps) {
   const [phase, setPhase] = useState<"setup" | "playing" | "summary">("setup");
-  const [selectedCollectionId, setSelectedCollectionId] =
-    useState<string>(initialCollectionId);
+  // Empty array means "ALL" collections; non-empty array means multi-selected card boxes
+  const [selectedCollectionIds, setSelectedCollectionIds] = useState<string[]>(
+    () => (initialCollectionId && initialCollectionId !== "ALL" ? [initialCollectionId] : [])
+  );
   const [mode, setMode] = useState<QuizMode>("en-to-zh");
   const [accent, setAccent] = useState<AccentPreference>("us");
 
+  const isAllCollections = selectedCollectionIds.length === 0;
+
+  const toggleCollectionId = (colId: string) => {
+    setSelectedCollectionIds((prev) => {
+      if (prev.includes(colId)) {
+        return prev.filter((id) => id !== colId);
+      }
+      return [...prev, colId];
+    });
+  };
+
   const scopedWords = useMemo(() => {
-    if (selectedCollectionId === "ALL") return words;
-    return words.filter((w) => (w.collectionId ?? "") === selectedCollectionId);
-  }, [words, selectedCollectionId]);
+    if (selectedCollectionIds.length === 0) return words;
+    const picked = new Set(selectedCollectionIds);
+    return words.filter((w) => picked.has(w.collectionId ?? ""));
+  }, [words, selectedCollectionIds]);
 
   const [onlyUnmastered, setOnlyUnmastered] = useState(
     () => words.some((w) => !w.mastered)
@@ -476,42 +491,51 @@ export function VocabQuiz({
           </div>
         </div>
 
-        {/* Collection Picker */}
+        {/* Multi-Select Collection Picker */}
         {collections.length > 0 && (
           <div className="space-y-2">
-            <p className="font-mono text-[10px] font-semibold uppercase tracking-wider text-ink-subtle">
-              單字集合
-            </p>
+            <div className="flex items-center justify-between gap-2">
+              <p className="font-mono text-[10px] font-semibold uppercase tracking-wider text-ink-subtle">
+                單字盒範圍（可複選）
+              </p>
+              <span className="font-mono text-[10px] font-medium text-sage-dark">
+                {isAllCollections
+                  ? `全部集合 · ${scopedWords.length} 字`
+                  : `已選 ${selectedCollectionIds.length} 盒 · ${scopedWords.length} 字`}
+              </span>
+            </div>
             <div className="flex flex-wrap gap-2">
               <button
                 type="button"
-                onClick={() => setSelectedCollectionId("ALL")}
+                onClick={() => setSelectedCollectionIds([])}
                 className={`inline-flex items-center gap-1.5 rounded-full px-3.5 py-1.5 text-xs font-medium transition-all ${
-                  selectedCollectionId === "ALL"
+                  isAllCollections
                     ? "border border-ink bg-ink text-paper-card"
                     : "border border-paper-border bg-paper-card text-ink-muted hover:text-ink"
                 }`}
               >
+                {isAllCollections && <Check className="h-3 w-3 shrink-0" />}
                 <span>全部集合</span>
                 <span className="font-mono text-[10px] opacity-80">
                   {countsByCollection.ALL ?? 0}
                 </span>
               </button>
               {collections.map((col) => {
-                const active = selectedCollectionId === col.id;
+                const active = selectedCollectionIds.includes(col.id);
                 const count = countsByCollection[col.id] ?? 0;
                 return (
                   <button
                     key={col.id}
                     type="button"
                     disabled={count === 0}
-                    onClick={() => setSelectedCollectionId(col.id)}
+                    onClick={() => toggleCollectionId(col.id)}
                     className={`inline-flex items-center gap-1.5 rounded-full px-3.5 py-1.5 text-xs font-medium transition-all disabled:opacity-40 ${
                       active
                         ? "border border-ink bg-ink text-paper-card"
                         : "border border-paper-border bg-paper-card text-ink-muted hover:text-ink"
                     }`}
                   >
+                    {active && <Check className="h-3 w-3 shrink-0" />}
                     <span>{col.name}</span>
                     <span className="font-mono text-[10px] opacity-80">
                       {count}
