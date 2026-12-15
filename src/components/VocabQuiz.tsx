@@ -878,10 +878,7 @@ export function VocabQuiz({
 
         {mode === "en-to-zh" && (
           <div className="text-center">
-            <span className="inline-block rounded-md bg-sage-soft px-2.5 py-0.5 font-mono text-[10px] font-semibold text-sage-dark">
-              看英選中 · {word.pos}
-            </span>
-            <h2 className="mt-3 font-serif text-3xl font-semibold tracking-tight text-ink">
+            <h2 className="font-serif text-3xl font-semibold tracking-tight text-ink">
               {word.word}
             </h2>
             <div className="mt-2 flex items-center justify-center gap-2">
@@ -897,11 +894,6 @@ export function VocabQuiz({
                 <Volume2 className="h-3.5 w-3.5" />
               </button>
             </div>
-            {word.contextSentence && (
-              <p className="mt-3 rounded-xl border border-paper-border/70 bg-paper px-3 py-2 text-left text-xs italic leading-relaxed text-ink-muted">
-                “{word.contextSentence}”
-              </p>
-            )}
           </div>
         )}
       </div>
@@ -943,9 +935,9 @@ export function VocabQuiz({
                 )}
               </p>
               <p className="mt-1 text-xs text-ink">{correctOptionZh}</p>
-              {mode !== "en-to-zh" && word.contextSentence && (
+              {(word.contextSentence || word.example) && (
                 <p className="mt-1.5 text-[11px] italic text-ink-muted">
-                  “{word.contextSentence}”
+                  “{word.contextSentence || word.example}”
                 </p>
               )}
               {isCorrect && lastRewardInfo && (
