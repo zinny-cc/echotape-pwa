@@ -260,6 +260,127 @@ export default function VocabPage() {
   const [quickAddOpen, setQuickAddOpen] = useState(false);
   const [aiAssistantOpen, setAiAssistantOpen] = useState(false);
   const [petAlert, setPetAlert] = useState(false);
+  const [edgeSwipeDx, setEdgeSwipeDx] = useState(0);
+  const pushedBoxHistoryRef = useRef(false);
+  const edgeSwipeRef = useRef<{
+    startX: number;
+    startY: number;
+    startTime: number;
+    active: boolean;
+    cancelled: boolean;
+    lastDx: number;
+  } | null>(null);
+
+  const openVocabBox = (boxId: string) => {
+    setOpenedBoxId(boxId);
+    setEditingStyle(false);
+    setConfirmDelete(false);
+    if (typeof window !== "undefined") {
+      try {
+        window.history.pushState(
+          { ...(window.history.state ?? {}), meowtapeVocabBox: boxId },
+          ""
+        );
+        pushedBoxHistoryRef.current = true;
+      } catch {}
+    }
+  };
+
+  const closeVocabBox = () => {
+    setEdgeSwipeDx(0);
+    setEditingStyle(false);
+    setConfirmDelete(false);
+    if (typeof window !== "undefined" && pushedBoxHistoryRef.current) {
+      pushedBoxHistoryRef.current = false;
+      window.history.back();
+      return;
+    }
+    setOpenedBoxId(null);
+  };
+
+  useEffect(() => {
+    const onPopState = (e: PopStateEvent) => {
+      const nextBox =
+        typeof e.state?.meowtapeVocabBox === "string"
+          ? e.state.meowtapeVocabBox
+          : null;
+      pushedBoxHistoryRef.current = Boolean(nextBox);
+      setOpenedBoxId(nextBox);
+      setEditingStyle(false);
+      setConfirmDelete(false);
+      setEdgeSwipeDx(0);
+    };
+    window.addEventListener("popstate", onPopState);
+    return () => window.removeEventListener("popstate", onPopState);
+  }, []);
+
+  const handleEdgeTouchStart = (e: React.TouchEvent<HTMLElement>) => {
+    if (
+      studyMode !== "list" ||
+      openedBoxId === null ||
+      quickAddOpen ||
+      aiAssistantOpen ||
+      e.touches.length !== 1
+    ) {
+      edgeSwipeRef.current = null;
+      return;
+    }
+    const t = e.touches[0];
+    // Left-edge zone (0–44px) for smooth iOS/Android swipe-back gesture
+    if (t.clientX <= 44) {
+      edgeSwipeRef.current = {
+        startX: t.clientX,
+        startY: t.clientY,
+        startTime: performance.now(),
+        active: false,
+        cancelled: false,
+        lastDx: 0,
+      };
+    } else {
+      edgeSwipeRef.current = null;
+    }
+  };
+
+  const handleEdgeTouchMove = (e: React.TouchEvent<HTMLElement>) => {
+    const st = edgeSwipeRef.current;
+    if (!st || st.cancelled || e.touches.length !== 1) return;
+    const t = e.touches[0];
+    const dx = t.clientX - st.startX;
+    const dy = t.clientY - st.startY;
+
+    if (!st.active) {
+      if (Math.abs(dy) > 12 && Math.abs(dy) > Math.abs(dx) * 0.9) {
+        st.cancelled = true;
+        setEdgeSwipeDx(0);
+        return;
+      }
+      if (dx > 10 && dx > Math.abs(dy) * 1.35) {
+        st.active = true;
+      }
+    }
+
+    if (st.active) {
+      const clamped = Math.max(0, Math.min(110, dx));
+      st.lastDx = clamped;
+      setEdgeSwipeDx(clamped);
+    }
+  };
+
+  const handleEdgeTouchEnd = () => {
+    const st = edgeSwipeRef.current;
+    edgeSwipeRef.current = null;
+    if (!st || !st.active || st.cancelled) {
+      setEdgeSwipeDx(0);
+      return;
+    }
+    const elapsed = Math.max(16, performance.now() - st.startTime);
+    const velocity = st.lastDx / elapsed;
+    if (st.lastDx >= 62 || (st.lastDx >= 36 && velocity > 0.32)) {
+      closeVocabBox();
+    } else {
+      setEdgeSwipeDx(0);
+    }
+  };
 
   const refreshPetAlert = () => {
     loadPetState()
@@ -352,9 +473,7 @@ export default function VocabPage() {
     ]);
     setWords(refreshedWords);
     setCollections(refreshedCols);
-    setConfirmDelete(false);
-    setEditingStyle(false);
-    setOpenedBoxId(null);
+    closeVocabBox();
   };
 
   const handleMoveCollection = (fromIdx: number, toIdx: number) => {
@@ -498,7 +617,29 @@ export default function VocabPage() {
   };
 
   return (
-    <main className="min-h-dvh px-4 pt-5 pb-28">
+    <main
+      className="min-h-dvh px-4 pt-5 pb-28"
+      onTouchStart={handleEdgeTouchStart}
+      onTouchMove={handleEdgeTouchMove}
+      onTouchEnd={handleEdgeTouchEnd}
+      onTouchCancel={() => {
+        edgeSwipeRef.current = null;
+        setEdgeSwipeDx(0);
+      }}
+    >
+      {/* Tactile Left-Edge Swipe-Back Indicator */}
+      {edgeSwipeDx > 6 && (
+        <div
+          aria-hidden="true"
+          className="pointer-events-none fixed top-1/2 left-0 z-40 flex h-11 w-11 -translate-y-1/2 items-center justify-center rounded-r-2xl border border-l-0 border-paper-border-strong bg-paper-card/95 text-ink shadow-md"
+          style={{
+            transform: `translate3d(${Math.min(18, edgeSwipeDx * 0.25) - 6}px, -50%, 0)`,
+            opacity: Math.min(1, edgeSwipeDx / 56),
+          }}
+        >
+          <ArrowLeft className="h-4 w-4 text-sage-dark" />
+        </div>
+      )}
       {studyMode === "list" && (
         openedBoxId === null ? (
           <header className="mb-4 flex items-start justify-between gap-2">
@@ -538,11 +679,7 @@ export default function VocabPage() {
               <div className="flex min-w-0 items-center gap-2.5">
                 <button
                   type="button"
-                  onClick={() => {
-                    setOpenedBoxId(null);
-                    setEditingStyle(false);
-                    setConfirmDelete(false);
-                  }}
+                  onClick={closeVocabBox}
                   className="retro-pill inline-flex shrink-0 items-center gap-1 rounded-full bg-paper-card px-3 py-1.5 text-xs font-medium text-ink"
                 >
                   <ArrowLeft className="h-3.5 w-3.5" />
@@ -1045,7 +1182,7 @@ export default function VocabPage() {
                 {/* "全部" Card Box */}
                 <button
                   type="button"
-                  onClick={() => setOpenedBoxId("ALL")}
+                  onClick={() => openVocabBox("ALL")}
                   className="retro-card group flex min-h-[126px] flex-col justify-between rounded-3xl p-4 text-left transition-all hover:border-ink active:translate-y-[1px]"
                 >
                   <div className="flex items-center justify-between gap-2">
@@ -1084,7 +1221,7 @@ export default function VocabPage() {
                     <button
                       key={col.id}
                       type="button"
-                      onClick={() => setOpenedBoxId(col.id)}
+                      onClick={() => openVocabBox(col.id)}
                       className={`group relative flex min-h-[126px] flex-col justify-between overflow-hidden rounded-3xl border p-4 pt-5 text-left shadow-[0_2px_0_0_rgba(47,44,39,0.06)] transition-all hover:brightness-[0.98] active:translate-y-[1px] ${style.card}`}
                     >
                       {/* Colored Archival Folder Top Spine */}
