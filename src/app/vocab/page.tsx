@@ -30,6 +30,7 @@ import {
   getAllCollections,
   getAllSavedWords,
   moveWordToCollection,
+  recordWordQuizResult,
   reorderCollections,
   saveWord,
   setWordMastered,
@@ -452,6 +453,14 @@ export default function VocabPage() {
     setWords(refreshed);
   };
 
+  const handleRecordQuizResult = async (id: string, correct: boolean) => {
+    const updated = await recordWordQuizResult(id, correct);
+    if (!updated) return;
+    setWords((prev) =>
+      prev.map((w) => (w.id.toLowerCase() === id.toLowerCase() ? updated : w))
+    );
+  };
+
   const handleDelete = async (id: string) => {
     await deleteSavedWord(id);
     setWords((prev) => prev.filter((w) => w.id !== id));
@@ -738,6 +747,7 @@ export default function VocabPage() {
           onExit={() => setStudyMode("list")}
           onMarkMasteredBatch={handleMarkMasteredBatch}
           onSetWordMastered={handleSetWordMastered}
+          onRecordQuizResult={handleRecordQuizResult}
           onPetStateChange={refreshPetAlert}
         />
       ) : (

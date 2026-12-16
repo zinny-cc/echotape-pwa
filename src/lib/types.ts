@@ -89,6 +89,10 @@ export interface SavedWord {
   collectionId?: string; // defaults to "default"
   savedAt: number;
   mastered: boolean;
+  quizCount?: number;
+  wrongCount?: number;
+  lastQuizzedAt?: number;
+  lastResult?: "correct" | "wrong";
 }
 
 export interface WordScore {

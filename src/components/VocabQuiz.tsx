@@ -43,6 +43,7 @@ interface VocabQuizProps {
   onExit: () => void;
   onMarkMasteredBatch: (ids: string[]) => Promise<void>;
   onSetWordMastered?: (id: string, mastered: boolean) => Promise<void>;
+  onRecordQuizResult?: (id: string, correct: boolean) => Promise<void>;
   onPetStateChange?: () => void;
 }
 
@@ -181,6 +182,40 @@ function shuffle<T>(arr: T[]): T[] {
   return copy;
 }
 
+/**
+ * Fair-rotation + weak-word priority quiz selector:
+ * 1. Words answered wrong last time (reinforced quickly)
+ * 2. Never-quizzed words (ensures every word in the box gets tested before repeating)
+ * 3. Unmastered words sorted by oldest lastQuizzedAt
+ * 4. Mastered words sorted by oldest lastQuizzedAt (then fewest quizCount)
+ * Ties are randomized via initial shuffle, and the picked batch is shuffled again
+ * so question order inside each round stays unpredictable.
+ */
+function selectFairQuizWords(pool: SavedWord[], maxCount = 10): SavedWord[] {
+  if (pool.length <= maxCount) return shuffle(pool);
+
+  const randomized = shuffle(pool);
+  const tierOf = (w: SavedWord): number => {
+    if (w.lastResult === "wrong") return 0;
+    if (!w.lastQuizzedAt) return 1;
+    if (!w.mastered) return 2;
+    return 3;
+  };
+
+  const ranked = randomized.sort((a, b) => {
+    const ta = tierOf(a);
+    const tb = tierOf(b);
+    if (ta !== tb) return ta - tb;
+
+    // Within same tier, prioritize least recently quizzed, then fewest total quizzes
+    const timeDiff = (a.lastQuizzedAt ?? 0) - (b.lastQuizzedAt ?? 0);
+    if (timeDiff !== 0) return timeDiff;
+    return (a.quizCount ?? 0) - (b.quizCount ?? 0);
+  });
+
+  return shuffle(ranked.slice(0, maxCount));
+}
+
 function buildFallbackZhPool(): string[] {
   return OFFLINE_QUIZ_DISTRACTORS.map((zh) => sanitizeZhForQuiz(zh)).filter(
     (cleaned) => Boolean(cleaned) && cleaned !== "（請依發音或詞性作答）"
@@ -210,6 +245,7 @@ export function VocabQuiz({
   onExit,
   onMarkMasteredBatch,
   onSetWordMastered,
+  onRecordQuizResult,
   onPetStateChange,
 }: VocabQuizProps) {
   const [phase, setPhase] = useState<"setup" | "playing" | "summary">("setup");
@@ -317,12 +353,12 @@ export function VocabQuiz({
 
   const buildQuestions = useCallback(
     (pool: SavedWord[]): QuizQuestion[] => {
-      const shuffled = shuffle(pool).slice(0, 10);
+      const selected = selectFairQuizWords(pool, 10);
       const allSavedZh = words
         .map((w) => sanitizeZhForQuiz(w.zh, w.word, w.pos))
         .filter((z) => z && z !== "（請依發音或詞性作答）");
 
-      return shuffled.map((target) => {
+      return selected.map((target) => {
         const correctZh = sanitizeZhForQuiz(target.zh, target.word, target.pos);
         const distractors = new Set<string>();
 
@@ -416,15 +452,19 @@ export function VocabQuiz({
       ...prev,
       { word: currentQuestion.word, correct: ok, userAnswer: spellInput.trim() },
     ]);
-    if (ok) {
+    if (onRecordQuizResult) {
+      void onRecordQuizResult(currentQuestion.word.id, ok);
+    } else if (ok) {
       if (onSetWordMastered) {
         void onSetWordMastered(currentQuestion.word.id, true);
       } else {
         void onMarkMasteredBatch([currentQuestion.word.id]);
       }
-      void trackCorrectWordReward(currentQuestion.word.id);
     } else if (currentQuestion.word.mastered) {
       void onSetWordMastered?.(currentQuestion.word.id, false);
+    }
+    if (ok) {
+      void trackCorrectWordReward(currentQuestion.word.id);
     }
     speak(currentQuestion.word.word, 0.92);
   };
@@ -440,15 +480,19 @@ export function VocabQuiz({
       ...prev,
       { word: currentQuestion.word, correct: ok, userAnswer: option },
     ]);
-    if (ok) {
+    if (onRecordQuizResult) {
+      void onRecordQuizResult(currentQuestion.word.id, ok);
+    } else if (ok) {
       if (onSetWordMastered) {
         void onSetWordMastered(currentQuestion.word.id, true);
       } else {
         void onMarkMasteredBatch([currentQuestion.word.id]);
       }
-      void trackCorrectWordReward(currentQuestion.word.id);
     } else if (currentQuestion.word.mastered) {
       void onSetWordMastered?.(currentQuestion.word.id, false);
+    }
+    if (ok) {
+      void trackCorrectWordReward(currentQuestion.word.id);
     }
     if (mode === "en-to-zh") {
       speak(currentQuestion.word.word, 0.92);

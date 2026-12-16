@@ -455,6 +455,26 @@ export async function setWordMastered(
   return updated;
 }
 
+export async function recordWordQuizResult(
+  id: string,
+  correct: boolean
+): Promise<SavedWord | null> {
+  const key = id.toLowerCase();
+  const all = await getAllSavedWords();
+  const existing = all.find((w) => w.id.toLowerCase() === key);
+  if (!existing) return null;
+  const updated: SavedWord = {
+    ...existing,
+    mastered: correct ? true : false,
+    quizCount: (existing.quizCount ?? 0) + 1,
+    wrongCount: (existing.wrongCount ?? 0) + (correct ? 0 : 1),
+    lastQuizzedAt: Date.now(),
+    lastResult: correct ? "correct" : "wrong",
+  };
+  await saveWord(updated);
+  return updated;
+}
+
 export async function setWordsMasteredBatch(
   ids: string[],
   mastered: boolean
