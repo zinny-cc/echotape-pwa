@@ -184,10 +184,12 @@ function shuffle<T>(arr: T[]): T[] {
 
 /**
  * Fair-rotation + weak-word priority quiz selector:
- * 1. Words answered wrong last time (reinforced quickly)
+ * 1. Up to 3 weak words answered wrong last time (so a fresh round reinforces
+ *    mistakes without turning into a "wrong-words-only" drill)
  * 2. Never-quizzed words (ensures every word in the box gets tested before repeating)
  * 3. Unmastered words sorted by oldest lastQuizzedAt
  * 4. Mastered words sorted by oldest lastQuizzedAt (then fewest quizCount)
+ * 5. Any remaining weak words if the box still needs more questions to fill maxCount
  * Ties are randomized via initial shuffle, and the picked batch is shuffled again
  * so question order inside each round stays unpredictable.
  */
@@ -195,25 +197,51 @@ function selectFairQuizWords(pool: SavedWord[], maxCount = 10): SavedWord[] {
   if (pool.length <= maxCount) return shuffle(pool);
 
   const randomized = shuffle(pool);
-  const tierOf = (w: SavedWord): number => {
-    if (w.lastResult === "wrong") return 0;
-    if (!w.lastQuizzedAt) return 1;
-    if (!w.mastered) return 2;
-    return 3;
-  };
 
-  const ranked = randomized.sort((a, b) => {
-    const ta = tierOf(a);
-    const tb = tierOf(b);
-    if (ta !== tb) return ta - tb;
-
-    // Within same tier, prioritize least recently quizzed, then fewest total quizzes
+  const byStaleness = (a: SavedWord, b: SavedWord) => {
     const timeDiff = (a.lastQuizzedAt ?? 0) - (b.lastQuizzedAt ?? 0);
     if (timeDiff !== 0) return timeDiff;
     return (a.quizCount ?? 0) - (b.quizCount ?? 0);
-  });
+  };
 
-  return shuffle(ranked.slice(0, maxCount));
+  const wrongWords = randomized
+    .filter((w) => w.lastResult === "wrong")
+    .sort(byStaleness);
+  const neverQuizzed = randomized.filter(
+    (w) => w.lastResult !== "wrong" && !w.lastQuizzedAt
+  );
+  const unmastered = randomized
+    .filter(
+      (w) => w.lastResult !== "wrong" && Boolean(w.lastQuizzedAt) && !w.mastered
+    )
+    .sort(byStaleness);
+  const mastered = randomized
+    .filter(
+      (w) => w.lastResult !== "wrong" && Boolean(w.lastQuizzedAt) && w.mastered
+    )
+    .sort(byStaleness);
+
+  const maxWeakSlots = Math.min(3, Math.floor(maxCount / 3));
+  const picked: SavedWord[] = [];
+  const pickedIds = new Set<string>();
+
+  const takeFrom = (list: SavedWord[], limit = maxCount) => {
+    for (const w of list) {
+      if (picked.length >= maxCount || picked.length >= limit) break;
+      if (!pickedIds.has(w.id)) {
+        picked.push(w);
+        pickedIds.add(w.id);
+      }
+    }
+  };
+
+  takeFrom(wrongWords, maxWeakSlots);
+  takeFrom(neverQuizzed);
+  takeFrom(unmastered);
+  takeFrom(mastered);
+  takeFrom(wrongWords);
+
+  return shuffle(picked);
 }
 
 function buildFallbackZhPool(): string[] {
@@ -914,8 +942,8 @@ export function VocabQuiz({
         <div className="space-y-2">
           <button
             type="button"
-            disabled={eligibleWords.length === 0}
-            onClick={() => startSession(eligibleWords, mode)}
+            disabled={scopedWords.length === 0}
+            onClick={() => startSession(scopedWords, mode)}
             className="retro-pill flex w-full items-center justify-center gap-2 rounded-2xl bg-sage py-3.5 text-sm font-semibold text-paper-card hover:bg-sage-dark disabled:opacity-45"
           >
             <Shuffle className="h-4 w-4" />
