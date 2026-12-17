@@ -1,5 +1,50 @@
 [
   {
+    "id": "bbc-tech-crly5ke0gx7eo",
+    "category": "Tech",
+    "date": "2026-12-17",
+    "publishedAt": "2026-12-17T00:18:13.000Z",
+    "titleEn": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
+    "titleZh": "輝達 (Nvidia) 執行長黃仁勳向美國國會議員承認與外國人有更多性接觸",
+    "summaryEn": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
+    "summaryZh": "在黃仁勳重新擔任這家人工智慧巨頭執行長幾週後，可能會加強對他的審查。",
+    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/f5f2/live/afc53d00-f98d-11f1-9271-195d8410df2e.jpg",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo",
+    "readMinutes": 3,
+    "wordCount": 424,
+    "paragraphCount": 14
+  },
+  {
+    "id": "bbc-world-c6j9mkke711no",
+    "category": "World",
+    "date": "2026-12-17",
+    "publishedAt": "2026-12-16T20:46:34.000Z",
+    "titleEn": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+    "titleZh": "機構稱，四名聯合國維和人員在敘利亞南部遭以色列砲火炸死",
+    "summaryEn": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
+    "summaryZh": "以色列軍方表示，砲火「無意中」擊中戈蘭高地的聯合國陣地，造成尼泊爾維和人員死亡。",
+    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/d609/live/c5bcdb40-f97e-11f1-857b-116d6e26972c.jpg",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/c6j9mkke711no",
+    "readMinutes": 2,
+    "wordCount": 370,
+    "paragraphCount": 14
+  },
+  {
+    "id": "bbc-culture-cr1ewx1n0ejvo",
+    "category": "Culture",
+    "date": "2026-12-17",
+    "publishedAt": "2026-12-16T18:10:29.000Z",
+    "titleEn": "US prosecutors re-file child sex abuse charges against actor Timothy Busfield",
+    "titleZh": "美國檢察官重新對演員蒂莫西·布斯菲爾德提起兒童性虐待指控",
+    "summaryEn": "The star faces accusations from child actors he worked with on TV series The Cleaning Lady. He denies any wrongdoing.",
+    "summaryZh": "這位明星面臨著與他在電視劇《清潔女工》中合作的童星的指控。他否認有任何不當行為。",
+    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/d9d2/live/ddd16cc0-c9b1-11f1-a04a-83cd2533e4f9.jpg",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/cr1ewx1n0ejvo",
+    "readMinutes": 2,
+    "wordCount": 321,
+    "paragraphCount": 13
+  },
+  {
     "id": "bbc-world-cm4gn138dl9wo",
     "category": "World",
     "date": "2026-12-16",
@@ -627,36 +672,6 @@
     "sourceUrl": "https://www.bbc.co.uk/news/articles/cqd01yg10xz0o",
     "readMinutes": 2,
     "wordCount": 329,
-    "paragraphCount": 14
-  },
-  {
-    "id": "bbc-culture-c90k6deryjrpo",
-    "category": "Culture",
-    "date": "2026-12-03",
-    "publishedAt": "2026-12-02T17:59:37.000Z",
-    "titleEn": "How Sir Michael Caine had the last laugh with his film flops",
-    "titleZh": "麥可凱恩爵士如何因電影失敗而笑到最後",
-    "summaryEn": "\"You get paid the same for a bad film as you do for a good one,\" said the actor, who joked about his film flops.",
-    "summaryZh": "「拍一部爛片和拍一部好片得到的報酬是一樣的，」這位演員說，他開玩笑地談到自己電影的失敗。",
-    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/5728/live/1efcb480-ee78-11f1-99b6-a35a62fa4264.jpg",
-    "sourceUrl": "https://www.bbc.co.uk/news/articles/c90k6deryjrpo",
-    "readMinutes": 2,
-    "wordCount": 345,
-    "paragraphCount": 14
-  },
-  {
-    "id": "bbc-culture-cqqnkze7xzwo",
-    "category": "Culture",
-    "date": "2026-12-02",
-    "publishedAt": "2026-12-01T18:32:36.000Z",
-    "titleEn": "Sir Michael Caine: Extraordinary life of an icon of British cinema",
-    "titleZh": "麥可·肯恩爵士：英國電影偶像的非凡人生",
-    "summaryEn": "Oscar-winning elder statesman of British cinema who made more than 100 films.",
-    "summaryZh": "這位英國電影界的資深巨擘曾榮獲奧斯卡獎，並參與了超過 100 部電影的製作。",
-    "imageUrl": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/7c95/live/9860dc30-ee13-11f1-a9a8-412f2227814f.jpg",
-    "sourceUrl": "https://www.bbc.co.uk/news/articles/cqqnkze7xzwo",
-    "readMinutes": 2,
-    "wordCount": 367,
     "paragraphCount": 14
   }
 ]
