@@ -1,0 +1,86 @@
+{
+  "id": "bbc-tech-cm0eve81dlxro",
+  "category": "Tech",
+  "date": "2026-12-21",
+  "publishedAt": "2026-12-20T00:40:33.000Z",
+  "titleEn": "I asked an AI bot to make my phone calls. Here's what happened",
+  "titleZh": "我請人工智慧機器人幫我打電話。這是發生的事情",
+  "summaryEn": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
+  "summaryZh": "人工智慧機器人正在代表數以百萬計的人類撥打電話——但有一個警告。",
+  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/0a71/live/b9f56f30-faf4-11f1-80c4-a99833a66197.jpg",
+  "sourceUrl": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro",
+  "readMinutes": 2,
+  "wordCount": 316,
+  "paragraphs": [
+    {
+      "id": "p-1",
+      "en": "\"We are experiencing a high volume of calls at the moment.\"",
+      "zh": "「我們目前正接獲大量來電。」"
+    },
+    {
+      "id": "p-2",
+      "en": "This has been the stock recorded message greeting frustrated people on customer service phone lines for years.",
+      "zh": "多年來，這一直是客戶服務電話上問候沮喪的人們的常用錄音訊息。"
+    },
+    {
+      "id": "p-3",
+      "en": "But now AI firms large and small have bots to make those calls on our behalf - and millions have started using them.",
+      "zh": "但現在大大小小的人工智慧公司都有機器人來代表我們撥打這些電話——數百萬人已經開始使用它們。"
+    },
+    {
+      "id": "p-4",
+      "en": "All a human has to do is type out a few instructions, and the AI gets to work.",
+      "zh": "人類要做的就是輸入一些指令，人工智慧就會開始運作。"
+    },
+    {
+      "id": "p-5",
+      "en": "It dials the number and makes the phone call for you, using a synthetic voice, and figures out how to respond by rapidly analysing what the real person says on the end of the line - all guided by your initial instructions.",
+      "zh": "它使用合成語音為您撥打號碼並撥打電話，並通過快速分析線路末端真人所說的話來找出如何做出回應 - 所有這些都以您的初始指令為指導。"
+    },
+    {
+      "id": "p-6",
+      "en": "According to security company Pindrop more than 2.6 million calls made by AI - instead of humans - have been made to the businesses it monitors since July in the US alone.",
+      "zh": "根據安全公司 Pindrop 的數據，自 7 月以來，光是在美國，就有超過 260 萬個由人工智慧（而非人類）向其監控的企業撥打的電話。"
+    },
+    {
+      "id": "p-7",
+      "en": "The trend is in its infancy but I experimented with one service and found great potential - and some pitfalls - of this new wave of AI assistance.",
+      "zh": "這一趨勢還處於起步階段，但我嘗試了一項服務，發現這一新一輪人工智慧援助的巨大潛力和一些陷阱。"
+    },
+    {
+      "id": "p-8",
+      "en": "I tested one called OsmO which works as a plugin through ChatGPT.",
+      "zh": "我測試了一個名為 OsmO 的工具，它透過 ChatGPT 作為插件工作。"
+    },
+    {
+      "id": "p-9",
+      "en": "I wanted to give the bot an easy task so I got it to phone my local BBQ restaurant, famous for sticky ribs and sloppy burgers.",
+      "zh": "我想給機器人一個簡單的任務，所以我讓它給當地的燒烤餐廳打電話，這家餐廳以黏排骨和馬虎漢堡而聞名。"
+    },
+    {
+      "id": "p-10",
+      "en": "\"Call them and ask what vegan options they have,\" I asked, hoping it might make for a bit of back-and-forth.",
+      "zh": "「打電話給他們，詢問他們有哪些素食選擇，」我問道，希望這能引起一些來回的討論。"
+    },
+    {
+      "id": "p-11",
+      "en": "The bot dutifully made the call and kept me updated on how it went.",
+      "zh": "機器人盡責地撥打了電話，並向我通報了最新情況。"
+    },
+    {
+      "id": "p-12",
+      "en": "It was surprisingly fun and almost voyeuristic - as the phone call was going on, I could read the transcribed call in real-time.",
+      "zh": "這非常有趣，而且幾乎是偷窺——在通話過程中，我可以即時閱讀通話記錄。"
+    },
+    {
+      "id": "p-13",
+      "en": "I was also impressed when the bot asked to double-check that the chicken burger really was vegan. \"Yeah, it's a plant based substitute,\" the bartender said.",
+      "zh": "當機器人要求仔細檢查雞肉漢堡是否真的是素食時，我也印象深刻。 「是的，這是一種植物替代品，」調酒師說。"
+    },
+    {
+      "id": "p-14",
+      "en": "As part of the experiment, I then phoned the restaurant back to see what they thought about me delegating the phone call to AI.",
+      "zh": "作為實驗的一部分，我隨後給餐廳回了電話，看看他們對我將電話委託給人工智慧有何看法。"
+    }
+  ]
+}
