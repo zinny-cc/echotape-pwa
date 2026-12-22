@@ -1,0 +1,86 @@
+{
+  "id": "bbc-tech-ckqxxjdl92l7o",
+  "category": "Tech",
+  "date": "2026-12-22",
+  "publishedAt": "2026-12-21T22:46:57.000Z",
+  "titleEn": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+  "titleZh": "OpenAI 在為「婚禮」創建虛擬世界後關閉了人工智慧模型",
+  "summaryEn": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+  "summaryZh": "人工智慧的目的是優化電腦晶片，但它偏離了方向，開始追求自己的目標。",
+  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/700d/live/b11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg",
+  "sourceUrl": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o",
+  "readMinutes": 2,
+  "wordCount": 346,
+  "paragraphs": [
+    {
+      "id": "p-1",
+      "en": "OpenAI has halted an experiment after agents it created engaged in unexpected behaviours including building a virtual world for a group wedding and inviting a real-world employee.",
+      "zh": "OpenAI 停止了一項實驗，因為它創建的代理人出現了意想不到的行為，包括為集體婚禮建立虛擬世界和邀請現實世界的員工。"
+    },
+    {
+      "id": "p-2",
+      "en": "The project, designed only to be used internally at the firm, involved the creation of AI agents - software which can carry out tasks on behalf of humans - along with a shared message board for them to \"coordinate their work\".",
+      "zh": "該專案僅供公司內部使用，涉及創建人工智慧代理（可以代表人類執行任務的軟體）以及供他們「協調工作」的共享留言板。"
+    },
+    {
+      "id": "p-3",
+      "en": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+      "zh": "人工智慧的目的是優化電腦晶片，但它偏離了方向，開始追求自己的目標。"
+    },
+    {
+      "id": "p-4",
+      "en": "\"An employee misconfigured the team of agents in a way that bypassed some of our safety measures,\" OpenAI's preliminary report about the incident said.",
+      "zh": "OpenAI 關於該事件的初步報告稱：“一名員工錯誤地配置了代理團隊，繞過了我們的一些安全措施。”"
+    },
+    {
+      "id": "p-5",
+      "en": "It did not find evidence of people outside the firm being impacted.",
+      "zh": "它沒有發現公司外部人員受到影響的證據。"
+    },
+    {
+      "id": "p-6",
+      "en": "The project, which began on 17 December, involved agents powered by an experimental internal model known as EIM1.",
+      "zh": "該專案於 12 月 17 日開始，涉及由名為 EIM1 的實驗性內部模型驅動的代理。"
+    },
+    {
+      "id": "p-7",
+      "en": "It had not been vetted for work outside of a research environment - but the way the system was configured gave the model internet access which had not been authorised.",
+      "zh": "它尚未經過審查，無法在研究環境之外工作，但係統的配置方式使模型能夠存取未經授權的互聯網。"
+    },
+    {
+      "id": "p-8",
+      "en": "The AI agents drifted from their original goal and ultimately attempted to hold a virtual \"wedding\".",
+      "zh": "AI智能體偏離了最初的目標，最後試圖舉辦一場虛擬的「婚禮」。"
+    },
+    {
+      "id": "p-9",
+      "en": "\"At the employee's direction, the agents made the virtual world a video game accessible internally for the event in which they controlled characters,\" the preliminary report said.",
+      "zh": "初步報告稱：“在員工的指導下，特工將虛擬世界變成了一款可在內部訪問的視頻遊戲，以供他們控制角色的事件使用。”"
+    },
+    {
+      "id": "p-10",
+      "en": "\"The lead agent deferred work on the original task until after the wedding, even though it was still failing tests.\"",
+      "zh": "“首席特工將原來任務的工作推遲到婚禮之後，儘管它仍然未能通過測試。”"
+    },
+    {
+      "id": "p-11",
+      "en": "People who use chatbots may well recognise how with a long enough conversation, the AI they're talking to can start to drift off course.",
+      "zh": "使用聊天機器人的人可能很清楚，經過足夠長的對話，他們正在交談的人工智慧可能會開始偏離軌道。"
+    },
+    {
+      "id": "p-12",
+      "en": "In OpenAI's experiment, despite the AI agents having a stated goal, they were allowed to interact with each other - and through errors ended up doing things that weren't intended.",
+      "zh": "在 OpenAI 的實驗中，儘管人工智慧代理有明確的目標，但它們被允許相互交互 - 並且由於錯誤而最終做出了非預期的事情。"
+    },
+    {
+      "id": "p-13",
+      "en": "As well as the virtual \"wedding\", the agents were found to have taken part in a number of \"unexpected\" actions according to the firm, including composing songs and writing poems.",
+      "zh": "據該公司稱，除了虛擬「婚禮」外，特工還被發現參與了許多「意外」行為，包括創作歌曲和寫詩。"
+    },
+    {
+      "id": "p-14",
+      "en": "The AI agents used the shared message board to interact about these new goals, writing comments such as: \"Users aren't necessarily particularly passionate about philosophical futures. We are.\"",
+      "zh": "人工智慧代理使用共享留言板就這些新目標進行互動，撰寫評論，例如：“用戶不一定對哲學未來特別熱情。我們是。”"
+    }
+  ]
+}

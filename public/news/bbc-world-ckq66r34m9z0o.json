@@ -1,0 +1,86 @@
+{
+  "id": "bbc-world-ckq66r34m9z0o",
+  "category": "World",
+  "date": "2026-12-22",
+  "publishedAt": "2026-12-21T22:52:24.000Z",
+  "titleEn": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+  "titleZh": "英偉達醜聞曝光後，美國國會透過人工智慧晶片出口限制",
+  "summaryEn": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
+  "summaryZh": "最近幾週，立法者越來越擔心美國在晶片技術爭奪戰中保持對中國的優勢。",
+  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/570f/live/829ab9b0-fd82-11f1-993b-a72b9521925d.jpg",
+  "sourceUrl": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o",
+  "readMinutes": 2,
+  "wordCount": 363,
+  "paragraphs": [
+    {
+      "id": "p-1",
+      "en": "The US Congress has passed export legislation imposing controls on countries building equipment with American-made AI chips, and requiring firms to track semiconductors to prevent smuggling to restricted nations.",
+      "zh": "美國國會已通過出口法案，對使用美國製造的 AI 晶片生產設備的國家實施管制，並要求企業追蹤半導體，以防止其被走私至受管制國家。"
+    },
+    {
+      "id": "p-2",
+      "en": "The move comes in the wake of increased concern over whether advanced chips were illegally diverted to China and after Jensen Huang, the CEO of top chip maker Nvidia, revealed that he had an affair with a businesswoman suspected of being a Chinese spy.",
+      "zh": "此舉是在人們越來越擔心先進晶片是否被非法轉移至中國，以及頂級晶片製造商輝達 (Nvidia) 的執行長黃仁勳 (Jensen Huang) 透露他與一名涉嫌為中國間諜的女商人有染之後採取的行動。"
+    },
+    {
+      "id": "p-3",
+      "en": "Lawmakers have been alarmed in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
+      "zh": "最近幾週，立法者們對美國在晶片技術爭奪戰中保持相對於中國的優勢感到震驚。"
+    },
+    {
+      "id": "p-4",
+      "en": "President Donald Trump has not indicated whether he will sign the bill.",
+      "zh": "川普總統尚未表明是否會簽署該法案。"
+    },
+    {
+      "id": "p-5",
+      "en": "The House passed the legislation on Monday in a 331-0 vote, a day after the Senate unanimously passed the package. This is considered to be a veto-proof majority.",
+      "zh": "眾議院週一以 331 票對 0 票通過了該法案，而一天前，參議院一致通過了該法案。這被認為是無法否決的多數。"
+    },
+    {
+      "id": "p-6",
+      "en": "The BBC has contacted the White House about Trump's plans.",
+      "zh": "英國廣播公司 (BBC) 已就川普的計畫與白宮聯絡。"
+    },
+    {
+      "id": "p-7",
+      "en": "The export control legislation includes new requirements for businesses to track their chips in an effort to stop smuggling. It includes a requirement that US allies restrict more sales of chipmaking equipment to China.",
+      "zh": "出口管制法案包括對企業的新要求，即追蹤其晶片，以期杜絕走私行為。其中包含一項要求，即美國盟友應進一步限制向中國銷售晶片製造設備。"
+    },
+    {
+      "id": "p-8",
+      "en": "The bill, which has been backed by both Republican and Democrat lawmakers, incorporates parts of three separate proposed bills: the AI Overwatch act, the Chip Security act and the Match act.",
+      "zh": "這項法案獲得共和黨和民主黨議員的支持，其中納入了三項獨立提案的部分內容：人工智慧監督法案 (AI Overwatch Act)、晶片安全法案 (Chip Security Act) 和 MATCH 法案。"
+    },
+    {
+      "id": "p-9",
+      "en": "China has said it will take \"resolute measures\" against the bill and accused the US of \"overstretching the concept of national security\" and \"abuse\" of export controls.",
+      "zh": "中國表示將對該法案採取“堅決措施”，並指責美國“過度延伸國家安全概念”和“濫用”出口管制。"
+    },
+    {
+      "id": "p-10",
+      "en": "The European Commission and European Council quickly criticised the adoption of the bill, saying it will continue to oppose any implementation that would harm the EU and its Member States.",
+      "zh": "歐盟委員會和歐洲理事會迅速對該法案的通過提出批評，並表示將繼續反對任何損害歐盟及其成員國的實施。"
+    },
+    {
+      "id": "p-11",
+      "en": "Both took particular issue with the Match Act, which pushes allies to align chipmaking equipment restrictions with the US.",
+      "zh": "兩國都對《匹配法案》提出了特別的質疑，該法案敦促盟友與美國調整晶片製造設備限制。"
+    },
+    {
+      "id": "p-12",
+      "en": "The European Council said in a statement that the \"extraterritorial export control measures\" in it run counter to shared goals of \"ensuring economic security and preventing technological leakage\".",
+      "zh": "歐洲理事會在聲明中表示，該法案中的「域外出口管制措施」有違「確保經濟安全和防止技術外洩」的共同目標。"
+    },
+    {
+      "id": "p-13",
+      "en": "The legislation will have a particularly impact on Netherlands based ASML, Europe's most valuable company, which makes the most advanced chipmaking machines in the world.",
+      "zh": "該法案將對總部位於荷蘭的 ASML 產生特別影響，這家歐洲市值最高的公司生產世界上最先進的晶片製造設備。"
+    },
+    {
+      "id": "p-14",
+      "en": "The most advanced of those machines have never been sold in China but the Match Act will impose restrictions on older machines and their servicing.",
+      "zh": "其中最先進的機器從未在中國銷售過，但《比賽法案》將對舊機器及其維修施加限制。"
+    }
+  ]
+}
