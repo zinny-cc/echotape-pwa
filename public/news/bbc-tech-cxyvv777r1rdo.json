@@ -1,0 +1,86 @@
+{
+  "id": "bbc-tech-cxyvv777r1rdo",
+  "category": "Tech",
+  "date": "2026-12-24",
+  "publishedAt": "2026-12-23T23:54:02.000Z",
+  "titleEn": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+  "titleZh": "馬斯克旗下 SpaceX 表示，因無人機使用而限制烏克蘭境內的 Starlink",
+  "summaryEn": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+  "summaryZh": "該公司在一份聲明中聲稱烏克蘭參與了「廣泛的」未經授權的無人機活動，從而證明了其決定的合理性。",
+  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/e206/live/38cbdfb0-ff14-11f1-83aa-1be806eb3ef7.jpg",
+  "sourceUrl": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo",
+  "readMinutes": 2,
+  "wordCount": 382,
+  "paragraphs": [
+    {
+      "id": "p-1",
+      "en": "Elon Musk's SpaceX on Wednesday has said it imposed speed limits on ‌its internet satellite service Starlink in Ukraine in October, claiming the country had violated the terms of its contract with the US government.",
+      "zh": "馬斯克 (Elon Musk) 旗下的 SpaceX 週三表示，它於 10 月對其在烏克蘭的網路衛星服務 Starlink 實施了速度限制，聲稱該國違反了與美國政府簽訂的合約條款。"
+    },
+    {
+      "id": "p-2",
+      "en": "The restrictions remain in place in Ukrainian territories occupied by Russia, according to SpaceX and Ukraine.",
+      "zh": "據 SpaceX 和烏克蘭稱，這些限制在被俄羅斯佔領的烏克蘭領土上仍然有效。"
+    },
+    {
+      "id": "p-3",
+      "en": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity during its war with Russia.",
+      "zh": "該公司在一份聲明中證明了其決定的合理性，聲稱烏克蘭在與俄羅斯的戰爭期間參與了「廣泛」的未經授權的無人機活動。"
+    },
+    {
+      "id": "p-4",
+      "en": "SpaceX said the US Air Force had confirmed that imposing caps on the speed of the service in Ukraine was \"consistent with our contractual obligations,\" a claim the BBC has asked the US Department of Defense to confirm.",
+      "zh": "SpaceX 表示，美國空軍已確認對烏克蘭的服務速度設定上限“符合我們的合約義務”，BBC 已要求美國國防部證實這一說法。"
+    },
+    {
+      "id": "p-5",
+      "en": "Russia launched its full-scale invasion of Ukraine in February 2022.",
+      "zh": "俄羅斯於2022年2月對烏克蘭發動全面入侵。"
+    },
+    {
+      "id": "p-6",
+      "en": "Starlink has become a vital tool for Ukraine's defense. It uses the SpaceX technology for internet access that allows it to fight Russia's jet-powered drones.",
+      "zh": "星鏈已成為烏克蘭防禦的重要工具。它使用 SpaceX 的網路存取技術，使其能夠對抗俄羅斯的噴射無人機。"
+    },
+    {
+      "id": "p-7",
+      "en": "The Chargé d'Affaires at the Ukrainian Embassy in Washington, Denys Sienik, told the BBC that its understanding had been that \"the use case involving low-speed aerial platforms\" was permitted under its contract. Prior to the speed restrictions, it had received no communications suggesting the systems were being misused.",
+      "zh": "烏克蘭駐華盛頓大使館臨時代辦 Denys Sienik 告訴 BBC，其理解是「涉及低速空中平台的用例」是其合約允許的。在速度限制之前，它沒有收到任何表明系統被濫用的通訊。"
+    },
+    {
+      "id": "p-8",
+      "en": "Ukraine said it has asked SpaceX and the US military for clarity on the issue.",
+      "zh": "烏克蘭表示已要求 SpaceX 和美國軍方澄清這個問題。"
+    },
+    {
+      "id": "p-9",
+      "en": "\"While it is for the US Air Force Programme Office to assess and comment on compliance with the contract between the US Air Force and SpaceX, Ukraine has approached both parties on multiple occasions with a proposal to discuss the matter and seek clarification,\" Sienik said.",
+      "zh": "西尼克表示：“雖然美國空軍計畫辦公室有權對美國空軍與 SpaceX 之間合約的遵守情況進行評估和評論，但烏克蘭已多次與雙方接觸，提議討論此事並尋求澄清。”"
+    },
+    {
+      "id": "p-10",
+      "en": "\"The Ukrainian side has also expressed its readiness to engage in immediate consultations should any contractual or technical adjustments be necessary.\"",
+      "zh": "“烏克蘭方面也表示，如果有必要進行任何合約或技術調整，願意立即進行諮詢。”"
+    },
+    {
+      "id": "p-11",
+      "en": "The Department of Defense did not respond to BBC inquiries asking for verification of SpaceX's claim that the throttling of Starlink speeds in Ukraine had been in line with contractual obligations.",
+      "zh": "BBC 要求核實 SpaceX 的說法，即烏克蘭對星鏈速度的限制符合合約義務，但國防部沒有回應 BBC 的詢問。"
+    },
+    {
+      "id": "p-12",
+      "en": "SpaceX said it stopped limiting Ukraine's Starlink usage after it became clear that some of the drone activity was aimed at protecting territory that remains under Ukrainian control.",
+      "zh": "SpaceX 表示，在明確部分無人機活動旨在保護仍受烏克蘭控制的領土後，該公司停止限制烏克蘭星鏈的使用。"
+    },
+    {
+      "id": "p-13",
+      "en": "It continues to impose a limit in Russian-controlled parts of Ukraine to try and \"prevent the use of the Starlink network for offensive drone operations,\" the company added.",
+      "zh": "該公司補充說，它繼續對俄羅斯控制的烏克蘭地區實施限制，試圖「防止利用星鍊網路進行進攻性無人機行動」。"
+    },
+    {
+      "id": "p-14",
+      "en": "Sienik said that Russia's occupation does not alter the legal status of those territories as part of Ukraine.",
+      "zh": "西尼克表示，俄羅斯的佔領不會改變這些領土作為烏克蘭一部分的法律地位。"
+    }
+  ]
+}
