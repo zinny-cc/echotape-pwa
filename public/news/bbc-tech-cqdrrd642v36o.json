@@ -1,0 +1,86 @@
+{
+  "id": "bbc-tech-cqdrrd642v36o",
+  "category": "Tech",
+  "date": "2026-12-25",
+  "publishedAt": "2026-12-24T16:40:54.000Z",
+  "titleEn": "Sale of Meta smart glasses banned in Netherlands",
+  "titleZh": "荷蘭禁止銷售 Meta 智慧眼鏡",
+  "summaryEn": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
+  "summaryZh": "Meta 表示將上訴，稱這項決定是基於對其產品和隱私保護的「錯誤評估」。",
+  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/7a21/live/09aacc20-ff9e-11f1-857b-116d6e26972c.jpg",
+  "sourceUrl": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o",
+  "readMinutes": 2,
+  "wordCount": 316,
+  "paragraphs": [
+    {
+      "id": "p-1",
+      "en": "Meta must immediately stop selling its smart glasses in the Netherlands, a court has ruled.",
+      "zh": "法院裁定，Meta 必須立即停止在荷蘭銷售其智慧眼鏡。"
+    },
+    {
+      "id": "p-2",
+      "en": "The tech giant was \"responsible for offering the glasses without sufficiently effective safeguards to protect the privacy of others,\" Amsterdam District Court said.",
+      "zh": "阿姆斯特丹地方法院表示，這家科技巨頭「在沒有足夠有效的保障措施來保護他人隱私的情況下，對提供眼鏡負有責任」。"
+    },
+    {
+      "id": "p-3",
+      "en": "The AI-powered glasses, which have a camera in them, have been at the centre of privacy concerns from consumer groups around the world, but this is one of the toughest restrictions imposed on the product yet.",
+      "zh": "這款內建攝影機的人工智慧眼鏡一直是世界各地消費者群體隱私關注的焦點，但這是迄今為止對該產品施加的最嚴格的限制之一。"
+    },
+    {
+      "id": "p-4",
+      "en": "Meta said it would appeal the interim decision, which it said was \"based on an incorrect assessment of how our products and privacy protections work\".",
+      "zh": "Meta 表示將對臨時決定提出上訴，稱該決定「基於對我們產品和隱私保護運作方式的錯誤評估」。"
+    },
+    {
+      "id": "p-5",
+      "en": "The ruling also bans Meta from using videos of people who live in the Netherlands to train AI.",
+      "zh": "該裁決還禁止 Meta 使用荷蘭人的影片來訓練人工智慧。"
+    },
+    {
+      "id": "p-6",
+      "en": "In a statement, Meta added: \"Our glasses were built with privacy safeguards that go way beyond what any smartphone offers and comply with applicable regulations, including GDPR.\"",
+      "zh": "Meta 在聲明中補充說：“我們的眼鏡採用了隱私保護措施，遠遠超出任何智慧型手機所提供的保護措施，並符合包括 GDPR 在內的適用法規。”"
+    },
+    {
+      "id": "p-7",
+      "en": "GDPR is the privacy law which governs how companies can use people's data in the EU.",
+      "zh": "GDPR 是一部隱私權法，規定企業如何在歐盟使用人們的資料。"
+    },
+    {
+      "id": "p-8",
+      "en": "The case was brought to the court by consumer association Consumentenbond and rights groups Offlimits and The Firewall.",
+      "zh": "該案由消費者協會 Consumentenbond 以及權利組織 Offlimits 和 The Firewall 向法院提起。"
+    },
+    {
+      "id": "p-9",
+      "en": "Consumentenbond spokeswoman Mirjam de Witte called the ruling \"fantastic news\" for the Netherlands.",
+      "zh": "Consumentenbond 發言人 Mirjam de Witte 稱這項裁決對荷蘭來說是「極好的消息」。"
+    },
+    {
+      "id": "p-10",
+      "en": "\"It tells us that the camera glasses are a threat to society, to the privacy of everybody,\" she told Reuters.",
+      "zh": "「這告訴我們，相機眼鏡對社會、對每個人的隱私都構成威脅，」她告訴路透社。"
+    },
+    {
+      "id": "p-11",
+      "en": "While the sale of the glasses has been stopped, it is not thought that usage of previously purchased pairs has been made illegal.",
+      "zh": "雖然這款眼鏡已停止銷售，但使用先前購買的眼鏡並不被認為是非法的。"
+    },
+    {
+      "id": "p-12",
+      "en": "\"That feeling has grown all year, and in the second half of 2026 we saw more glasses arrive with privacy features, which is quick going for hardware,\" he added.",
+      "zh": "他補充說：“這種感覺全年都在增強，到 2026 年下半年，我們看到更多帶有隱私功能的眼鏡上市，這對於硬體來說發展很快。”"
+    },
+    {
+      "id": "p-13",
+      "en": "\"By banning sales, the court has clearly put a high value on privacy, and I am curious to see how this affects places beyond the Netherlands.\"",
+      "zh": "“通過禁止銷售，法院顯然高度重視隱私，我很好奇這對荷蘭以外的地區有何影響。”"
+    },
+    {
+      "id": "p-14",
+      "en": "In November, the Dutch privacy watchdog told people not to buy smart glasses , but did not specifically name Meta and did not call for a ban.",
+      "zh": "11 月，荷蘭隱私監管機構告訴人們不要購買智慧眼鏡，但沒有具體點名 Meta，也沒有呼籲禁止。"
+    }
+  ]
+}
