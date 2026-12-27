@@ -1,0 +1,86 @@
+{
+  "id": "bbc-tech-c9x22ny8pjpno",
+  "category": "Tech",
+  "date": "2026-12-27",
+  "publishedAt": "2026-12-25T14:01:20.000Z",
+  "titleEn": "China warns of global economic chaos over US chip law",
+  "titleZh": "中國警告美國晶片法可能導致全球經濟混亂",
+  "summaryEn": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+  "summaryZh": "川普承認，該立法「可能引發大規模貿易戰，甚至更糟」。",
+  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg",
+  "sourceUrl": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno",
+  "readMinutes": 2,
+  "wordCount": 366,
+  "paragraphs": [
+    {
+      "id": "p-1",
+      "en": "Donald Trump speaks at Mar-a-Lago in Palm Beach, Florida on 24 December",
+      "zh": "唐納德·川普 12 月 24 日在佛羅裡達州棕櫚灘海湖莊園發表講話"
+    },
+    {
+      "id": "p-2",
+      "en": "China has warned that new US controls on chip exports will lead to \"massive disruption and chaos in international supply chains\" if they become law.",
+      "zh": "中國警告稱，如果美國對晶片出口的新管製成為法律，將導致「國際供應鏈的大規模破壞和混亂」。"
+    },
+    {
+      "id": "p-3",
+      "en": "US President Donald Trump said \"I'll sign it\" late on Thursday, after Congress passed the legislation earlier in the week.",
+      "zh": "在國會本週稍早通過該法案後，美國總統唐納德·川普於週四晚些時候表示「我將簽署該法案」。"
+    },
+    {
+      "id": "p-4",
+      "en": "It means chip exports face tighter licensing conditions, requirements to keep track of their locations and more controls on chipmaking equipment.",
+      "zh": "這意味著晶片出口面臨更嚴格的許可條件、追蹤其位置的要求以及對晶片製造設備的更多控制。"
+    },
+    {
+      "id": "p-5",
+      "en": "The most advanced technology is crucial to the AI race, while scrutiny over it has increased because of the Nvidia scandal .",
+      "zh": "最先進的技術對於人工智慧競賽至關重要，而由於英偉達醜聞，對其的審查也有所增加。"
+    },
+    {
+      "id": "p-6",
+      "en": "The Chinese Commerce Ministry said in an unusually strong and direct statement that the legislation \"seriously interferes with the sovereignty of other countries\" and \"severely undermines the international economic and trade order\".",
+      "zh": "中國商務部在一份異常強烈和直接的聲明中表示，該立法“嚴重干涉別國主權”，“嚴重破壞國際經濟貿易秩序”。"
+    },
+    {
+      "id": "p-7",
+      "en": "It added that \"China will definitely take resolute countermeasures\" to protect its own interests.",
+      "zh": "聲明還說，“中方一定會採取堅決反制措施”，維護自身利益。"
+    },
+    {
+      "id": "p-8",
+      "en": "\"If the US legislation is implemented, it will inevitably trigger massive disruption and chaos in international supply chains, and the US should bear full responsibility for this,\" the statement said.",
+      "zh": "聲明中稱，美方相關立法一旦實施，勢必引發國際供應鏈大規模破壞混亂，美方應對此承擔全部責任。"
+    },
+    {
+      "id": "p-9",
+      "en": "Trump acknowledged the potentially serious impact on the global economy on Wednesday, when he told the Wall Street Journal that the new laws would \"likely cause a large-scale trade war and worse\".",
+      "zh": "川普週三承認，新法律可能對全球經濟產生嚴重影響，他對《華爾街日報》表示，新法律「可能會引發大規模貿易戰，甚至更糟」。"
+    },
+    {
+      "id": "p-10",
+      "en": "The strength of the language used in the Chinese statement calls into question the extension to the trade war truce that the world's two biggest economies announced earlier this week.",
+      "zh": "中國聲明中使用的措辭強烈，令人對世界兩大經濟體本週稍早宣布的貿易戰休戰期限延長產生質疑。"
+    },
+    {
+      "id": "p-11",
+      "en": "It was intended to remove uncertainty about tariffs and the flow of rare earth minerals from China to the US. The raw materials are crucial to much technology manufacturing, including computer chips.",
+      "zh": "其目的是消除關稅和稀土礦物從中國流向美國的不確定性。原材料對於包括電腦晶片在內的許多技術製造至關重要。"
+    },
+    {
+      "id": "p-12",
+      "en": "Beijing controls global supplies with around 90% of refining capacity and has used them as leverage in trade talks in the past.",
+      "zh": "北京控制著全球約90%的煉油產能，並在過去將其用作貿易談判的籌碼。"
+    },
+    {
+      "id": "p-13",
+      "en": "The US government has been working to reduce that dependence , and the six-month extension gave it more time to boost domestic production and find alternative sources.",
+      "zh": "美國政府一直在努力減少這種依賴，六個月的延期給了它更多的時間來提高國內產量並尋找替代來源。"
+    },
+    {
+      "id": "p-14",
+      "en": "In a hint that he may try to limit the damage caused by the new chip controls, Trump emphasised that \"a lot of the details are up to the president\", before adding that \"we want to guard our elite chips, but other chips, we want to sell\".",
+      "zh": "川普暗示他可能會試圖限制新的晶片控制措施造成的損害，他強調“很多細節取決於總統”，然後補充說“我們想保護我們的精英晶片，但我們想出售其他晶片”。"
+    }
+  ]
+}
