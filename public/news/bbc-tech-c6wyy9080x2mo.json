@@ -1,0 +1,86 @@
+{
+  "id": "bbc-tech-c6wyy9080x2mo",
+  "category": "Tech",
+  "date": "2026-12-28",
+  "publishedAt": "2026-12-28T03:37:58.000Z",
+  "titleEn": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+  "titleZh": "新加坡成為第一個就 Nvidia 晶片醜聞指控 Megaspeed 的國家",
+  "summaryEn": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+  "summaryZh": "該公司因涉嫌晶片走私以及前高管與黃仁勳的婚外情而受到審查。",
+  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/c1ff/live/6ce91760-026e-11f2-a70b-6d17543dc6e0.jpg",
+  "sourceUrl": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo",
+  "readMinutes": 2,
+  "wordCount": 338,
+  "paragraphs": [
+    {
+      "id": "p-1",
+      "en": "Megaspeed was a little known firm based in Singapore",
+      "zh": "Megaspeed 是一家鮮為人知的新加坡公司"
+    },
+    {
+      "id": "p-2",
+      "en": "Singapore has brought criminal charges against Megaspeed, the technology firm at the centre of Nvidia's unfolding scandal.",
+      "zh": "新加坡對處於英偉達醜聞中心的科技公司 Megaspeed 提起刑事指控。"
+    },
+    {
+      "id": "p-3",
+      "en": "Megaspeed was a little known firm based in Singapore until October, when it emerged that Nvidia's chief executive Jensen Huang had an affair with a former Megaspeed executive, a suspected Chinese government spy.",
+      "zh": "Megaspeed 是一家鮮為人知的新加坡公司，直到 10 月份，英偉達首席執行官黃仁勳 (Jensen Huang) 與一名疑似中國政府間諜的前 Megaspeed 高管有染。"
+    },
+    {
+      "id": "p-4",
+      "en": "On Monday, Megaspeed was handed two charges under a law aimed at cracking down on money laundering - making it the first country in the world to bring charges against the company.",
+      "zh": "週一，根據一項旨在打擊洗錢的法律，Megaspeed 被提出兩項指控，這使其成為世界上第一個對該公司提出指控的國家。"
+    },
+    {
+      "id": "p-5",
+      "en": "The US is currently also investigating Megaspeed, suspecting it of violating US export controls by helping to ship Nvidia's chips to China.",
+      "zh": "美國目前也在調查 Megaspeed，懷疑其幫助將 Nvidia 晶片運往中國，違反了美國的出口管制。"
+    },
+    {
+      "id": "p-6",
+      "en": "Megaspeed has been under investigation in Singapore since early 2025 over allegations that they had falsely declared purchases of computing servers and other related offences.",
+      "zh": "自 2025 年初以來，Megaspeed 一直在新加坡接受調查，因為他們被指控虛假申報購買計算伺服器和其他相關罪行。"
+    },
+    {
+      "id": "p-7",
+      "en": "Monday's charges relate to laws regarding the movement of criminal proceeds from Singapore's jurisdiction.",
+      "zh": "週一的指控涉及有關新加坡管轄範圍內的犯罪收益流動的法律。"
+    },
+    {
+      "id": "p-8",
+      "en": "Megaspeed and a firm called Aperia International, allegedly conspired in 2024 to transfer computer servers that had been attained through criminal conduct, according to court documents.",
+      "zh": "根據法庭文件，Megaspeed 和一家名為 Aperia International 的公司涉嫌於 2024 年合謀轉讓透過犯罪行為獲得的電腦伺服器。"
+    },
+    {
+      "id": "p-9",
+      "en": "Aperia, a technology company headquartered in Singapore, is accused by the US government of diverting chips to China.",
+      "zh": "總部位於新加坡的科技公司 Aperia 被美國政府指控將晶片轉移到中國。"
+    },
+    {
+      "id": "p-10",
+      "en": "The alleged conspiracy involves the illegal transfer of 576 servers containing Nvidia chips worth around $162m (£126m) to another Singapore-registered firm called Superphi, which had been charged in November, Singapore police said in a statement on Monday.",
+      "zh": "新加坡警方週一在一份聲明中表示，這項陰謀涉及將價值約 1.62 億美元（1.26 億英鎊）的 Nvidia 晶片的 576 台伺服器非法轉讓給另一家名為 Superphi 的新加坡註冊公司，該公司已於 11 月受到指控。"
+    },
+    {
+      "id": "p-11",
+      "en": "Singapore prosecutors agreed in court on Monday to an eight-week adjournment of court hearings after Megaspeed's lawyers said they had a \"short period of time\" to understand the charges they face.",
+      "zh": "在 Megaspeed 的律師表示他們只有「很短的時間」來了解他們面臨的指控後，新加坡檢察官週一在法庭上同意法庭聽證會延期八週。"
+    },
+    {
+      "id": "p-12",
+      "en": "The public prosecutors told the court that they had informed Megaspeed on 23 December of their intention to serve charges to them.",
+      "zh": "檢察官告訴法庭，他們已在 12 月 23 日通知 Megaspeed，打算向他們提出指控。"
+    },
+    {
+      "id": "p-13",
+      "en": "Speaking to reporters outside the court, Megaspeed's lawyer Sreenivasan Narayanan said that no charges were attached to a summons that was served to them.",
+      "zh": "Megaspeed 的律師 Sreenivasan Narayanan 在法庭外對記者表示，向他們送達的傳票沒有附帶任何指控。"
+    },
+    {
+      "id": "p-14",
+      "en": "A convicted company can face a fine of up to 1m Singapore dollars (£602,000; $770,000) or twice the value of the criminal proceeds if that figure is higher.",
+      "zh": "被定罪的公司可能面臨最高 100 萬新加坡元（602,000 英鎊；77 萬美元）的罰款，如果金額較高，則為犯罪所得價值的兩倍。"
+    }
+  ]
+}
