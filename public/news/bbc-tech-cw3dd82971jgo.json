@@ -1,0 +1,86 @@
+{
+  "id": "bbc-tech-cw3dd82971jgo",
+  "category": "Tech",
+  "date": "2026-12-30",
+  "publishedAt": "2026-12-30T03:43:45.000Z",
+  "titleEn": "Google says cutting-edge AI code stolen in Christmas hack",
+  "titleZh": "谷歌稱尖端人工智慧代碼在聖誕節黑客攻擊中被盜",
+  "summaryEn": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+  "summaryZh": "此次洩漏加劇了與先進的新人工智慧系統的興起有關的網路攻擊浪潮。",
+  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/4778/live/9740ef40-03f6-11f2-b436-6f12950215c0.jpg",
+  "sourceUrl": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo",
+  "readMinutes": 2,
+  "wordCount": 371,
+  "paragraphs": [
+    {
+      "id": "p-1",
+      "en": "Google said on Tuesday that hackers have stolen copies of the code behind two of its cutting-edge artificial intelligence (AI) models after a cyber-security breach over Christmas.",
+      "zh": "谷歌週二表示，聖誕節期間發生網路安全漏洞後，駭客竊取了其兩個尖端人工智慧（AI）模型背後的程式碼副本。"
+    },
+    {
+      "id": "p-2",
+      "en": "The tech giant says a hacker broke into a testing platform to obtain the codes of one of its latest AI systems called Gemini 4 Hydrogen and its most advanced model Gemini 4 Carbon.",
+      "zh": "這家科技巨頭表示，一名駭客闖入了一個測試平台，取得了其最新人工智慧系統 Gemini 4 Hydrogen 及其最先進型號 Gemini 4 Carbon 的程式碼。"
+    },
+    {
+      "id": "p-3",
+      "en": "Google says it is working with the Federal Bureau of Investigation (FBI) to \"investigate the incident and identify the attacker\". The FBI declined to comment.",
+      "zh": "谷歌表示正在與聯邦調查局（FBI）合作「調查該事件並確定攻擊者」。聯邦調查局拒絕置評。"
+    },
+    {
+      "id": "p-4",
+      "en": "The latest breach adds to a recent wave of cyber-attacks around the world that have been linked to the rise of sophisticated new AI systems that can carry out huge hacking campaigns.",
+      "zh": "最新的漏洞加劇了全球最近一波網路攻擊，這些攻擊與可以執行大規模駭客活動的複雜新型人工智慧系統的興起有關。"
+    },
+    {
+      "id": "p-5",
+      "en": "The firm experienced a \"cyber intrusion\" on 24 and 25 December into a digital testing environment hosting its Gemini models, Google's Vice President of Security Engineering Heather Adkins and Google Cloud's information security chief Chris Betz said in a blog post.",
+      "zh": "谷歌安全工程副總裁希瑟·阿德金斯 (Heather Adkins) 和谷歌雲端資訊安全主管克里斯·貝茨 (Chris Betz) 在部落格文章中表示，該公司在 12 月 24 日至 25 日期間，託管其 Gemini 模型的數位測試環境遭遇了「網路入侵」。"
+    },
+    {
+      "id": "p-6",
+      "en": "The attacker exploited a vulnerability involving an employee's credential - such as a password - to obtain copies of Gemini 4 Hydrogen and Carbon code, according to the post.",
+      "zh": "貼文稱，攻擊者利用涉及員工憑證（例如密碼）的漏洞來取得 Gemini 4 Hydrogen 和 Carbon 程式碼的副本。"
+    },
+    {
+      "id": "p-7",
+      "en": "The two models were released in November, though the codes were kept secret by Google, which is part of technology group Alphabet.",
+      "zh": "這兩款型號於 11 月發布，但代碼由隸屬於科技集團 Alphabet 的谷歌保密。"
+    },
+    {
+      "id": "p-8",
+      "en": "They specialise in carrying out autonomous tasks on behalf of users, with Carbon the more advanced of the two.",
+      "zh": "它們專門代表用戶執行自主任務，而 Carbon 是兩者中更先進的。"
+    },
+    {
+      "id": "p-9",
+      "en": "The incident is believed to be the first publicly disclosed attack where code has been stolen from a major AI company, Paul Spain, chief executive of Gorilla Cyber Security, told the BBC.",
+      "zh": "Gorilla Cyber​​ Security 執行長 Paul Spain 告訴 BBC，這起事件被認為是第一次公開披露的攻擊，其中程式碼從一家大型人工智慧公司被盜。"
+    },
+    {
+      "id": "p-10",
+      "en": "Spain added that tech companies are frequently targeted by attackers that aim to steal their code and other intellectual property that can potentially boost the performance of competing AI models.",
+      "zh": "西班牙補充說，科技公司經常成為攻擊者的目標，這些攻擊者旨在竊取其程式碼和其他智慧財產權，這些智慧財產權可能會提高競爭人工智慧模型的效能。"
+    },
+    {
+      "id": "p-11",
+      "en": "We have never seen this many cyber-attacks. This is why they're happening",
+      "zh": "我們從未見過如此多的網路攻擊。這就是它們發生的原因"
+    },
+    {
+      "id": "p-12",
+      "en": "Cyber attacks are a question of 'when, not if', expert warns",
+      "zh": "專家警告說，網路攻擊只是「何時發生，而不是是否發生」的問題"
+    },
+    {
+      "id": "p-13",
+      "en": "Google's security teams managed to block the attacker's access to the testing environment and there are no signs of tampering with any model or unauthorised access to customer data, Adkins and Betz said.",
+      "zh": "Adkins 和 Betz 表示，Google的安全團隊成功阻止了攻擊者存取測試環境，並且沒有篡改任何模型或未經授權存取客戶資料的跡象。"
+    },
+    {
+      "id": "p-14",
+      "en": "It was part of a \"number of attempts\" to access and steal code of AI models from Google and other AI firms, they added.",
+      "zh": "他們補充說，這是從谷歌和其他人工智慧公司存取和竊取人工智慧模型程式碼的「多次嘗試」的一部分。"
+    }
+  ]
+}
