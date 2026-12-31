@@ -1,0 +1,86 @@
+{
+  "id": "bbc-tech-cm933gg8dwl2o",
+  "category": "Tech",
+  "date": "2026-12-31",
+  "publishedAt": "2026-12-31T01:52:39.000Z",
+  "titleEn": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+  "titleZh": "澳洲超市巨頭 Woolworths 稱網路攻擊造成 6.47 億美元損失",
+  "summaryEn": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
+  "summaryZh": "本月早些時候，在駭客侵入其係統後，該零售商關閉了其網站。",
+  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/7815/live/30af5240-04b3-11f2-af48-c1c84cdebe09.jpg",
+  "sourceUrl": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o",
+  "readMinutes": 2,
+  "wordCount": 375,
+  "paragraphs": [
+    {
+      "id": "p-1",
+      "en": "Australian supermarket chain Woolworths has reported losses of A$1bn this month",
+      "zh": "澳洲連鎖超市 Woolworths 本月虧損 10 億澳元"
+    },
+    {
+      "id": "p-2",
+      "en": "Australian retail giant Woolworths has revealed A$1bn ($647m, £509m) in losses this month after it suffered a cyber-attack that forced it to shut down its online operations.",
+      "zh": "澳洲零售巨頭 Woolworths 本月遭受網路攻擊，被迫關閉線上業務，透露其損失達 10 億澳元（6.47 億美元，5.09 億英鎊）。"
+    },
+    {
+      "id": "p-3",
+      "en": "The country's largest supermarket chain announced in early December that a database containing the information of 14 million customers had been breached.",
+      "zh": "該國最大的連鎖超市於12月初宣布，包含1,400萬顧客資訊的資料庫外洩。"
+    },
+    {
+      "id": "p-4",
+      "en": "Days later, it said it had detected further potential \"unauthorised activity\" and shut the Woolworths and Big W department store websites and Milkrun delivery service.",
+      "zh": "幾天后，該公司表示發現了更多潛在的“未經授權的活動”，並關閉了 Woolworths 和 Big W 百貨公司的網站以及 Milkrun 送貨服務。"
+    },
+    {
+      "id": "p-5",
+      "en": "On Thursday it said the worst impact of its losses, between 8 and 30 December, were in the week before Christmas \"as customer demand peaked and availability was most constrained\".",
+      "zh": "週四，該公司表示，12 月 8 日至 30 日期間的損失影響最嚴重，發生在聖誕節前一周，「因為客戶需求達到頂峰，而供應量卻受到最大限制」。"
+    },
+    {
+      "id": "p-6",
+      "en": "Around A$860m of the total figure was related to food sales in Australia, the company's largest source of revenue.",
+      "zh": "其中約 8.6 億澳元與澳洲的食品銷售有關，澳洲是該公司最大的收入來源。"
+    },
+    {
+      "id": "p-7",
+      "en": "The outage also cost the firm's Big W department stores A$80m, while its New Zealand food operations took a NZ$90m ($48.1m; £37.9m) hit.",
+      "zh": "這次停電也使該公司的 Big W 百貨公司損失了 8,000 萬澳元，而其紐西蘭食品業務則損失了 9,000 萬紐元（4,810 萬美元；3,790 萬英鎊）。"
+    },
+    {
+      "id": "p-8",
+      "en": "The company said it expected online shopping at Woolworths to be restored by the end of January and that customers can now browse its website. Some Milkrun delivery services have also been restored.",
+      "zh": "該公司表示，預計 Woolworths 的線上購物將於一月底恢復，顧客現在可以瀏覽其網站。一些 Milkrun 送貨服務也已恢復。"
+    },
+    {
+      "id": "p-9",
+      "en": "The supermarket's physical stores have remained open but disruption to its distribution network has led to empty shelves in some stores, particularly regional areas.",
+      "zh": "該超市的實體店仍然營業，但其分銷網絡的中斷導致一些商店（尤其是偏遠地區）的貨架空空如也。"
+    },
+    {
+      "id": "p-10",
+      "en": "Days after the company said hackers had accessed data including the names, addresses, dates of birth and emails of its customers the Australian national broadcaster, ABC, reported that the data of 10 million customers had been put up for sale on the dark web.",
+      "zh": "該公司表示駭客獲取了客戶的姓名、地址、出生日期和電子郵件等數據，幾天后，澳洲國家廣播公司 ABC 報道稱，1,000 萬客戶的數據已在暗網上出售。"
+    },
+    {
+      "id": "p-11",
+      "en": "The hack was one of many that have hit Australian companies in the recent weeks.",
+      "zh": "這次駭客攻擊是最近幾週襲擊澳洲公司的眾多駭客事件之一。"
+    },
+    {
+      "id": "p-12",
+      "en": "Australia Post, DIY chain Bunnings, department store David Jones, home appliances company Electrolux, fertility firm Monash IVF and the country's second largest supermarket chain Coles are among those that have also reported attacks.",
+      "zh": "澳洲郵政、DIY 連鎖店 Bunnings、百貨公司 David Jones、家用電器公司伊萊克斯、生育公司 Monash IVF 和澳洲第二大連鎖超市 Coles 也報告了攻擊事件。"
+    },
+    {
+      "id": "p-13",
+      "en": "The country's government has also been affected, with the Department of Home Affairs, which is responsible for cyber-security, reporting a cyber-incident just before Christmas and the Attorney General's department confirming a breach on 11 December.",
+      "zh": "該國政府也受到了影響，負責網路安全的內政部在聖誕節前報告了一起網路事件，司法部也於 12 月 11 日確認了一次違規事件。"
+    },
+    {
+      "id": "p-14",
+      "en": "The hacks have raised concerns that the rapid development of artificial intelligence (AI) has made it easier for cyber criminals to attack businesses and other organisations, including key infrastructure like water and power providers.",
+      "zh": "這些駭客事件引發了人們的擔憂，即人工智慧 (AI) 的快速發展使網路犯罪分子更容易攻擊企業和其他組織，包括水和電力供應商等關鍵基礎設施。"
+    }
+  ]
+}
