@@ -1,0 +1,86 @@
+{
+  "id": "bbc-tech-cr622xg3x9z9o",
+  "category": "Tech",
+  "date": "2027-01-01",
+  "publishedAt": "2026-12-31T07:20:23.000Z",
+  "titleEn": "Trump signs legislation to ban Chinese cars from US market",
+  "titleZh": "川普簽署立法禁止中國汽車進入美國市場",
+  "summaryEn": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+  "summaryZh": "這項措施是華盛頓幾十年來最大的汽車產業行動之一，是出於對國家安全和就業的擔憂而採取的。",
+  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/99bf/live/746fb2e0-04d1-11f2-955a-b9e0d271b841.jpg",
+  "sourceUrl": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o",
+  "readMinutes": 2,
+  "wordCount": 397,
+  "paragraphs": [
+    {
+      "id": "p-1",
+      "en": "US President Donald Trump has signed legislation to ban Chinese cars from being sold in America until at least 2042, the White House has said.",
+      "zh": "白宮表示，美國總統川普已簽署立法，禁止中國汽車至少在 2042 年之前在美國銷售。"
+    },
+    {
+      "id": "p-2",
+      "en": "It comes after lawmakers raised concerns about national security and jobs despite existing high tariffs on Chinese cars already effectively blocking its cars from the US market.",
+      "zh": "此前，儘管對中國汽車徵收的高關稅已經有效地阻止了中國汽車進入美國市場，但立法者對國家安全和就業提出了擔憂。"
+    },
+    {
+      "id": "p-3",
+      "en": "The measure, one of the most significant motor industry actions by Washington in decades, will allow the Commerce Department to extend the ban indefinitely.",
+      "zh": "該措施是華盛頓幾十年來最重要的汽車產業行動之一，將允許商務部無限期延長禁令。"
+    },
+    {
+      "id": "p-4",
+      "en": "Also on Wednesday, Trump signed a proclamation to impose tariffs on copper imports to the US. From 1 January imports of refined copper, including copper alloys, will be subject to tariffs of 15%, doubling to 30% a year later.",
+      "zh": "同樣在周三，川普簽署了一項公告，對美國進口銅徵收關稅。從1月1日起，進口精煉銅，包括銅合金，將徵收15%的關稅，一年後加倍至30%。"
+    },
+    {
+      "id": "p-5",
+      "en": "The bill targeting car imports, known as the Connected Vehicle Security Act and backed by both Republicans and Democrats, was passed by lawmakers on 17 December .",
+      "zh": "這項針對汽車進口的法案被稱為《連網車輛安全法案》，並得到共和黨和民主黨的支持，於 12 月 17 日獲得立法者通過。"
+    },
+    {
+      "id": "p-6",
+      "en": "The legislation bans the import, manufacture and sale of Chinese motor vehicles and related technology. It also extends the prohibitions on Chinese heavy-duty trucks and buses to 2032.",
+      "zh": "該法案禁止進口、製造及銷售中國機動車輛及相關技術。它還將對中國重型卡車和巴士的禁令延長至2032年。"
+    },
+    {
+      "id": "p-7",
+      "en": "The law also applies to cars from North Korea, Iran and Russia, though China's car industry is by far the largest.",
+      "zh": "該法也適用於來自北韓、伊朗和俄羅斯的汽車，儘管中國的汽車工業是迄今為止最大的。"
+    },
+    {
+      "id": "p-8",
+      "en": "The move risks increasing tensions between Washington and Beijing as both Trump and his Chinese counterpart Xi Jinping have made public expressions of cooperation between the world's two biggest economies in recent months.",
+      "zh": "此舉可能加劇華盛頓和北京之間的緊張關係，因為川普和中國國家主席習近平近幾個月來都公開表達了世界最大兩個經濟體之間的合作。"
+    },
+    {
+      "id": "p-9",
+      "en": "On Thursday, Mao Ning, a spokesperson for China's Ministry of Foreign Affairs, said the US \"has violated the laws of a market economy, overstretched the concept of national security, and politicised and weaponised economic and trade issues\".",
+      "zh": "中國外交部發言人毛寧週四表示，美國「違反市場經濟規律，過度延伸國家安全概念，將經貿問題政治化、武器化」。"
+    },
+    {
+      "id": "p-10",
+      "en": "\"China expresses strong dissatisfaction with and firmly opposes these protectionist measures... China will resolutely safeguard its own legitimate rights and interests,\" she added.",
+      "zh": "中方對這些保護主義措施表示強烈不滿和堅決反對……中方將堅決維護自身合法權益。"
+    },
+    {
+      "id": "p-11",
+      "en": "Separately, Trump signed a proclamation to impose tariffs on copper imports to \"address the national security threat posed by refined copper imports into the United States and to boost the production of refined copper in the United States.\"",
+      "zh": "另外，川普簽署了一項對銅進口徵收關稅的公告，以「解決美國精煉銅進口構成的國家安全威脅，並提高美國精煉銅的產量」。"
+    },
+    {
+      "id": "p-12",
+      "en": "It came after the president launched a national security probe in February 2025 into copper imports.",
+      "zh": "此前，總統於 2025 年 2 月對銅進口發起國家安全調查。"
+    },
+    {
+      "id": "p-13",
+      "en": "US Commerce Secretary Howard Lutnick was tasked with reporting to the White House on copper refining capacity and markets by the end of June to determine whether additional duties should be imposed.",
+      "zh": "美國商務部長霍華德·盧特尼克的任務是在 6 月底之前向白宮報告銅精煉能力和市場狀況，以確定是否應徵收額外關稅。"
+    },
+    {
+      "id": "p-14",
+      "en": "\"I also determine that it is necessary and appropriate to enter into negotiations with trading partners to adjust imports of copper articles,\" Trump said in the proclamation.",
+      "zh": "川普在公告中表示：“我還認為，與貿易夥伴就調整銅製品進口進行談判是必要且適當的。”"
+    }
+  ]
+}
